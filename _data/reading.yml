@@ -527,6 +527,7 @@
       title: "[프로그래밍 기초] 파이썬"
       sequential: true
       posts:
+        - /programming-basics-00-introduction
         - /python
         - /programming-basics-hw1-functions-recursion-loops
         - /programming-basics-hw2-sudoku
