@@ -493,6 +493,26 @@
         - /music-programming-10-events
         - /music-programming-11-midi-osc-serial
         - /music-programming-chuck
+    - id: formal-logic
+      title: 논리학
+      sequential: true
+      posts:
+        - /fol-basics
+        - /validity-soundness
+        - /formal-proof-intro
+        - /boolean-connectives
+        - /tautology-equivalence
+        - /fitch-logical-consequence
+        - /fitch-conjunction-disjunction
+        - /fitch-negation
+        - /conditionals-completeness
+        - /midterm-cheatsheet
+        - /fol-quantifiers
+        - /logic-of-quantifiers
+        - /mixed-quantifiers-donkey
+        - /proof-for-quantifiers
+        - /fitch-quantifiers
+        - /final-review-cs
 - id: dev-engineering
   title: 개발·인프라
   description: 백엔드와 인프라, 데이터베이스, 웹 프론트엔드, 보안을 실무에서 다루며 정리한 기술 노트
