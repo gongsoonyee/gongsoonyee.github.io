@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Git과 GitHub는 무엇이 다를까"
+title: "[Git] Git과 GitHub는 무엇이 다를까"
 date: 2019-05-10 19:41:00 +0900
 description: "Git과 GitHub가 함께 동작하는 흐름을 add·commit·push·pull·clone 명령어로 따라가 보고, 종류·설치·소유·용도·기능 측면에서 두 도구의 차이를 정리했습니다."
 categories: [ Development, Study ]
@@ -54,3 +54,5 @@ GitHub는 무료 플랜과 유료 플랜이 함께 있습니다. 2019년 1월부
 Git은 GitHub 없이도 쓸 수 있습니다. 혼자 작업한다면 내 컴퓨터에서 Git만으로 버전 관리를 충분히 할 수 있고, 원격 저장소가 필요하면 GitLab이나 Bitbucket 같은 다른 서비스를 써도 됩니다. 반대로 GitHub는 Git 저장소를 다루는 서비스라 Git 없이는 의미가 없습니다.
 
 정리하면 Git으로 내 작업의 이력을 남기고, GitHub로 그 이력을 다른 사람과 공유하고 함께 관리합니다.
+
+다음 글 [기본 Git 명령어와 Git Flow 브랜치 전략](/git-commands-git-flow/)에서는 이 명령어들을 실제로 쓰는 순서와 브랜치 전략을 정리한다.
