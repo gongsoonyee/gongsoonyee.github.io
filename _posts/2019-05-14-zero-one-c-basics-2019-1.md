@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "0&1 2019-1학기 C언어 기초 스터디"
+title: "[0&1 C언어 기초 2019-1] 7주차_함수"
 date: 2019-05-14 20:00:00 +0900
-description: "한양대학교 ERICA 컴퓨터 전공 학회 0&1의 2019년 1학기 C언어 기초반 백준 그룹 문제집을 정리했습니다."
+description: "0&1 C언어 기초 2019-1 7주차. 함수의 정의와 매개변수·반환값, 유클리드 호제법과 재귀 팩토리얼을 정리하고 함수 문제 5개를 풀었습니다."
 categories: [ Study ]
 tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
@@ -10,146 +10,55 @@ image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 
 2019년 5월 14일 · @gongsoonyee
 
-한양대학교 ERICA 컴퓨터 전공 학회 **0&1**에서 열린 2019년 1학기 C언어 기초 스터디에 참여했습니다.
+마지막 7주차는 함수입니다. 반복되는 코드를 이름 붙여 묶고, 함수가 자기 자신을 부르는 재귀까지 다룹니다.
 
-## 백준 그룹
-
-스터디 문제는 백준 온라인 저지 그룹에 모여 있습니다.
-
-- **그룹:** [2019 0&1 C언어 기초](https://acmicpc.net/group/4804)
-- **설명:** 0&1 2019년도 C언어 기초반
-
-## 스터디 자료: 문자열
-
-### 아스키 코드
-
-아스키 코드는 영문 대소문자 52개, 숫자 10개, 특수 문자 32개, 널 문자 1개로 이루어져 있습니다. `char`로 입력받은 문자는 내부적으로 아스키 코드 값을 가지고 있어서, `%d`로 출력하면 그 값이 나옵니다.
+## 함수의 모양
 
 ```c
-char A;
-scanf("%c", &A);
-printf("%d", A); // 입력한 문자의 아스키 코드 값 출력
+int add(int a, int b) {   // 반환형 이름(매개변수)
+    return a + b;
+}
+
+int main(void) {
+    printf("%d", add(1, 2));  // 3
+    return 0;
+}
 ```
 
-### 대소문자 변환
+`main`보다 아래에 함수를 쓰려면 `main` 위에 `int add(int a, int b);`처럼 선언만 먼저 해 둡니다. 반환값이 없으면 반환형을 `void`로 씁니다.
 
-소문자 `a`의 아스키 코드 값이 대문자 `A`보다 크다는 점을 이용합니다.
+## 유클리드 호제법
 
-- 대문자 → 소문자: `문자 + ('a' - 'A')`
-- 소문자 → 대문자: `문자 - ('a' - 'A')`
-
-### 문자와 문자열
+두 수의 최대공약수는 `gcd(a, b) = gcd(b, a % b)`를 b가 0이 될 때까지 반복해서 구합니다.
 
 ```c
-char c = 'a';            // 문자
-char s[10] = "abcdefg";  // 문자열
+int gcd(int a, int b) {
+    while (b) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    return a;
+}
+// 최소공배수 = a / gcd(a, b) * b
 ```
 
-문자열은 **널 문자로 끝나는 문자들의 연결**입니다. 널 문자는 아스키 코드 0번이고, 숫자 0과 구분하려고 `'\0'`으로 씁니다.
+최소공배수를 `a * b / gcd`로 계산하면 곱에서 오버플로가 날 수 있으니 먼저 나눕니다.
 
-그래서 아래처럼 배열 크기만큼 문자를 꽉 채우면 널 문자가 들어갈 자리가 없어서, `%s`로 출력할 때 문자열의 끝을 찾지 못합니다.
+## 재귀
+
+함수가 자기 자신을 부르는 것을 재귀라고 합니다. 반드시 멈추는 조건이 있어야 합니다.
 
 ```c
-char abc[10] = "abcde12345"; // 10글자 + '\0' = 11칸이 필요
-printf("%s", abc);
+int fact(int n) {
+    if (n <= 1) return 1;     // 멈추는 조건 (0! = 1)
+    return n * fact(n - 1);
+}
 ```
 
-### 문자열 길이: strlen()
+## 문제
 
-`<string.h>`의 `strlen()`은 널 문자를 빼고 길이를 셉니다.
-
-```c
-#include <string.h>
-
-char abc[10] = "abcde";
-int a = strlen(abc);
-printf("문자열의 길이는 %d입니다.", a); // 문자열의 길이는 5입니다.
-```
-
-이 내용은 아래 5. 문자열 문제집의 11654 아스키 코드, 2744 대소문자 바꾸기, 2743 단어 길이 재기 같은 문제에 바로 쓰입니다.
-
-## 문제집
-
-주제별 문제집 7개, 총 42문제가 있습니다.
-
-| 문제집 | 문제 수 |
-|---|---|
-| 1. 입출력과 연산자 | 7 |
-| 2. 조건문과 반복문 | 6 |
-| 3. 반복문 조건문 심화 | 7 |
-| 4. 배열 | 6 |
-| 5. 문자열 | 7 |
-| 6. 이중배열 | 4 |
-| 7. 함수 | 5 |
-
-### 1. 입출력과 연산자
-
-| 번호 | 문제 |
-|---|---|
-| 2557 | [Hello World](https://www.acmicpc.net/problem/2557) |
-| 10718 | [We love kriii](https://www.acmicpc.net/problem/10718) |
-| 10171 | [고양이](https://www.acmicpc.net/problem/10171) |
-| 1000 | [A+B](https://www.acmicpc.net/problem/1000) |
-| 1001 | [A-B](https://www.acmicpc.net/problem/1001) |
-| 10869 | [사칙연산](https://www.acmicpc.net/problem/10869) |
-| 1008 | [A/B](https://www.acmicpc.net/problem/1008) |
-
-### 2. 조건문과 반복문
-
-| 번호 | 문제 |
-|---|---|
-| 9498 | [시험 성적](https://www.acmicpc.net/problem/9498) |
-| 2480 | [주사위 세개](https://www.acmicpc.net/problem/2480) |
-| 2741 | [N 찍기](https://www.acmicpc.net/problem/2741) |
-| 2742 | [기찍 N](https://www.acmicpc.net/problem/2742) |
-| 10871 | [X보다 작은 수](https://www.acmicpc.net/problem/10871) |
-| 2576 | [홀수](https://www.acmicpc.net/problem/2576) |
-
-### 3. 반복문 조건문 심화
-
-| 번호 | 문제 |
-|---|---|
-| 2562 | [최댓값](https://www.acmicpc.net/problem/2562) |
-| 10886 | [0 = not cute / 1 = cute](https://www.acmicpc.net/problem/10886) |
-| 2438 | [별 찍기 - 1](https://www.acmicpc.net/problem/2438) |
-| 2439 | [별 찍기 - 2](https://www.acmicpc.net/problem/2439) |
-| 2442 | [별 찍기 - 5](https://www.acmicpc.net/problem/2442) |
-| 10990 | [별 찍기 - 15](https://www.acmicpc.net/problem/10990) |
-| 2446 | [별 찍기 - 9](https://www.acmicpc.net/problem/2446) |
-
-### 4. 배열
-
-| 번호 | 문제 |
-|---|---|
-| 10039 | [평균 점수](https://www.acmicpc.net/problem/10039) |
-| 10807 | [개수 세기](https://www.acmicpc.net/problem/10807) |
-| 5597 | [과제 안 내신 분..?](https://www.acmicpc.net/problem/5597) |
-| 1453 | [피시방 알바](https://www.acmicpc.net/problem/1453) |
-| 3052 | [나머지](https://www.acmicpc.net/problem/3052) |
-| 2920 | [음계](https://www.acmicpc.net/problem/2920) |
-
-### 5. 문자열
-
-| 번호 | 문제 |
-|---|---|
-| 11654 | [아스키 코드](https://www.acmicpc.net/problem/11654) |
-| 2743 | [단어 길이 재기](https://www.acmicpc.net/problem/2743) |
-| 9086 | [문자열](https://www.acmicpc.net/problem/9086) |
-| 11721 | [열 개씩 끊어 출력하기](https://www.acmicpc.net/problem/11721) |
-| 2744 | [대소문자 바꾸기](https://www.acmicpc.net/problem/2744) |
-| 2902 | [KMP는 왜 KMP일까?](https://www.acmicpc.net/problem/2902) |
-| 10808 | [알파벳 개수](https://www.acmicpc.net/problem/10808) |
-
-### 6. 이중배열
-
-| 번호 | 문제 |
-|---|---|
-| 2738 | [행렬 덧셈](https://www.acmicpc.net/problem/2738) |
-| 10798 | [세로읽기](https://www.acmicpc.net/problem/10798) |
-| 2563 | [색종이](https://www.acmicpc.net/problem/2563) |
-| 9626 | [크로스워드 퍼즐](https://www.acmicpc.net/problem/9626) |
-
-### 7. 함수
+문제는 백준 그룹 [2019 0&1 C언어 기초](https://acmicpc.net/group/4804)에 모여 있습니다.
 
 | 번호 | 문제 |
 |---|---|
@@ -158,3 +67,12 @@ printf("문자열의 길이는 %d입니다.", a); // 문자열의 길이는 5입
 | 2609 | [최대공약수와 최소공배수](https://www.acmicpc.net/problem/2609) |
 | 10872 | [팩토리얼](https://www.acmicpc.net/problem/10872) |
 | 10987 | [모음의 개수](https://www.acmicpc.net/problem/10987) |
+
+## 풀이 포인트
+
+- **9316 Hello Judge**: `void` 함수 안에서 `Hello World, Judge i!`를 찍게 하고 반복문에서 부릅니다.
+- **2609 최대공약수와 최소공배수**: 위 `gcd`를 그대로 씁니다.
+- **10872 팩토리얼**: 0! = 1인 경우를 빠뜨리지 않습니다.
+- **10987 모음의 개수**: `a e i o u`인지 검사하는 함수를 따로 만들면 읽기 쉽습니다.
+
+7주에 걸쳐 입출력부터 함수까지, C로 문제를 풀 때 필요한 기본기를 한 바퀴 돌았습니다.
