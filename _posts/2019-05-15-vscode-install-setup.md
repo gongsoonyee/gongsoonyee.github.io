@@ -5,7 +5,7 @@ date: 2019-05-15 12:00:00 +0900
 description: "Windows와 macOS에 Visual Studio Code를 설치하고 폴더, 터미널, 명령 팔레트와 설정 화면을 사용하는 방법을 정리했습니다."
 categories: [ Development ]
 tags: [ VS Code, 개발 도구, 개발 기초 ]
-image: assets/images/2019-05-15-vscode-install-setup/vscode-logo.jpg
+image: assets/images/2019-05-15-vscode-install-setup/vscode-logo.png
 ---
 
 2019년 5월 15일 · @gongsoonyee

@@ -5,7 +5,7 @@ date: 2019-05-17 12:00:00 +0900
 description: "2019년 VS Code에서 언어 지원, 코드 검사, 서식 정리와 Git 작업에 사용할 확장 프로그램을 용도별로 정리했습니다."
 categories: [ Development ]
 tags: [ VS Code, 개발 도구, 개발 기초 ]
-image: assets/images/2019-05-15-vscode-install-setup/vscode-logo.jpg
+image: assets/images/2019-05-15-vscode-install-setup/vscode-logo.png
 ---
 
 2019년 5월 17일 · @gongsoonyee
