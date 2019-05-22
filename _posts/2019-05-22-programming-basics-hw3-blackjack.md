@@ -5,7 +5,7 @@ date: 2019-05-22 12:00:00 +0900
 description: "프로그래밍 기초 과제3. 콘솔 블랙잭 게임을 Python으로 만들고, 파일 입출력으로 회원 로그인과 누적 전적·칩을 저장하는 기능으로 확장했습니다. 덱과 카드 뽑기, 에이스 점수 처리, 딜러 16점 규칙, 회원 파일 형식과 순위 출력을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, Python, 개발 기초 ]
-image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
+image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.png
 ---
 
 2019년 5월 22일 · @gongsoonyee

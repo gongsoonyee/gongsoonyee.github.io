@@ -5,7 +5,7 @@ date: 2019-04-02 12:00:00 +0900
 description: "수열의 합, 거듭제곱, 최대공약수, 곱셈을 재귀, 꼬리재귀, 반복문으로 구현하는 과정을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, Python, 개발 기초, 알고리즘 ]
-image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
+image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.png
 ---
 
 2019년 4월 2일 · @gongsoonyee

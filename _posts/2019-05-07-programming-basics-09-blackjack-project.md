@@ -5,7 +5,7 @@ date: 2019-05-07 12:00:00 +0900
 description: "집합, 카드게임 API 모듈, 딕셔너리와 CSV 파일을 사용해 블랙잭 프로그램을 확장하는 과정을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, Python, 개발 기초 ]
-image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
+image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.png
 ---
 
 2019년 5월 7일 · @gongsoonyee
