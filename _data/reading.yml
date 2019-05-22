@@ -59,6 +59,7 @@
     - id: experiences
       title: 대회·전시·서비스 후기
       posts:
+        - /hepc-2019-rookie-league
         - /claude-customer-support-agent
         - /aiot-korea-exhibition
         - /pickle-ai-agent-review
