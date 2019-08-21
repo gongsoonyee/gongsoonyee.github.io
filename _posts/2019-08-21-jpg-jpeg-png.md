@@ -5,6 +5,7 @@ date: 2019-08-21 12:00:00 +0900
 description: "JPG와 JPEG가 사실 같은 형식인 이유, JPEG의 손실 압축 과정과 Generation Loss, PNG의 무손실 압축과 알파 채널을 정리하고, 파일 크기와 투명도 측면에서 두 형식을 비교했습니다."
 categories: [ Development, Study ]
 tags: [ 개발 기초 ]
+image: assets/images/2019-08-21-jpg-jpeg-png/jpeg-quality-gradient.png
 ---
 
 2019년 8월 21일 · @gongsoonyee
@@ -62,6 +63,10 @@ JPEG 압축은 사람의 눈이 상대적으로 덜 민감하게 느끼는 이�
 
 이 중 **양자화 단계**가 이미지 품질과 파일 크기에 가장 직접적인 영향을 줍니다. 압축을 강하게 할수록 파일은 작아지지만 원본 정보도 더 많이 사라집니다.
 
+![왼쪽으로 갈수록 JPEG 압축 품질을 낮춘 사진. 품질이 낮은 쪽에서 블록 모양의 왜곡이 보입니다]({{ '/assets/images/2019-08-21-jpg-jpeg-png/jpeg-quality-gradient.png' | relative_url }})
+
+*출처: Michael Gäbler 원본, AzaToth 편집, Wikimedia Commons, CC BY 3.0*
+
 ### JPEG의 이미지 품질 저하 (Generation Loss)
 
 JPEG 이미지를 편집하고 다시 JPEG로 저장하는 일을 반복하면 품질이 점점 떨어집니다. 이 현상을 **Generation Loss**라고 하고, 흔히 "디지털 풍화"라고도 부릅니다.
@@ -77,6 +82,10 @@ JPEG 이미지 (누적 손실)
 ```
 
 손실이 쌓이면 블록 모양의 왜곡, 경계선 주변의 노이즈, 색상 정보 손실 같은 문제가 생깁니다.
+
+![JPEG 이미지를 90도씩 돌려 다시 저장하기를 반복한 결과. 왼쪽부터 0회, 200회, 2000회]({{ '/assets/images/2019-08-21-jpg-jpeg-png/jpeg-generation-loss.jpg' | relative_url }})
+
+*출처: Burny, Wikimedia Commons, 퍼블릭 도메인. 원본에서 세 장면을 잘라 나란히 놓았습니다.*
 
 단, JPEG 파일을 복사하거나 네트워크로 전송하는 것만으로는 품질이 떨어지지 않습니다. 손실은 이미지를 **다시 압축(인코딩)할 때** 생깁니다. 그래서 여러 번 편집해야 하는 이미지는 무손실 형식으로 작업 파일을 관리하고, 최종 결과물만 JPEG로 내보내는 것이 좋습니다.
 
