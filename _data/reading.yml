@@ -496,6 +496,11 @@
         - /zero-one-c-basics-2019-1-05-strings
         - /zero-one-c-basics-2019-1-06-2d-arrays
         - /zero-one-c-basics-2019-1
+    - id: zero-one-c-coding-camp-2019-summer
+      title: "[0&1 여름방학 C언어 기초문제풀이반] 코딩캠프"
+      sequential: true
+      posts:
+        - /zero-one-c-coding-camp-2019-summer-01-c-basics
     - id: zero-one-c-basics-2019-2
       title: "[0&1 C언어 기초 2019-2] C언어 기초"
       sequential: true
