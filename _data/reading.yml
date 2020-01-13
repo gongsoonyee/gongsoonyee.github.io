@@ -38,6 +38,7 @@
     - id: blogging
       title: 블로그 운영
       posts:
+        - /github-pages-jekyll-blog
         - /github-pages-is-a-dev-domain
         - /google-search-console-github-pages
     - id: blog-builds
