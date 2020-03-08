@@ -7,7 +7,7 @@
 - name: "AI"
   tags: ["LLM", "AI 에이전트", "Claude Code", "에이전트 스킬", "자연어 처리", "강화학습", "Hugging Face", "로보틱스"]
 - name: "데이터"
-  tags: ["데이터 분석", "Excel"]
+  tags: ["데이터 분석", "Excel", "확률·통계"]
 - name: "개발"
   tags: ["개발 기초", "개발 생산성", "코드 품질", "프론트엔드", "UI 디자인", "Flutter", "Android", "알고리즘", "백준", "ROS"]
 - name: "웹·GitHub"
