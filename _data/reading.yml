@@ -110,6 +110,11 @@
         - /pseudo-lab-hf-krew-translation-kickoff
         - /nextrise-2023-ai-soccer-education
         - /ai-education-one-day-class-2023
+    - id: probability
+      title: "[확률론] 확률론"
+      sequential: true
+      posts:
+        - /probability-01-axioms
     - id: data-structure
       title: "[자료구조론] 자료구조"
       sequential: true
