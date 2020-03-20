@@ -116,6 +116,7 @@
       posts:
         - /data-structure-01-overview
         - /data-structure-02-arrays
+        - /data-structure-03-linked-lists
     - id: advanced-computer-excel
       title: "[고급 컴퓨터활용] Excel"
       sequential: true
