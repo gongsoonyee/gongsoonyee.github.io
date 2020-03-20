@@ -139,7 +139,7 @@
   related: [algorithm]
 - id: data_structure
   label: "자료구조"
-  posts: [zero-one-data-structure-2020-1, data-structure-01-overview, data-structure-02-arrays]
+  posts: [zero-one-data-structure-2020-1, data-structure-01-overview, data-structure-02-arrays, data-structure-03-linked-lists]
   related: [algorithm]
 - id: programming_contest
   label: "프로그래밍 대회"
