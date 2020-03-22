@@ -115,6 +115,7 @@
       sequential: true
       posts:
         - /probability-01-axioms
+        - /probability-02-conditional-bayes
     - id: data-structure
       title: "[자료구조론] 자료구조"
       sequential: true
