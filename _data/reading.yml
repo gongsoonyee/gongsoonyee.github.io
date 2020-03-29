@@ -116,6 +116,7 @@
       posts:
         - /probability-01-axioms
         - /probability-02-conditional-bayes
+        - /probability-03-discrete-random-variables
     - id: data-structure
       title: "[자료구조론] 자료구조"
       sequential: true
