@@ -53,6 +53,7 @@
         - /baekjoonhub-github-integration
         - /github-actions-queued-status
         - /github-actions-failure-diagnosis
+        - /git-command-graphs
     - id: blogging
       title: 블로그 운영
       posts:
@@ -366,7 +367,7 @@
         - /probability-09-joint-distributions
         - /probability-10-conditional-density-transformation
     - id: cc511-probability-statistics
-      title: "[CC511] 확률 및 통계학"
+      title: "확률 및 통계학"
       sequential: true
       posts:
         - /cc511-probability-and-statistics
