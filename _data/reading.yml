@@ -117,6 +117,7 @@
         - /probability-01-axioms
         - /probability-02-conditional-bayes
         - /probability-03-discrete-random-variables
+        - /probability-04-geometric-binomial
     - id: data-structure
       title: "[자료구조론] 자료구조"
       sequential: true
