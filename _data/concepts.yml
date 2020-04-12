@@ -139,7 +139,7 @@
   related: [algorithm]
 - id: probability
   label: "확률·통계"
-  posts: [probability-01-axioms, probability-02-conditional-bayes, probability-03-discrete-random-variables]
+  posts: [probability-01-axioms, probability-02-conditional-bayes, probability-03-discrete-random-variables, probability-04-geometric-binomial]
   related: [data_analysis]
 - id: data_structure
   label: "자료구조"
