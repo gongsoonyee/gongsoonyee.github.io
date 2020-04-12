@@ -120,3 +120,56 @@ $$\alpha=n$$, $$\beta=1/\lambda$$인 감마 분포입니다. n이 정수인 이 
 $$f_X(x)=\frac1\beta e^{-x/\beta}\quad(x>0)$$
 
 첫 번째 도착까지의 시간, 즉 5차의 도착 간격 분포이고 $$\lambda=1/\beta$$입니다.
+
+## 6. 과제: 연속 확률밀도와 기댓값
+
+손으로 풀이 과정을 모두 써서 PDF로 내는 과제였습니다.
+
+### Q1. 폐차의 폴리우레탄 쿠션 $$f(x)=\frac{1}{\ln2}\frac1x$$ ($$25\le x\le50$$)
+
+- 밀도 조건: $$25\le x\le50$$에서 $$f(x)>0$$이고 $$\int_{25}^{50}\frac{1}{\ln2}\frac1x\,dx=\frac{\ln50-\ln25}{\ln2}=1$$
+- $$P[30\le X\le40]=\frac{1}{\ln2}(\ln40-\ln30)=\frac{\ln(4/3)}{\ln2}\approx0.4150$$
+- 그래프는 $$\left(25,\frac{1}{25\ln2}\right)$$에서 $$\left(50,\frac{1}{50\ln2}\right)$$로 내려가는 곡선이고, 30과 40 사이의 넓이가 위 확률입니다.
+
+### Q2. 방향을 잃은 비둘기 ($$\theta\sim U[0,2\pi]$$)
+
+- $$f(\theta)=\frac{1}{2\pi}$$ ($$0\le\theta\le2\pi$$), 그 밖에서는 0
+- 그래프가 높이 $$\frac1{2\pi}$$인 직사각형이라서 "rectangular" 분포라고 부릅니다.
+- 집 방향에서 $$\pi/4$$ 이내는 양쪽, 즉 $$[0,\pi/4]$$와 $$[7\pi/4,2\pi]$$입니다. 직사각형 넓이로 $$2\cdot\frac\pi4\cdot\frac1{2\pi}=\frac14$$
+- 적분으로도 $$\int_0^{\pi/4}\frac{d\theta}{2\pi}+\int_{7\pi/4}^{2\pi}\frac{d\theta}{2\pi}=\frac18+\frac18=\frac14$$로 같습니다.
+- 10마리 중 7마리 이상이 집 방향 $$\pi/4$$ 이내로 날아갈 확률은 $$X\sim B(10,\tfrac14)$$에서
+
+$$P(X\ge7)=\sum_{x=7}^{10}\binom{10}{x}\left(\tfrac14\right)^x\left(\tfrac34\right)^{10-x}\approx0.0035$$
+
+매우 작은 확률이므로, 코일이 기대만큼 방향 감각을 흐트러뜨리지 못하는 것이 아닌지 의심할 만합니다.
+
+### Q3. 지수 밀도의 누적분포함수 $$f(x)=\frac1{10}e^{-x/10}$$ ($$x>0$$)
+
+먼저 이 밀도 자체를 다뤘습니다.
+
+- $$f(x)\ge0$$이고 $$\int_0^\infty\frac1{10}e^{-x/10}\,dx=\left[-e^{-x/10}\right]_0^\infty=1$$
+- $$P(X\le7)=1-e^{-0.7}\approx0.5034$$, $$P(X\ge7)=e^{-0.7}\approx0.4966$$, $$P(X=7)=0$$
+- $$P[1\le X\le2]=e^{-0.1}-e^{-0.2}\approx0.0861$$, 100번 중 8~9번 꼴입니다.
+
+누적분포함수는 $$F(x)=\int_0^x\frac1{10}e^{-t/10}\,dt=1-e^{-x/10}$$ ($$x>0$$)이고, $$P[1\le X\le2]=F(2)-F(1)=e^{-0.1}-e^{-0.2}\approx0.0861$$로 적분해서 구한 값과 같습니다.
+
+### Q4. 연속 균등분포 $$U(a,b)$$의 평균과 분산
+
+- $$E[X]=\int_a^b\frac{x}{b-a}\,dx=\frac{b^2-a^2}{2(b-a)}=\frac{a+b}2$$
+- $$E[X^2]=\int_a^b\frac{x^2}{b-a}\,dx=\frac{b^3-a^3}{3(b-a)}=\frac{a^2+ab+b^2}3$$
+- $$\mathrm{Var}X=\frac{a^2+ab+b^2}3-\frac{(a+b)^2}4=\frac{(b-a)^2}{12}$$
+
+### Q5. Cauchy 분포 $$f(x)=\frac1\pi\frac1{1+x^2}$$
+
+$$\int_{-\infty}^0\frac{-x}{1+x^2}dx$$는 $$t=-x$$로 치환하면 $$\int_0^\infty\frac{t}{1+t^2}dt$$와 같으므로
+
+$$\int_{-\infty}^{\infty}|x|f(x)\,dx=\frac2\pi\int_0^\infty\frac{x}{1+x^2}dx=\frac1\pi\Big[\ln(1+x^2)\Big]_0^\infty=\infty$$
+
+절대적분이 발산하므로 E[X]는 존재하지 않습니다. 밀도가 0을 중심으로 대칭이어도 평균이 0이라고 말할 수 없는 예입니다.
+
+### Q6. 전력 수요 증가량 $$f(x)=\frac1{64}x^3$$ ($$0<x<4$$, 단위: 백만 kWh)
+
+- $$f(x)\ge0$$이고 $$\int_0^4\frac{x^3}{64}dx=\frac{256}{256}=1$$
+- $$F(x)=\frac{x^4}{256}$$ ($$0<x<4$$)이고 $$P(X\le2)=\frac{16}{256}=\frac1{16}=0.0625$$
+- 공급 여력이 3이면 수요가 초과할 확률은 $$1-F(3)=1-\frac{81}{256}=\frac{175}{256}\approx0.6836$$
+- 평균 증가량: $$E[X]=\int_0^4\frac{x^4}{64}dx=\frac{4^5}{5\cdot64}=3.2$$
