@@ -119,6 +119,7 @@
         - /data-structure-03-linked-lists
         - /data-structure-04-algorithm-analysis
         - /data-structure-05-recursion
+        - /data-structure-08-trees
     - id: advanced-computer-excel
       title: "[고급 컴퓨터활용] Excel"
       sequential: true
