@@ -101,3 +101,73 @@ $$W=X-\mu_X$$, $$Z=Y-\mu_Y$$로 두면 모든 a에 대해 $$E[(aW-Z)^2]\ge0$$입
 $$\mathrm{Cov}(X,Y)^2\le\sigma_X^2\,\sigma_Y^2$$
 
 이 나와서 증명이 끝납니다. 등호가 언제 성립하는지는 10차에서 다룹니다.
+
+## 6. 과제: 변수변환과 결합분포
+
+손으로 풀이 과정을 모두 써서 PDF로 내는 과제였습니다. 앞쪽 네 문제는 8차의 변수변환, 뒤쪽은 이번 차의 결합분포입니다.
+
+### Q1. $$f_X(x)=\frac x4\ (0\le x\le\sqrt8)$$, $$Y=X+3$$
+
+- $$E[X]=\int_0^{\sqrt8}\frac{x^2}{4}\,dx=\frac{(\sqrt8)^3}{12}=\frac{4\sqrt2}{3}$$, 따라서 $$E[Y]=E[X]+3=3+\frac{4\sqrt2}{3}$$
+- $$g^{-1}(y)=y-3$$이므로 $$f_Y(y)=\frac{y-3}{4}\ (3\le y\le3+\sqrt8)$$
+- $$f_Y$$로 직접 $$E[Y]=\int_3^{3+\sqrt8}\frac{y(y-3)}{4}\,dy$$를 계산해도 $$3+\frac{4\sqrt2}{3}$$로 같습니다.
+
+### Q2. 분자의 속력과 운동에너지
+
+속력 X의 밀도가 $$f_X(x)=cx^2e^{-\beta x^2}\ (x>0)$$일 때 $$Y=\frac12mX^2$$의 밀도를 구합니다. $$x>0$$이므로 $$x=\sqrt{2y/m}$$ 하나만 남고, $$\frac{dx}{dy}=\frac{1}{\sqrt{2my}}$$입니다.
+
+$$f_Y(y)=c\cdot\frac{2y}{m}e^{-2\beta y/m}\cdot\frac{1}{\sqrt{2my}}=\frac{c\sqrt{2y}}{m^{3/2}}\,e^{-2\beta y/m},\quad y>0$$
+
+### Q3. $$\Gamma(1/2)$$과 $$Z^2$$의 분포
+
+- $$\Gamma(\tfrac12)=\int_0^\infty x^{-1/2}e^{-x}\,dx$$에서 $$x=\frac12t^2$$로 치환하면 $$\int_0^\infty\sqrt2\,e^{-t^2/2}\,dt=\sqrt2\cdot\frac{\sqrt{2\pi}}{2}=\sqrt\pi$$
+- $$Y=Z^2$$은 구간별 단조이므로 $$z=\pm\sqrt y$$ 두 조각을 더합니다.
+
+$$f_Y(y)=\frac{1}{2\sqrt y}\left[f_Z(\sqrt y)+f_Z(-\sqrt y)\right]=\frac{1}{\sqrt{2\pi y}}e^{-y/2},\quad y>0$$
+
+- 자유도 1인 카이제곱 밀도 $$\frac{1}{2^{1/2}\Gamma(1/2)}y^{-1/2}e^{-y/2}$$에 $$\Gamma(\tfrac12)=\sqrt\pi$$를 넣으면 위 식과 같으므로, $$Z^2$$은 자유도 1인 카이제곱 분포를 따릅니다.
+
+### Q4. $$Z\sim N(0,1)$$, $$Y=2Z^2-1$$
+
+$$z=\pm\sqrt{(y+1)/2}$$ 두 조각이 있고 각각 $$\left|\frac{dz}{dy}\right|=\frac{1}{2\sqrt2\sqrt{y+1}}$$입니다. 두 조각을 더하면
+
+$$f_Y(y)=\frac{1}{2\sqrt{\pi(y+1)}}\,e^{-(y+1)/4},\quad y>-1$$
+
+### Q5. 이산 결합밀도 $$f_{XY}(x,y)=\frac{2}{n(n+1)}\ (1\le y\le x\le n)$$
+
+- 밀도 조건: 값이 모두 양수이고, $$\sum_{x=1}^n\sum_{y=1}^x\frac{2}{n(n+1)}=\frac{2}{n(n+1)}\cdot\frac{n(n+1)}{2}=1$$
+![Q5 손풀이: 1≤y≤x≤n 영역을 칠한 그림]({{ '/assets/images/2020-05-03-probability-09-joint-distributions/hw9-triangle-region.jpg' | relative_url }})
+
+- 주변밀도: $$f_X(x)=\frac{2x}{n(n+1)}$$, $$f_Y(y)=\frac{2(n-y+1)}{n(n+1)}$$
+- $$f_X(x)f_Y(y)\ne f_{XY}(x,y)$$이므로 독립이 아닙니다.
+- n = 5이면 $$f_{XY}=\frac1{15}$$이고, $$P[X\le3,\,Y\le2]=\frac{5}{15}=\frac13$$, $$P[X\le3]=\frac{6}{15}=\frac25$$, $$P[Y\le2]=\frac{9}{15}=\frac35$$
+
+### Q6. 기온과 자동차 예열 시간
+
+X는 기온(0~40°C), Y는 예열 시간(0~2분)이고 $$f_{XY}(x,y)=c(4x+2y+1)$$입니다.
+
+- (a) $$\int_0^{40}\int_0^2c(4x+2y+1)\,dy\,dx=c\int_0^{40}(8x+6)\,dx=6640c=1$$이므로 $$c=\frac1{6640}$$
+- (b) $$P[X>20,\,Y>1]=\frac1{6640}\int_{20}^{40}(4x+4)\,dx=\frac{2480}{6640}=\frac{31}{83}\approx0.3735$$
+- (c) $$f_X(x)=\frac{8x+6}{6640}=\frac{x}{830}+\frac{3}{3320}\ (0\le x\le40)$$, $$f_Y(y)=\frac{y}{83}+\frac{81}{166}\ (0\le y\le2)$$
+- (d) $$P[Y\ge1]=\int_1^2f_Y(y)\,dy=\frac{3}{166}+\frac{81}{166}=\frac{84}{166}\approx0.506$$
+- (e) $$P[X\ge20]=\frac{1}{6640}\int_{20}^{40}(8x+6)\,dx=\frac{4920}{6640}\approx0.741$$
+- (f) $$f_X(x)f_Y(y)=\frac{(4x+3)(2y+81)}{551120}\ne f_{XY}(x,y)$$이므로 독립이 아닙니다.
+
+### Q7. $$f(x_1,x_2,x_3)=c\,x_1x_2x_3$$ (각각 0~1)
+
+$$\int_0^1\int_0^1\int_0^1c\,x_1x_2x_3\,dx_1dx_2dx_3=\frac c8=1$$이므로 $$c=8$$입니다.
+
+### Q8. 결합분포표로 공분산 구하기
+
+X는 0~5, Y는 0~3의 값을 갖는 결합분포표에서 각 값에 확률을 곱해 더했습니다.
+
+- $$E[X]=0.697$$, $$E[Y]=0.327$$, $$E[XY]=0.376$$
+- $$\mathrm{Cov}(X,Y)=0.376-0.697\times0.327\approx0.148$$
+- 공분산이 0이 아니므로 X와 Y는 독립이 아니고, 양수이므로 함께 커지는 경향이 있습니다.
+- $$E[X+Y]=E[X]+E[Y]=1.024$$
+
+### Q9. 결합 누적분포함수로 직사각형 확률 구하기
+
+$$P[a_1<X\le a_2,\ b_1<Y\le b_2]=F_{XY}(a_2,b_2)+F_{XY}(a_1,b_1)-F_{XY}(a_1,b_2)-F_{XY}(a_2,b_1)$$
+
+먼저 Y 쪽을 $$P[a_1<X\le a_2,\,Y\le b_2]-P[a_1<X\le a_2,\,Y\le b_1]$$로 나누고, 각 항의 X 쪽을 다시 $$P[X\le a_2,\cdot]-P[X\le a_1,\cdot]$$로 나누면 네 항이 나옵니다. 큰 사각형에서 두 띠를 빼면 왼쪽 아래 사각형이 두 번 빠지므로 한 번 더해 주는 구조입니다.
