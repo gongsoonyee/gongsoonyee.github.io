@@ -120,6 +120,7 @@
         - /probability-04-geometric-binomial
         - /probability-05-negative-binomial-hypergeometric-poisson
         - /probability-06-continuous-distributions
+        - /probability-07-exponential-chi-squared-normal
     - id: data-structure
       title: "[자료구조론] 자료구조"
       sequential: true
