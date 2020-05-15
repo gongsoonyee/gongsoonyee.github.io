@@ -120,6 +120,7 @@
         - /data-structure-04-algorithm-analysis
         - /data-structure-05-recursion
         - /data-structure-08-trees
+        - /data-structure-09-priority-queues
     - id: advanced-computer-excel
       title: "[고급 컴퓨터활용] Excel"
       sequential: true
