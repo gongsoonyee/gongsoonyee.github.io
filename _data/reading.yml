@@ -122,6 +122,7 @@
         - /data-structure-08-trees
         - /data-structure-09-priority-queues
         - /data-structure-10-heaps
+        - /data-structure-11-hash-tables
     - id: advanced-computer-excel
       title: "[고급 컴퓨터활용] Excel"
       sequential: true

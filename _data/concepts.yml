@@ -139,7 +139,7 @@
   related: [algorithm]
 - id: data_structure
   label: "자료구조"
-  posts: [zero-one-data-structure-2020-1, data-structure-01-overview, data-structure-02-arrays, data-structure-03-linked-lists, data-structure-04-algorithm-analysis, data-structure-05-recursion, data-structure-08-trees, data-structure-09-priority-queues, data-structure-10-heaps]
+  posts: [zero-one-data-structure-2020-1, data-structure-01-overview, data-structure-02-arrays, data-structure-03-linked-lists, data-structure-04-algorithm-analysis, data-structure-05-recursion, data-structure-08-trees, data-structure-09-priority-queues, data-structure-10-heaps, data-structure-11-hash-tables]
   related: [algorithm]
 - id: programming_contest
   label: "프로그래밍 대회"
