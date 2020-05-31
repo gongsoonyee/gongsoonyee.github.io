@@ -122,6 +122,7 @@
         - /probability-06-continuous-distributions
         - /probability-07-exponential-chi-squared-normal
         - /probability-08-normal-approximation-weibull
+        - /probability-09-joint-distributions
     - id: data-structure
       title: "[자료구조론] 자료구조"
       sequential: true
