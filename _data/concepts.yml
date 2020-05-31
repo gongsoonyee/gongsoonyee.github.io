@@ -139,7 +139,7 @@
   related: [algorithm]
 - id: probability
   label: "확률·통계"
-  posts: [probability-01-axioms, probability-02-conditional-bayes, probability-03-discrete-random-variables, probability-04-geometric-binomial, probability-05-negative-binomial-hypergeometric-poisson, probability-06-continuous-distributions, probability-07-exponential-chi-squared-normal, probability-08-normal-approximation-weibull]
+  posts: [probability-01-axioms, probability-02-conditional-bayes, probability-03-discrete-random-variables, probability-04-geometric-binomial, probability-05-negative-binomial-hypergeometric-poisson, probability-06-continuous-distributions, probability-07-exponential-chi-squared-normal, probability-08-normal-approximation-weibull, probability-09-joint-distributions]
   related: [data_analysis]
 - id: data_structure
   label: "자료구조"
