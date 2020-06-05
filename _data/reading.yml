@@ -125,6 +125,7 @@
         - /data-structure-11-hash-tables
         - /data-structure-12-binary-search-trees
         - /data-structure-13-avl-trees
+        - /data-structure-14-sorting
     - id: advanced-computer-excel
       title: "[고급 컴퓨터활용] Excel"
       sequential: true
