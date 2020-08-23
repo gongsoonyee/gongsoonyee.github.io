@@ -5,6 +5,7 @@ date: 2020-08-23 12:00:00 +0900
 description: "수치해석 과제에 쓰는 Fortran 90의 기본 문법을 정리했습니다. 프로그램 구조, 자료형과 KIND, 암시적 타입과 IMPLICIT NONE, 입출력, 논리·관계 연산, IF문, 서브루틴을 다룹니다."
 categories: [ Development, Study ]
 tags: [ 대학교, 개발 기초, Fortran ]
+image: assets/images/2020-08-23-numerical-analysis-fortran-syntax/fortran-logo.png
 ---
 
 2020년 8월 23일 · @gongsoonyee
