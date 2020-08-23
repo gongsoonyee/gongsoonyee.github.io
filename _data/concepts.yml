@@ -249,3 +249,6 @@
   label: "음악 프로그래밍(ChucK)"
   posts: [music-programming-chuck]
   related: [hanyang]
+- id: fortran
+  label: "Fortran·수치해석"
+  posts: [numerical-analysis-fortran-syntax]
