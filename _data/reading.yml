@@ -142,6 +142,11 @@
         - /big-data-04-resampling-methods
         - /big-data-05-knhanes-chi-square-test
         - /big-data-07-tree-based-methods
+    - id: database
+      title: "[데이터베이스] 데이터베이스"
+      sequential: true
+      posts:
+        - /database-01-introduction
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
