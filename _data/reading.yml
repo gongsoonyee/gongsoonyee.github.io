@@ -152,6 +152,11 @@
       sequential: true
       posts:
         - /algorithm-design-01-1-efficiency-analysis
+    - id: computational-statistics
+      title: "[전산통계학] SAS · R"
+      sequential: true
+      posts:
+        - /computational-statistics-01-sas-setup
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
