@@ -153,6 +153,7 @@
       sequential: true
       posts:
         - /algorithm-design-01-1-efficiency-analysis
+        - /algorithm-design-01-2-asymptotic-notation
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true
