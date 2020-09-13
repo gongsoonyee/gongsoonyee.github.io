@@ -159,6 +159,7 @@
       sequential: true
       posts:
         - /computational-statistics-01-sas-setup
+        - /computational-statistics-02-sas-basic-commands
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
