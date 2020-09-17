@@ -155,6 +155,7 @@
       posts:
         - /algorithm-design-01-1-efficiency-analysis
         - /algorithm-design-01-2-asymptotic-notation
+        - /algorithm-design-02-divide-and-conquer
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true
