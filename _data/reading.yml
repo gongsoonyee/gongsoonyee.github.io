@@ -162,6 +162,7 @@
       posts:
         - /computational-statistics-01-sas-setup
         - /computational-statistics-02-sas-basic-commands
+        - /computational-statistics-03-sas-procedures-descriptive-stats
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
