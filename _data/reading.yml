@@ -149,6 +149,7 @@
         - /database-01-introduction
         - /database-02-relational-model
         - /database-03-sql-introduction
+        - /database-04-intermediate-sql
     - id: algorithm-design
       title: "[알고리즘 설계와 분석] 알고리즘"
       sequential: true
