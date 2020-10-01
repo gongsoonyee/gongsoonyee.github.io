@@ -159,6 +159,7 @@
         - /algorithm-design-01-2-asymptotic-notation
         - /algorithm-design-02-divide-and-conquer
         - /algorithm-design-03-dynamic-programming
+        - /algorithm-design-04-greedy-approach
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true
