@@ -197,7 +197,7 @@
   related: [ai]
 - id: database
   label: "데이터베이스"
-  posts: [database-01-introduction, database-02-relational-model, database-03-sql-introduction, database-04-intermediate-sql, database-05-java-jdbc, database-06-formal-query-languages]
+  posts: [database-01-introduction, database-02-relational-model, database-03-sql-introduction, database-04-intermediate-sql, database-05-java-jdbc, database-06-formal-query-languages, database-07-er-model]
   related: [data_analysis]
 - id: data_analysis
   label: "데이터 분석"
