@@ -174,6 +174,7 @@
         - /computational-statistics-04-sas-graphs
         - /computational-statistics-05-sas-correlation-regression
         - /computational-statistics-06-r-setup
+        - /computational-statistics-07-r-data-structures
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
