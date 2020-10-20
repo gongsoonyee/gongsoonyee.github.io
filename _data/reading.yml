@@ -153,6 +153,7 @@
         - /database-05-java-jdbc
         - /database-06-formal-query-languages
         - /database-07-er-model
+        - /database-08-relational-design
     - id: algorithm-design
       title: "[알고리즘 설계와 분석] 알고리즘"
       sequential: true
