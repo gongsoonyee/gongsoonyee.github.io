@@ -165,6 +165,7 @@
         - /algorithm-design-04-greedy-approach
         - /algorithm-design-05-backtracking
         - /algorithm-design-06-branch-and-bound
+        - /algorithm-design-07-sorting-lower-bound
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true

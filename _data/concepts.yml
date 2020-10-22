@@ -132,10 +132,10 @@
   related: [data_analysis]
 - id: algorithm
   label: "알고리즘"
-  posts: [hepc-2019-rookie-league, baekjoon-service-end, boj-is-back, zero-one-c-basics-2019-1, zero-one-c-basics-2019-2, zero-one-algorithm-2019-2, zero-one-data-structure-2020-1, algorithm-design-01-1-efficiency-analysis, algorithm-design-01-2-asymptotic-notation, algorithm-design-02-divide-and-conquer, algorithm-design-03-dynamic-programming, algorithm-design-04-greedy-approach, algorithm-design-05-backtracking, algorithm-design-06-branch-and-bound]
+  posts: [hepc-2019-rookie-league, baekjoon-service-end, boj-is-back, zero-one-c-basics-2019-1, zero-one-c-basics-2019-2, zero-one-algorithm-2019-2, zero-one-data-structure-2020-1, algorithm-design-01-1-efficiency-analysis, algorithm-design-01-2-asymptotic-notation, algorithm-design-02-divide-and-conquer, algorithm-design-03-dynamic-programming, algorithm-design-04-greedy-approach, algorithm-design-05-backtracking, algorithm-design-06-branch-and-bound, algorithm-design-07-sorting-lower-bound]
 - id: baekjoon
   label: "백준 온라인 저지"
-  posts: [hepc-2019-rookie-league, baekjoon-service-end, boj-is-back, zero-one-c-basics-2019-1, zero-one-c-basics-2019-2, zero-one-algorithm-2019-2, zero-one-data-structure-2020-1, algorithm-design-01-1-efficiency-analysis, algorithm-design-01-2-asymptotic-notation, algorithm-design-02-divide-and-conquer, algorithm-design-03-dynamic-programming, algorithm-design-04-greedy-approach, algorithm-design-05-backtracking, algorithm-design-06-branch-and-bound]
+  posts: [hepc-2019-rookie-league, baekjoon-service-end, boj-is-back, zero-one-c-basics-2019-1, zero-one-c-basics-2019-2, zero-one-algorithm-2019-2, zero-one-data-structure-2020-1, algorithm-design-01-1-efficiency-analysis, algorithm-design-01-2-asymptotic-notation, algorithm-design-02-divide-and-conquer, algorithm-design-03-dynamic-programming, algorithm-design-04-greedy-approach, algorithm-design-05-backtracking, algorithm-design-06-branch-and-bound, algorithm-design-07-sorting-lower-bound]
   related: [algorithm]
 - id: probability
   label: "확률·통계"
