@@ -6,6 +6,7 @@ date: 2020-09-22 12:00:00 +0900
 description: "데이터베이스 4차. 내부 조인과 외부 조인, 조인 조건과 조인 종류의 구분, 뷰와 실체화 뷰, 뷰 갱신의 한계, 트랜잭션의 ACID 성질, 무결성 제약조건과 참조 무결성, 날짜·시간 타입, grant·revoke와 역할을 정리하고 Oracle 계정 실습과 조인·서브쿼리 퀴즈를 함께 적었습니다."
 categories: [ Study ]
 tags: [ 대학교, 데이터베이스 ]
+image: assets/images/2020-09-22-database-04-intermediate-sql/quiz3-q2-natural-join.png
 ---
 
 2020년 9월 22일 · @gongsoonyee
