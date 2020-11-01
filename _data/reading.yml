@@ -179,6 +179,7 @@
         - /computational-statistics-06-r-setup
         - /computational-statistics-07-r-data-structures
         - /computational-statistics-08-r-data-processing
+        - /computational-statistics-09-r-programming-structures
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
