@@ -533,6 +533,7 @@
       posts:
         - /music-programming-01-unit-generators
         - /music-programming-02-stk-instruments
+        - /music-programming-03-concurrency
         - /music-programming-chuck
 - id: robotics
   title: 로보틱스
