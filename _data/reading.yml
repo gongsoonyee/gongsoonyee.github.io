@@ -182,6 +182,7 @@
         - /computational-statistics-09-r-programming-structures
         - /computational-statistics-10-r-math-simulation
         - /computational-statistics-11-r-graphs
+        - /computational-statistics-12-r-discrete-distributions
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
