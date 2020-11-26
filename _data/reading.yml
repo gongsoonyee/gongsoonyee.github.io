@@ -535,6 +535,7 @@
         - /music-programming-02-stk-instruments
         - /music-programming-03-concurrency
         - /music-programming-04-objects-and-classes
+        - /music-programming-05-events
         - /music-programming-chuck
 - id: robotics
   title: 로보틱스
