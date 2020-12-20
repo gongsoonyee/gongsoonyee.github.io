@@ -186,6 +186,7 @@
         - /computational-statistics-13-r-continuous-distributions
         - /computational-statistics-14-r-statistical-analysis
         - /computational-statistics-15-theory-notes
+        - /computational-statistics-16-final-practical-exam
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
