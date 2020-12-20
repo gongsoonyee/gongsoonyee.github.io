@@ -6,6 +6,7 @@ date: 2020-10-18 12:00:00 +0900
 description: "전산통계학 7차. R 벡터의 생성·접근·함수·연산과 재사용 규칙, 집합 연산과 필터링, 행렬의 생성과 행렬곱·전치·solve 같은 행렬 함수, Cars93 벡터와 음주·흡연 행렬 실습을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 데이터 분석, R ]
+image: assets/images/2020-10-18-computational-statistics-07-r-data-structures/cars93-price-results.png
 math: true
 ---
 

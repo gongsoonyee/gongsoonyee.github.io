@@ -6,6 +6,7 @@ date: 2020-09-27 12:00:00 +0900
 description: "전산통계학 4차. 히스토그램·바 차트·파이 차트의 차이, PROC UNIVARIATE HISTOGRAM과 PROC SGPLOT VBAR, PROC TEMPLATE·SGRENDER로 그리는 파이 차트, HOLIDAY·SHOES 막대그래프 실습을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 데이터 분석, SAS ]
+image: assets/images/2020-09-27-computational-statistics-04-sas-graphs/holidays-by-month-bar.png
 ---
 
 2020년 9월 27일 · @gongsoonyee

@@ -6,6 +6,7 @@ date: 2020-11-08 12:00:00 +0900
 description: "전산통계학 10차. R 내장 수학 함수, 정확히 하나만 일어날 확률·nlm 최소화·미분과 적분·선형대수 예제, 몬테카를로로 원주율을 추정하고 공장 생산을 시뮬레이션하는 방법, 주사위 게임 승률 시뮬레이션 실습을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 데이터 분석, R ]
+image: assets/images/2020-11-08-computational-statistics-10-r-math-simulation/repgame-output.png
 math: true
 ---
 
