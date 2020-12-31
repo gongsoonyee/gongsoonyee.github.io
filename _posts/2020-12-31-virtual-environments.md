@@ -44,6 +44,28 @@ math: true
   - 설치 파일이 크고 설치 시간이 오래 걸릴 수 있습니다.
   - PyPI(Python Package Index) 대신 자체 채널에서 패키지를 받기 때문에, PyPI에 있는 패키지가 Conda에는 없는 경우도 있습니다.
 
+
+---
+
+## Conda 가상환경 설정 예시
+
+새 프로젝트를 시작할 때 Conda로 가상환경을 만드는 순서는 다음과 같습니다. 여기서는 가상환경 이름을 `myenv`, 파이썬 버전을 3.8, 프로젝트 폴더 이름을 `my_project`로 정했습니다.
+
+```bash
+# 새 가상환경 만들기
+conda create --name myenv python=3.8
+
+# 가상환경 활성화
+conda activate myenv
+
+# 프로젝트 폴더를 만들고 이동
+mkdir my_project
+cd my_project
+
+# requirements.txt에 적힌 패키지를 한꺼번에 설치
+pip install -r requirements.txt
+```
+
 ---
 
 간단한 스크립트나 순수 파이썬 프로젝트라면 Venv로도 충분하고, 데이터 과학처럼 복잡한 의존성이 많은 프로젝트라면 Conda가 더 편합니다. 프로젝트 성격에 맞게 골라 쓰면 됩니다.
