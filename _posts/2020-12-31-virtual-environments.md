@@ -5,7 +5,7 @@ title: "[팁·노트] Python 가상환경 도구: Venv와 Conda"
 date: 2020-12-31 16:00:00 +0900
 description: "파이썬 가상환경 도구인 Venv와 Conda의 특징과 장단점을 비교했습니다."
 categories: [Study]
-tags: [대학교, 머신러닝, Python]
+tags: [개발 기초, Python]
 image:
 math: true
 ---
