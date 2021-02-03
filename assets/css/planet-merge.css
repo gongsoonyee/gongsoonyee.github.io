@@ -1,0 +1,9 @@
+.merge-stage{position:relative;width:100%;max-width:420px;margin:0 auto}
+#canvas-merge{display:block;width:100%;height:auto;aspect-ratio:360/540;border:1px solid #d9d9d9;border-radius:10px;background:#0f1630;touch-action:none;cursor:crosshair}
+#canvas-merge:focus-visible{outline:3px solid #235b9b;outline-offset:3px}
+.merge-next strong{font-size:16px!important;line-height:2!important}
+.merge-over{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(15,22,48,.78);border-radius:10px;color:#fff;text-align:center}
+.merge-over p{margin:0;display:flex;flex-direction:column;gap:6px}
+.merge-over strong{font-size:24px}
+.merge-levels{font-size:12px;line-height:1.8;color:#555}
+.visually-hidden-merge{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

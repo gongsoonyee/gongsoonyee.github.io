@@ -47,6 +47,7 @@
       posts:
         - /assci-art
         - /mini-games-daily-puzzles
+        - /planet-merge-game
     - id: dev-basics
       title: 개발 기초와 팁
       posts:

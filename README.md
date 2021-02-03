@@ -106,6 +106,18 @@ tiles. A successful move spawns one new tile; a move that changes nothing does n
 PLAYWRIGHT_MODULE=/path/to/playwright node tests/2048-browser.cjs
 ```
 
+### Planet Merge
+
+`/mini-games/planet-merge/` is a drop-and-merge physics game: two planets of the
+same size merge into the next of 11 sizes. Physics runs in fixed 1/120 s steps with
+a seeded RNG, so `planet-merge-engine.js` is deterministic and tested in Node. The
+game ends when a settled planet stays above the dashed line for 1.6 s. Only the
+best score is stored locally.
+
+```sh
+node --test tests/planet-merge.test.cjs
+```
+
 ### WorkTools
 
 **WorkTools → Diff Checker** opens `/work-tools/diffchecker/`. Paste plain text

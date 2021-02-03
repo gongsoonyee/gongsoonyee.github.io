@@ -1,0 +1,41 @@
+---
+layout: default
+title: Planet Merge · Mini Games
+permalink: /mini-games/planet-merge/
+game_page: true
+game_id: planet-merge
+---
+<link rel="stylesheet" href="{{ '/assets/css/tango.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/2048.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/planet-merge.css' | relative_url }}">
+<main class="tango planet-merge" id="planet-merge" lang="ko">
+    <header class="tango-heading">
+        <p class="tango-eyebrow">MINI GAMES / PHYSICS</p>
+        <div class="tango-title-row"><h1>Planet Merge<span aria-hidden="true">.</span></h1><span class="tango-size">11단계</span></div>
+        <p class="tango-intro">같은 행성끼리 부딪히면 더 큰 행성이 돼요. 태양까지 키워 보세요.</p>
+    </header>
+    <noscript><p>이 게임을 플레이하려면 JavaScript를 켜 주세요.</p></noscript>
+    <p id="error-merge" hidden role="alert">게임을 준비하지 못했어요. 페이지를 새로고침해 주세요.</p>
+    <div id="play-merge" hidden>
+        <div class="scores-2048 merge-scores">
+            <div><span>점수</span><strong id="score-merge">0</strong></div>
+            <div><span>최고 기록</span><strong id="best-merge">0</strong></div>
+            <div class="merge-next"><span>다음</span><strong id="next-merge">-</strong></div>
+            <button type="button" id="new-merge">새 게임</button>
+        </div>
+        <div class="merge-stage">
+            <canvas id="canvas-merge" tabindex="0" role="application" aria-label="Planet Merge 게임판. 왼쪽·오른쪽 화살표로 위치를 옮기고 스페이스나 Enter로 떨어뜨려요." aria-describedby="instruction-merge"></canvas>
+            <div id="over-merge" class="merge-over" hidden>
+                <p><strong>게임 종료</strong><span id="final-merge"></span></p>
+                <button type="button" id="restart-merge">다시 하기</button>
+            </div>
+        </div>
+        <p class="tango-instruction" id="instruction-merge">게임판 위를 움직여 위치를 정하고, 누르거나 탭해서 떨어뜨려요. 키보드는 ←/→와 스페이스.</p>
+        <p id="status-merge" class="visually-hidden-merge" role="status" aria-live="polite" aria-atomic="true"></p>
+        <details class="tango-rules"><summary>플레이 방법</summary><ol><li>위에서 행성을 하나씩 떨어뜨려요. 처음엔 소행성부터 금성까지 작은 행성만 나와요.</li><li>같은 행성 두 개가 닿으면 합쳐져서 다음 단계 행성이 되고 점수를 얻어요.</li><li>점선 위로 행성이 쌓인 채 잠시 머물면 게임이 끝나요.</li><li>태양 두 개를 합치면 둘 다 사라지고 보너스 100점을 받아요.</li></ol><p id="levels-merge" class="merge-levels"></p></details>
+        <p class="tango-footnote">최고 기록은 이 브라우저에 저장돼요.<br>행성 그림: Deep-Fold의 <a href="https://deep-fold.itch.io/pixel-planet-generator">Pixel Planet Generator</a> (<a href="https://github.com/Deep-Fold/PixelPlanets">소스</a>, MIT License)를 웹용으로 옮겨 사용했어요.</p>
+    </div>
+</main>
+<script src="{{ '/assets/js/pixel-planets.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/planet-merge-engine.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/planet-merge.js' | relative_url }}" defer></script>
