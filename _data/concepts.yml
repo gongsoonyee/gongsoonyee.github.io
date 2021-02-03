@@ -56,10 +56,10 @@
   related: [security]
 - id: frontend
   label: "프론트엔드"
-  posts: [visualization-animation-libraries, shadcn-ui-vs-daangn-seed, mini-games-daily-puzzles, assci-art]
+  posts: [visualization-animation-libraries, shadcn-ui-vs-daangn-seed, mini-games-daily-puzzles, assci-art, planet-merge-game]
 - id: javascript
   label: "JavaScript"
-  posts: [visualization-animation-libraries, mini-games-daily-puzzles, assci-art]
+  posts: [visualization-animation-libraries, mini-games-daily-puzzles, assci-art, planet-merge-game]
   related: [frontend]
 - id: canvas
   label: "Canvas"
