@@ -9,6 +9,7 @@
         - /maigret-osint
         - /vscode-install-setup
         - /vscode-extension-recommendations
+        - /jupyter-notebook-install-guide
     - id: dev-logs
       title: "[개발기] 직접 만든 게임과 도구"
       posts:
