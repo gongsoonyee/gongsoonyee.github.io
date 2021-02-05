@@ -5,7 +5,7 @@ date: 2021-02-05 12:00:00 +0900
 description: "Python 가상 환경에 Jupyter Notebook을 설치하고 셀 실행, 커널 관리, HTML 변환과 로컬 서버 보안을 확인하는 방법을 정리했습니다."
 categories: [ Development ]
 tags: [ Python, Jupyter Notebook, 개발 도구 ]
-image: assets/images/2021-02-05-jupyter-notebook-install-guide/jupyter-logo.jpg
+image: assets/images/2021-02-05-jupyter-notebook-install-guide/jupyter-logo.png
 ---
 
 2021년 2월 5일 · @gongsoonyee
