@@ -28,6 +28,13 @@
         - /icml-2026-review
         - /iclr-2027-submission-cap
         - /icaiic-2025-excellent-paper-award
+    - id: papers
+      title: 논문과 발표
+      posts:
+    - id: projects
+      title: 연구 연수와 프로젝트
+      posts:
+        - /kisti-paper-fulltext-data
 - id: development-tools
   title: 개발 도구와 블로그
   description: 직접 써보고 설정한 개발 도구와 블로그 기록
@@ -70,6 +77,9 @@
         - /bigcontest-2022-seafood-price
         - /barrier-free-app-contest
         - /ossca-2024-hugging-face
+    - id: activities
+      title: 교육과 대외 활동
+      posts:
     - id: study-essays
       title: 공부와 회고
       posts:
