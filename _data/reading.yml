@@ -115,6 +115,11 @@
       sequential: true
       posts:
         - /multimedia-01-overview
+    - id: computer-architecture
+      title: "[컴퓨터 구조] 컴퓨터 구조"
+      sequential: true
+      posts:
+        - /computer-architecture-01-basic-concepts
     - id: deep-learning-basics
       title: "[딥러닝의기초및응용] 딥러닝"
       sequential: true
