@@ -314,3 +314,12 @@
 - id: computer_architecture
   label: "컴퓨터 구조"
   posts: [computer-architecture-01-basic-concepts]
+  related: [operating_system]
+- id: operating_system
+  label: "운영체제"
+  posts: [operating-system-01-orientation-environment]
+  related: [linux, computer_architecture]
+- id: linux
+  label: "리눅스"
+  posts: [operating-system-01-orientation-environment]
+  related: [operating_system, terminal]
