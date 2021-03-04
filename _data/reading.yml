@@ -110,6 +110,11 @@
         - /pseudo-lab-hf-krew-translation-kickoff
         - /nextrise-2023-ai-soccer-education
         - /ai-education-one-day-class-2023
+    - id: operating-system
+      title: "[운영체제론] 운영체제"
+      sequential: true
+      posts:
+        - /operating-system-01-orientation-environment
     - id: multimedia
       title: "[멀티미디어정보처리] 영상 처리"
       sequential: true
