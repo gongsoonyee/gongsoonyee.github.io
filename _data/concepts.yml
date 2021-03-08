@@ -321,5 +321,5 @@
   related: [linux, computer_architecture]
 - id: linux
   label: "리눅스"
-  posts: [operating-system-01-orientation-environment]
+  posts: [operating-system-01-orientation-environment, system-programming-01-shell-vi]
   related: [operating_system, terminal]
