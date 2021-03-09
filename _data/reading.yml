@@ -125,6 +125,7 @@
       sequential: true
       posts:
         - /multimedia-01-overview
+        - /multimedia-02-visual-intelligence
     - id: computer-architecture
       title: "[컴퓨터 구조] 컴퓨터 구조"
       sequential: true
