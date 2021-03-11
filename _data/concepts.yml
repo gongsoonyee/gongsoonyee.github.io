@@ -317,9 +317,9 @@
   related: [operating_system]
 - id: operating_system
   label: "운영체제"
-  posts: [operating-system-01-orientation-environment]
+  posts: [operating-system-01-orientation-environment, operating-system-02-kernel-build]
   related: [linux, computer_architecture]
 - id: linux
   label: "리눅스"
-  posts: [operating-system-01-orientation-environment, system-programming-01-shell-vi]
+  posts: [operating-system-01-orientation-environment, system-programming-01-shell-vi, operating-system-02-kernel-build]
   related: [operating_system, terminal]
