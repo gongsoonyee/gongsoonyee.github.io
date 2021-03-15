@@ -321,5 +321,5 @@
   related: [linux, computer_architecture]
 - id: linux
   label: "리눅스"
-  posts: [operating-system-01-orientation-environment, system-programming-01-shell-vi, operating-system-02-kernel-build]
+  posts: [operating-system-01-orientation-environment, system-programming-01-shell-vi, operating-system-02-kernel-build, system-programming-02-gcc-makefile]
   related: [operating_system, terminal]
