@@ -121,6 +121,7 @@
       sequential: true
       posts:
         - /system-programming-01-shell-vi
+        - /system-programming-02-gcc-makefile
     - id: multimedia
       title: "[멀티미디어정보처리] 영상 처리"
       sequential: true
