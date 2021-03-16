@@ -128,6 +128,7 @@
       posts:
         - /multimedia-01-overview
         - /multimedia-02-visual-intelligence
+        - /multimedia-03-image-video-representation
     - id: computer-architecture
       title: "[컴퓨터 구조] 컴퓨터 구조"
       sequential: true
