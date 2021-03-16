@@ -135,6 +135,7 @@
       posts:
         - /computer-architecture-01-basic-concepts
         - /computer-architecture-02-performance
+        - /computer-architecture-03-interconnection
     - id: deep-learning-basics
       title: "[딥러닝의기초및응용] 딥러닝"
       sequential: true
