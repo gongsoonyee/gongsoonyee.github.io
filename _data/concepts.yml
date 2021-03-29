@@ -321,5 +321,5 @@
   related: [linux, computer_architecture]
 - id: linux
   label: "리눅스"
-  posts: [operating-system-01-orientation-environment, system-programming-01-shell-vi, operating-system-02-kernel-build, system-programming-02-gcc-makefile, operating-system-03-system-call-kernel-module, system-programming-03-directory-file, operating-system-04-kernel-linked-list]
+  posts: [operating-system-01-orientation-environment, system-programming-01-shell-vi, operating-system-02-kernel-build, system-programming-02-gcc-makefile, operating-system-03-system-call-kernel-module, system-programming-03-directory-file, operating-system-04-kernel-linked-list, system-programming-04-file-io-primitives]
   related: [operating_system, terminal]
