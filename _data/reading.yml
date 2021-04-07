@@ -148,6 +148,11 @@
         - /computer-architecture-04-cache-memory
         - /computer-architecture-05-internal-memory
         - /computer-architecture-06-external-memory
+    - id: computer-network
+      title: "[컴퓨터 네트워크] 컴퓨터 네트워크"
+      sequential: true
+      posts:
+        - /computer-network-01-introduction
     - id: deep-learning-basics
       title: "[딥러닝의기초및응용] 딥러닝"
       sequential: true
