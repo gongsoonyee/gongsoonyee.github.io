@@ -129,6 +129,7 @@
         - /system-programming-03-directory-file
         - /system-programming-04-file-io-primitives
         - /system-programming-05-other-io-primitives
+        - /system-programming-06-permission-link-stat
     - id: multimedia
       title: "[멀티미디어정보처리] 영상 처리"
       sequential: true
