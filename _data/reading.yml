@@ -157,6 +157,7 @@
       sequential: true
       posts:
         - /computer-network-01-introduction
+        - /computer-network-02-application-layer
     - id: deep-learning-basics
       title: "[딥러닝의기초및응용] 딥러닝"
       sequential: true
