@@ -143,6 +143,7 @@
         - /multimedia-05-segmentation-feature-extraction
         - /multimedia-05-midterm-panorama
         - /multimedia-06-image-recognition
+        - /multimedia-07-1-deep-learning
     - id: computer-architecture
       title: "[컴퓨터 구조] 컴퓨터 구조"
       sequential: true
