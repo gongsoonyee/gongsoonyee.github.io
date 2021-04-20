@@ -297,7 +297,7 @@
   related: [robotics]
 - id: computer_vision
   label: "컴퓨터 비전"
-  posts: [re510-04-psmnet-stereo-matching, re510-07-carla-end-to-end-driving, multimedia-01-overview, multimedia-02-visual-intelligence, multimedia-03-image-video-representation, multimedia-04-image-enhancement, multimedia-05-segmentation-feature-extraction, multimedia-05-midterm-panorama, multimedia-06-image-recognition]
+  posts: [re510-04-psmnet-stereo-matching, re510-07-carla-end-to-end-driving, multimedia-01-overview, multimedia-02-visual-intelligence, multimedia-03-image-video-representation, multimedia-04-image-enhancement, multimedia-05-segmentation-feature-extraction, multimedia-05-midterm-panorama, multimedia-06-image-recognition, multimedia-07-1-deep-learning]
   related: [robotics, ml_research]
 - id: slam
   label: "SLAM"
