@@ -313,7 +313,7 @@
   related: [robotics, reinforcement_learning]
 - id: computer_architecture
   label: "컴퓨터 구조"
-  posts: [computer-architecture-01-basic-concepts, computer-architecture-02-performance, computer-architecture-03-interconnection, computer-architecture-04-cache-memory, computer-architecture-05-internal-memory, computer-architecture-06-external-memory, computer-architecture-07-input-output]
+  posts: [computer-architecture-01-basic-concepts, computer-architecture-02-performance, computer-architecture-03-interconnection, computer-architecture-04-cache-memory, computer-architecture-05-internal-memory, computer-architecture-06-external-memory, computer-architecture-07-input-output, computer-architecture-08-os-support]
   related: [operating_system]
 - id: computer_network
   label: "컴퓨터 네트워크"
