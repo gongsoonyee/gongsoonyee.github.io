@@ -167,6 +167,7 @@
         - /computer-network-01-introduction
         - /computer-network-02-application-layer
         - /computer-network-03-transport-layer
+        - /computer-network-04-network-layer-data-plane
     - id: deep-learning-basics
       title: "[딥러닝의기초및응용] 딥러닝"
       sequential: true
