@@ -317,7 +317,7 @@
   related: [operating_system]
 - id: computer_network
   label: "컴퓨터 네트워크"
-  posts: [computer-network-01-introduction, computer-network-02-application-layer, computer-network-03-transport-layer]
+  posts: [computer-network-01-introduction, computer-network-02-application-layer, computer-network-03-transport-layer, computer-network-04-network-layer-data-plane]
   related: [operating_system]
 - id: operating_system
   label: "운영체제"
