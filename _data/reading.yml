@@ -122,6 +122,7 @@
         - /operating-system-07-process-tree-sudoku
         - /operating-system-11-ptrace
         - /operating-system-12-multithread-sort
+        - /operating-system-final-scheduler
     - id: system-programming
       title: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
       sequential: true
