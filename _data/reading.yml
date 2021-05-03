@@ -135,6 +135,7 @@
         - /system-programming-06-permission-link-stat
         - /system-programming-07-process
         - /system-programming-08-process-system-calls
+        - /system-programming-09-process-variables
     - id: multimedia
       title: "[멀티미디어정보처리] 영상 처리"
       sequential: true
