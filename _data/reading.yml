@@ -152,6 +152,7 @@
         - /multimedia-07-1-deep-learning
         - /multimedia-07-2-backprop-cnn
         - /multimedia-08-1-unet-segmentation
+        - /multimedia-08-2-image-classification
     - id: computer-architecture
       title: "[컴퓨터 구조] 컴퓨터 구조"
       sequential: true
