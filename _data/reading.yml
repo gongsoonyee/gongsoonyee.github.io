@@ -167,6 +167,7 @@
         - /computer-architecture-08-os-support
         - /computer-architecture-12-instruction-sets
         - /computer-architecture-13-addressing-modes
+        - /computer-architecture-14-processor-structure
     - id: computer-network
       title: "[컴퓨터 네트워크] 컴퓨터 네트워크"
       sequential: true
