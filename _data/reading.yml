@@ -124,6 +124,7 @@
         - /operating-system-12-multithread-sort
         - /operating-system-final-scheduler
         - /operating-system-talk-embedded-linux
+        - /operating-system-report-linux-solaris-scheduler
     - id: system-programming
       title: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
       sequential: true
