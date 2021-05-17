@@ -139,6 +139,7 @@
         - /system-programming-08-process-system-calls
         - /system-programming-09-process-variables
         - /system-programming-10-signal-1
+        - /system-programming-11-signal-2
     - id: multimedia
       title: "[멀티미디어정보처리] 영상 처리"
       sequential: true
