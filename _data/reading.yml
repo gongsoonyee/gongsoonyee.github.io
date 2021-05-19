@@ -180,6 +180,7 @@
         - /computer-network-04-network-layer-data-plane
         - /computer-network-05-network-layer-control-plane
         - /computer-network-06-link-layer
+        - /computer-network-07-wireless-mobile
     - id: deep-learning-basics
       title: "[딥러닝의기초및응용] 딥러닝"
       sequential: true
