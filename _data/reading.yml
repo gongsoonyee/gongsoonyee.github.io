@@ -144,6 +144,7 @@
         - /system-programming-16-pipe-4
         - /system-programming-18-record-locking-1
         - /system-programming-19-record-locking-2
+        - /system-programming-20-message-queue-1
     - id: multimedia
       title: "[멀티미디어정보처리] 영상 처리"
       sequential: true
