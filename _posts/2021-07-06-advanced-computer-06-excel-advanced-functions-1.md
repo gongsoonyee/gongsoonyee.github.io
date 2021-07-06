@@ -5,6 +5,7 @@ date: 2021-07-06 12:00:00 +0900
 description: "고급 컴퓨터활용 6강. VLOOKUP과 HLOOKUP, INDEX와 MATCH 조합, 재무 함수 PMT·FV·RATE를 정리하고, 최대값의 위치와 항목을 찾는 문제와 참조표 조회 문제를 풀이했습니다."
 categories: [ Study ]
 tags: [ 대학교, Excel ]
+image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
 2021년 7월 6일 · @gongsoonyee
