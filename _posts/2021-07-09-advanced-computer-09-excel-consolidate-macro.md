@@ -5,6 +5,7 @@ date: 2021-07-09 12:00:00 +0900
 description: "고급 컴퓨터활용 9강. 여러 시트의 데이터를 합치는 데이터 통합(위치 통합, 레이블 통합, 연결 통합)과, 반복 작업을 기록해 버튼으로 실행하는 매크로 만들기를 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, Excel ]
+image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
 2021년 7월 9일 · @gongsoonyee
