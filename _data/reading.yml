@@ -97,6 +97,20 @@
         - /pseudo-lab-hf-krew-8th
         - /nextrise-2023-ai-soccer-education
         - /ai-education-one-day-class-2023
+    - id: advanced-computer-excel
+      title: "[고급 컴퓨터활용] Excel"
+      sequential: true
+      posts:
+        - /advanced-computer-01-excel-format
+        - /advanced-computer-02-excel-chart
+        - /advanced-computer-03-excel-filter
+        - /advanced-computer-04-excel-conditional-formatting
+        - /advanced-computer-05-excel-basic-functions
+        - /advanced-computer-06-excel-advanced-functions-1
+        - /advanced-computer-07-excel-advanced-functions-2
+        - /advanced-computer-08-excel-what-if-analysis
+        - /advanced-computer-09-excel-consolidate-macro
+        - /advanced-computer-10-excel-external-data-pivot-table
     - id: study-essays
       title: 공부와 회고
       posts:
