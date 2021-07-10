@@ -5,6 +5,7 @@ date: 2021-07-10 12:30:00 +0900
 description: "고급 컴퓨터활용 기말 실기시험. 도서 대출 현황표에서 IF, AVERAGEIF, COUNTIF, INDEX·MATCH·MAX, VLOOKUP으로 다섯 문제를 푼 수식과 결과를 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, Excel ]
+image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
 2021년 7월 10일 · @gongsoonyee
