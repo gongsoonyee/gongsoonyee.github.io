@@ -148,6 +148,7 @@
         - /system-programming-21-message-queue-2
         - /system-programming-22-shared-memory-1
         - /system-programming-23-shared-memory-2
+        - /system-programming-24-socket-1
     - id: multimedia
       title: "[멀티미디어정보처리] 영상 처리"
       sequential: true
