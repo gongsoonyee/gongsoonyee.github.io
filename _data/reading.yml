@@ -150,6 +150,7 @@
         - /system-programming-23-shared-memory-2
         - /system-programming-24-socket-1
         - /system-programming-25-socket-2
+        - /system-programming-26-socket-3
     - id: multimedia
       title: "[멀티미디어정보처리] 영상 처리"
       sequential: true
