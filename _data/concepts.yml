@@ -238,7 +238,7 @@
   related: [hanyang, algorithm]
 - id: career
   label: "경력"
-  posts: [intro]
+  posts: [intro, capstone-design-1-internship]
 - id: nlp
   label: "자연어 처리"
   posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse, hf-krew-nlp-course-question-answering]
