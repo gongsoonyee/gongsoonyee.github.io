@@ -110,6 +110,11 @@
         - /pseudo-lab-hf-krew-translation-kickoff
         - /nextrise-2023-ai-soccer-education
         - /ai-education-one-day-class-2023
+    - id: capstone-design-1
+      title: "[캡스톤 디자인 1] 캡스톤 디자인"
+      sequential: true
+      posts:
+        - /capstone-design-1-internship
     - id: operating-system
       title: "[운영체제론] 운영체제"
       sequential: true
