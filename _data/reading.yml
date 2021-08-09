@@ -44,6 +44,7 @@
     - id: tips
       title: "[팁·노트] 기술 노트·개발 도구·팁"
       posts:
+        - /html-basics
         - /software-testing-types
         - /jupyter-notebook-install-guide
         - /vscode-extension-recommendations
