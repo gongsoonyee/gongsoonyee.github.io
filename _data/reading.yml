@@ -115,6 +115,7 @@
       sequential: true
       posts:
         - /capstone-design-1-internship
+        - /capstone-design-1-inventory-report
     - id: operating-system
       title: "[운영체제론] 운영체제"
       sequential: true
