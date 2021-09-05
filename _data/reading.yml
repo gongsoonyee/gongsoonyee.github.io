@@ -110,6 +110,11 @@
         - /pseudo-lab-hf-krew-translation-kickoff
         - /nextrise-2023-ai-soccer-education
         - /ai-education-one-day-class-2023
+    - id: ai-2021
+      title: "[인공지능] 머신러닝"
+      sequential: true
+      posts:
+        - /artificial-intelligence-01-introduction
     - id: capstone-design-1
       title: "[캡스톤 디자인 1] 캡스톤 디자인"
       sequential: true
