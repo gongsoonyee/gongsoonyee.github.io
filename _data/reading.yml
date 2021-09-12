@@ -115,6 +115,7 @@
       sequential: true
       posts:
         - /artificial-intelligence-01-introduction
+        - /artificial-intelligence-03-1-basic-models
     - id: capstone-design-1
       title: "[캡스톤 디자인 1] 캡스톤 디자인"
       sequential: true
