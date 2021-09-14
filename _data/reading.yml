@@ -116,6 +116,11 @@
       posts:
         - /artificial-intelligence-01-introduction
         - /artificial-intelligence-03-1-basic-models
+    - id: data-communication
+      title: "[데이타통신공학] 데이터 통신"
+      sequential: true
+      posts:
+        - /data-communication-00-course-intro
     - id: capstone-design-1
       title: "[캡스톤 디자인 1] 캡스톤 디자인"
       sequential: true
