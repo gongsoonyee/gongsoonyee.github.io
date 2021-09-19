@@ -116,6 +116,7 @@
       posts:
         - /artificial-intelligence-01-introduction
         - /artificial-intelligence-03-1-basic-models
+        - /artificial-intelligence-03-2-linear-regression
     - id: data-communication
       title: "[데이타통신공학] 데이터 통신"
       sequential: true
