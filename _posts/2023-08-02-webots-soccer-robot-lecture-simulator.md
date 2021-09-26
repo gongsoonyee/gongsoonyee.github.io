@@ -24,7 +24,7 @@ image: assets/images/2023-08-02-webots-soccer-robot-lecture-simulator/field-info
 
 ## 1. 경기장과 좌표계
 
-![축구 로봇 시뮬레이터 경기장. 가운데 원점에서 x축은 상대 골대 방향, y축은 위쪽을 가리키고, 왼쪽이 우리 진영(빨강), 오른쪽이 상대 진영(파랑)이다. 각 팀은 GK, D1, D2, F1, F2 다섯 로봇이고, 골대 앞에 골 에어리어와 페널티 에어리어, 양 끝에 공 아웃 영역이 표시되어 있다]({{ '/assets/images/2023-08-02-webots-soccer-robot-lecture-simulator/field-information.png' | relative_url }})
+![축구 로봇 시뮬레이터 경기장. 가운데 원점에서 x축은 상대 골대 방향, y축은 위쪽을 가리키고, 왼쪽이 우리 진영(빨강), 오른쪽이 상대 진영(파랑)입니다. 각 팀은 GK, D1, D2, F1, F2 다섯 로봇이고, 골대 앞에 골 에어리어와 페널티 에어리어, 양 끝에 공 아웃 영역이 표시되어 있다]({{ '/assets/images/2023-08-02-webots-soccer-robot-lecture-simulator/field-information.png' | relative_url }})
 
 - **좌표계**: 경기장 한가운데가 원점입니다. **x축은 상대 골대 방향**, y축은 위쪽입니다. 우리 팀(빨강)은 항상 왼쪽에서 오른쪽으로 공격합니다.
 - **크기**: 경기장은 약 10.14m × 6.05m이고, 골대 폭은 1.3m입니다. 기본 치수에 1.3배 스케일을 곱해 쓰기 때문에 상수 파일에 `7.8*SCALE`처럼 적혀 있습니다.
@@ -174,7 +174,7 @@ else:
 
 Python이 처음인 학생을 위해 같은 로봇 전략을 **블록 코딩**으로도 짤 수 있게 했습니다. 블록을 끼워 맞추면 오른쪽에 Python 코드가 바로 만들어지고, 그 코드가 앞에서 본 `players.py`의 `move()` 자리에 들어가 시뮬레이터에서 실행되는 구조입니다. 블록으로 시작한 학생이 생성된 코드를 보면서 자연스럽게 Python으로 넘어갈 수 있습니다.
 
-![블록 코딩 화면. 위쪽에 GK, D1, D2, F1, F2 로봇별 탭이 있고, 왼쪽에 환경 인덱스·환경 상수·환경 변수·함수·행동과 Logic·Loops·Math·Lists·Variables·Functions 블록 분류가 있다. 가운데에는 골키퍼의 if-else 블록이, 오른쪽에는 블록에서 생성된 Python 코드가 표시된다]({{ '/assets/images/2023-08-02-webots-soccer-robot-lecture-simulator/block-coding.png' | relative_url }})
+![블록 코딩 화면. 위쪽에 GK, D1, D2, F1, F2 로봇별 탭이 있고, 왼쪽에 환경 인덱스·환경 상수·환경 변수·함수·행동과 Logic·Loops·Math·Lists·Variables·Functions 블록 분류가 있습니다. 가운데에는 골키퍼의 if-else 블록이, 오른쪽에는 블록에서 생성된 Python 코드가 표시된다]({{ '/assets/images/2023-08-02-webots-soccer-robot-lecture-simulator/block-coding.png' | relative_url }})
 
 화면은 세 부분입니다.
 

@@ -21,7 +21,7 @@ GitHub Pages 블로그를 배포하고 나면 사이트가 열리는 것과 Goog
 3. 확인 방법에서 **HTML 파일**을 선택하고 Google이 제공한 파일을 다운로드합니다.
 4. [GitHub 저장소](https://github.com/gongsoonyee/gongsoonyee.github.io)의 **Add file → Upload files**를 눌러 인증 파일을 저장소 루트에 올린다. 파일 이름과 내용은 변경하지 않는다.
 5. GitHub Pages 배포가 성공할 때까지 기다린다. 배포 후 Search Console이 안내한 주소인 `https://seungah.is-a.dev/인증파일명.html`을 열어 파일이 실제로 공개됐는지 확인합니다.
-6. Search Console로 돌아가 **확인**을 누른다. 소유권 확인이 끝나면 파일을 삭제하지 않는다. 인증을 유지하는 데 필요하다.
+6. Search Console로 돌아가 **확인**을 누른다. 소유권 확인이 끝나면 파일을 삭제하지 않는다. 인증을 유지하는 데 필요합니다.
 
 이 블로그는 URL 접두어와 HTML 파일 방식으로 소유권을 확인했습니다. DNS 레코드를 바꾸지 않고 GitHub 저장소에 인증 파일 하나를 추가하는 방법입니다.
 

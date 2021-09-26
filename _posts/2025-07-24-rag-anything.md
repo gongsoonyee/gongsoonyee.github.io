@@ -81,7 +81,7 @@ LightRAG의 `local`은 엔티티 중심, `global`은 관계 중심 검색 모드
 git clone https://github.com/HKUDS/RAG-Anything.git
 cd RAG-Anything
 uv sync --python 3.13
-# lightrag.pdf를 이 디렉터리에 두고 LLM_BINDING_API_KEY를 설정한다.
+# lightrag.pdf를 이 디렉터리에 두고 LLM_BINDING_API_KEY를 설정합니다.
 uv run python examples/raganything_example.py lightrag.pdf --parser mineru
 ```
 

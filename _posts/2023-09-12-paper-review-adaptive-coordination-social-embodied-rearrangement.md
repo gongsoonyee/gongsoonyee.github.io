@@ -15,7 +15,7 @@ math: true
 
 논문의 핵심은 협력 정책을 바로 다양하게 만드는 것이 아니라, 먼저 서로 다른 역할 분담을 보이는 파트너 집단을 만들고 그 집단과 협력하도록 에이전트를 훈련하는 것입니다. 제안 방법 **Behavior Diversity Play(BDP)**는 기존 방법보다 보지 못한 파트너와의 성공률을 35%, 효율을 32% 높였습니다.
 
-![Social Rearrangement의 학습과 zero-shot 평가 과정. 두 로봇은 egocentric observation으로 협력하고, 평가에서는 학습 중 만나지 않은 파트너와 작업한다.]({{ '/assets/images/2023-09-12-paper-review-adaptive-coordination/social-rearrangement-overview.png' | relative_url }})
+![Social Rearrangement의 학습과 zero-shot 평가 과정. 두 로봇은 egocentric observation으로 협력하고, 평가에서는 학습 중 만나지 않은 파트너와 작업합니다.]({{ '/assets/images/2023-09-12-paper-review-adaptive-coordination/social-rearrangement-overview.png' | relative_url }})
 *Social Rearrangement는 다양한 파트너와 학습한 뒤, 처음 만난 파트너와 협력하는 능력을 평가합니다. 출처: Szot et al. (2023).*
 
 | 항목 | 내용 |

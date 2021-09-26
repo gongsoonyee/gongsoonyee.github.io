@@ -102,7 +102,7 @@ feat(api): Add pagination to /users endpoint
 ```
 feat(api)!: Change user id type from int to uuid
 
-BREAKING CHANGE: 클라이언트는 user id를 문자열로 처리해야 한다.
+BREAKING CHANGE: 클라이언트는 user id를 문자열로 처리해야 합니다.
 ```
 
 ## 5. Footer: 관련 이슈 연결
