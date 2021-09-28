@@ -124,6 +124,7 @@
       posts:
         - /data-communication-00-course-intro
         - /data-communication-03-data-and-signals
+        - /data-communication-04-digital-transmission
     - id: capstone-design-1
       title: "[캡스톤 디자인 1] 캡스톤 디자인"
       sequential: true
