@@ -125,6 +125,11 @@
         - /data-communication-00-course-intro
         - /data-communication-03-data-and-signals
         - /data-communication-04-digital-transmission
+    - id: microprocessor-interface
+      title: "[마이크로프로세서인터페이스] Verilog"
+      sequential: true
+      posts:
+        - /microprocessor-interface-01-ripple-carry-counter
     - id: capstone-design-1
       title: "[캡스톤 디자인 1] 캡스톤 디자인"
       sequential: true
