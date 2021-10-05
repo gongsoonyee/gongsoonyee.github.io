@@ -126,6 +126,7 @@
         - /data-communication-00-course-intro
         - /data-communication-03-data-and-signals
         - /data-communication-04-digital-transmission
+        - /data-communication-05-analog-transmission
     - id: microprocessor-interface
       title: "[마이크로프로세서인터페이스] Verilog"
       sequential: true
