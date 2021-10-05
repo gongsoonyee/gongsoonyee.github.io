@@ -317,7 +317,7 @@
   related: [operating_system]
 - id: computer_network
   label: "컴퓨터 네트워크"
-  posts: [computer-network-01-introduction, computer-network-02-application-layer, computer-network-03-transport-layer, computer-network-04-network-layer-data-plane, computer-network-05-network-layer-control-plane, computer-network-06-link-layer, computer-network-07-wireless-mobile, data-communication-00-course-intro, data-communication-03-data-and-signals, data-communication-04-digital-transmission]
+  posts: [computer-network-01-introduction, computer-network-02-application-layer, computer-network-03-transport-layer, computer-network-04-network-layer-data-plane, computer-network-05-network-layer-control-plane, computer-network-06-link-layer, computer-network-07-wireless-mobile, data-communication-00-course-intro, data-communication-03-data-and-signals, data-communication-04-digital-transmission, data-communication-05-analog-transmission]
   related: [operating_system]
 - id: operating_system
   label: "운영체제"
