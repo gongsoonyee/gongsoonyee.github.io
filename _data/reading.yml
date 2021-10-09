@@ -132,6 +132,7 @@
       sequential: true
       posts:
         - /microprocessor-interface-01-ripple-carry-counter
+        - /microprocessor-interface-02-verilog-basics
     - id: capstone-design-1
       title: "[캡스톤 디자인 1] 캡스톤 디자인"
       sequential: true
