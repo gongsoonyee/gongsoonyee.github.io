@@ -313,7 +313,7 @@
   related: [robotics, reinforcement_learning]
 - id: computer_architecture
   label: "컴퓨터 구조"
-  posts: [computer-architecture-01-basic-concepts, computer-architecture-02-performance, computer-architecture-03-interconnection, computer-architecture-04-cache-memory, computer-architecture-05-internal-memory, computer-architecture-06-external-memory, computer-architecture-07-input-output, computer-architecture-08-os-support, computer-architecture-12-instruction-sets, computer-architecture-13-addressing-modes, computer-architecture-14-processor-structure, microprocessor-interface-01-ripple-carry-counter, microprocessor-interface-02-verilog-basics]
+  posts: [computer-architecture-01-basic-concepts, computer-architecture-02-performance, computer-architecture-03-interconnection, computer-architecture-04-cache-memory, computer-architecture-05-internal-memory, computer-architecture-06-external-memory, computer-architecture-07-input-output, computer-architecture-08-os-support, computer-architecture-12-instruction-sets, computer-architecture-13-addressing-modes, computer-architecture-14-processor-structure, microprocessor-interface-01-ripple-carry-counter, microprocessor-interface-02-verilog-basics, microprocessor-interface-03-sr-latch-4bit-adder]
   related: [operating_system]
 - id: computer_network
   label: "컴퓨터 네트워크"
