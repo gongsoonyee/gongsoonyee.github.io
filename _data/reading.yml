@@ -135,6 +135,7 @@
       posts:
         - /microprocessor-interface-01-ripple-carry-counter
         - /microprocessor-interface-02-verilog-basics
+        - /microprocessor-interface-03-sr-latch-4bit-adder
     - id: capstone-design-1
       title: "[캡스톤 디자인 1] 캡스톤 디자인"
       sequential: true
