@@ -6,6 +6,7 @@ date: 2021-10-12 09:00:00 +0900
 description: "데이타통신공학 과제. 6장(동기식 TDM)의 프레임 크기·프레임율·데이터율·효율 계산과 8장(교환)의 데이터그램 지연, 교환 방식별 주소 사용 단계, 라우팅·VC 테이블 조회 문제를 풀었습니다."
 categories: [ Study ]
 tags: [ 대학교, 네트워크 ]
+image: assets/images/2021-10-12-data-communication-06-hw-multiplexing-switching/hw-p6-12-tdm-frames.jpg
 math: true
 ---
 
