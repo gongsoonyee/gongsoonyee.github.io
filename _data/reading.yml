@@ -121,6 +121,7 @@
         - /artificial-intelligence-05-pattern-mining
         - /artificial-intelligence-06-clustering-1
         - /artificial-intelligence-07-clustering-2
+        - /artificial-intelligence-08-classification-2
     - id: data-communication
       title: "[데이타통신공학] 데이터 통신"
       sequential: true
