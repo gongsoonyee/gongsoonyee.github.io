@@ -140,6 +140,7 @@
         - /microprocessor-interface-02-verilog-basics
         - /microprocessor-interface-03-sr-latch-4bit-adder
         - /microprocessor-interface-04-alu-mod5-counter
+        - /microprocessor-interface-05-vending-machine-fsm
     - id: capstone-design-1
       title: "[캡스톤 디자인 1] 캡스톤 디자인"
       sequential: true
