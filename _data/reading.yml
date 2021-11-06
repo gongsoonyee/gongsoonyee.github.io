@@ -142,6 +142,7 @@
         - /microprocessor-interface-03-sr-latch-4bit-adder
         - /microprocessor-interface-04-alu-mod5-counter
         - /microprocessor-interface-05-vending-machine-fsm
+        - /microprocessor-interface-06-procedural-assignment-task
     - id: capstone-design-1
       title: "[캡스톤 디자인 1] 캡스톤 디자인"
       sequential: true
