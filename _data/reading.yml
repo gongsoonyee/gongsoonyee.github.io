@@ -123,6 +123,7 @@
         - /artificial-intelligence-07-clustering-2
         - /artificial-intelligence-08-classification-2
         - /artificial-intelligence-09-classification-3
+        - /artificial-intelligence-10-shallow-neural-networks
     - id: data-communication
       title: "[데이타통신공학] 데이터 통신"
       sequential: true
