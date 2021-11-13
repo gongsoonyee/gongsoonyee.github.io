@@ -144,6 +144,7 @@
         - /microprocessor-interface-04-alu-mod5-counter
         - /microprocessor-interface-05-vending-machine-fsm
         - /microprocessor-interface-06-procedural-assignment-task
+        - /microprocessor-interface-07-blocking-nonblocking
     - id: capstone-design-1
       title: "[캡스톤 디자인 1] 캡스톤 디자인"
       sequential: true
