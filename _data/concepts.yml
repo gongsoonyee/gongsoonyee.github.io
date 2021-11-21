@@ -329,5 +329,5 @@
   related: [operating_system, terminal]
 - id: machine_learning
   label: "머신러닝"
-  posts: [artificial-intelligence-01-introduction, artificial-intelligence-03-1-basic-models, artificial-intelligence-03-2-linear-regression, artificial-intelligence-04-1-classification-1, artificial-intelligence-05-pattern-mining, artificial-intelligence-06-clustering-1, artificial-intelligence-07-clustering-2, artificial-intelligence-08-classification-2, artificial-intelligence-09-classification-3, artificial-intelligence-10-shallow-neural-networks, artificial-intelligence-11-nns-in-pytorch]
+  posts: [artificial-intelligence-01-introduction, artificial-intelligence-03-1-basic-models, artificial-intelligence-03-2-linear-regression, artificial-intelligence-04-1-classification-1, artificial-intelligence-05-pattern-mining, artificial-intelligence-06-clustering-1, artificial-intelligence-07-clustering-2, artificial-intelligence-08-classification-2, artificial-intelligence-09-classification-3, artificial-intelligence-10-shallow-neural-networks, artificial-intelligence-11-nns-in-pytorch, artificial-intelligence-12-deep-neural-networks]
   related: [ai, deep_learning]
