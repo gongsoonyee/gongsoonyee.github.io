@@ -128,6 +128,7 @@
         - /artificial-intelligence-12-deep-neural-networks
         - /artificial-intelligence-13-pca
         - /artificial-intelligence-14-regression-review
+        - /artificial-intelligence-15-mlp-review
     - id: data-communication
       title: "[데이타통신공학] 데이터 통신"
       sequential: true
