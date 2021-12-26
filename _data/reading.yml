@@ -130,6 +130,7 @@
         - /artificial-intelligence-14-regression-review
         - /artificial-intelligence-15-mlp-review
         - /artificial-intelligence-16-recommender-systems
+        - /artificial-intelligence-17-regularization
     - id: data-communication
       title: "[데이타통신공학] 데이터 통신"
       sequential: true
