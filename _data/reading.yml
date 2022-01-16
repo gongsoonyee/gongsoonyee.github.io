@@ -133,6 +133,7 @@
         - /artificial-intelligence-17-regularization
         - /artificial-intelligence-18-association-rule-review
         - /artificial-intelligence-19-non-neural-review
+        - /artificial-intelligence-20-decision-tree
     - id: data-communication
       title: "[데이타통신공학] 데이터 통신"
       sequential: true
