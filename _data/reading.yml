@@ -134,6 +134,7 @@
         - /artificial-intelligence-18-association-rule-review
         - /artificial-intelligence-19-non-neural-review
         - /artificial-intelligence-20-decision-tree
+        - /artificial-intelligence-21-ml-basics-svm-1
     - id: data-communication
       title: "[데이타통신공학] 데이터 통신"
       sequential: true
