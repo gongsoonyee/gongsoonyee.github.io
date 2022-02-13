@@ -137,6 +137,7 @@
         - /artificial-intelligence-21-ml-basics-svm-1
         - /artificial-intelligence-23-svm-2
         - /artificial-intelligence-24-svm-3
+        - /artificial-intelligence-25-reinforcement-learning-1
     - id: data-communication
       title: "[데이타통신공학] 데이터 통신"
       sequential: true
