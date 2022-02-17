@@ -37,6 +37,8 @@ image: assets/images/2022-02-17-barrier-free-app-contest/app-title.png
 - **입모양 확인:** 전면 카메라로 내 입모양을 보면서 따라 할 수 있습니다.
 - **발음 확인:** Google Speech-to-Text로 내 발음을 텍스트로 바꿔 보여주고, 녹음한 발음과 성량을 막대로 시각화합니다.
 
+[Google Play에서 구구절절 보기 ↗](https://play.google.com/store/apps/details?id=com.mirinae_gugu)
+
 ## 내가 맡은 일
 
 - 안드로이드 애플리케이션 디자인과 개발
