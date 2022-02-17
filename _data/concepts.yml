@@ -215,10 +215,10 @@
   related: [aiot]
 - id: event_review
   label: "대회·행사 참가"
-  posts: [hepc-2019-rookie-league, claude-customer-support-agent, aiot-korea-exhibition, kaist-ccs-course-award, ossca-2024-hugging-face, bigcontest-2022-seafood-price]
+  posts: [hepc-2019-rookie-league, claude-customer-support-agent, aiot-korea-exhibition, kaist-ccs-course-award, ossca-2024-hugging-face, bigcontest-2022-seafood-price, barrier-free-app-contest]
 - id: hanyang
   label: "한양대학교 ERICA"
-  posts: [hepc-2019-rookie-league]
+  posts: [hepc-2019-rookie-league, barrier-free-app-contest]
   related: [programming_contest]
 - id: career
   label: "경력"
