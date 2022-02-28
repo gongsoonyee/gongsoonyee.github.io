@@ -34,6 +34,7 @@
     - id: projects
       title: 연구 연수와 프로젝트
       posts:
+        - /etri-winter-research-intern
         - /kisti-paper-fulltext-data
 - id: development-tools
   title: 개발 도구와 블로그
