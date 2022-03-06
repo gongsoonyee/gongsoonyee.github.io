@@ -6,6 +6,7 @@ date: 2022-03-06 16:00:00 +0900
 description: "인공지능 기말 텀프로젝트. 제공된 템플릿에 PyTorch로 기본 Matrix Factorization 모델과 학습 코드를 작성해 (userId, itemId)로 평점을 예측하고, epoch·batch size·learning rate를 바꿔 가며 RMSE를 비교한 과정을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 머신러닝, Python ]
+image: assets/images/2022-03-06-artificial-intelligence-term-project-recommender/ratings-csv-preview.png
 math: true
 ---
 
