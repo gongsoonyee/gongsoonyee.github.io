@@ -192,6 +192,7 @@
       sequential: true
       posts:
         - /dl-2022-01-introduction
+        - /dl-2022-02-linear-algebra-probability
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
