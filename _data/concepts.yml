@@ -114,7 +114,7 @@
   related: [github_pages]
 - id: open_source
   label: "오픈소스"
-  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, rag-anything, pseudo-lab-hf-krew-translation-kickoff, github-awesome-lists, gitdiagram, graphify-code-knowledge-graph, mermaid-diagram, papers-with-code, papers-with-code-closure, artex-ai-penetration-testing]
+  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, rag-anything, pseudo-lab-hf-krew-translation-kickoff, github-awesome-lists, gitdiagram, graphify-code-knowledge-graph, mermaid-diagram, papers-with-code, papers-with-code-closure, artex-ai-penetration-testing, software-heritage-archive]
 - id: terminal
   label: "터미널·zsh"
   posts: [mac-terminal-alias]
@@ -193,7 +193,7 @@
   related: [research_tools]
 - id: research_tools
   label: "연구 도구"
-  posts: [research-tools-for-masters, paper-review-scim]
+  posts: [research-tools-for-masters, paper-review-scim, software-heritage-archive]
   related: [paper_writing]
 - id: paper_writing
   label: "논문 작성"
