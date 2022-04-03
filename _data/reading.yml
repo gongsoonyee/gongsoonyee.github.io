@@ -195,6 +195,7 @@
         - /dl-2022-02-linear-algebra-probability
         - /dl-2022-05-shallow-neural-networks
         - /dl-2022-10-batch-normalization
+        - /dl-2022-11-convolution-layer
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
