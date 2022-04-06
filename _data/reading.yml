@@ -28,6 +28,7 @@
         - /git-vs-github
         - /git-commands-git-flow
         - /github-desktop-branch
+        - /git-commit-message
     - id: blogging
       title: 블로그 운영
       posts:
