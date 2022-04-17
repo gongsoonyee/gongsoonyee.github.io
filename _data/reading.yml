@@ -197,6 +197,7 @@
         - /dl-2022-10-batch-normalization
         - /dl-2022-11-convolution-layer
         - /dl-2022-12-cnn
+        - /dl-2022-13-resnet
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
