@@ -71,6 +71,7 @@
     - id: experiences
       title: 대회·전시·서비스 후기
       posts:
+        - /microsoft-ai4a-hackathon-2022
         - /statistics-ai-contest-2022
         - /hepc-2019-rookie-league
         - /claude-customer-support-agent
