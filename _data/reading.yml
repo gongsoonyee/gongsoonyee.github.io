@@ -200,6 +200,7 @@
         - /dl-2022-13-resnet
         - /dl-2022-project1-mnist
         - /dl-2022-14-object-detection
+        - /dl-2022-15-sequence-modeling
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
