@@ -201,6 +201,7 @@
         - /dl-2022-project1-mnist
         - /dl-2022-14-object-detection
         - /dl-2022-15-sequence-modeling
+        - /dl-2022-16-word-representation
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
