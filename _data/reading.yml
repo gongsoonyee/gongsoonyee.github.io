@@ -202,6 +202,7 @@
         - /dl-2022-14-object-detection
         - /dl-2022-15-sequence-modeling
         - /dl-2022-16-word-representation
+        - /dl-2022-17-pytorch-rnn
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
