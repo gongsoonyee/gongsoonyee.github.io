@@ -95,6 +95,7 @@
     - id: study-essays
       title: BOJ 시리즈
       posts:
+        - /baekjoonhub-github-integration
         - /baekjoon-service-end
         - /boj-is-back
     - id: tech-notes
