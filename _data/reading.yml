@@ -204,6 +204,7 @@
         - /dl-2022-16-word-representation
         - /dl-2022-17-pytorch-rnn
         - /dl-2022-project2-text-classification
+        - /dl-2022-19-seq2seq
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
