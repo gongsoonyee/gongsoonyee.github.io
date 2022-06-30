@@ -189,7 +189,7 @@
   related: [peer_review]
 - id: data_analysis
   label: "데이터 분석"
-  posts: [adsp-50-pass-review, palantir-foundry-basics, bigcontest-2022-seafood-price, nvidia-dli-anomaly-detection, kisti-paper-fulltext-data, etri-winter-research-intern]
+  posts: [adsp-50-pass-review, palantir-foundry-basics, bigcontest-2022-seafood-price, nvidia-dli-anomaly-detection, kisti-paper-fulltext-data, etri-winter-research-intern, abacus-smart-contract-demand-forecast]
 - id: certification
   label: "자격증·교육 과정"
   posts: [adsp-50-pass-review, palantir-foundry-basics, nvidia-dli-anomaly-detection]
@@ -229,7 +229,7 @@
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
-  posts: [icaiic-2025-excellent-paper-award]
+  posts: [abacus-smart-contract-demand-forecast, icaiic-2025-excellent-paper-award]
   related: [ml_research]
 - id: education
   label: "교육 활동"
