@@ -158,7 +158,7 @@
   posts: [mini-games-daily-puzzles]
 - id: conference
   label: "학회"
-  posts: [icml-2026-review, iclr-2027-submission-cap, icaiic-2025-excellent-paper-award]
+  posts: [icml-2026-review, iclr-2027-submission-cap, icaiic-2025-excellent-paper-award, practical-ai-conference-2022-poster]
   related: [peer_review, ml_research]
 - id: icml
   label: "ICML"
@@ -173,7 +173,7 @@
   posts: [icml-2026-review, iclr-2027-submission-cap]
 - id: ml_research
   label: "머신러닝 연구"
-  posts: [icml-2026-review, icaiic-2025-excellent-paper-award]
+  posts: [icml-2026-review, icaiic-2025-excellent-paper-award, practical-ai-conference-2022-poster]
   related: [ai]
 - id: grad_school
   label: "대학원"
@@ -229,7 +229,7 @@
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
-  posts: [abacus-smart-contract-demand-forecast, icaiic-2025-excellent-paper-award]
+  posts: [abacus-smart-contract-demand-forecast, practical-ai-conference-2022-poster, icaiic-2025-excellent-paper-award]
   related: [ml_research]
 - id: education
   label: "교육 활동"
