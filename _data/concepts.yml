@@ -3,7 +3,7 @@
 # When adding a post, add its slug to the concepts it covers (or add a new concept).
 - id: ai
   label: "인공지능"
-  posts: [aiot-korea-exhibition]
+  posts: [aiot-korea-exhibition, nvidia-dli-anomaly-detection]
 - id: llm
   label: "LLM"
   posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap]
@@ -189,10 +189,10 @@
   related: [peer_review]
 - id: data_analysis
   label: "데이터 분석"
-  posts: [adsp-50-pass-review, palantir-foundry-basics, bigcontest-2022-seafood-price]
+  posts: [adsp-50-pass-review, palantir-foundry-basics, bigcontest-2022-seafood-price, nvidia-dli-anomaly-detection]
 - id: certification
   label: "자격증·교육 과정"
-  posts: [adsp-50-pass-review, palantir-foundry-basics]
+  posts: [adsp-50-pass-review, palantir-foundry-basics, nvidia-dli-anomaly-detection]
   related: [data_analysis]
 - id: palantir_foundry
   label: "Palantir Foundry"
