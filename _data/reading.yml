@@ -151,6 +151,7 @@
       posts:
         - /nvidia-dli-anomaly-detection
         - /nvidia-dli-anomaly-detection-01-xgboost
+        - /nvidia-dli-anomaly-detection-02-autoencoder
     - id: certificate-reviews
       title: 자격증·수료 후기
       posts:
