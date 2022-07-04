@@ -145,12 +145,17 @@
         - /after-school-instructor-03-reading-guidance-1
         - /after-school-instructor-04-reading-guidance-2
         - /after-school-instructor-05-children-art
+    - id: nvidia-dli-anomaly-detection
+      title: "[NVIDIA] DLI Applications of AI for Anomaly Detection"
+      sequential: true
+      posts:
+        - /nvidia-dli-anomaly-detection
+        - /nvidia-dli-anomaly-detection-01-xgboost
     - id: certificate-reviews
       title: 자격증·수료 후기
       posts:
         - /adsp-50-pass-review
         - /palantir-foundry-basics
-        - /nvidia-dli-anomaly-detection
 - id: ai-deep-learning
   title: AI·딥러닝
   description: 머신러닝과 딥러닝, 컴퓨터 비전 강의 정리
