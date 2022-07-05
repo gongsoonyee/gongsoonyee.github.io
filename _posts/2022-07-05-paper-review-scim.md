@@ -5,6 +5,7 @@ date: 2022-07-05 12:00:00 +0900
 description: "논문 속 핵심 문장을 자동으로 찾아 Objective·Novelty·Method·Result 네 가지 facet 색으로 하이라이트해 연구자의 스키밍을 돕는 읽기 인터페이스 Scim과 13명 대상 사용성 연구 결과를 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, 자연어 처리 ]
+image: assets/images/2022-07-05-paper-review-scim/scim-user-interface.png
 math: true
 ---
 
@@ -50,9 +51,13 @@ pdf.js 위에 만든 웹 애플리케이션으로, 원문 구조를 그대로 �
 - **Scrollbar Marks**: IDE의 스크롤바 맵에서 착안해, 하이라이트의 양과 위치 분포를 스크롤바에 색 표시로 보여 줍니다.
 - **Highlight Controls**: facet palette로 한 facet만 걸러 보거나("Everything"으로 다시 전체 보기), 하이라이트 개수를 늘리거나 줄이고, Scim을 끄고 기본 뷰어로 돌아갈 수 있습니다(DM4).
 
+![Scim 사용자 인터페이스. 원문 위에 색깔 하이라이트를 얹고 오른쪽 highlight browser에 모아 보여 준다 (출처: Fok et al., 2022, Fig. 1)]({{ '/assets/images/2022-07-05-paper-review-scim/scim-user-interface.png' | relative_url }})
+
 facet 체계는 CS 초록 문장 분류 체계(Cohan et al., 2019)와 Argumentative Zoning의 NOV_ADV(새로움이나 장점을 말하는 문장) 범주를 합쳐 만들었습니다.
 
 ### 문서 처리 파이프라인
+
+![PDF 처리와 문장 추출부터 분류, 핵심 문장 탐지, 순위 매기기를 거쳐 인터페이스에 이르는 Scim 처리 흐름 (출처: Fok et al., 2022, Fig. 2)]({{ '/assets/images/2022-07-05-paper-review-scim/scim-system-overview.png' | relative_url }})
 
 **① PDF 구성요소 추출**: AI2의 오픈소스 라이브러리 MMDA로 토큰, 수식 기호, 섹션 제목 등을 뽑습니다. MMDA는 페이지·토큰·행 단위 bounding box만 주므로, 문장 단위로 나눈 뒤 bounding box를 합쳐 문장 bounding box를 만듭니다.
 
