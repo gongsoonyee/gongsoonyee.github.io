@@ -35,6 +35,7 @@
     - id: projects
       title: 연구 연수와 프로젝트
       posts:
+        - /etri-summer-research-intern
         - /abacus-smart-contract-demand-forecast
         - /etri-winter-research-intern
         - /kisti-paper-fulltext-data
