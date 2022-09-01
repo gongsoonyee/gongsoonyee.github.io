@@ -309,6 +309,11 @@
         - /algorithm-design-05-backtracking
         - /algorithm-design-06-branch-and-bound
         - /algorithm-design-07-sorting-lower-bound
+    - id: data-processing
+      title: "[데이터처리] 데이터 전처리"
+      sequential: true
+      posts:
+        - /data-processing-01-preprocessing-overview
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true
