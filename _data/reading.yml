@@ -55,6 +55,7 @@
         - /jpg-jpeg-png
         - /windows-mac-key-remap
         - /obsidian-install-sync
+        - /ppt-sites
     - id: github
       title: GitHub
       posts:
