@@ -314,6 +314,7 @@
       sequential: true
       posts:
         - /data-processing-01-preprocessing-overview
+        - /data-processing-02-read-extract-aggregate
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true
