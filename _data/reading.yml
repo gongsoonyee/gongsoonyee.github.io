@@ -110,6 +110,11 @@
         - /pseudo-lab-hf-krew-translation-kickoff
         - /nextrise-2023-ai-soccer-education
         - /ai-education-one-day-class-2023
+    - id: deep-learning-basics
+      title: "[딥러닝의기초및응용] 딥러닝"
+      sequential: true
+      posts:
+        - /deep-learning-01-ai-ml-overview
     - id: probability
       title: "[확률론] 확률론"
       sequential: true

@@ -191,6 +191,10 @@
   label: "논문 작성"
   posts: [research-tools-for-masters, iclr-2027-submission-cap, icaiic-2025-excellent-paper-award, aaai-24-student-program-ocr-bert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs]
   related: [peer_review]
+- id: deep_learning
+  label: "딥러닝"
+  posts: [deep-learning-01-ai-ml-overview]
+  related: [ai]
 - id: data_analysis
   label: "데이터 분석"
   posts: [adsp-50-pass-review, palantir-foundry-basics, bigcontest-2022-seafood-price, nvidia-dli-anomaly-detection, kisti-paper-fulltext-data, etri-winter-research-intern, abacus-smart-contract-demand-forecast, etri-summer-research-intern]
