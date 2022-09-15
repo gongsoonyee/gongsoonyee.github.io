@@ -115,6 +115,7 @@
       sequential: true
       posts:
         - /deep-learning-01-ai-ml-overview
+        - /deep-learning-02-machine-learning-overview
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
