@@ -116,6 +116,11 @@
       posts:
         - /deep-learning-01-ai-ml-overview
         - /deep-learning-02-machine-learning-overview
+    - id: big-data-analysis
+      title: "[빅데이터분석] 빅데이터 분석"
+      sequential: true
+      posts:
+        - /big-data-01-statistical-learning
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
