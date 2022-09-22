@@ -1,5 +1,6 @@
 ---
 layout: post
+image: assets/images/2022-09-22-data-processing-04-ggmap/seoul-roadmap.png
 title: "[데이터처리] 4차_지도 그리기 ggmap"
 date: 2022-09-22 15:00:00 +0900
 description: "데이터처리 4차. 구글 지도 API 키 발급, 도분초와 십진 도 좌표 변환, R ggmap 패키지의 get_map·get_googlemap·geocode와 maptype·zoom 옵션을 정리하고, 호텔 예약 데이터의 고객 거주지를 연령대별로 지도에 찍고 좌표를 보정한 실습을 담았습니다."
@@ -11,6 +12,14 @@ math: true
 2022년 9월 22일 · @gongsoonyee
 
 4차는 전처리 흐름에서 잠시 벗어나 **위치 데이터를 지도 위에 그리는 법**을 다룹니다. 호텔 예약 데이터의 고객 테이블에는 자택 위도·경도가 있는데, 이를 R `ggmap` 패키지로 구글 지도 위에 찍어 봅니다. 교재 발췌(ggmap 패키지 소개)도 함께 정리했습니다.
+
+![ggmap으로 불러온 서울 광역 도로 지도]({{ '/assets/images/2022-09-22-data-processing-04-ggmap/seoul-roadmap.png' | relative_url }})
+
+`get_googlemap()`으로 불러온 서울 광역 도로 지도입니다. 중심 좌표와 `zoom` 값에 따라 한 화면에 담기는 범위가 달라집니다.
+
+![대전을 중심으로 확대한 ggmap 지도]({{ '/assets/images/2022-09-22-data-processing-04-ggmap/daejeon-zoom-map.png' | relative_url }})
+
+같은 방식으로 중심을 대전으로 옮기고 확대하면 동 단위의 위치와 점 좌표를 함께 확인할 수 있습니다.
 
 ## 1. 구글 지도 API 키 발급
 
