@@ -122,6 +122,7 @@
       sequential: true
       posts:
         - /big-data-01-statistical-learning
+        - /big-data-01-r-data-cleaning
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
