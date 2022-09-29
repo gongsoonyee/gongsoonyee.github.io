@@ -1,5 +1,6 @@
 ---
 layout: post
+image: assets/images/2022-09-29-data-processing-05-split-generate-spread/preprocessing-patterns.svg
 title: "[데이터처리] 4-2차_데이터 구조 전처리 (3)"
 date: 2022-09-29 15:00:00 +0900
 description: "데이터처리 4-2차. 교차 검증과 홀드아웃 검증을 위한 데이터 분할, 시간 데이터의 슬라이딩 윈도 분할, 불균형 데이터를 SMOTE로 오버샘플링하는 생성, 세로 데이터를 가로 데이터와 희소 행렬로 바꾸는 전개를 정리하고 R·파이썬 실습4를 담았습니다."
@@ -10,6 +11,10 @@ tags: [ 대학교, 데이터 분석, R, Python ]
 2022년 9월 29일 · @gongsoonyee
 
 데이터 구조 전처리의 마지막 부분입니다. 예측 모델을 평가하기 위한 **분할**, 불균형한 데이터를 보완하는 **생성**, 집계 결과를 표 모양으로 바꾸는 **전개**를 다룹니다. 데이터는 공장 제조 레코드(`production.csv`), 월별 지표(`monthly_index.csv`), 호텔 예약 레코드를 썼습니다. 강의자료의 코드 화면은 이미지라 코드는 실습 노트북 기준입니다.
+
+![데이터 분할, 시계열 검증, SMOTE, long-to-wide 변환 개요]({{ '/assets/images/2022-09-29-data-processing-05-split-generate-spread/preprocessing-patterns.svg' | relative_url }})
+
+검증 목적과 시간 순서를 지키고, 불균형을 보완하며, 분석 단위에 맞게 표 구조를 바꾸는 네 가지 판단이 서로 연결됩니다.
 
 ## 1. 분할: 모델 검증을 위한 데이터 나누기
 
