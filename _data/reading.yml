@@ -656,7 +656,7 @@
         - /palantir-foundry-basics
 - id: languages
   title: 언어 공부
-  description: C, Python, Fortran, Flutter처럼 언어를 익히며 남긴 글
+  description: C, Python, Fortran, Flutter, React처럼 언어를 익히며 남긴 글
   groups:
     - id: c-language
       title: C
@@ -718,6 +718,11 @@
         - /flutter-study-debugging
         - /flutter-study-retrospective
       sequential: true
+    - id: react-study
+      title: React
+      sequential: true
+      posts:
+        - /react-study-01-dev-environment
 - id: hobby
   title: 일상
   description: 일상 기록, 취미와 개발기, AI·개발 도구, 기술 노트, GitHub·블로그 운영, 대회·수상과 활동
