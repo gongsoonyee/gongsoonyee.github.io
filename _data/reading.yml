@@ -118,6 +118,7 @@
         - /deep-learning-02-machine-learning-overview
         - /deep-learning-03-supervised-learning
         - /deep-learning-04-unsupervised-learning
+        - /deep-learning-05-mlp-basics
     - id: big-data-analysis
       title: "[빅데이터분석] 빅데이터 분석"
       sequential: true
