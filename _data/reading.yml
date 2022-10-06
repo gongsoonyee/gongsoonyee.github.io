@@ -318,6 +318,7 @@
         - /data-processing-03-join
         - /data-processing-04-ggmap
         - /data-processing-05-split-generate-spread
+        - /data-processing-06-numeric
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true
