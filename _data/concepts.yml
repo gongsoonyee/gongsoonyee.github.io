@@ -193,7 +193,7 @@
   related: [peer_review]
 - id: deep_learning
   label: "딥러닝"
-  posts: [deep-learning-01-ai-ml-overview, deep-learning-02-machine-learning-overview, deep-learning-03-supervised-learning, deep-learning-04-unsupervised-learning, deep-learning-05-mlp-basics, deep-learning-06-keras-mlp]
+  posts: [deep-learning-01-ai-ml-overview, deep-learning-02-machine-learning-overview, deep-learning-03-supervised-learning, deep-learning-04-unsupervised-learning, deep-learning-05-mlp-basics, deep-learning-06-keras-mlp, deep-learning-07-functional-api-tuning]
   related: [ai]
 - id: data_analysis
   label: "데이터 분석"
