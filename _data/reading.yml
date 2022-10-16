@@ -723,6 +723,7 @@
       sequential: true
       posts:
         - /react-study-01-dev-environment
+        - /react-study-02-jsx-components
 - id: hobby
   title: 일상
   description: 일상 기록, 취미와 개발기, AI·개발 도구, 기술 노트, GitHub·블로그 운영, 대회·수상과 활동
