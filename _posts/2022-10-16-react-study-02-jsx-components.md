@@ -5,6 +5,7 @@ date: 2022-10-16 12:00:00 +0900
 description: "React의 특징과 JSX 문법, 공식 자습서의 클래스 컴포넌트와 함수형 컴포넌트, 읽기 전용 Props와 렌더링을 일으키는 State를 정리했습니다."
 categories: [Development, Study]
 tags: [React, JavaScript, 프론트엔드, 개발 기초]
+image: assets/images/react-study/react-logo.jpg
 ---
 
 2022년 10월 16일
