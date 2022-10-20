@@ -320,6 +320,7 @@
         - /data-processing-05-split-generate-spread
         - /data-processing-06-numeric
         - /data-processing-07-categorical
+        - /data-processing-08-datetime
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true
