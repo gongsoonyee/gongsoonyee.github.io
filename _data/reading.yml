@@ -321,6 +321,7 @@
         - /data-processing-06-numeric
         - /data-processing-07-categorical
         - /data-processing-08-datetime
+        - /data-processing-09-univariate-eda
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true
