@@ -122,6 +122,7 @@
         - /deep-learning-06-keras-mlp
         - /deep-learning-07-functional-api-tuning
         - /deep-learning-08-training-deep-networks-1
+        - /deep-learning-09-training-deep-networks-2
     - id: big-data-analysis
       title: "[빅데이터분석] 빅데이터 분석"
       sequential: true
