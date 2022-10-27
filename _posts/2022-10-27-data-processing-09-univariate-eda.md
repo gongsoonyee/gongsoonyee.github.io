@@ -1,5 +1,6 @@
 ---
 layout: post
+image: assets/images/2022-10-27-data-processing-09-univariate-eda/histogram.png
 title: "[데이터처리] 9차_일변량 자료의 탐색적 자료분석"
 date: 2022-10-27 15:00:00 +0900
 description: "데이터처리 9차. 탐색적 자료분석(EDA)의 목적과 변수 유형, 표본추출, 도수분포표·히스토그램·줄기-잎 그림·파이도표·상자그림, 평균·중앙값·최빈값과 범위·사분위수·IQR·분산·표준편차, 모분산과 표본분산의 차이를 정리했습니다."
@@ -11,6 +12,18 @@ math: true
 2022년 10월 27일 · @gongsoonyee
 
 중간고사가 끝나고 과목의 두 번째 축인 **탐색적 자료분석(EDA)**으로 넘어갑니다. 9차는 변수 하나를 들여다보는 **일변량** 분석으로, 자료를 표와 그래프로 정리하는 방법과 중심·퍼짐을 나타내는 기술통계량을 다룹니다. 이번 차시는 실습 코드 없이 개념 위주였고, 목차에 있던 "시각화" 절은 제목만 있어 다루지 못했습니다.
+
+![연속형 변수의 히스토그램]({{ '/assets/images/2022-10-27-data-processing-09-univariate-eda/histogram.png' | relative_url }})
+
+히스토그램은 구간별 빈도로 분포의 중심, 퍼짐, 치우침을 먼저 확인하게 해 줍니다.
+
+![붓꽃 꽃잎 길이의 커널 밀도 추정]({{ '/assets/images/2022-10-27-data-processing-09-univariate-eda/kernel-density.png' | relative_url }})
+
+밀도 곡선은 구간 경계에 덜 의존하면서 분포의 형태를 부드럽게 비교할 때 유용합니다.
+
+![요일별 총 결제액을 비교한 상자그림]({{ '/assets/images/2022-10-27-data-processing-09-univariate-eda/boxplot.png' | relative_url }})
+
+상자그림은 중앙값과 사분위 범위, 잠재적 이상값을 한눈에 보여 주므로 집단별 분포 비교에 적합합니다.
 
 ## 1. 탐색적 자료분석이란
 
