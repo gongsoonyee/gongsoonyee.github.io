@@ -132,6 +132,7 @@
         - /big-data-01-r-visualization
         - /big-data-02-linear-regression
         - /big-data-03-classification
+        - /big-data-04-resampling-methods
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
