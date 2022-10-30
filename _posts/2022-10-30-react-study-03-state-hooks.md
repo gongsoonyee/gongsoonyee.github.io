@@ -5,6 +5,7 @@ date: 2022-10-30 12:00:00 +0900
 description: "React 내장·라이브러리·커스텀 Hook과 useState를 정리하고, 공식 자습서의 틱택토 게임으로 state 끌어올리기·불변성·key·시간 여행을 익혔습니다."
 categories: [Development, Study]
 tags: [React, JavaScript, 프론트엔드, 개발 기초]
+image: assets/images/react-study/react-logo.jpg
 ---
 
 2022년 10월 30일
