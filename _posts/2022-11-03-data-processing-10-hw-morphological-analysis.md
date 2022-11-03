@@ -55,7 +55,13 @@ top20 <- frequency %>% group_by(Type) %>% slice_max(n, n = 20, with_ties = F)
 
 의미 없는 단어(`하지`, `들이`, `로운`, `하기`)를 불용어로 뺀 뒤, Type별 상위 단어 막대그래프(30개, 20개 두 가지, `facet_wrap`)와 상위 20개 단어 워드클라우드(`geom_text_wordcloud`, Black Han Sans 폰트)를 그렸습니다. 마지막으로 `unnest_tokens(token = "sentences")`로 문장 단위로 나누고 `str_detect(sentence, "자유")`처럼 특정 키워드가 들어간 원문 문장을 찾아 맥락을 확인했습니다.
 
-코드는 강의의 연설문 비교 실습 코드를 바탕으로 고쳐 쓴 것이라 "두 연설문" 같은 주석이 그대로 남아 있습니다. 또 두 번째 막대그래프 코드는 정의하지 않은 객체(`top0`)를 참조하고 있어 그대로는 실행 오류가 납니다.
+이 흐름은 수업의 텍스트 마이닝 실습을 바탕으로 했습니다. 실습에서는 2022년 3월 10일 대통령 당선 연설문과 5월 10일 취임 연설문을 같은 방식으로 전처리하고, 띄어쓰기 기준 토큰화(`token = "words"`)와 명사 추출(`extractNoun`)을 비교한 뒤, 두 연설문의 상위 명사를 `facet_wrap`과 `reorder_within`으로 나란히 그렸습니다. 과제에서는 두 연설문 자리에 장점과 단점 텍스트를 넣었습니다.
+
+![실습: 두 연설문의 상위 20개 명사 빈도 비교]({{ '/assets/images/2022-11-03-data-processing-10-hw-morphological-analysis/lab-speech-noun-comparison.png' | relative_url }})
+
+![실습: 두 연설문의 명사 워드클라우드]({{ '/assets/images/2022-11-03-data-processing-10-hw-morphological-analysis/lab-speech-wordcloud.png' | relative_url }})
+
+`reorder_within`은 facet마다 막대를 따로 정렬해 주는 함수라, 장점과 단점처럼 단어 구성이 다른 두 그룹을 한 그림에 그릴 때도 각 패널이 빈도순으로 정리됩니다.
 
 ## 4. 분석 결과
 
@@ -83,7 +89,7 @@ top20 <- frequency %>% group_by(Type) %>% slice_max(n, n = 20, with_ties = F)
 
 ## 5. 한계와 후속 연구
 
-보고서에 적은 한계는 다음과 같습니다.
+이번 분석의 한계는 다음과 같습니다.
 
 - 띄어쓰기와 오탈자를 교정하지 않고 분석했습니다.
 - 리뷰는 주관적이고 악의적인 평가가 섞여 있을 수 있습니다.
