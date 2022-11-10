@@ -323,6 +323,7 @@
         - /data-processing-08-datetime
         - /data-processing-09-univariate-eda
         - /data-processing-10-hw-morphological-analysis
+        - /data-processing-11-project-plan-preprocessing
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true
