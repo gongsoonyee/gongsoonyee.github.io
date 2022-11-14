@@ -125,6 +125,7 @@
         - /deep-learning-09-training-deep-networks-2
         - /deep-learning-10-cnn-1
         - /deep-learning-11-cnn-2
+        - /deep-learning-12-cnn-3
     - id: big-data-analysis
       title: "[빅데이터분석] 빅데이터 분석"
       sequential: true
