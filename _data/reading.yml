@@ -324,6 +324,7 @@
         - /data-processing-09-univariate-eda
         - /data-processing-10-hw-morphological-analysis
         - /data-processing-11-project-plan-preprocessing
+        - /data-processing-12-project-modeling-presentation
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true
