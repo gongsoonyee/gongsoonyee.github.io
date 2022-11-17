@@ -6,6 +6,7 @@ date: 2022-11-17 15:00:00 +0900
 description: "데이터처리 기말 프로젝트 2편. 서울시 이륜자동차 사고 데이터를 연령·계절·시간대별 그래프와 folium 지도로 시각화하고, 동별 ECLO를 선형회귀·의사결정나무·랜덤포레스트·XGBoost로 예측해 비교한 결과와 최종 발표의 결론·한계를 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 데이터 분석, R, Python ]
+image: assets/images/2022-11-17-data-processing-12-project-modeling-presentation/offender-age-all-vs-two-wheeler.png
 ---
 
 2022년 11월 17일 · @gongsoonyee
