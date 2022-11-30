@@ -137,6 +137,7 @@
         - /big-data-02-linear-regression
         - /big-data-03-classification
         - /big-data-04-resampling-methods
+        - /big-data-05-knhanes-chi-square-test
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
