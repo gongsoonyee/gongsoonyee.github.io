@@ -127,6 +127,7 @@
         - /deep-learning-11-cnn-2
         - /deep-learning-12-cnn-3
         - /deep-learning-13-rnn-1
+        - /deep-learning-final-project-luna16
     - id: big-data-analysis
       title: "[빅데이터분석] 빅데이터 분석"
       sequential: true
