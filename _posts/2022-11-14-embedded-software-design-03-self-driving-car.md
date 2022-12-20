@@ -6,6 +6,7 @@ date: 2022-11-14 12:00:00 +0900
 description: "임베디드소프트웨어디자인 3차. 차선 유지, 장애물 회피, 파란 블록 정지, 스쿨존 감속, 평행주차까지 7단계로 이뤄진 자율주행차 과제와, 센서 역할 분리·임계값·비례 조향·초음파 차선 변경으로 푼 과정, 차선 변경과 색 오인식 문제를 해결한 방법을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 로보틱스, Python ]
+image: assets/images/2022-11-14-embedded-software-design-03-self-driving-car/reflection-black-white.jpg
 ---
 
 2022년 11월 14일 · @gongsoonyee
