@@ -5,6 +5,7 @@ date: 2023-02-10 12:00:00 +0900
 description: "윈도우 레지스트리의 Scancode Map 값으로 Caps Lock을 한/영 키로 바꾸고 왼쪽 Ctrl과 Alt를 맞바꿔, 맥북과 같은 손 위치로 쓰는 방법을 정리했습니다."
 categories: [ Development ]
 tags: [ 개발 생산성, 개발 도구 ]
+image: assets/images/2023-02-10-windows-mac-key-remap/apple-modifier-keys.jpg
 ---
 
 2023년 2월 10일 · @gongsoonyee
@@ -15,6 +16,10 @@ tags: [ 개발 생산성, 개발 도구 ]
 |---|---|---|
 | 한영 전환 | Caps Lock 자리의 키 | 스페이스 바 오른쪽의 한/영 키 |
 | 복사, 붙여넣기 | 스페이스 바 왼쪽의 Command + C, V | 왼쪽 아래 끝의 Ctrl + C, V |
+
+![맥북 키보드 왼쪽 아래의 fn, ctrl, alt(option), cmd(command) 키. QWERTZ 배열 맥북 에어 사진입니다]({{ '/assets/images/2023-02-10-windows-mac-key-remap/apple-modifier-keys.jpg' | relative_url }})
+
+*출처: darkweasel94, Wikimedia Commons, CC0*
 
 윈도우 키보드에서 스페이스 바 바로 왼쪽에 있는 키는 Alt입니다. 그래서 윈도우에서 다음 두 가지를 바꿉니다.
 
