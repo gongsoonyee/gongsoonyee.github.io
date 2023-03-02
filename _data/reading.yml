@@ -344,6 +344,10 @@
         - /probability-08-normal-approximation-weibull
         - /probability-09-joint-distributions
         - /probability-10-conditional-density-transformation
+    - id: cc511-probability-statistics
+      title: "[CC511] 확률 및 통계학"
+      posts:
+        - /cc511-probability-and-statistics
     - id: database
       title: "[데이터베이스] 데이터베이스"
       sequential: true
