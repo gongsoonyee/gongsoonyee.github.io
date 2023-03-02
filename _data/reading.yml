@@ -347,8 +347,21 @@
         - /probability-10-conditional-density-transformation
     - id: cc511-probability-statistics
       title: "[CC511] 확률 및 통계학"
+      sequential: true
       posts:
         - /cc511-probability-and-statistics
+        - /cc511-01-probability-theory
+        - /cc511-02-random-variables
+        - /cc511-03-discrete-distributions
+        - /cc511-04-continuous-distributions
+        - /cc511-05-normal-distribution
+        - /cc511-06-descriptive-statistics
+        - /cc511-07-estimation-sampling-distributions
+        - /cc511-08-inference-population-mean
+        - /cc511-09-comparing-two-means
+        - /cc511-10-discrete-data-analysis
+        - /cc511-11-anova
+        - /cc511-12-simple-linear-regression
     - id: database
       title: "[데이터베이스] 데이터베이스"
       sequential: true
