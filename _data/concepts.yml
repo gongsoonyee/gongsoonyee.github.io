@@ -87,7 +87,7 @@
   related: [terminal]
 - id: github
   label: "GitHub"
-  posts: [git-vs-github, git-commands-git-flow, github-desktop-branch, github-pages-jekyll-blog, github-achievements, github-pages-is-a-dev-domain, lab-homepage-renewal]
+  posts: [git-vs-github, git-commands-git-flow, github-desktop-branch, github-pages-jekyll-blog, github-achievements, github-pages-is-a-dev-domain, lab-homepage-renewal, github-awesome-lists]
   related: [git, open_source]
 - id: github_pages
   label: "GitHub Pages"
@@ -110,7 +110,7 @@
   related: [github_pages]
 - id: open_source
   label: "오픈소스"
-  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, pseudo-lab-hf-krew-8th, rag-anything, pseudo-lab-hf-krew-translation-kickoff]
+  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, pseudo-lab-hf-krew-8th, rag-anything, pseudo-lab-hf-krew-translation-kickoff, github-awesome-lists]
 - id: terminal
   label: "터미널·zsh"
   posts: [mac-terminal-alias]
