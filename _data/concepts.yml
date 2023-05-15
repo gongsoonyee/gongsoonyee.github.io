@@ -177,7 +177,7 @@
   related: [ai]
 - id: grad_school
   label: "대학원"
-  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award]
+  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023]
   related: [research_tools]
 - id: research_tools
   label: "연구 도구"
@@ -229,11 +229,11 @@
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
-  posts: [abacus-smart-contract-demand-forecast, practical-ai-conference-2022-poster, icaiic-2025-excellent-paper-award]
+  posts: [abacus-smart-contract-demand-forecast, practical-ai-conference-2022-poster, ai-education-one-day-class-2023, icaiic-2025-excellent-paper-award]
   related: [ml_research]
 - id: education
   label: "교육 활동"
-  posts: []
+  posts: [ai-education-one-day-class-2023]
 - id: hugging_face
   label: "Hugging Face"
   posts: [ossca-2024-hugging-face]
