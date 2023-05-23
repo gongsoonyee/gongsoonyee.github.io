@@ -5,6 +5,7 @@ date: 2023-05-23 12:00:00 +0900
 description: "negative 쌍, 큰 배치, 모멘텀 인코더 없이 stop-gradient만으로 붕괴를 막는 SimSiam을 정리했습니다. 구조와 손실, stop-gradient·predictor·BN ablation, EM 알고리즘 관점의 해석, SimCLR·MoCo·BYOL과의 관계까지 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 딥러닝, 컴퓨터 비전 ]
+image: assets/images/2023-05-23-paper-review-simsiam/simsiam-architecture.png
 math: true
 ---
 
@@ -24,6 +25,8 @@ math: true
 2. 두 view를 **가중치를 공유하는** 같은 인코더 $$f$$(backbone + projection MLP)에 넣습니다.
 3. 한쪽에만 prediction MLP $$h$$를 붙입니다. $$p_1 = h(f(x_1))$$, $$z_2 = f(x_2)$$
 4. $$p_1$$과 $$z_2$$의 음의 코사인 유사도를 최소화합니다.
+
+![SimSiam 구조. 두 view를 같은 인코더 f에 넣고 한쪽에만 predictor h를 붙이며, 반대쪽은 stop-gradient로 경사를 끊는다 (출처: Chen & He, 2020, Fig. 1)]({{ '/assets/images/2023-05-23-paper-review-simsiam/simsiam-architecture.png' | relative_url }})
 
 $$\mathcal{D}(p_1, z_2) = -\frac{p_1}{\lVert p_1\rVert_2}\cdot\frac{z_2}{\lVert z_2\rVert_2}$$
 
@@ -54,6 +57,8 @@ BYOL과 비교하면 target 네트워크가 따로 없고, online 네트워크 �
 ### Stop-gradient
 
 stop-gradient를 빼면 학습이 곧바로 붕괴합니다. 손실은 최솟값 -1로 빠르게 떨어지지만, 출력의 채널별 표준편차가 0으로 수렴해 모든 입력이 같은 벡터가 되고 선형 평가 정확도는 0.1%(찍는 수준)가 됩니다. stop-gradient가 있으면 출력의 표준편차가 $$1/\sqrt{d}$$ 근처를 유지해 표현이 단위 초구 위에 고르게 퍼집니다.
+
+![stop-gradient 유무에 따른 학습 손실, 출력의 채널별 표준편차, kNN 정확도 (출처: Chen & He, 2020, Fig. 2)]({{ '/assets/images/2023-05-23-paper-review-simsiam/stop-gradient-comparison.png' | relative_url }})
 
 ### Predictor
 
@@ -98,5 +103,7 @@ ResNet-50, ImageNet 선형 평가 top-1 비교입니다. 비교 방법들은 모
 - **SimCLR** = SimSiam + negative − stop-gradient − predictor
 - **BYOL** = SimSiam + 모멘텀 인코더
 - **SwAV** = SimSiam + 온라인 클러스터링 − predictor
+
+![Siamese 구조 비교. SimCLR, BYOL, SwAV, SimSiam (출처: Chen & He, 2020, Fig. 3)]({{ '/assets/images/2023-05-23-paper-review-simsiam/siamese-architectures-comparison.png' | relative_url }})
 
 MoCo에서 시작해 SimCLR, BYOL, SimSiam까지 읽어 보면 장치가 점점 줄어드는 흐름이 보입니다. MoCo는 negative 사전을 크게 만드는 데, SimCLR는 augmentation과 head를 다듬는 데, BYOL은 negative를 없애는 데, SimSiam은 남은 장치 중 무엇이 꼭 필요한지 가려내는 데 집중했습니다. 결론은 "Siamese 구조 자체가 augmentation 불변 표현을 배우는 귀납 편향이고, 붕괴만 stop-gradient로 막으면 된다"입니다.
