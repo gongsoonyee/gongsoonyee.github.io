@@ -6,6 +6,7 @@ date: 2023-05-25 12:00:00 +0900
 description: "CC511 12차. 최소제곱 회귀, 분산분석표, 잔차도와 Q-Q plot을 이용한 회귀 진단, 역수·로그 변수변환을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학원, 확률·통계, 데이터 분석, Python ]
+image: assets/images/2023-05-25-cc511-12-simple-linear-regression/truck-regression-residuals.png
 math: true
 ---
 
