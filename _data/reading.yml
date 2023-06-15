@@ -86,6 +86,7 @@
     - id: activities
       title: 교육과 대외 활동
       posts:
+        - /nextrise-2023-ai-soccer-education
         - /ai-education-one-day-class-2023
     - id: study-essays
       title: 공부와 회고
