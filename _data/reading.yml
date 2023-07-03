@@ -29,6 +29,7 @@
         - /git-commands-git-flow
         - /github-desktop-branch
         - /git-commit-message
+        - /github-pr-template
     - id: blogging
       title: 블로그 운영
       posts:
