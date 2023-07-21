@@ -54,6 +54,7 @@
         - /mac-terminal-alias
         - /jpg-jpeg-png
         - /windows-mac-key-remap
+        - /obsidian-install-sync
     - id: github
       title: GitHub
       posts:
