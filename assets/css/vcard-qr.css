@@ -1,0 +1,9 @@
+.vcard-form{display:grid;gap:12px}
+.vcard-form label{display:grid;gap:6px;font-size:13px;margin:0}
+.vcard-form input{width:100%;font:inherit;font-size:14px;border:1px solid #c5d1c8;border-radius:5px;background:#fff;color:var(--ascii-ink);padding:8px 10px}
+.vcard-form input:focus-visible{outline:3px solid #62a781;outline-offset:1px}
+.vcard-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vcard-tool .ascii-select{margin-top:16px}
+.vcard-clear{margin-top:14px}
+.vcard-preview{display:flex;align-items:center;justify-content:center;min-height:320px;padding:24px;background:#f8faf8}
+.vcard-preview canvas{width:min(100%,320px);height:auto;image-rendering:pixelated;border:1px solid var(--ascii-line)}
