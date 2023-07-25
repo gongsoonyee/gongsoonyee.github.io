@@ -1,0 +1,62 @@
+---
+layout: default
+title: vCard QR Maker · WorkTools
+permalink: /work-tools/vcard-qr/
+tool_page: true
+tool_id: vcard-qr
+---
+<link rel="stylesheet" href="{{ '/assets/css/ascii-art.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/vcard-qr.css' | relative_url }}">
+<main id="vcard-qr" class="ascii-tool vcard-tool" lang="ko">
+  <header class="ascii-heading">
+    <p class="ascii-eyebrow">WORKTOOLS / CONTACT</p>
+    <h1>vCard QR Maker<span>.</span></h1>
+    <p>연락처를 입력하면 휴대폰 카메라로 찍어 바로 저장할 수 있는 QR 코드를 만들어요.</p>
+  </header>
+  <noscript>QR 코드를 만들려면 JavaScript를 켜 주세요.</noscript>
+  <div class="ascii-workspace">
+    <section class="ascii-settings" aria-label="연락처 입력">
+      <form id="vcard-form" class="vcard-form" autocomplete="on">
+        <div class="vcard-row">
+          <label>성<input name="family" autocomplete="family-name" placeholder="홍"></label>
+          <label>이름<input name="given" autocomplete="given-name" placeholder="길동"></label>
+        </div>
+        <label>소속<input name="org" autocomplete="organization" placeholder="회사 / 학교 / 연구실"></label>
+        <label>직함<input name="title" autocomplete="organization-title" placeholder="연구원"></label>
+        <label>전화<input name="phone" type="tel" autocomplete="tel" placeholder="+82 10-1234-5678"></label>
+        <label>이메일<input name="email" type="email" autocomplete="email" placeholder="name@example.com"></label>
+        <label>웹사이트<input name="website" type="url" autocomplete="url" placeholder="https://"></label>
+        <label>LinkedIn<input name="linkedin" type="url" placeholder="https://www.linkedin.com/in/..."></label>
+      </form>
+      <label class="ascii-select" for="vcard-ecc">오류 복원 수준
+        <select id="vcard-ecc">
+          <option value="L">L · 7% (가장 작은 QR)</option>
+          <option value="M" selected>M · 15% (권장)</option>
+          <option value="Q">Q · 25%</option>
+          <option value="H">H · 30% (인쇄물·로고용)</option>
+        </select>
+      </label>
+      <button type="button" id="vcard-clear" class="vcard-clear">입력 지우기</button>
+      <p class="ascii-privacy">입력한 정보는 서버로 보내지 않고 이 브라우저 안에서만 QR로 바뀌어요. 다음 방문을 위해 이 브라우저에만 저장돼요.</p>
+    </section>
+    <section class="ascii-output" aria-labelledby="vcard-output-title">
+      <div class="ascii-output-head">
+        <div><h2 id="vcard-output-title">QR 코드</h2><p id="vcard-status" role="status" aria-live="polite">이름을 입력해 주세요.</p></div>
+        <div class="ascii-actions">
+          <button type="button" data-download="png" disabled>PNG 저장</button>
+          <button type="button" data-download="svg" disabled>SVG 저장</button>
+          <button type="button" data-download="vcf" disabled>.vcf 저장</button>
+        </div>
+      </div>
+      <div class="vcard-preview"><canvas id="vcard-canvas" role="img" aria-label="연락처 vCard QR 코드" hidden></canvas></div>
+      <details class="ascii-html-details">
+        <summary>vCard 내용 보기</summary>
+        <p>QR 코드에 담긴 텍스트예요. .vcf 파일로 저장하면 이메일이나 메신저로 연락처를 보낼 수 있어요.</p>
+        <textarea id="vcard-source" readonly spellcheck="false" aria-label="vCard 텍스트"></textarea>
+      </details>
+    </section>
+  </div>
+</main>
+<script src="{{ '/assets/js/qr-engine.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/vcard-engine.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/vcard-qr.js' | relative_url }}" defer></script>

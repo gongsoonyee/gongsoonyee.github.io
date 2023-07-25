@@ -120,6 +120,16 @@ node --test tests/planet-merge.test.cjs
 
 ### WorkTools
 
+**WorkTools → vCard QR Maker** opens `/work-tools/vcard-qr/`. It builds a vCard 3.0
+from the form (`vcard-engine.js`) and encodes it with the dependency-free QR encoder
+in `qr-engine.js` (byte mode, versions 1-40, ECC L/M/Q/H). Non-ASCII text gets a
+UTF-8 ECI header so Korean names decode correctly on strict readers. Downloads PNG, SVG or
+`.vcf`. Inputs stay in the browser (localStorage only).
+
+```sh
+node --test tests/vcard-qr.test.cjs
+```
+
 **WorkTools → Diff Checker** opens `/work-tools/diffchecker/`. Paste plain text
 into the two editors to compare words, sentences, graphemes, or lines, optionally
 ignoring whitespace. Smart mode aligns Markdown and chapter/section headings,

@@ -37,7 +37,7 @@
   posts: [andrej-karpathy-skills, coding-agent-skills]
 - id: productivity
   label: "개발 생산성"
-  posts: [mac-terminal-alias, andrej-karpathy-skills, pickle-ai-agent-review]
+  posts: [mac-terminal-alias, andrej-karpathy-skills, pickle-ai-agent-review, vcard-qr-maker]
 - id: security
   label: "보안"
   posts: [maigret-osint, coding-agent-skills]
@@ -56,10 +56,10 @@
   related: [security]
 - id: frontend
   label: "프론트엔드"
-  posts: [visualization-animation-libraries, shadcn-ui-vs-daangn-seed, mini-games-daily-puzzles, assci-art, planet-merge-game]
+  posts: [visualization-animation-libraries, shadcn-ui-vs-daangn-seed, mini-games-daily-puzzles, assci-art, planet-merge-game, vcard-qr-maker]
 - id: javascript
   label: "JavaScript"
-  posts: [visualization-animation-libraries, mini-games-daily-puzzles, assci-art, planet-merge-game]
+  posts: [visualization-animation-libraries, mini-games-daily-puzzles, assci-art, planet-merge-game, vcard-qr-maker]
   related: [frontend]
 - id: canvas
   label: "Canvas"
