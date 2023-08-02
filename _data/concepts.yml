@@ -249,7 +249,7 @@
   related: [ml_research]
 - id: education
   label: "교육 활동"
-  posts: [ai-education-one-day-class-2023, nextrise-2023-ai-soccer-education, sw-coding-instructor-certificate, after-school-instructor-certificate, kaist-ccs-pr-team-ta]
+  posts: [ai-education-one-day-class-2023, nextrise-2023-ai-soccer-education, sw-coding-instructor-certificate, after-school-instructor-certificate, kaist-ccs-pr-team-ta, webots-soccer-robot-lecture-simulator]
 - id: hugging_face
   label: "Hugging Face"
   posts: [hf-krew-hackathon-2023-aibert, pseudo-lab-hf-krew-8th, ossca-2024-hugging-face, hf-krew-nlp-course-question-answering, pseudo-lab-hf-krew-translation-kickoff, hf-krew-nlp-course-01-transformer-models, hf-krew-nlp-course-02-using-transformers, hf-krew-nlp-course-03-fine-tuning, hf-krew-nlp-course-04-sharing-models, hf-krew-nlp-course-05-datasets, hf-krew-nlp-course-06-tokenizers]
@@ -260,7 +260,7 @@
   related: [llm, nlp]
 - id: python
   label: "Python"
-  posts: [python, hepc-2019-rookie-league, statistics-ai-contest-2022, abacus-smart-contract-demand-forecast, etri-summer-research-intern, bigcontest-2022-seafood-price, hf-krew-hackathon-2023-aibert, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, hf-krew-nlp-course-question-answering, webots-simulator-tutorial]
+  posts: [python, hepc-2019-rookie-league, statistics-ai-contest-2022, abacus-smart-contract-demand-forecast, etri-summer-research-intern, bigcontest-2022-seafood-price, hf-krew-hackathon-2023-aibert, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, hf-krew-nlp-course-question-answering, webots-simulator-tutorial, webots-soccer-robot-lecture-simulator]
 - id: music_programming
   label: "음악 프로그래밍(ChucK)"
   posts: [music-programming-chuck]
@@ -293,7 +293,7 @@
   related: [fem]
 - id: robotics
   label: "로보틱스"
-  posts: [re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, paper-review-g2o, llms-in-robotics-trend, webots-simulator-tutorial]
+  posts: [re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, paper-review-g2o, llms-in-robotics-trend, webots-simulator-tutorial, webots-soccer-robot-lecture-simulator]
   related: [ai, grad_school]
 - id: ros
   label: "ROS·Gazebo"
