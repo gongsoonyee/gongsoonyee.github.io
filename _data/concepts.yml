@@ -6,7 +6,7 @@
   posts: [aiot-korea-exhibition, nvidia-dli-anomaly-detection]
 - id: llm
   label: "LLM"
-  posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, rag-anything]
+  posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, rag-anything, paper-review-lora]
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
@@ -225,7 +225,7 @@
   posts: [intro]
 - id: nlp
   label: "자연어 처리"
-  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything]
+  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora]
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
@@ -252,3 +252,11 @@
 - id: fortran
   label: "Fortran·수치해석"
   posts: [numerical-analysis-fortran-syntax]
+- id: transformer
+  label: "Transformer"
+  posts: [paper-review-lora]
+  related: [llm, nlp]
+- id: peft
+  label: "PEFT·LoRA"
+  posts: [paper-review-lora]
+  related: [llm]

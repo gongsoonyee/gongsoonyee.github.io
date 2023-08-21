@@ -36,6 +36,10 @@
         - /ijcai-2024-multi-uav-nlu
         - /aaai-24-student-program-ocr-bert
         - /practical-ai-conference-2022-poster
+    - id: paper-reviews
+      title: 논문 리뷰와 세미나 발표
+      posts:
+        - /paper-review-lora
     - id: projects
       title: 연구 연수와 프로젝트
       posts:
