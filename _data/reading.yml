@@ -114,6 +114,7 @@
         - /paper-review-dqn
         - /paper-review-sac
         - /paper-review-her
+        - /paper-review-adaptive-coordination-social-embodied-rearrangement
         - /paper-review-language-conditioned-imitation-learning
         - /paper-review-g2o
         - /paper-review-adversarial-evasion-llm
