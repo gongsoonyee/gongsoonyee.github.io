@@ -31,6 +31,7 @@
     - id: papers
       title: 논문과 발표
       posts:
+        - /aaai-24-student-program-ocr-bert
         - /practical-ai-conference-2022-poster
     - id: projects
       title: 연구 연수와 프로젝트

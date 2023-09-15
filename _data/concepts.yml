@@ -173,7 +173,7 @@
   posts: [icml-2026-review, iclr-2027-submission-cap]
 - id: ml_research
   label: "머신러닝 연구"
-  posts: [icml-2026-review, icaiic-2025-excellent-paper-award, practical-ai-conference-2022-poster]
+  posts: [icml-2026-review, icaiic-2025-excellent-paper-award, practical-ai-conference-2022-poster, aaai-24-student-program-ocr-bert]
   related: [ai]
 - id: grad_school
   label: "대학원"
@@ -185,7 +185,7 @@
   related: [paper_writing]
 - id: paper_writing
   label: "논문 작성"
-  posts: [research-tools-for-masters, iclr-2027-submission-cap, icaiic-2025-excellent-paper-award]
+  posts: [research-tools-for-masters, iclr-2027-submission-cap, icaiic-2025-excellent-paper-award, aaai-24-student-program-ocr-bert]
   related: [peer_review]
 - id: data_analysis
   label: "데이터 분석"
@@ -225,7 +225,7 @@
   posts: [intro]
 - id: nlp
   label: "자연어 처리"
-  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022]
+  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert]
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
