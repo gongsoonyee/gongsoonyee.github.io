@@ -92,6 +92,7 @@
     - id: study-essays
       title: 공부와 회고
       posts:
+        - /sw-coding-instructor-certificate
         - /adsp-50-pass-review
         - /palantir-foundry-basics
         - /nvidia-dli-anomaly-detection
