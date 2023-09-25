@@ -192,7 +192,7 @@
   posts: [adsp-50-pass-review, palantir-foundry-basics, bigcontest-2022-seafood-price, nvidia-dli-anomaly-detection, kisti-paper-fulltext-data, etri-winter-research-intern, abacus-smart-contract-demand-forecast, etri-summer-research-intern]
 - id: certification
   label: "자격증·교육 과정"
-  posts: [adsp-50-pass-review, palantir-foundry-basics, nvidia-dli-anomaly-detection]
+  posts: [adsp-50-pass-review, palantir-foundry-basics, nvidia-dli-anomaly-detection, sw-coding-instructor-certificate]
   related: [data_analysis]
 - id: palantir_foundry
   label: "Palantir Foundry"
@@ -233,7 +233,7 @@
   related: [ml_research]
 - id: education
   label: "교육 활동"
-  posts: [ai-education-one-day-class-2023, nextrise-2023-ai-soccer-education]
+  posts: [ai-education-one-day-class-2023, nextrise-2023-ai-soccer-education, sw-coding-instructor-certificate]
 - id: hugging_face
   label: "Hugging Face"
   posts: [ossca-2024-hugging-face]
