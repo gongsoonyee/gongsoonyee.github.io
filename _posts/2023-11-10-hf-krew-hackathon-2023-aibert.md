@@ -16,6 +16,7 @@ tags: [ Hugging Face, 자연어 처리, 대회·행사 ]
 | 행사 | Hugging Face KREW 해커톤 2023 : Everyday AI |
 | 결과물 | 웹 애플리케이션 AIBERT |
 | 기간 | 2023년 10월 20일 ~ 11월 10일 |
+| 모델 | [CountingMstar/ai-tutor-bert-model ↗](https://huggingface.co/CountingMstar/ai-tutor-bert-model) |
 
 ## 한 일
 
