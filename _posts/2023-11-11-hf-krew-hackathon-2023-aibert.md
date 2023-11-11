@@ -1,14 +1,14 @@
 ---
 layout: post
 title: "[대회·수상] Hugging Face KREW 해커톤 2023: AI 용어를 설명해 주는 AIBERT"
-date: 2023-11-10 12:00:00 +0900
+date: 2023-11-11 12:00:00 +0900
 description: "Hugging Face KREW 해커톤 2023 Everyday AI에서 AI 키워드를 입력하면 정의를 돌려주는 웹 애플리케이션 AIBERT를 만든 과정과 용어 데이터 수집, SQuAD 2.0 QA 미세 조정 설정을 정리했습니다."
 categories: [ AI ]
 tags: [ Hugging Face, 자연어 처리, 대회·행사, Python ]
 image: assets/images/2023-11-10-hf-krew-hackathon-2023-aibert/certificate.jpg
 ---
 
-2023년 11월 10일
+2023년 11월 11일
 
 **Hugging Face KREW 해커톤 2023 : Everyday AI**에 참가해 웹 애플리케이션 **AIBERT** 프로젝트를 완성했습니다. AI 관련 키워드를 입력하면 그 정의를 돌려주는 서비스입니다.
 
