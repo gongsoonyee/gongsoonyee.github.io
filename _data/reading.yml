@@ -741,6 +741,7 @@
       title: "[개발기] 직접 만든 게임과 도구"
       posts:
         - /audio2chuck-studio
+        - /gradio-langchain-chatbot
         - /boj-workbook-progress
         - /chrome-extension-registration
         - /chrome-extension-development
@@ -777,6 +778,7 @@
     - id: coding-agents
       title: "[AI·도구] AI·개발 도구"
       posts:
+        - /gradio-langchain-chatbot
         - /knowledge-graph-indexing-methods
         - /aiot-korea-exhibition
         - /pickle-ai-agent-review
