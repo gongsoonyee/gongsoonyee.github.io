@@ -93,6 +93,7 @@
     - id: study-essays
       title: 공부와 회고
       posts:
+        - /after-school-instructor-certificate
         - /sw-coding-instructor-certificate
         - /adsp-50-pass-review
         - /palantir-foundry-basics
