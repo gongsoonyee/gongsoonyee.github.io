@@ -835,3 +835,12 @@
         - /mo643-03-train-energy-power-traffic-control
         - /mo643-04-railway-signalling-system
         - /mo643-05-intelligent-railway-transportation
+
+- id: hobby
+  title: 취미
+  description: 직접 플레이한 게임 기록
+  groups:
+    - id: games
+      title: "[게임] 게임 플레이 기록"
+      posts:
+        - /chill-corner

@@ -360,3 +360,6 @@
   label: "Dart"
   posts: [flutter-study-why-and-start, flutter-study-widget, flutter-study-layout, flutter-study-navigation, flutter-study-file-structure, flutter-study-plugins, flutter-study-async-stream, flutter-study-lifecycle-errors, flutter-study-local-storage, flutter-study-state, flutter-study-debugging, flutter-study-retrospective]
   related: [flutter]
+- id: game
+  label: "게임"
+  posts: [chill-corner]
