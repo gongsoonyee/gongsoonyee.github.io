@@ -40,6 +40,7 @@
         - /github-awesome-lists
         - /github-achievements
         - /baekjoonhub-github-integration
+        - /github-actions-queued-status
     - id: blogging
       title: 블로그 운영
       posts:
