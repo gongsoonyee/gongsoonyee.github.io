@@ -50,6 +50,7 @@
       title: 개발 기초와 팁
       posts:
         - /git-vs-github
+        - /github-achievements
         - /mac-terminal-alias
         - /csv-utf8-bom-excel
 - id: life-and-experience
