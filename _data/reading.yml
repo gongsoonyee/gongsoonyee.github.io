@@ -251,6 +251,11 @@
         - /advanced-computer-08-excel-what-if-analysis
         - /advanced-computer-09-excel-consolidate-macro
         - /advanced-computer-10-excel-external-data-pivot-table
+    - id: gt505
+      title: "[GT505] 유한요소해석과 최적설계"
+      sequential: true
+      posts:
+        - /gt505-01-introduction
     - id: re510-intelligent-robot-lab
       title: "[RE510] 지능 로봇 설계 공학 실험"
       sequential: true

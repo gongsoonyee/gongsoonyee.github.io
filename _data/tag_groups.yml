@@ -14,6 +14,8 @@
   tags: ["GitHub", "GitHub Pages", "블로그", "오픈소스"]
 - name: "보안"
   tags: ["보안", "개인정보"]
+- name: "공학"
+  tags: ["유한요소해석", "최적설계", "ANSYS"]
 - name: "활동"
   tags: ["대회·행사", "후기", "회고"]
 - name: "언어"
