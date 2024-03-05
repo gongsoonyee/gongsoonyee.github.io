@@ -181,7 +181,7 @@
   related: [ai]
 - id: grad_school
   label: "대학원"
-  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023, kaist-ccs-pr-team-ta, lab-homepage-renewal, re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, paper-review-g2o, gt505-01-introduction]
+  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023, kaist-ccs-pr-team-ta, lab-homepage-renewal, re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, paper-review-g2o, gt505-01-introduction, gt505-02-solid-mechanics-1]
   related: [research_tools]
 - id: research_tools
   label: "연구 도구"
@@ -281,7 +281,7 @@
   related: [nlp]
 - id: fem
   label: "유한요소해석"
-  posts: [gt505-01-introduction]
+  posts: [gt505-01-introduction, gt505-02-solid-mechanics-1]
   related: [grad_school]
 - id: robotics
   label: "로보틱스"
