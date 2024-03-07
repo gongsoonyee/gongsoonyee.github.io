@@ -37,7 +37,7 @@
   posts: [andrej-karpathy-skills, coding-agent-skills]
 - id: productivity
   label: "개발 생산성"
-  posts: [mac-terminal-alias, andrej-karpathy-skills, pickle-ai-agent-review, vcard-qr-maker, vscode-install-setup, vscode-extension-recommendations, github-actions-queued-status]
+  posts: [mac-terminal-alias, andrej-karpathy-skills, pickle-ai-agent-review, vcard-qr-maker, vscode-install-setup, vscode-extension-recommendations, github-actions-queued-status, github-actions-failure-diagnosis]
 - id: security
   label: "보안"
   posts: [nvidia-dli-anomaly-detection-03-gan, maigret-osint, coding-agent-skills, paper-review-adversarial-evasion-llm]
@@ -87,7 +87,7 @@
   related: [terminal]
 - id: github
   label: "GitHub"
-  posts: [git-vs-github, git-commands-git-flow, github-desktop-branch, github-pages-jekyll-blog, github-achievements, github-pages-is-a-dev-domain, lab-homepage-renewal, github-awesome-lists, git-commit-message, github-pr-template, github-actions-repo-sync, gitdiagram, github-vs-gitlab, lipcoding-contest, baekjoonhub-github-integration, github-actions-queued-status]
+  posts: [git-vs-github, git-commands-git-flow, github-desktop-branch, github-pages-jekyll-blog, github-achievements, github-pages-is-a-dev-domain, lab-homepage-renewal, github-awesome-lists, git-commit-message, github-pr-template, github-actions-repo-sync, gitdiagram, github-vs-gitlab, lipcoding-contest, baekjoonhub-github-integration, github-actions-queued-status, github-actions-failure-diagnosis]
   related: [git, open_source]
 - id: github_pages
   label: "GitHub Pages"
