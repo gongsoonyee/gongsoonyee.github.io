@@ -41,6 +41,7 @@
         - /github-achievements
         - /baekjoonhub-github-integration
         - /github-actions-queued-status
+        - /github-actions-failure-diagnosis
     - id: blogging
       title: 블로그 운영
       posts:
