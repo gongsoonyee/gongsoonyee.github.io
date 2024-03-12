@@ -257,6 +257,7 @@
       posts:
         - /gt505-01-introduction
         - /gt505-02-solid-mechanics-1
+        - /gt505-03-solid-mechanics-2
     - id: re510-intelligent-robot-lab
       title: "[RE510] 지능 로봇 설계 공학 실험"
       sequential: true
