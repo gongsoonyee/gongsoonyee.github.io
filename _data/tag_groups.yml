@@ -5,11 +5,11 @@
 - name: "연구"
   tags: ["연구", "논문", "학회"]
 - name: "AI"
-  tags: ["LLM", "AI 에이전트", "Claude Code", "에이전트 스킬", "자연어 처리", "강화학습", "Hugging Face"]
+  tags: ["LLM", "AI 에이전트", "Claude Code", "에이전트 스킬", "자연어 처리", "강화학습", "Hugging Face", "로보틱스"]
 - name: "데이터"
   tags: ["데이터 분석", "Excel"]
 - name: "개발"
-  tags: ["개발 기초", "개발 생산성", "코드 품질", "프론트엔드", "UI 디자인", "Flutter", "Android", "알고리즘", "백준"]
+  tags: ["개발 기초", "개발 생산성", "코드 품질", "프론트엔드", "UI 디자인", "Flutter", "Android", "알고리즘", "백준", "ROS"]
 - name: "웹·GitHub"
   tags: ["GitHub", "GitHub Pages", "블로그", "오픈소스"]
 - name: "보안"
@@ -17,4 +17,4 @@
 - name: "활동"
   tags: ["대회·행사", "후기", "회고"]
 - name: "언어"
-  tags: ["JavaScript", "Jekyll", "Python", "ChucK", "R", "Dart", "C", "Fortran"]
+  tags: ["JavaScript", "Jekyll", "Python", "ChucK", "R", "Dart", "C", "C++", "Fortran"]
