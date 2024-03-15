@@ -9,7 +9,7 @@ tags: [ 논문, 자연어 처리, 연구 ]
 
 2024년 3월 15일 · @gongsoonyee
 
-**IJCAI(International Joint Conference on Artificial Intelligence)**에 논문 **Enhanced Multi-UAV Command Interpretation through Advanced Natural Language Understanding**을 제출했다. 자연어로 내린 명령을 해석해 여러 대의 무인항공기(UAV)를 지휘하는 연구다.
+**IJCAI(International Joint Conference on Artificial Intelligence)**에 논문 **Enhanced Multi-UAV Command Interpretation through Advanced Natural Language Understanding**을 제출했습니다. 자연어로 내린 명령을 해석해 여러 대의 무인항공기(UAV)를 지휘하는 연구다.
 
 | 항목 | 내용 |
 |---|---|
