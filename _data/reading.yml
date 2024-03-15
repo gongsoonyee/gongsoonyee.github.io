@@ -31,6 +31,7 @@
     - id: papers
       title: 논문과 발표
       posts:
+        - /ijcai-2024-multi-uav-nlu
         - /aaai-24-student-program-ocr-bert
         - /practical-ai-conference-2022-poster
     - id: projects
