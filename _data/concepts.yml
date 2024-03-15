@@ -173,7 +173,7 @@
   related: [ai]
 - id: grad_school
   label: "대학원"
-  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023, kaist-ccs-pr-team-ta, lab-homepage-renewal]
+  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023, kaist-ccs-pr-team-ta, lab-homepage-renewal, re510-01-manipulator-teleoperation]
   related: [research_tools]
 - id: research_tools
   label: "연구 도구"
@@ -264,3 +264,15 @@
   label: "텍스트 임베딩·대조학습"
   posts: [paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse]
   related: [nlp]
+- id: robotics
+  label: "로보틱스"
+  posts: [re510-01-manipulator-teleoperation]
+  related: [ai, grad_school]
+- id: ros
+  label: "ROS·Gazebo"
+  posts: [re510-01-manipulator-teleoperation]
+  related: [robotics]
+- id: imitation_learning
+  label: "모방학습"
+  posts: [paper-review-language-conditioned-imitation-learning]
+  related: [robotics, reinforcement_learning]
