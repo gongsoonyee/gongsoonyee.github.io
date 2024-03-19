@@ -5,6 +5,7 @@ date: 2024-03-19 12:00:00 +0900
 description: "LLM의 hidden layer activation에 스타일 벡터를 더해 감성, 감정, 문체를 조절하는 방법을 학습 기반과 activation 기반으로 나눠 비교한 Style Vectors 논문을 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, LLM, 자연어 처리 ]
+image: assets/images/2024-03-19-paper-review-style-vectors/style-vector-steering.png
 math: true
 ---
 
@@ -46,6 +47,8 @@ $$\hat{a}^{(i)}(x) = a^{(i)}(x) + \lambda v_s^{(i)}$$
 
 $$\lambda$$는 style vector가 출력에 미치는 영향의 크기를 정하는 가중치입니다. 저자들은 이 값을 연속적으로 조절할 수 있다는 점이 프롬프트 엔지니어링보다 더 세밀한 제어를 가능하게 한다고 강조합니다. 스타일 범주로는 감성(positive/negative)이나 감정(joy, anger 등)을 예로 듭니다.
 
+![생성 중 선택한 층(예: 18~20층)의 activation에 style vector를 더해 출력을 유도하는 과정 (출처: Konen et al., 2024, Fig. 1)]({{ '/assets/images/2024-03-19-paper-review-style-vectors/style-vector-steering.png' | relative_url }})
+
 ### ① Training-based Style Vector
 
 Subramani et al.의 방식대로 샘플 $$x$$마다 steering vector $$z_x$$를 학습합니다.
@@ -66,6 +69,8 @@ $$v_s^{(i)} = \bar{z}_s^{(i)} - \bar{z}_{S \setminus s}^{(i)}$$
 $$v_s^{(i)} = \bar{a}_s^{(i)} - \bar{a}_{S \setminus s}^{(i)}$$
 
 LLM이 출력을 만들 때 입력 프롬프트의 스타일에 내부적으로 맞춰 간다는 가정이 깔려 있습니다. forward pass 한 번에 activation만 기록하면 되므로 steering vector 학습 같은 비싼 과정이 필요 없습니다. Turner et al.의 프롬프트 쌍 대비를 **스타일 범주 단위**로 일반화한 셈입니다.
+
+![activation vector를 추출하는 방식(왼쪽)과 steering vector를 학습하는 방식(오른쪽) (출처: Konen et al., 2024, Fig. 2)]({{ '/assets/images/2024-03-19-paper-review-style-vectors/style-vector-extraction.png' | relative_url }})
 
 ## 4. 실험 설정
 
