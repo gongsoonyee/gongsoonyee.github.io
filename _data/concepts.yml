@@ -173,7 +173,7 @@
   related: [ai]
 - id: grad_school
   label: "대학원"
-  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023, kaist-ccs-pr-team-ta, lab-homepage-renewal, re510-01-manipulator-teleoperation, re510-02-ros-multi-node]
+  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023, kaist-ccs-pr-team-ta, lab-homepage-renewal, re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot]
   related: [research_tools]
 - id: research_tools
   label: "연구 도구"
@@ -266,11 +266,11 @@
   related: [nlp]
 - id: robotics
   label: "로보틱스"
-  posts: [re510-01-manipulator-teleoperation, re510-02-ros-multi-node]
+  posts: [re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot]
   related: [ai, grad_school]
 - id: ros
   label: "ROS·Gazebo"
-  posts: [re510-01-manipulator-teleoperation, re510-02-ros-multi-node]
+  posts: [re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot]
   related: [robotics]
 - id: imitation_learning
   label: "모방학습"
