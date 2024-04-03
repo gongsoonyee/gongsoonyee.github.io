@@ -229,7 +229,7 @@
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
-  posts: [abacus-smart-contract-demand-forecast, practical-ai-conference-2022-poster, ai-education-one-day-class-2023, icaiic-2025-excellent-paper-award]
+  posts: [abacus-smart-contract-demand-forecast, practical-ai-conference-2022-poster, ai-education-one-day-class-2023, icaiic-2025-excellent-paper-award, paper-review-dqn]
   related: [ml_research]
 - id: education
   label: "교육 활동"
