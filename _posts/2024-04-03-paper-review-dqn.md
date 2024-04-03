@@ -79,7 +79,9 @@ Experience replay의 장점은 세 가지입니다.
 
 ## 5. 실험과 결과
 
-**설정**: 7개 게임 모두 같은 네트워크, 알고리즘, 하이퍼파라미터를 씁니다.
+**설정**: Beam Rider, Breakout, Enduro, Pong, Q\*bert, Seaquest, Space Invaders 7개 게임 모두 같은 네트워크, 알고리즘, 하이퍼파라미터를 씁니다.
+
+![왼쪽부터 Pong, Breakout, Space Invaders, Seaquest, Beam Rider 게임 화면 (출처: Mnih et al., 2013, Fig. 1)]({{ '/assets/images/2024-04-03-paper-review-dqn/atari-game-screenshots.png' | relative_url }})
 
 - 학습 중에만 보상을 클리핑합니다(양수 1, 음수 −1, 0은 그대로). 게임마다 점수 단위가 달라도 같은 학습률을 쓸 수 있지만, 보상 크기는 구분하지 못하게 됩니다.
 - RMSProp, 미니배치 32, $$\epsilon$$은 처음 100만 프레임 동안 1에서 0.1로 선형 감소한 뒤 0.1로 고정, 총 1,000만 프레임 학습, replay memory는 최근 100만 프레임
@@ -100,6 +102,8 @@ Experience replay의 장점은 세 가지입니다.
 - 인간 전문가를 넘은 게임은 Breakout, Enduro, Pong 3개입니다.
 
 ![7개 Atari 게임의 평균 점수 비교 (출처: Mnih et al., 2013, Table 1)]({{ '/assets/images/2024-04-03-paper-review-dqn/atari-results-table.png' | relative_url }})
+
+DQN은 Breakout 168점(인간 31), Enduro 470점(인간 368), Pong 20점(인간 −3)으로 인간을 넘었습니다. 반면 Beam Rider 4,092점(인간 7,456), Q\*bert 1,952점(인간 18,900), Seaquest 1,705점(인간 28,010), Space Invaders 581점(인간 3,690)에서는 인간에 크게 못 미쳤습니다. 최고 에피소드 기준으로는 Space Invaders에서만 HNeat Best(1,720점)가 DQN Best(1,075점)보다 높았습니다.
 
 ## 6. 발표에서 강조한 점
 
