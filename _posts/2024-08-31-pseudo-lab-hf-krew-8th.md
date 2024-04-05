@@ -22,4 +22,6 @@ tags: [ Hugging Face, 오픈소스 ]
 - Hub Python Library 문서 번역
 - NLP course 문서 번역
 
+[시작할 때 쓴 글: 1주차 OT와 번역 가이드 ↗]({{ '/pseudo-lab-hf-krew-translation-kickoff/' | relative_url }})
+
 [오픈소스 컨트리뷰션 아카데미 2024 발대식 ↗]({{ '/ossca-2024-hugging-face/' | relative_url }})
