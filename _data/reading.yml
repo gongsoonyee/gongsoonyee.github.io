@@ -261,6 +261,7 @@
         - /gt505-04-solid-mechanics-3
         - /gt505-05-truss-element
         - /gt505-06-beam-element
+        - /gt505-07-beam-fea-by-hand
     - id: re510-intelligent-robot-lab
       title: "[RE510] 지능 로봇 설계 공학 실험"
       sequential: true
