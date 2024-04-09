@@ -1,5 +1,6 @@
 ---
 layout: post
+image: assets/images/2024-04-09-gt505-07-beam-fea-by-hand/beam-fea-problem.png
 title: "[GT505] 7차_보 요소 손계산 FEA"
 date: 2024-04-09 10:00:00 +0900
 description: "GT505 7차. 4지점 3경간 연속보를 대칭으로 절반만 모델링하고, 길이가 다른 보 요소 두 개의 강성행렬 조립부터 경계조건, 절점 변위, 변위장과 굽힘응력까지 FEA 전 과정을 손으로 계산했습니다."
@@ -24,6 +25,10 @@ math: true
 - Step 7: 변형률·응력장 $$\sigma_x = -yE[B]\{u_n\}$$ (여기서 $$[B] = \frac{d^2}{dx^2}[N]$$)
 
 ## 2. 문제
+
+![대칭을 이용해 해석할 연속보 FEA 문제]({{ site.baseurl }}/assets/images/2024-04-09-gt505-07-beam-fea-by-hand/beam-fea-problem.png)
+
+*네 지점으로 지지된 3경간 연속보의 중앙 경간에 집중하중이 작용한다.*
 
 4개 지점으로 지지된 3경간 연속보에서, 경간 길이는 각 L이고 가운데 경간 중앙에 하중 P가 아래로 걸립니다.
 
@@ -91,6 +96,10 @@ $$v(x) = 0.000811359\,x - 1.40861\times10^{-8}x^3\quad(\text{요소 1})$$
 > 슬라이드에는 없는 계산입니다. $$v'(x) = 0$$인 x ≈ 139 in에서 최대 약 0.075 in 위로 들리고, 결과 그래프의 바깥 경간 볼록 모양과 일치합니다.
 
 ## 7. Step 7: 응력장
+
+![연속보 FEA의 처짐과 응력 결과]({{ site.baseurl }}/assets/images/2024-04-09-gt505-07-beam-fea-by-hand/beam-fea-results.png)
+
+*절점 변위로부터 보간한 처짐과 곡률을 이용해 보의 상·하단 응력을 계산한다.*
 
 요소 1의 하면에 $$y = H/2 = 8.95$$ in를 넣으면
 
