@@ -5,6 +5,7 @@ date: 2024-04-10 12:00:00 +0900
 description: "보상과 함께 정책의 엔트로피도 최대화하는 SAC를 정리했습니다. 최대 엔트로피 목적 함수, soft policy iteration과 수렴 보장, soft Q·V·정책 네트워크의 손실, 재매개변수화와 tanh squashing, 두 Q 함수, MuJoCo 실험 결과와 이후 온도 자동 조절까지 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 강화학습 ]
+image: assets/images/2024-04-10-paper-review-sac/training-curves-benchmarks.png
 math: true
 ---
 
@@ -110,6 +111,8 @@ for each iteration:
 ## 5. 실험 결과
 
 OpenAI Gym과 rllab의 MuJoCo 과제(Hopper, Walker2d, HalfCheetah, Ant, Humanoid)에서 DDPG, PPO, Soft Q-learning(SQL), TD3와 비교했습니다.
+
+![연속 제어 벤치마크 여섯 과제에서 SAC, DDPG, PPO, SQL, TD3의 학습 곡선 (출처: Haarnoja et al., 2018, Fig. 1)]({{ '/assets/images/2024-04-10-paper-review-sac/training-curves-benchmarks.png' | relative_url }})
 
 - 쉬운 과제에서는 다른 방법과 비슷하거나 빠르게 학습했고, **Ant, Humanoid처럼 어려운 과제에서는 차이가 크게** 났습니다. DDPG는 Ant-v1, Humanoid-v1, Humanoid(rllab, 21차원 행동)에서 전혀 진전이 없었습니다. PPO는 고차원 과제에서 안정적으로 학습하려면 배치가 커야 해서 SAC보다 훨씬 느렸고, SQL은 모든 과제를 학습했지만 SAC보다 느리고 최종 성능도 낮았습니다.
 - 같은 설정으로 시드를 바꿔 돌렸을 때 **결과 편차가 작았습니다.** DDPG는 같은 과제에서도 시드에 따라 결과가 크게 달랐습니다.
