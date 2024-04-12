@@ -128,6 +128,7 @@
         - /re510-01-manipulator-teleoperation
         - /re510-02-ros-multi-node
         - /re510-03-gazebo-mobile-robot
+        - /re510-04-psmnet-stereo-matching
     - id: study-essays
       title: 공부와 회고
       posts:
