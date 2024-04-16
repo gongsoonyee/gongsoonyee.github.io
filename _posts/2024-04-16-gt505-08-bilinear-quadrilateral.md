@@ -1,5 +1,6 @@
 ---
 layout: post
+image: assets/images/2024-04-16-gt505-08-bilinear-quadrilateral/q4-displacement-field.png
 title: "[GT505] 8차_쌍선형 사각형 요소"
 date: 2024-04-16 10:00:00 +0900
 description: "GT505 8차. 2-D 4절점 쌍선형 사각형(Q4) 요소의 형상함수, 변형률-변위 행렬, 평면응력·평면변형률 재료행렬과 8×8 강성행렬을 유도해 MATLAB 기호연산으로 적분한 과제와, Design Modeler로 새 형상을 처음부터 만들며 스케치 구속을 다룬 실습을 정리했습니다."
@@ -25,6 +26,10 @@ $$\begin{Bmatrix}\varepsilon_{xx}\\\varepsilon_{yy}\\\gamma_{xy}\end{Bmatrix} = 
 | 0이 아닌 것 | $$\varepsilon_{zz}$$ | $$\sigma_{zz}$$ |
 
 ## 2. 변위장
+
+![Q4 요소의 절점 자유도와 변위장]({{ site.baseurl }}/assets/images/2024-04-16-gt505-08-bilinear-quadrilateral/q4-displacement-field.png)
+
+*Q4 요소 내부의 두 변위 성분은 네 절점의 여덟 자유도로부터 보간된다.*
 
 요소는 가로 2a, 세로 2b 직사각형이고 원점이 요소 중심입니다. 절점은 반시계로 1 (−a, −b), 2 (a, −b), 3 (a, b), 4 (−a, b)이고, 절점마다 (u, v)가 있어 자유도는 8개입니다.
 
@@ -73,6 +78,10 @@ $$[k^E] = \int_{-b}^{b}\int_{-a}^{a}[B]^T[E][B]\,t\,dx\,dy\qquad(8\times8)$$
 이번 유도는 축에 정렬된 직사각형 요소에서만 성립합니다. 일반 사각형은 11·12차 등매개변수 요소에서 좌표 변환으로 처리합니다.
 
 ## 5. 예제: 요소 내부 점의 변위
+
+![Q4 요소 내부 점 변위를 구하는 예제]({{ site.baseurl }}/assets/images/2024-04-16-gt505-08-bilinear-quadrilateral/q4-exercise.png)
+
+*형상함수에 내부 점의 좌표와 절점 변위를 대입하면 해당 위치의 변위를 바로 얻는다.*
 
 40 mm × 20 mm 요소(a = 20, b = 10)의 절점 변위가 (0, 0), (1, 1), (0, 1), (1, 2)일 때, 점 A (10, 10)의 변위를 구합니다.
 
