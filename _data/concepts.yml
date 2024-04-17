@@ -245,7 +245,7 @@
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
-  posts: [abacus-smart-contract-demand-forecast, practical-ai-conference-2022-poster, ai-education-one-day-class-2023, icaiic-2025-excellent-paper-award, paper-review-dqn]
+  posts: [abacus-smart-contract-demand-forecast, practical-ai-conference-2022-poster, ai-education-one-day-class-2023, icaiic-2025-excellent-paper-award, paper-review-q-learning, paper-review-dqn, paper-review-sac, paper-review-her]
   related: [ml_research]
 - id: education
   label: "교육 활동"
@@ -293,7 +293,7 @@
   related: [fem]
 - id: robotics
   label: "로보틱스"
-  posts: [re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, paper-review-g2o, llms-in-robotics-trend, webots-simulator-tutorial, webots-soccer-robot-lecture-simulator]
+  posts: [re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, paper-review-g2o, llms-in-robotics-trend, webots-simulator-tutorial, webots-soccer-robot-lecture-simulator, paper-review-her]
   related: [ai, grad_school]
 - id: ros
   label: "ROS·Gazebo"

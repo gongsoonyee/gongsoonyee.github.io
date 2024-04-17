@@ -63,8 +63,12 @@
         - /paper-review-llm2vec
     - id: paper-reviews-rl
       title: 강화학습
+      sequential: true
       posts:
+        - /paper-review-q-learning
         - /paper-review-dqn
+        - /paper-review-sac
+        - /paper-review-her
     - id: paper-reviews-robotics
       title: 로보틱스
       posts:
