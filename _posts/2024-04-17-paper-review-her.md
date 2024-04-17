@@ -5,6 +5,7 @@ date: 2024-04-17 12:00:00 +0900
 description: "보상이 거의 없는 목표 달성 과제에서, 실패한 에피소드를 '실제로 도달한 곳이 목표였다면'으로 다시 써서 학습하는 HER를 정리했습니다. 목표 조건 정책과 희소 보상, 목표 재설정 전략, bit-flipping 실험과 Fetch 로봇 조작 결과, 보상 설계와의 비교를 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 강화학습, 로보틱스 ]
+image: assets/images/2024-04-17-paper-review-her/fetch-tasks.png
 math: true
 ---
 
@@ -92,11 +93,15 @@ MuJoCo로 시뮬레이션한 7자유도 Fetch 로봇팔로 세 과제를 학습�
 | Sliding | 퍽을 쳐서 그리퍼가 닿지 않는 먼 목표까지 미끄러뜨리기 |
 | Pick-and-place | 상자를 집어 공중의 목표 위치에 놓기 |
 
+![위에서부터 pushing, sliding, pick-and-place 과제. 빨간 공이 목표 위치다 (출처: Andrychowicz et al., 2017, Fig. 2)]({{ '/assets/images/2024-04-17-paper-review-her/fetch-tasks.png' | relative_url }})
+
 - 성공 기준은 에피소드가 끝날 때 물체와 목표 사이 거리가 7cm(pushing, pick-and-place) 또는 20cm(sliding) 이내인 것입니다.
 - DDPG만으로는 세 과제 중 하나도 풀지 못했고, count 기반 탐험을 더한 DDPG도 sliding에서 약간 진전이 있었을 뿐입니다. **DDPG + HER는 세 과제를 거의 완벽하게** 풀었습니다.
 - 목표가 하나뿐인 경우에도 HER가 도움이 됐습니다. 여러 목표로 학습하는 것이 단일 목표 학습보다 오히려 빨랐습니다.
 - Pick-and-place는 학습 에피소드의 절반을 상자를 그리퍼에 쥔 상태에서 시작하게 했습니다.
 - 시뮬레이션에서 학습한 pick-and-place 정책(future, $$k=4$$)을 추가 학습 없이 **실제 Fetch 로봇에 옮겼습니다.** 상자 위치는 로봇 머리 카메라 이미지로 따로 학습한 CNN이 추정했습니다. 처음에는 5번 중 2번 성공했는데, 시뮬레이션의 정확한 상태로만 학습해 위치 추정 오차에 약했기 때문입니다. 관측에 표준편차 1cm의 가우시안 노이즈를 넣어 다시 학습하자 5번 모두 성공했습니다.
+
+![목표가 여러 개인 설정에서 세 과제의 학습 곡선. DDPG, count 기반 탐험을 더한 DDPG, DDPG+HER를 비교한다 (출처: Andrychowicz et al., 2017, Fig. 3)]({{ '/assets/images/2024-04-17-paper-review-her/multi-goal-learning-curves.png' | relative_url }})
 
 ### 보상 설계와의 비교
 
