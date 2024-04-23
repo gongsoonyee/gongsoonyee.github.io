@@ -43,6 +43,7 @@
         - /paper-review-llm2vec
         - /llm-model-roadmap
         - /paper-review-language-conditioned-imitation-learning
+        - /paper-review-g2o
         - /paper-review-dqn
         - /paper-review-lora
     - id: projects
