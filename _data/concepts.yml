@@ -114,7 +114,7 @@
   related: [github_pages]
 - id: open_source
   label: "오픈소스"
-  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, rag-anything, pseudo-lab-hf-krew-translation-kickoff, github-awesome-lists, gitdiagram, graphify-code-knowledge-graph]
+  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, rag-anything, pseudo-lab-hf-krew-translation-kickoff, github-awesome-lists, gitdiagram, graphify-code-knowledge-graph, mermaid-diagram]
 - id: terminal
   label: "터미널·zsh"
   posts: [mac-terminal-alias]
