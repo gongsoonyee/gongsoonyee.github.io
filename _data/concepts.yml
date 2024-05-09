@@ -225,7 +225,7 @@
   posts: [intro]
 - id: nlp
   label: "자연어 처리"
-  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse]
+  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse, hf-krew-nlp-course-question-answering]
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
@@ -236,7 +236,7 @@
   posts: [ai-education-one-day-class-2023, nextrise-2023-ai-soccer-education, sw-coding-instructor-certificate, after-school-instructor-certificate, kaist-ccs-pr-team-ta]
 - id: hugging_face
   label: "Hugging Face"
-  posts: [hf-krew-hackathon-2023-aibert, pseudo-lab-hf-krew-8th, ossca-2024-hugging-face, pseudo-lab-hf-krew-translation-kickoff]
+  posts: [hf-krew-hackathon-2023-aibert, pseudo-lab-hf-krew-8th, ossca-2024-hugging-face, hf-krew-nlp-course-question-answering, pseudo-lab-hf-krew-translation-kickoff]
   related: [open_source, nlp]
 - id: rag
   label: "RAG·검색 증강 생성"
@@ -244,7 +244,7 @@
   related: [llm, nlp]
 - id: python
   label: "Python"
-  posts: [python, hepc-2019-rookie-league, statistics-ai-contest-2022, abacus-smart-contract-demand-forecast, etri-summer-research-intern, bigcontest-2022-seafood-price, hf-krew-hackathon-2023-aibert, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving]
+  posts: [python, hepc-2019-rookie-league, statistics-ai-contest-2022, abacus-smart-contract-demand-forecast, etri-summer-research-intern, bigcontest-2022-seafood-price, hf-krew-hackathon-2023-aibert, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, hf-krew-nlp-course-question-answering]
 - id: music_programming
   label: "음악 프로그래밍(ChucK)"
   posts: [music-programming-chuck]
