@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[논문리뷰] Hugging Face KREW NLP Course 7장 Question Answering 발표"
+title: "[스터디] HF KREW NLP Course 7장_Question Answering 발표"
 date: 2024-05-09 12:00:00 +0900
 description: "Hugging Face KREW NLP Course 스터디에서 맡은 7장 Question Answering 발표 정리. QA에 Context가 필요한 이유, 태스크 분류, Retriever·Reader·Generator 구조, EM·F1 평가 지표를 먼저 짚고, SQuAD로 BERT를 파인튜닝하는 추출형 QA 코드를 단계별로 살펴봤습니다."
 categories: [ AI ]
@@ -300,9 +300,9 @@ from transformers import pipeline
 model_checkpoint = "<Hub 계정>/bert-finetuned-squad"
 question_answerer = pipeline("question-answering", model=model_checkpoint)
 
-context = """🤗 Transformers is backed by the three most popular deep learning libraries — Jax, PyTorch and TensorFlow — with a seamless integration
+context = """Transformers is backed by the three most popular deep learning libraries — Jax, PyTorch and TensorFlow — with a seamless integration
 between them. It's straightforward to train your models with one before loading them for inference with the other."""
-question = "Which deep learning libraries back 🤗 Transformers?"
+question = "Which deep learning libraries back Transformers?"
 question_answerer(question=question, context=context)
 ```
 
