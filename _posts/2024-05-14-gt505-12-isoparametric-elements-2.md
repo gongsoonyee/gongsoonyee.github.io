@@ -1,5 +1,6 @@
 ---
 layout: post
+image: assets/images/2024-05-14-gt505-12-isoparametric-elements-2/isoparametric-transformation.png
 title: "[GT505] 12차_Isoparametric Elements (2)"
 date: 2024-05-14 10:00:00 +0900
 description: "GT505 12차. 등매개변수 쌍선형 사각형(Q4)의 Jacobian 행렬과 역행렬, 3단계 곱으로 만드는 [B] 행렬과 강성행렬, full·reduced integration과 spurious(hourglass) mode, 과제로 푼 Q8 [B] 유도, 실습 DesignModeler 파라미터 모델과 Line·Surface Body를 정리했습니다."
@@ -13,6 +14,10 @@ math: true
 11차에서는 1D 3절점 봉으로 $$[N]\to J\to[B]\to[k_E]$$ 흐름을 봤습니다. 이번에는 같은 흐름을 2D 4절점 사각형(Q4)으로 확장합니다. Jacobian이 스칼라가 아니라 $$2\times2$$ **행렬**이 되는 것이 핵심이고, 후반부는 "적분을 몇 점으로 할 것인가"를 다룹니다.
 
 ## 1. 2D 변환: 등매개변수 쌍선형 사각형
+
+![물리 공간의 사각형 요소를 기준 공간으로 옮기는 등매개변수 변환]({{ site.baseurl }}/assets/images/2024-05-14-gt505-12-isoparametric-elements-2/isoparametric-transformation.png)
+
+*뒤틀린 물리 요소를 정규화된 기준 요소로 사상하면 형상함수와 수치적분을 공통 좌표계에서 다룰 수 있다.*
 
 - **물리 공간의 요소**: 좌표계가 비직교이고 도심에 있지 않습니다. 요소 변이 $$x,y$$축과 평행하지 않고 모양도 제각각입니다.
 - **기준 공간의 요소**: 좌표계 $$(\xi,\eta)$$가 직교이고 도심에 있습니다. 꼭짓점은 $$(-1,-1),(1,-1),(1,1),(-1,1)$$입니다.
@@ -105,6 +110,10 @@ full보다 낮은 차수의 규칙을 쓰는 것입니다.
 - **단점**: 인공적인 결함이 생깁니다. spurious mode, singular mode, zero-energy deformation mode, hourglass mode, instability 등 이름이 여러 개입니다.
 
 ### Spurious mode
+
+![Q4 요소의 감차적분에서 나타나는 무강성 변형 모드]({{ site.baseurl }}/assets/images/2024-05-14-gt505-12-isoparametric-elements-2/reduced-integration-spurious-mode.png)
+
+*적분점을 지나치게 줄이면 특정 변형을 에너지로 감지하지 못해 영에너지 모드가 생길 수 있다.*
 
 spurious mode를 가진 요소는 그 모드를 일으키는 절점 하중에 대한 **강성이 0**입니다. Q4의 독립 변위 모드 8개를 보면 다음과 같습니다.
 
