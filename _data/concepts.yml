@@ -225,7 +225,7 @@
   posts: [intro]
 - id: nlp
   label: "자연어 처리"
-  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora]
+  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning]
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
@@ -260,3 +260,7 @@
   label: "PEFT·LoRA"
   posts: [paper-review-lora]
   related: [llm]
+- id: text_embedding
+  label: "텍스트 임베딩·대조학습"
+  posts: [paper-review-language-conditioned-imitation-learning]
+  related: [nlp]
