@@ -181,7 +181,7 @@
   related: [ai]
 - id: grad_school
   label: "대학원"
-  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023, kaist-ccs-pr-team-ta, lab-homepage-renewal, re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, paper-review-g2o, gt505-01-introduction, gt505-02-solid-mechanics-1, gt505-03-solid-mechanics-2, gt505-04-solid-mechanics-3, gt505-05-truss-element, gt505-06-beam-element, gt505-07-beam-fea-by-hand, gt505-08-bilinear-quadrilateral, gt505-09-solid-element, gt505-10-gauss-quadrature, gt505-11-isoparametric-elements-1, gt505-12-isoparametric-elements-2, gt505-13-stiffness-matrix-topics]
+  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023, kaist-ccs-pr-team-ta, lab-homepage-renewal, re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, paper-review-g2o, gt505-01-introduction, gt505-02-solid-mechanics-1, gt505-03-solid-mechanics-2, gt505-04-solid-mechanics-3, gt505-05-truss-element, gt505-06-beam-element, gt505-07-beam-fea-by-hand, gt505-08-bilinear-quadrilateral, gt505-09-solid-element, gt505-10-gauss-quadrature, gt505-11-isoparametric-elements-1, gt505-12-isoparametric-elements-2, gt505-13-stiffness-matrix-topics, gt505-14-load-stress-calculation]
   related: [research_tools]
 - id: research_tools
   label: "연구 도구"
@@ -281,7 +281,7 @@
   related: [nlp]
 - id: fem
   label: "유한요소해석"
-  posts: [gt505-01-introduction, gt505-02-solid-mechanics-1, gt505-03-solid-mechanics-2, gt505-04-solid-mechanics-3, gt505-05-truss-element, gt505-06-beam-element, gt505-07-beam-fea-by-hand, gt505-08-bilinear-quadrilateral, gt505-09-solid-element, gt505-10-gauss-quadrature, gt505-11-isoparametric-elements-1, gt505-12-isoparametric-elements-2, gt505-13-stiffness-matrix-topics]
+  posts: [gt505-01-introduction, gt505-02-solid-mechanics-1, gt505-03-solid-mechanics-2, gt505-04-solid-mechanics-3, gt505-05-truss-element, gt505-06-beam-element, gt505-07-beam-fea-by-hand, gt505-08-bilinear-quadrilateral, gt505-09-solid-element, gt505-10-gauss-quadrature, gt505-11-isoparametric-elements-1, gt505-12-isoparametric-elements-2, gt505-13-stiffness-matrix-topics, gt505-14-load-stress-calculation]
   related: [grad_school]
 - id: robotics
   label: "로보틱스"
