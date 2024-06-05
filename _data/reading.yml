@@ -132,6 +132,7 @@
         - /re510-04-psmnet-stereo-matching
         - /re510-05-graph-slam
         - /re510-06-waypoint-following
+        - /re510-07-carla-end-to-end-driving
     - id: study-essays
       title: 공부와 회고
       posts:
