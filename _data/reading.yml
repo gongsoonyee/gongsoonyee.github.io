@@ -270,6 +270,7 @@
         - /gt505-13-stiffness-matrix-topics
         - /gt505-14-load-stress-calculation
         - /gt505-term-project-parking-system
+        - /gt505-18-q4-mass-matrix
     - id: re510-intelligent-robot-lab
       title: "[RE510] 지능 로봇 설계 공학 실험"
       sequential: true
