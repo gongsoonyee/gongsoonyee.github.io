@@ -231,6 +231,7 @@
         - /hf-krew-nlp-course-06-tokenizers
         - /hf-krew-nlp-course-question-answering
         - /pseudo-lab-hf-krew-translation-kickoff
+        - /pseudocon-8th-hf-krew-supernova-rag
     - id: ai-2021
       title: "[인공지능] 머신러닝"
       sequential: true

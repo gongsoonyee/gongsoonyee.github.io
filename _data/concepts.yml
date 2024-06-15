@@ -6,7 +6,7 @@
   posts: [aiot-korea-exhibition, nvidia-dli-anomaly-detection]
 - id: llm
   label: "LLM"
-  posts: [knowledge-graph-indexing-methods, andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, ollama-vs-vllm, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec, llms-in-robotics-trend, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features, graphify-code-knowledge-graph]
+  posts: [knowledge-graph-indexing-methods, andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, ollama-vs-vllm, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec, llms-in-robotics-trend, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features, graphify-code-knowledge-graph, pseudocon-8th-hf-krew-supernova-rag]
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
@@ -268,11 +268,11 @@
   related: [sw_education]
 - id: hugging_face
   label: "Hugging Face"
-  posts: [hf-krew-hackathon-2023-aibert, ossca-2024-hugging-face, hf-krew-nlp-course-question-answering, pseudo-lab-hf-krew-translation-kickoff, hf-krew-nlp-course-01-transformer-models, hf-krew-nlp-course-02-using-transformers, hf-krew-nlp-course-03-fine-tuning, hf-krew-nlp-course-04-sharing-models, hf-krew-nlp-course-05-datasets, hf-krew-nlp-course-06-tokenizers]
+  posts: [hf-krew-hackathon-2023-aibert, ossca-2024-hugging-face, hf-krew-nlp-course-question-answering, pseudo-lab-hf-krew-translation-kickoff, hf-krew-nlp-course-01-transformer-models, hf-krew-nlp-course-02-using-transformers, hf-krew-nlp-course-03-fine-tuning, hf-krew-nlp-course-04-sharing-models, hf-krew-nlp-course-05-datasets, hf-krew-nlp-course-06-tokenizers, pseudocon-8th-hf-krew-supernova-rag]
   related: [open_source, nlp]
 - id: rag
   label: "RAG·검색 증강 생성"
-  posts: [knowledge-graph-indexing-methods, rag-anything, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features]
+  posts: [knowledge-graph-indexing-methods, rag-anything, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features, pseudocon-8th-hf-krew-supernova-rag]
   related: [llm, nlp]
 - id: python
   label: "Python"
