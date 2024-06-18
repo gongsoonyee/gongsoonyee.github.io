@@ -39,6 +39,7 @@
     - id: paper-reviews
       title: 논문 리뷰와 세미나 발표
       posts:
+        - /llm-model-roadmap
         - /paper-review-language-conditioned-imitation-learning
         - /paper-review-dqn
         - /paper-review-lora
