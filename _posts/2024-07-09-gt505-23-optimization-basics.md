@@ -1,5 +1,6 @@
 ---
 layout: post
+image: assets/images/2024-07-09-gt505-23-optimization-basics/shelf-optimization-formulation.png
 title: "[GT505] 23차_Basics of Optimization"
 date: 2024-07-09 10:00:00 +0900
 description: "GT505 23차. 설계 최적화의 세 요소(목적함수·제약조건·설계변수)와 표준형, 같은 선반을 여러 방식으로 정식화하는 예, 비제약·제약 최적화 비교, 도식적 해법 네 가지 연습(유일해·경계해·비유계·가능영역 없음)을 정리하고, 과제로 의자 설계를 두 가지 경우로 정식화했습니다."
@@ -54,6 +55,10 @@ $$\begin{aligned}\text{Minimize}\quad & f(\mathbf x)\\ \text{Subject to}\quad & 
 
 ### 같은 선반, 다른 정식화
 
+![선반 형상 최적화 문제의 여러 정식화]({{ site.baseurl }}/assets/images/2024-07-09-gt505-23-optimization-basics/shelf-optimization-formulation.png)
+
+*같은 선반도 부피, 끝단 처짐, 응력, 고유진동수 가운데 무엇을 목적과 제약으로 두느냐에 따라 다른 문제가 된다.*
+
 왼쪽 벽에 고정된 캔틸레버 선반 끝에 하중 $$P$$가 걸리고, 외곽선 제어점의 좌표를 움직여 형상을 바꿉니다. 최적화하면 뿌리 쪽이 두껍고 끝이 얇은 테이퍼 형상이 됩니다. 변수는 제어점 좌표 $$\mathbf x$$, 부피 $$V(\mathbf x)$$, 끝단 변위 $$\delta(\mathbf x)$$, 최대 von Mises 응력 $$\sigma_{max}$$, 1차 고유진동수 $$f_1(\mathbf x)$$입니다.
 
 | Form 1 | Form 2 | Form 3 |
@@ -105,6 +110,10 @@ $$\min\ 3(1-x_1)^2e^{-x_1^2-(x_2+1)^2}-10\Big(\frac{x_1}{5}-x_1^3-x_2^5\Big)e^{-
 > Case 1–4의 최적해 수치는 슬라이드에 없어서 직접 수치 계산(2-D는 간격 0.01 격자 탐색)으로 확인한 값입니다.
 
 ## 6. 도식적 해법
+
+![목적함수 등고선과 제약조건으로 보는 2차원 제약 최적화]({{ site.baseurl }}/assets/images/2024-07-09-gt505-23-optimization-basics/constrained-optimization.png)
+
+*가능영역 안에서 목적함수 등고선이 더 이상 개선되지 않는 접점이 제약 최적해가 된다.*
 
 설계변수가 2개면 그림으로 풀 수 있습니다.
 
