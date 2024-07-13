@@ -114,7 +114,7 @@
   related: [github_pages]
 - id: open_source
   label: "오픈소스"
-  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain]
+  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face]
 - id: terminal
   label: "터미널·zsh"
   posts: [mac-terminal-alias]
@@ -215,7 +215,7 @@
   related: [aiot]
 - id: event_review
   label: "대회·행사 참가"
-  posts: [hepc-2019-rookie-league, claude-customer-support-agent, aiot-korea-exhibition, kaist-ccs-course-award]
+  posts: [hepc-2019-rookie-league, claude-customer-support-agent, aiot-korea-exhibition, kaist-ccs-course-award, ossca-2024-hugging-face]
 - id: hanyang
   label: "한양대학교 ERICA"
   posts: [hepc-2019-rookie-league]
