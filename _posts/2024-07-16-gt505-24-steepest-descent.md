@@ -6,6 +6,7 @@ date: 2024-07-16 10:00:00 +0900
 description: "GT505 24차 과제. 3변수 2차 함수를 초기점 (2, 4, 10)에서 최급강하법으로 한 번 반복하며, 기울기로 탐색 방향을 정하고 세 점 2차 보간 선탐색으로 보폭을 구해 설계점을 갱신하는 과정을 MATLAB 기호연산과 손 계산으로 확인했습니다."
 categories: [ Study ]
 tags: [ 대학원, 최적설계 ]
+image: assets/images/2024-07-16-gt505-24-steepest-descent/matlab-output.png
 math: true
 ---
 

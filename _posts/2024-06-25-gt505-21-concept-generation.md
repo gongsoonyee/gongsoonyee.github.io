@@ -6,6 +6,7 @@ date: 2024-06-25 10:00:00 +0900
 description: "GT505 21차. 체계적인 설계 프로세스가 필요한 이유와 비용·품질·시간 척도, 학습으로서의 설계, 개념설계 기법인 기능 분해와 기능별 개념 생성·조합(morphology)을 자전거 흙받이 예제로 정리하고, 과제로 작성한 자전거 morphology를 돌아봤습니다."
 categories: [ Study ]
 tags: [ 대학원, 최적설계 ]
+image: assets/images/2024-06-25-gt505-21-concept-generation/design-learning-freedom.png
 math: true
 ---
 
