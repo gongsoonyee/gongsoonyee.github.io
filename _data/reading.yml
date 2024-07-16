@@ -275,6 +275,7 @@
         - /gt505-21-concept-generation
         - /gt505-22-concept-evaluation
         - /gt505-23-optimization-basics
+        - /gt505-24-steepest-descent
     - id: re510-intelligent-robot-lab
       title: "[RE510] 지능 로봇 설계 공학 실험"
       sequential: true
