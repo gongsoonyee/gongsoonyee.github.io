@@ -47,6 +47,7 @@
       posts:
         - /paper-review-diffcse
         - /paper-review-llm2vec
+        - /paper-review-adversarial-evasion-llm
         - /paper-review-language-conditioned-imitation-learning
         - /paper-review-g2o
         - /paper-review-dqn
