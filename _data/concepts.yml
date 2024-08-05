@@ -40,7 +40,7 @@
   posts: [mac-terminal-alias, andrej-karpathy-skills, pickle-ai-agent-review, vcard-qr-maker]
 - id: security
   label: "보안"
-  posts: [maigret-osint, coding-agent-skills]
+  posts: [maigret-osint, coding-agent-skills, paper-review-adversarial-evasion-llm]
   related: [code_quality]
 - id: osint
   label: "OSINT"
@@ -241,7 +241,7 @@
   posts: [intro, capstone-design-1-internship]
 - id: nlp
   label: "자연어 처리"
-  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse, hf-krew-nlp-course-question-answering, llms-in-robotics-trend, paper-review-scim, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features, hf-krew-nlp-course-01-transformer-models, hf-krew-nlp-course-02-using-transformers, hf-krew-nlp-course-03-fine-tuning, hf-krew-nlp-course-04-sharing-models, hf-krew-nlp-course-05-datasets, hf-krew-nlp-course-06-tokenizers]
+  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-adversarial-evasion-llm, paper-review-diffcse, hf-krew-nlp-course-question-answering, llms-in-robotics-trend, paper-review-scim, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features, hf-krew-nlp-course-01-transformer-models, hf-krew-nlp-course-02-using-transformers, hf-krew-nlp-course-03-fine-tuning, hf-krew-nlp-course-04-sharing-models, hf-krew-nlp-course-05-datasets, hf-krew-nlp-course-06-tokenizers]
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
