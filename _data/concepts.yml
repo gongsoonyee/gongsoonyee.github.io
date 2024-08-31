@@ -114,7 +114,7 @@
   related: [github_pages]
 - id: open_source
   label: "오픈소스"
-  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face]
+  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, pseudo-lab-hf-krew-8th]
 - id: terminal
   label: "터미널·zsh"
   posts: [mac-terminal-alias]
@@ -236,5 +236,5 @@
   posts: [ai-education-one-day-class-2023, nextrise-2023-ai-soccer-education, sw-coding-instructor-certificate, after-school-instructor-certificate]
 - id: hugging_face
   label: "Hugging Face"
-  posts: [hf-krew-hackathon-2023-aibert, ossca-2024-hugging-face]
+  posts: [hf-krew-hackathon-2023-aibert, pseudo-lab-hf-krew-8th, ossca-2024-hugging-face]
   related: [open_source, nlp]
