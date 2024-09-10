@@ -6,7 +6,7 @@
   posts: [aiot-korea-exhibition, nvidia-dli-anomaly-detection]
 - id: llm
   label: "LLM"
-  posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec]
+  posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec, llms-in-robotics-trend]
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
@@ -241,7 +241,7 @@
   posts: [intro, capstone-design-1-internship]
 - id: nlp
   label: "자연어 처리"
-  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse, hf-krew-nlp-course-question-answering]
+  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse, hf-krew-nlp-course-question-answering, llms-in-robotics-trend]
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
@@ -289,7 +289,7 @@
   related: [fem]
 - id: robotics
   label: "로보틱스"
-  posts: [re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, paper-review-g2o]
+  posts: [re510-01-manipulator-teleoperation, re510-02-ros-multi-node, re510-03-gazebo-mobile-robot, re510-04-psmnet-stereo-matching, re510-05-graph-slam, re510-06-waypoint-following, re510-07-carla-end-to-end-driving, paper-review-g2o, llms-in-robotics-trend]
   related: [ai, grad_school]
 - id: ros
   label: "ROS·Gazebo"
