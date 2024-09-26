@@ -37,6 +37,10 @@ SimCSE는 지도·비지도 설정 모두에서 SBERT보다 두 지표가 좋았
 
 E-SSL은 "모든 augmentation에 불변(invariant)하게 학습하는 것이 최선인가?"라는 질문을 던집니다. 예를 들어 이미지 회전은 대조학습에 넣으면 오히려 해롭고, 회전 각도를 **예측**하는 과제로 학습하면 더 좋은 표현을 얻습니다. 즉 augmentation마다 모델을 **민감하게**(prediction) 학습할지, **둔감하게**(contrastive) 학습할지 따로 정해야 합니다.
 
+![Equivariant SSL 구조: 의미를 보존하는 view에는 invariant representation을, 회전처럼 구분해야 하는 변환에는 prediction representation을 학습한다]({{ '/assets/images/2024-09-26-paper-review-diffcse/equivariant-ssl-framework.png' | relative_url }})
+
+*E-SSL은 모든 변환을 똑같이 취급하지 않고, 보존해야 할 정보와 예측해야 할 정보를 나눕니다. 출처: Dangovski et al. (2022).*
+
 이 관점을 SimCSE에 적용하면, MLM으로 단어를 치환하는 augmentation은 이미지 회전과 같은 경우입니다. 단어 하나만 바뀌어도 문장 뜻이 달라질 수 있으므로, 이를 대조학습으로 둔감하게 학습하면 표현 학습에 해로울 수 있습니다. DiffCSE를 이해하는 열쇠가 이 지점입니다.
 
 ## 2. DiffCSE의 방법
@@ -81,6 +85,10 @@ $$\mathcal{L} = \mathcal{L}_{\text{contrast}} + \lambda\,\mathcal{L}_{\text{RTD}
 ### 임베딩 분포와 정성 분석
 
 - DiffCSE는 SimCSE보다 cosine similarity 값이 전반적으로 높게 나옵니다. alignment·uniformity를 비교하면 DiffCSE는 alignment 값이, SimCSE는 uniformity 값이 더 높았는데, 논문은 SimCSE 임베딩이 압축(squeeze)되어 있기 때문이라고 설명합니다.
+
+  ![BERT, SimCSE, DiffCSE의 alignment, uniformity, STS 비교]({{ '/assets/images/2024-09-26-paper-review-diffcse/alignment-uniformity-comparison.png' | relative_url }})
+
+  *값이 작을수록 좋습니다. DiffCSE는 가장 좋은 alignment와 STS를, SimCSE는 가장 좋은 uniformity를 보입니다. 출처: Chuang et al. (2022).*
 - **유사 문장 검색**: SimCSE는 "you can use it, too."처럼 단어는 비슷하지만 뜻이 조금 다른 문장을 Top-1로 돌려준 반면, DiffCSE는 "yes, you can do it."처럼 단어는 달라도 뜻이 같은 문장을 Top-1로 찾았습니다.
 
   ![STS-B 테스트셋에서 SimCSE와 DiffCSE가 찾은 Top-3 문장 (출처: Chuang et al., 2022, Table 9)]({{ '/assets/images/2024-09-26-paper-review-diffcse/retrieval-examples.png' | relative_url }})
