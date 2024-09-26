@@ -10,9 +10,7 @@ math: true
 
 2024년 9월 26일 · @gongsoonyee
 
-연구실 랩 미팅에서 발표한 **DiffCSE**를 정리했습니다. 이해하려면 먼저 SimCSE를 알아야 해서, SimCSE부터 함께 다룹니다.
-
-한 줄로 요약하면, SimCSE의 dropout 기반 대조학습(변환에 **둔감**)에 MLM 단어 치환 기반 Replaced Token Detection 목적(변환에 **민감**)을 더해, 문장 속 미묘한 의미 차이까지 구분하는 문장 임베딩을 학습하는 **equivariant contrastive learning** 방법입니다.
+DiffCSE란 SimCSE의 dropout 기반 대조학습(변환에 **둔감**)에 MLM 단어 치환 기반 Replaced Token Detection 목적(변환에 **민감**)을 더해, 문장 속 미묘한 의미 차이까지 구분하는 문장 임베딩을 학습하는 **equivariant contrastive learning** 방법입니다.
 
 ## 1. 배경
 
