@@ -177,7 +177,7 @@
   related: [ai]
 - id: grad_school
   label: "대학원"
-  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023]
+  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023, kaist-ccs-pr-team-ta]
   related: [research_tools]
 - id: research_tools
   label: "연구 도구"
@@ -233,7 +233,7 @@
   related: [ml_research]
 - id: education
   label: "교육 활동"
-  posts: [ai-education-one-day-class-2023, nextrise-2023-ai-soccer-education, sw-coding-instructor-certificate, after-school-instructor-certificate]
+  posts: [ai-education-one-day-class-2023, nextrise-2023-ai-soccer-education, sw-coding-instructor-certificate, after-school-instructor-certificate, kaist-ccs-pr-team-ta]
 - id: hugging_face
   label: "Hugging Face"
   posts: [hf-krew-hackathon-2023-aibert, pseudo-lab-hf-krew-8th, ossca-2024-hugging-face]

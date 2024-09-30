@@ -89,6 +89,7 @@
     - id: activities
       title: 교육과 대외 활동
       posts:
+        - /kaist-ccs-pr-team-ta
         - /pseudo-lab-hf-krew-8th
         - /nextrise-2023-ai-soccer-education
         - /ai-education-one-day-class-2023
