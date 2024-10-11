@@ -10,6 +10,6 @@ image: assets/images/2024-10-11-kaist-ccs-course-award/award.png
 
 2024년 10월 11일 · @gongsoonyee
 
-KAIST 조천식모빌리티대학원(CCS)의 **2024년 가을학기 개강행사**에서 **교과우수상**을 받았다. 행사는 KAIST 문지캠퍼스 Supex홀에서 열렸다.
+KAIST 조천식모빌리티대학원(CCS)의 **2024년 가을학기 개강행사**에서 **교과우수상**을 받았습니다. 행사는 KAIST 문지캠퍼스 Supex홀에서 열렸다.
 
 ![KAIST 조천식모빌리티대학원 2024년 가을학기 개강행사에서 교과우수상 상장을 받는 모습]({{ '/assets/images/2024-10-11-kaist-ccs-course-award/award.png' | relative_url }})
