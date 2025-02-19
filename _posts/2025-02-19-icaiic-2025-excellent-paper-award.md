@@ -9,7 +9,7 @@ image: assets/images/2025-02-19-icaiic-2025-excellent-paper-award/award.jpg
 ---
 2025년 2월 19일 · @gongsoonyee
 
-**ICAIIC 2025**에서 1저자로 쓴 논문으로 Excellent Paper Award(우수논문상)를 받았다. 이번 학회에는 연구실 사람들과 함께 쓴 논문도 한 편 더 제출했다.
+**ICAIIC 2025**에서 1저자로 쓴 논문으로 Excellent Paper Award(우수논문상)를 받았습니다. 이번 학회에는 연구실 사람들과 함께 쓴 논문도 한 편 더 제출했습니다.
 
 ![ICAIIC 2025 Excellent Paper Award 시상 장면]({{ '/assets/images/2025-02-19-icaiic-2025-excellent-paper-award/award.jpg' | relative_url }})
 
