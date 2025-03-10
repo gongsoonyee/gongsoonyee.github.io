@@ -5,7 +5,7 @@ date: 2025-03-10 12:00:00 +0900
 description: "GitHub 주소의 hub를 diagram으로 바꾸면 저장소 아키텍처 다이어그램을 그려 주는 GitDiagram의 사용법, 주요 기능, 동작 원리, 한계와 비슷한 도구를 FastAPI 예시와 함께 정리했습니다."
 categories: [ Development ]
 tags: [ GitHub, 오픈소스, 개발 생산성 ]
-image: assets/images/2025-03-10-gitdiagram/fastapi-diagram.jpg
+image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
 2025년 3월 10일 · @gongsoonyee
