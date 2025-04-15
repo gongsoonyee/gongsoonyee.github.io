@@ -9,7 +9,7 @@ tags: [ 학회, 논문, 연구, 자연어 처리 ]
 
 2025년 4월 15일 · @gongsoonyee
 
-**ICLR(International Conference on Learning Representations) 2025** 논문에 **공동저자**로 참여했다. Transformer의 성능과 해석 가능성 사이의 간극을 줄이는 연구다.
+**ICLR(International Conference on Learning Representations) 2025** 논문에 **공동저자**로 참여했습니다. Transformer의 성능과 해석 가능성 사이의 간극을 줄이는 연구다.
 
 | 항목 | 내용 |
 |---|---|
