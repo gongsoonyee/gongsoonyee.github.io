@@ -5,6 +5,7 @@ date: 2025-05-13 12:00:00 +0900
 description: "BM25와 dense 검색의 top-1 결과를 LLM이 채점하고 그 점수로 질의마다 hybrid 가중치 α를 다시 정하는 DAT를, 수식과 SQuAD·DRCD 실험 결과 중심으로 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, LLM, 자연어 처리 ]
+image: assets/images/2025-05-13-paper-review-dat-hybrid-retrieval/fixed-alpha-vs-dat.png
 math: true
 ---
 
@@ -35,6 +36,8 @@ $$R(q,d) = \alpha \cdot \tilde{S}_{\text{dense}}(q,d) + (1-\alpha) \cdot \tilde{
 즉 $$\alpha = 1$$이면 dense만, $$\alpha = 0$$이면 BM25만 쓰는 셈입니다. DAT가 바꾸는 것은 이 $$\alpha$$를 질의의 함수 $$\alpha(q)$$로 만드는 부분뿐입니다.
 
 ## 3. DAT의 방법
+
+![고정 α 방식(위)과 DAT(아래) 비교. DAT는 두 검색기의 top-1 문서를 LLM이 채점해 질의마다 α를 정한다 (출처: Hsu et al., 2025, Fig. 1)]({{ '/assets/images/2025-05-13-paper-review-dat-hybrid-retrieval/fixed-alpha-vs-dat.png' | relative_url }})
 
 ### ① 두 검색기의 top-1만 LLM이 채점
 
