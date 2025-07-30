@@ -5,6 +5,7 @@ date: 2025-07-30 12:00:00 +0900
 description: "혼자 쓰기 편한 Ollama와 여러 사용자를 받는 서버용 vLLM을 구조, 모델 형식, 동시 요청 처리, 멀티 GPU, API 관점에서 비교하고, Ollama에서 vLLM으로 옮길 때 확인할 점과 언제 무엇을 쓸지 정리했습니다."
 categories: [ AI, Development ]
 tags: [ LLM, 오픈소스 ]
+image: assets/images/2025-07-30-ollama-vs-vllm/throughput-a100.png
 ---
 
 2025년 7월 30일 · @gongsoonyee
@@ -35,11 +36,19 @@ tags: [ LLM, 오픈소스 ]
 
 LLM은 토큰을 생성할 때마다 앞 토큰들의 Key/Value(KV 캐시)를 GPU 메모리에 쌓아 둡니다. 요청마다 최대 길이만큼 메모리를 미리 잡아 두면, 실제로 쓰지 않는 공간이 많이 남습니다. vLLM은 운영체제의 페이지처럼 KV 캐시를 작은 블록 단위로 나눠 필요한 만큼만 할당합니다(PagedAttention, 참고 2). 낭비되는 메모리가 줄어드니 같은 GPU에 더 많은 요청을 동시에 올릴 수 있습니다.
 
+![PagedAttention이 KV 캐시를 블록 단위로 나눠 필요한 만큼만 할당하는 과정]({{ '/assets/images/2025-07-30-ollama-vs-vllm/paged-attention.gif' | relative_url }})
+
+*출처: vLLM 팀, vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention (2023)*
+
 ### Continuous batching
 
 일반적인 배치 처리는 한 묶음이 모두 끝나야 다음 묶음을 시작합니다. 짧은 답변이 먼저 끝나도 긴 답변이 끝날 때까지 자리가 비어 있게 됩니다. vLLM은 토큰을 생성하는 단계마다 끝난 요청을 빼고 기다리던 요청을 바로 넣습니다. GPU가 쉬는 시간이 줄어서, 동시 사용자가 늘수록 처리량 차이가 커집니다.
 
 vLLM 팀은 2023년 공개 당시 Hugging Face Transformers 대비 최대 24배의 처리량을 보고했습니다(참고 1). 다만 특정 실험 조건에서의 수치이므로 일반적인 성능 차이로 보기는 어렵습니다.
+
+![A100 40GB 한 장에서 LLaMA-13B를 서빙할 때의 분당 처리 요청 수. HF 6.4, TGI 61.8, vLLM 154.2]({{ '/assets/images/2025-07-30-ollama-vs-vllm/throughput-a100.png' | relative_url }})
+
+*출처: vLLM 팀, vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention (2023)*
 
 ### Tensor parallelism
 
