@@ -6,7 +6,7 @@
   posts: [aiot-korea-exhibition, nvidia-dli-anomaly-detection]
 - id: llm
   label: "LLM"
-  posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec, llms-in-robotics-trend, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features]
+  posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, ollama-vs-vllm, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec, llms-in-robotics-trend, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features]
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"

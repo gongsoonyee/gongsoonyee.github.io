@@ -14,6 +14,10 @@
       posts:
         - /shadcn-ui-vs-daangn-seed
         - /visualization-animation-libraries
+    - id: llm-serving
+      title: LLM 서빙
+      posts:
+        - /ollama-vs-vllm
 - id: research
   title: 연구와 대학원
   description: 연구에 쓰는 도구와 학회에서 얻은 생각
