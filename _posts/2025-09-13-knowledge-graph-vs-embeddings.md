@@ -5,6 +5,7 @@ date: 2025-09-13 12:00:00 +0900
 description: "r/LLMDevs에 올라온 토론 글을 바탕으로, 청킹·임베딩·유사도 검색 기반 RAG가 프로젝트 지식 검색에서 부딪히는 한계와 지식 그래프로 옮겼을 때의 장점, 댓글에서 나온 GraphRAG·LightRAG·MCP 기반 지식 그래프 활용 사례를 정리했습니다."
 categories: [ AI, Development ]
 tags: [ LLM, 자연어 처리 ]
+image: assets/images/2025-09-13-knowledge-graph-vs-embeddings/graphrag-knowledge-graph.jpg
 ---
 
 2025년 9월 13일 · @gongsoonyee
@@ -45,6 +46,10 @@ RAG라는 말은 쓰는 사람마다 범위가 다릅니다. 무언가를 검색
 ## 지식 그래프로 바꾼 방식
 
 벡터를 쌓아 두는 대신 데이터 자체의 구조를 인덱스로 만듭니다. LLM으로 원본 정보를 처리해 **개체(entity)와 개체 사이의 관계**를 뽑고, 이를 그래프로 저장합니다. 사람이 읽을 수 있는 텍스트와 명시적인 관계로 이루어져 있으므로 불투명한 벡터 공간이 아닙니다.
+
+![LLM이 문서에서 개체와 관계를 뽑아 만든 지식 그래프의 예. Microsoft GraphRAG가 GPT-4 Turbo로 비공개 데이터셋에서 만든 그래프입니다]({{ '/assets/images/2025-09-13-knowledge-graph-vs-embeddings/graphrag-knowledge-graph.jpg' | relative_url }})
+
+*출처: Microsoft Research, GraphRAG: Unlocking LLM discovery on narrative private data (2024), Figure 3*
 
 글쓴이가 정리한 장점은 세 가지입니다.
 
