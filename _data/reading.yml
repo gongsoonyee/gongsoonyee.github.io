@@ -19,6 +19,7 @@
         - /maigret-osint
         - /gpt-sovits-voice-cloning-tutorial
         - /andrej-karpathy-skills
+        - /knowledge-graph-vs-embeddings
         - /ollama-vs-vllm
 
     - id: dev-logs
