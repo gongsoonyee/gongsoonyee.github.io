@@ -5,6 +5,7 @@ date: 2025-10-21 12:00:00 +0900
 description: "지식 그래프에서 정답 경로 대신 주제 엔티티의 이웃 서브그래프를 넓게 가져오고, 스키마 기반 필터링과 파인튜닝한 CoT 요약기로 답을 만드는 KG-RAG 파이프라인 KERAG를 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, LLM, 자연어 처리 ]
+image: assets/images/2025-10-21-paper-review-kerag/kerag-motivation.png
 math: true
 ---
 
@@ -17,6 +18,8 @@ math: true
 전통적인 KGQA는 대부분 **semantic parsing(SP)** 기반입니다. 자연어 질문을 SPARQL 같은 구조화된 쿼리나 "엔티티 → 특정 predicate → 답"으로 이어지는 검색 경로로 바꿉니다. 성공하면 답이 정확하고 간결하지만, 엄격한 스키마(온톨로지)를 요구하고 파싱 오류에 약합니다.
 
 논문 Figure 1의 예가 이 문제를 잘 보여 줍니다. "마법을 다루는 책"을 묻는 질문을 triple 수준 SPARQL로 바꾸면 `topic` 속성에서 "magic"을 찾게 되는데, 책 엔티티에 `topic` 속성이 아예 없거나 "magic"이 description 같은 다른 속성에만 들어 있으면 빈 답이나 불완전한 답이 나옵니다. 그래서 KGQA는 정확도는 높아도 **커버리지가 낮아** 많은 질문에 답을 놓칩니다.
+
+![예시 질의에 대한 SP 기반 KBQA와 KERAG의 차이, 그리고 CRAG와 Head2Tail에서의 성능 (출처: Sun et al., 2025, Fig. 1)]({{ '/assets/images/2025-10-21-paper-review-kerag/kerag-motivation.png' | relative_url }})
 
 LLM을 쓰는 최근 방법(ToG, ToG-2 등)은 LLM이 여러 검색 경로를 만들게 하지만, 경로 수가 적어(ToG-2는 최대 3개) 검색 recall 문제가 완전히 풀리지는 않습니다. LLM에 tool calling으로 API 호출이나 SPARQL을 직접 쓰게 하는 방법도 있지만, 계획 단계의 오류가 그대로 검색으로 전파됩니다.
 
@@ -33,6 +36,8 @@ KERAG는 세 단계로 이뤄집니다. Retrieval은 KG 시스템에 따라 KG �
 1. **Planning**: 검색 계획을 4-튜플 (D, E, R̄, h)로 정합니다. D는 도메인, E는 시작점인 주제 엔티티, R̄은 걸러 낼 relation, h는 탐색할 홉 수입니다.
 2. **Retrieval**: 계획을 KG 쿼리 또는 API 호출로 바꿔 지식을 가져옵니다.
 3. **Summarization**: 가져온 지식 위에서 추론해 최종 답을 만듭니다.
+
+![KERAG 전체 파이프라인 (출처: Sun et al., 2025, Fig. 2)]({{ '/assets/images/2025-10-21-paper-review-kerag/kerag-pipeline.png' | relative_url }})
 
 ### ① Planning
 
