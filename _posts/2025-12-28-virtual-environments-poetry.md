@@ -31,6 +31,37 @@ math: true
   - Poetry 자체를 따로 설치해야 합니다.
   - Conda와 달리 파이썬 외의 언어나 바이너리 패키지는 관리하지 않습니다.
 
+
+---
+
+## Poetry 프로젝트 설정 예시
+
+Poetry로 새 프로젝트를 설정하는 과정입니다. 여기서는 프로젝트 이름을 `my_project`로 정했습니다. 먼저 새 프로젝트를 만들고 폴더로 이동합니다.
+
+```bash
+poetry new my_project
+cd my_project
+```
+
+생성된 `pyproject.toml`의 의존성 목록에 필요한 패키지를 적습니다.
+
+```toml
+[tool.poetry.dependencies]
+python = "^3.11"
+requests = "^2.32"
+pandas = "^2.2"
+python-dotenv = "^1.0"
+```
+
+마지막으로 사용할 파이썬 버전을 지정하면 가상환경이 만들어지고, `poetry install`로 의존성 패키지가 설치됩니다.
+
+```bash
+poetry env use python3.11
+poetry install
+```
+
+Conda였다면 가상환경을 만들고 활성화한 뒤 `pip install -r requirements.txt`로 설치했을 과정을, Poetry에서는 `pyproject.toml` 하나로 관리할 수 있습니다.
+
 ---
 
 ## 비교 요약
