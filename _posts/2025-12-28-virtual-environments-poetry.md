@@ -5,7 +5,7 @@ title: "[팁·노트] Python 가상환경 도구2: Poetry"
 date: 2025-12-28 16:00:00 +0900
 description: "파이썬 의존성 관리 도구 Poetry의 특징을 정리하고 Venv, Conda와 비교했습니다."
 categories: [Study]
-tags: [대학교, 머신러닝, Python]
+tags: [개발 기초, Python]
 image:
 math: true
 ---
