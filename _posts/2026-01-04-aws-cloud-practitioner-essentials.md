@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] Cloud Practitioner Essentials 0_과정 개요"
+title: "[AWS] 0_과정 개요"
 date: 2026-01-04 12:00:00 +0900
 description: "AWS Skill Builder의 AWS Cloud Practitioner Essentials 과정을 13편에 나눠 정리하는 시리즈의 시작입니다. 과정 구성과 학습 목표, 시리즈 순서를 정리했습니다."
 categories: [ Study ]
