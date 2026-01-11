@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] Cloud Practitioner Essentials 1_클라우드 소개"
+title: "[AWS] 1_클라우드 소개"
 date: 2026-01-11 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 1편. 클라이언트-서버 모델로 본 클라우드 컴퓨팅의 정의, 배포 모델, AWS 클라우드의 6가지 이점, 글로벌 인프라와 공동 책임 모델을 정리했습니다."
 categories: [ Study ]
