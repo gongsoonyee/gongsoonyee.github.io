@@ -453,6 +453,7 @@
         - /excel-basics-data-preparation
         - /excel-pivot-table
         - /excel-data-visualization
+        - /excel-vba-automation
     - id: capstone
       title: 캡스톤 디자인
       posts:
