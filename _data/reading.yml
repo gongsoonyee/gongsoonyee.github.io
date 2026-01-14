@@ -454,6 +454,7 @@
         - /excel-pivot-table
         - /excel-data-visualization
         - /excel-vba-automation
+        - /excel-ai-vba
     - id: capstone
       title: 캡스톤 디자인
       posts:
