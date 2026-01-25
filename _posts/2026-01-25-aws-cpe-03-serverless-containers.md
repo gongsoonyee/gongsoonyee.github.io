@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] Cloud Practitioner Essentials 3_서버리스와 컨테이너"
+title: "[AWS] 3_서버리스와 컨테이너"
 date: 2026-01-25 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 3편. 서버리스 컴퓨팅과 AWS Lambda, Amazon ECS·EKS·Fargate를 이용한 컨테이너 오케스트레이션, Elastic Beanstalk·Lightsail·Batch 같은 추가 컴퓨팅 서비스를 비교했습니다."
 categories: [ Study ]
