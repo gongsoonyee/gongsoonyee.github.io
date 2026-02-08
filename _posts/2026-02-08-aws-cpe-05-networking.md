@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] Cloud Practitioner Essentials 5_네트워킹"
+title: "[AWS] 5_네트워킹"
 date: 2026-02-08 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 5편. Amazon VPC와 퍼블릭·프라이빗 서브넷, 인터넷 게이트웨이와 VPN·Direct Connect, 보안 그룹과 네트워크 ACL의 차이, Route 53과 CloudFront를 이용한 글로벌 네트워킹을 정리했습니다."
 categories: [ Study ]
