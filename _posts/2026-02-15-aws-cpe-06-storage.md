@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] Cloud Practitioner Essentials 6_스토리지"
+title: "[AWS] 6_스토리지"
 date: 2026-02-15 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 6편. 블록·객체·파일 스토리지의 차이와 인스턴스 스토어·EBS, S3 스토리지 클래스와 수명 주기, EFS·FSx, Storage Gateway와 Elastic Disaster Recovery를 비교했습니다."
 categories: [ Study ]
