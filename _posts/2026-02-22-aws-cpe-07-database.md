@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] Cloud Practitioner Essentials 7_데이터베이스"
+title: "[AWS] 7_데이터베이스"
 date: 2026-02-22 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 7편. 관계형 데이터베이스 Amazon RDS와 Aurora, NoSQL Amazon DynamoDB, 인메모리 캐시 ElastiCache, DocumentDB·Neptune 같은 목적별 데이터베이스와 마이그레이션 도구를 정리했습니다."
 categories: [ Study ]
