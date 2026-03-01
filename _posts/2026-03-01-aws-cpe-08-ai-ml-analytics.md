@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] Cloud Practitioner Essentials 8_AI/ML과 데이터 분석"
+title: "[AWS] 8_AI/ML과 데이터 분석"
 date: 2026-03-01 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 8편. AWS AI/ML 스택(AI 서비스, Amazon SageMaker AI), 생성형 AI 서비스 Amazon Bedrock과 Amazon Q, 수집부터 시각화까지의 데이터 파이프라인 서비스를 정리했습니다."
 categories: [ Study ]
