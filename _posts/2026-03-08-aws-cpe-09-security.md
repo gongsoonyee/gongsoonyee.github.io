@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] Cloud Practitioner Essentials 9_보안"
+title: "[AWS] 9_보안"
 date: 2026-03-08 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 9편. IAM 사용자·그룹·역할·정책과 최소 권한 원칙, Shield·WAF를 이용한 네트워크·애플리케이션 보호, KMS를 이용한 데이터 보호, GuardDuty·Inspector·Security Hub로 하는 위협 탐지와 대응을 정리했습니다."
 categories: [ Study ]
