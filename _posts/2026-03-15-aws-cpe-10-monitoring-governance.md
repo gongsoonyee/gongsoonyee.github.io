@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] Cloud Practitioner Essentials 10_모니터링·규정 준수·거버넌스"
+title: "[AWS] 10_모니터링·규정 준수·거버넌스"
 date: 2026-03-15 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 10편. CloudWatch와 CloudTrail로 하는 모니터링과 감사, AWS Config·Audit Manager·Artifact를 이용한 규정 준수, Organizations·Health·Trusted Advisor를 이용한 거버넌스를 정리했습니다."
 categories: [ Study ]
