@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] Cloud Practitioner Essentials 12_AWS 클라우드로 마이그레이션"
+title: "[AWS] 12_AWS 클라우드로 마이그레이션"
 date: 2026-03-29 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 12편. AWS Cloud Adoption Framework의 6가지 관점, 7가지 마이그레이션 전략(7R), Application Migration Service·DMS 같은 마이그레이션 도구, 온라인·오프라인 데이터 전송 방법을 정리했습니다."
 categories: [ Study ]
