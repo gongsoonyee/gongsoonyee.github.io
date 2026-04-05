@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] Cloud Practitioner Essentials 13_Well-Architected 솔루션"
+title: "[AWS] 13_Well-Architected 솔루션"
 date: 2026-04-05 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 13편. 업종·용도별 AWS 전문 서비스와 AWS Well-Architected Framework의 6가지 핵심 요소, Well-Architected Tool을 정리하고 시리즈를 마무리했습니다."
 categories: [ Study ]
