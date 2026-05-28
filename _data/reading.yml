@@ -845,6 +845,7 @@
         - /pickle-ai-agent-review
         - /coding-agent-skills
         - /browser-use-agent-aside
+        - /claude-code-commands
         - /claude-md-folder-structure
         - /shadcn-ui-vs-daangn-seed
         - /design-md-ai-design-system

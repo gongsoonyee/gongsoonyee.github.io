@@ -18,7 +18,7 @@
   related: [llm]
 - id: claude_code
   label: "Claude Code"
-  posts: [andrej-karpathy-skills, orca-multi-agent-guide, coding-agent-skills, claude-code-security-skills]
+  posts: [claude-code-commands, andrej-karpathy-skills, orca-multi-agent-guide, coding-agent-skills, claude-code-security-skills]
   related: [claude, ai_agent]
 - id: codex
   label: "Codex"
