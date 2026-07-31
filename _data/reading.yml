@@ -107,14 +107,6 @@
       title: 공모전
       posts:
         - /cleantopia-marketing-contest
-    - id: study
-      title: 공부
-      posts:
-        - /zero-one-data-structure-2020-1
-        - /zero-one-algorithm-2019-2
-        - /zero-one-c-basics-2019-2
-        - /jpg-jpeg-png
-        - /zero-one-c-basics-2019-1
     - id: activities
       title: 교육과 대외 활동
       posts:
@@ -470,6 +462,11 @@
         - /music-programming-chuck
         - /baekjoon-service-end
         - /boj-is-back
+        - /zero-one-data-structure-2020-1
+        - /zero-one-algorithm-2019-2
+        - /zero-one-c-basics-2019-2
+        - /jpg-jpeg-png
+        - /zero-one-c-basics-2019-1
     - id: about
       title: 소개
       posts:
