@@ -115,6 +115,37 @@
         - /pseudo-lab-hf-krew-translation-kickoff
         - /nextrise-2023-ai-soccer-education
         - /ai-education-one-day-class-2023
+    - id: capstone-design-1
+      title: "[캡스톤 디자인 1] 캡스톤 디자인"
+      sequential: true
+      posts:
+        - /capstone-design-1-internship
+        - /capstone-design-1-inventory-report
+    - id: study-essays
+      title: 공부와 회고
+      posts:
+        - /after-school-instructor-certificate
+        - /sw-coding-instructor-certificate
+        - /adsp-50-pass-review
+        - /palantir-foundry-basics
+        - /nvidia-dli-anomaly-detection
+        - /kaist-ccs-course-award
+        - /music-programming-chuck
+        - /baekjoon-service-end
+        - /boj-is-back
+        - /zero-one-data-structure-2020-1
+        - /zero-one-algorithm-2019-2
+        - /zero-one-c-basics-2019-2
+        - /jpg-jpeg-png
+        - /zero-one-c-basics-2019-1
+    - id: about
+      title: 소개
+      posts:
+        - /intro
+- id: ai-deep-learning
+  title: AI·딥러닝
+  description: 머신러닝과 딥러닝, 컴퓨터 비전 강의 정리
+  groups:
     - id: ai-2021
       title: "[인공지능] 머신러닝"
       sequential: true
@@ -146,35 +177,173 @@
         - /artificial-intelligence-26-reinforcement-learning-2
         - /artificial-intelligence-27-final-review
         - /artificial-intelligence-term-project-recommender
-    - id: data-communication
-      title: "[데이타통신공학] 데이터 통신"
+    - id: deep-learning-basics
+      title: "[딥러닝의기초및응용] 딥러닝"
       sequential: true
       posts:
-        - /data-communication-00-course-intro
-        - /data-communication-03-data-and-signals
-        - /data-communication-04-digital-transmission
-        - /data-communication-05-analog-transmission
-        - /data-communication-06-hw-multiplexing-switching
-        - /data-communication-13-cellular-network
-    - id: microprocessor-interface
-      title: "[마이크로프로세서인터페이스] Verilog"
+        - /deep-learning-01-ai-ml-overview
+        - /deep-learning-02-machine-learning-overview
+        - /deep-learning-03-supervised-learning
+        - /deep-learning-04-unsupervised-learning
+        - /deep-learning-05-mlp-basics
+        - /deep-learning-06-keras-mlp
+        - /deep-learning-07-functional-api-tuning
+        - /deep-learning-08-training-deep-networks-1
+        - /deep-learning-09-training-deep-networks-2
+        - /deep-learning-10-cnn-1
+        - /deep-learning-11-cnn-2
+        - /deep-learning-12-cnn-3
+        - /deep-learning-13-rnn-1
+        - /deep-learning-15-autoencoder-gan-1
+        - /deep-learning-16-autoencoder-gan-2
+        - /deep-learning-final-project-luna16
+    - id: deep-learning-2022
+      title: "[딥러닝] 딥러닝"
       sequential: true
       posts:
-        - /microprocessor-interface-01-ripple-carry-counter
-        - /microprocessor-interface-02-verilog-basics
-        - /microprocessor-interface-03-sr-latch-4bit-adder
-        - /microprocessor-interface-04-alu-mod5-counter
-        - /microprocessor-interface-05-vending-machine-fsm
-        - /microprocessor-interface-06-procedural-assignment-task
-        - /microprocessor-interface-07-blocking-nonblocking
-        - /microprocessor-interface-08-clock-divider
-        - /microprocessor-interface-09-uart
-    - id: capstone-design-1
-      title: "[캡스톤 디자인 1] 캡스톤 디자인"
+        - /dl-2022-01-introduction
+        - /dl-2022-02-linear-algebra-probability
+        - /dl-2022-05-shallow-neural-networks
+        - /dl-2022-10-batch-normalization
+        - /dl-2022-11-convolution-layer
+        - /dl-2022-12-cnn
+        - /dl-2022-13-resnet
+        - /dl-2022-project1-mnist
+        - /dl-2022-14-object-detection
+        - /dl-2022-15-sequence-modeling
+        - /dl-2022-16-word-representation
+        - /dl-2022-17-pytorch-rnn
+        - /dl-2022-project2-text-classification
+        - /dl-2022-19-seq2seq
+        - /dl-2022-20-transformers
+        - /dl-2022-21-bert-vit
+    - id: multimedia
+      title: "[멀티미디어정보처리] 영상 처리"
       sequential: true
       posts:
-        - /capstone-design-1-internship
-        - /capstone-design-1-inventory-report
+        - /multimedia-01-overview
+        - /multimedia-02-visual-intelligence
+        - /multimedia-03-image-video-representation
+        - /multimedia-04-image-enhancement
+        - /multimedia-05-segmentation-feature-extraction
+        - /multimedia-05-midterm-panorama
+        - /multimedia-06-image-recognition
+        - /multimedia-07-1-deep-learning
+        - /multimedia-07-2-backprop-cnn
+        - /multimedia-08-1-unet-segmentation
+        - /multimedia-08-2-image-classification
+- id: data-statistics
+  title: 데이터·통계
+  description: 데이터 분석과 전처리, 통계와 데이터베이스 강의 정리
+  groups:
+    - id: big-data-analysis
+      title: "[빅데이터분석] 빅데이터 분석"
+      sequential: true
+      posts:
+        - /big-data-01-statistical-learning
+        - /big-data-01-r-data-cleaning
+        - /big-data-01-r-visualization
+        - /big-data-02-linear-regression
+        - /big-data-03-classification
+        - /big-data-04-resampling-methods
+        - /big-data-05-knhanes-chi-square-test
+        - /big-data-07-tree-based-methods
+    - id: data-processing
+      title: "[데이터처리] 데이터 전처리"
+      sequential: true
+      posts:
+        - /data-processing-01-preprocessing-overview
+        - /data-processing-02-read-extract-aggregate
+        - /data-processing-03-join
+        - /data-processing-04-ggmap
+        - /data-processing-05-split-generate-spread
+        - /data-processing-06-numeric
+        - /data-processing-07-categorical
+        - /data-processing-08-datetime
+        - /data-processing-09-univariate-eda
+        - /data-processing-10-hw-morphological-analysis
+        - /data-processing-11-project-plan-preprocessing
+        - /data-processing-12-project-modeling-presentation
+    - id: computational-statistics
+      title: "[전산통계학] SAS · R"
+      sequential: true
+      posts:
+        - /computational-statistics-01-sas-setup
+        - /computational-statistics-02-sas-basic-commands
+        - /computational-statistics-03-sas-procedures-descriptive-stats
+        - /computational-statistics-04-sas-graphs
+        - /computational-statistics-05-sas-correlation-regression
+        - /computational-statistics-06-r-setup
+        - /computational-statistics-07-r-data-structures
+        - /computational-statistics-08-r-data-processing
+        - /computational-statistics-09-r-programming-structures
+        - /computational-statistics-10-r-math-simulation
+        - /computational-statistics-11-r-graphs
+        - /computational-statistics-12-r-discrete-distributions
+        - /computational-statistics-13-r-continuous-distributions
+        - /computational-statistics-14-r-statistical-analysis
+        - /computational-statistics-15-theory-notes
+        - /computational-statistics-16-final-practical-exam
+    - id: probability
+      title: "[확률론] 확률론"
+      sequential: true
+      posts:
+        - /probability-01-axioms
+        - /probability-02-conditional-bayes
+        - /probability-03-discrete-random-variables
+        - /probability-04-geometric-binomial
+        - /probability-05-negative-binomial-hypergeometric-poisson
+        - /probability-06-continuous-distributions
+        - /probability-07-exponential-chi-squared-normal
+        - /probability-08-normal-approximation-weibull
+        - /probability-09-joint-distributions
+        - /probability-10-conditional-density-transformation
+    - id: database
+      title: "[데이터베이스] 데이터베이스"
+      sequential: true
+      posts:
+        - /database-01-introduction
+        - /database-02-relational-model
+        - /database-03-sql-introduction
+        - /database-04-intermediate-sql
+        - /database-05-java-jdbc
+        - /database-06-formal-query-languages
+        - /database-07-er-model
+        - /database-08-relational-design
+        - /database-final-exam
+    - id: advanced-computer-excel
+      title: "[고급 컴퓨터활용] Excel"
+      sequential: true
+      posts:
+        - /advanced-computer-01-excel-format
+        - /advanced-computer-02-excel-chart
+        - /advanced-computer-03-excel-filter
+        - /advanced-computer-04-excel-conditional-formatting
+        - /advanced-computer-05-excel-basic-functions
+        - /advanced-computer-06-excel-advanced-functions-1
+        - /advanced-computer-07-excel-advanced-functions-2
+        - /advanced-computer-08-excel-what-if-analysis
+        - /advanced-computer-09-excel-consolidate-macro
+        - /advanced-computer-10-excel-external-data-pivot-table
+- id: cs-fundamentals
+  title: 컴퓨터공학 기초
+  description: 컴퓨터 구조와 운영체제, 네트워크, 자료구조와 알고리즘 강의 정리
+  groups:
+    - id: computer-architecture
+      title: "[컴퓨터 구조] 컴퓨터 구조"
+      sequential: true
+      posts:
+        - /computer-architecture-01-basic-concepts
+        - /computer-architecture-02-performance
+        - /computer-architecture-03-interconnection
+        - /computer-architecture-04-cache-memory
+        - /computer-architecture-05-internal-memory
+        - /computer-architecture-06-external-memory
+        - /computer-architecture-07-input-output
+        - /computer-architecture-08-os-support
+        - /computer-architecture-12-instruction-sets
+        - /computer-architecture-13-addressing-modes
+        - /computer-architecture-14-processor-structure
     - id: operating-system
       title: "[운영체제론] 운영체제"
       sequential: true
@@ -216,36 +385,19 @@
         - /system-programming-24-socket-1
         - /system-programming-25-socket-2
         - /system-programming-26-socket-3
-    - id: multimedia
-      title: "[멀티미디어정보처리] 영상 처리"
+    - id: microprocessor-interface
+      title: "[마이크로프로세서인터페이스] Verilog"
       sequential: true
       posts:
-        - /multimedia-01-overview
-        - /multimedia-02-visual-intelligence
-        - /multimedia-03-image-video-representation
-        - /multimedia-04-image-enhancement
-        - /multimedia-05-segmentation-feature-extraction
-        - /multimedia-05-midterm-panorama
-        - /multimedia-06-image-recognition
-        - /multimedia-07-1-deep-learning
-        - /multimedia-07-2-backprop-cnn
-        - /multimedia-08-1-unet-segmentation
-        - /multimedia-08-2-image-classification
-    - id: computer-architecture
-      title: "[컴퓨터 구조] 컴퓨터 구조"
-      sequential: true
-      posts:
-        - /computer-architecture-01-basic-concepts
-        - /computer-architecture-02-performance
-        - /computer-architecture-03-interconnection
-        - /computer-architecture-04-cache-memory
-        - /computer-architecture-05-internal-memory
-        - /computer-architecture-06-external-memory
-        - /computer-architecture-07-input-output
-        - /computer-architecture-08-os-support
-        - /computer-architecture-12-instruction-sets
-        - /computer-architecture-13-addressing-modes
-        - /computer-architecture-14-processor-structure
+        - /microprocessor-interface-01-ripple-carry-counter
+        - /microprocessor-interface-02-verilog-basics
+        - /microprocessor-interface-03-sr-latch-4bit-adder
+        - /microprocessor-interface-04-alu-mod5-counter
+        - /microprocessor-interface-05-vending-machine-fsm
+        - /microprocessor-interface-06-procedural-assignment-task
+        - /microprocessor-interface-07-blocking-nonblocking
+        - /microprocessor-interface-08-clock-divider
+        - /microprocessor-interface-09-uart
     - id: computer-network
       title: "[컴퓨터 네트워크] 컴퓨터 네트워크"
       sequential: true
@@ -257,133 +409,16 @@
         - /computer-network-05-network-layer-control-plane
         - /computer-network-06-link-layer
         - /computer-network-07-wireless-mobile
-    - id: deep-learning-basics
-      title: "[딥러닝의기초및응용] 딥러닝"
+    - id: data-communication
+      title: "[데이타통신공학] 데이터 통신"
       sequential: true
       posts:
-        - /deep-learning-01-ai-ml-overview
-        - /deep-learning-02-machine-learning-overview
-        - /deep-learning-03-supervised-learning
-        - /deep-learning-04-unsupervised-learning
-        - /deep-learning-05-mlp-basics
-        - /deep-learning-06-keras-mlp
-        - /deep-learning-07-functional-api-tuning
-        - /deep-learning-08-training-deep-networks-1
-        - /deep-learning-09-training-deep-networks-2
-        - /deep-learning-10-cnn-1
-        - /deep-learning-11-cnn-2
-        - /deep-learning-12-cnn-3
-        - /deep-learning-13-rnn-1
-        - /deep-learning-15-autoencoder-gan-1
-        - /deep-learning-16-autoencoder-gan-2
-        - /deep-learning-final-project-luna16
-    - id: big-data-analysis
-      title: "[빅데이터분석] 빅데이터 분석"
-      sequential: true
-      posts:
-        - /big-data-01-statistical-learning
-        - /big-data-01-r-data-cleaning
-        - /big-data-01-r-visualization
-        - /big-data-02-linear-regression
-        - /big-data-03-classification
-        - /big-data-04-resampling-methods
-        - /big-data-05-knhanes-chi-square-test
-        - /big-data-07-tree-based-methods
-    - id: database
-      title: "[데이터베이스] 데이터베이스"
-      sequential: true
-      posts:
-        - /database-01-introduction
-        - /database-02-relational-model
-        - /database-03-sql-introduction
-        - /database-04-intermediate-sql
-        - /database-05-java-jdbc
-        - /database-06-formal-query-languages
-        - /database-07-er-model
-        - /database-08-relational-design
-        - /database-final-exam
-    - id: algorithm-design
-      title: "[알고리즘 설계와 분석] 알고리즘"
-      sequential: true
-      posts:
-        - /algorithm-design-01-1-efficiency-analysis
-        - /algorithm-design-01-2-asymptotic-notation
-        - /algorithm-design-02-divide-and-conquer
-        - /algorithm-design-03-dynamic-programming
-        - /algorithm-design-04-greedy-approach
-        - /algorithm-design-05-backtracking
-        - /algorithm-design-06-branch-and-bound
-        - /algorithm-design-07-sorting-lower-bound
-    - id: data-processing
-      title: "[데이터처리] 데이터 전처리"
-      sequential: true
-      posts:
-        - /data-processing-01-preprocessing-overview
-        - /data-processing-02-read-extract-aggregate
-        - /data-processing-03-join
-        - /data-processing-04-ggmap
-        - /data-processing-05-split-generate-spread
-        - /data-processing-06-numeric
-        - /data-processing-07-categorical
-        - /data-processing-08-datetime
-        - /data-processing-09-univariate-eda
-        - /data-processing-10-hw-morphological-analysis
-        - /data-processing-11-project-plan-preprocessing
-        - /data-processing-12-project-modeling-presentation
-    - id: computational-statistics
-      title: "[전산통계학] SAS · R"
-      sequential: true
-      posts:
-        - /computational-statistics-01-sas-setup
-        - /computational-statistics-02-sas-basic-commands
-        - /computational-statistics-03-sas-procedures-descriptive-stats
-        - /computational-statistics-04-sas-graphs
-        - /computational-statistics-05-sas-correlation-regression
-        - /computational-statistics-06-r-setup
-        - /computational-statistics-07-r-data-structures
-        - /computational-statistics-08-r-data-processing
-        - /computational-statistics-09-r-programming-structures
-        - /computational-statistics-10-r-math-simulation
-        - /computational-statistics-11-r-graphs
-        - /computational-statistics-12-r-discrete-distributions
-        - /computational-statistics-13-r-continuous-distributions
-        - /computational-statistics-14-r-statistical-analysis
-        - /computational-statistics-15-theory-notes
-        - /computational-statistics-16-final-practical-exam
-    - id: deep-learning-2022
-      title: "[딥러닝] 딥러닝"
-      sequential: true
-      posts:
-        - /dl-2022-01-introduction
-        - /dl-2022-02-linear-algebra-probability
-        - /dl-2022-05-shallow-neural-networks
-        - /dl-2022-10-batch-normalization
-        - /dl-2022-11-convolution-layer
-        - /dl-2022-12-cnn
-        - /dl-2022-13-resnet
-        - /dl-2022-project1-mnist
-        - /dl-2022-14-object-detection
-        - /dl-2022-15-sequence-modeling
-        - /dl-2022-16-word-representation
-        - /dl-2022-17-pytorch-rnn
-        - /dl-2022-project2-text-classification
-        - /dl-2022-19-seq2seq
-        - /dl-2022-20-transformers
-        - /dl-2022-21-bert-vit
-    - id: probability
-      title: "[확률론] 확률론"
-      sequential: true
-      posts:
-        - /probability-01-axioms
-        - /probability-02-conditional-bayes
-        - /probability-03-discrete-random-variables
-        - /probability-04-geometric-binomial
-        - /probability-05-negative-binomial-hypergeometric-poisson
-        - /probability-06-continuous-distributions
-        - /probability-07-exponential-chi-squared-normal
-        - /probability-08-normal-approximation-weibull
-        - /probability-09-joint-distributions
-        - /probability-10-conditional-density-transformation
+        - /data-communication-00-course-intro
+        - /data-communication-03-data-and-signals
+        - /data-communication-04-digital-transmission
+        - /data-communication-05-analog-transmission
+        - /data-communication-06-hw-multiplexing-switching
+        - /data-communication-13-cellular-network
     - id: data-structure
       title: "[자료구조론] 자료구조"
       sequential: true
@@ -400,20 +435,22 @@
         - /data-structure-12-binary-search-trees
         - /data-structure-13-avl-trees
         - /data-structure-14-sorting
-    - id: advanced-computer-excel
-      title: "[고급 컴퓨터활용] Excel"
+    - id: algorithm-design
+      title: "[알고리즘 설계와 분석] 알고리즘"
       sequential: true
       posts:
-        - /advanced-computer-01-excel-format
-        - /advanced-computer-02-excel-chart
-        - /advanced-computer-03-excel-filter
-        - /advanced-computer-04-excel-conditional-formatting
-        - /advanced-computer-05-excel-basic-functions
-        - /advanced-computer-06-excel-advanced-functions-1
-        - /advanced-computer-07-excel-advanced-functions-2
-        - /advanced-computer-08-excel-what-if-analysis
-        - /advanced-computer-09-excel-consolidate-macro
-        - /advanced-computer-10-excel-external-data-pivot-table
+        - /algorithm-design-01-1-efficiency-analysis
+        - /algorithm-design-01-2-asymptotic-notation
+        - /algorithm-design-02-divide-and-conquer
+        - /algorithm-design-03-dynamic-programming
+        - /algorithm-design-04-greedy-approach
+        - /algorithm-design-05-backtracking
+        - /algorithm-design-06-branch-and-bound
+        - /algorithm-design-07-sorting-lower-bound
+- id: robotics
+  title: 로보틱스
+  description: 유한요소해석과 최적설계, 지능 로봇 실험 정리
+  groups:
     - id: gt505
       title: "[GT505] 유한요소해석과 최적설계"
       sequential: true
@@ -450,24 +487,3 @@
         - /re510-05-graph-slam
         - /re510-06-waypoint-following
         - /re510-07-carla-end-to-end-driving
-    - id: study-essays
-      title: 공부와 회고
-      posts:
-        - /after-school-instructor-certificate
-        - /sw-coding-instructor-certificate
-        - /adsp-50-pass-review
-        - /palantir-foundry-basics
-        - /nvidia-dli-anomaly-detection
-        - /kaist-ccs-course-award
-        - /music-programming-chuck
-        - /baekjoon-service-end
-        - /boj-is-back
-        - /zero-one-data-structure-2020-1
-        - /zero-one-algorithm-2019-2
-        - /zero-one-c-basics-2019-2
-        - /jpg-jpeg-png
-        - /zero-one-c-basics-2019-1
-    - id: about
-      title: 소개
-      posts:
-        - /intro
