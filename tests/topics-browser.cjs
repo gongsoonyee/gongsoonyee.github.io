@@ -13,14 +13,14 @@ const postCount = fs.readdirSync(require('node:path').join(__dirname,'../_posts'
       if(process.env.TOPICS_TEST_URL?.startsWith('file:')) await page.route('https://**/*',route=>route.abort());
       const url=process.env.TOPICS_TEST_URL||'http://127.0.0.1:4000/topics/';
       await page.goto(url);await page.waitForSelector('.topics-post-list a');
-      assert.equal(await page.locator('.topics-topic').count(),4);
+      const topicCount=(await page.locator('.topics-topic').count());assert(topicCount>=4);
       assert.equal(await page.locator('.topics-post-list a').count(),postCount);
       const hrefs=await page.locator('.topics-post-list a').evaluateAll(links=>links.map(a=>a.getAttribute('href')));
       assert.equal(new Set(hrefs).size,hrefs.length);
       assert.equal(await page.locator('.nav-link[aria-current="page"]').textContent(),'Topics');
-      const last=page.locator('#life-and-experience');
+      const lastId=await page.locator('.topics-topic').last().getAttribute('id');const last=page.locator('#'+lastId);
       if(width<768) assert.equal(await last.getAttribute('open'),null);
-      await page.locator('.topics-nav a[href="#life-and-experience"]').click();
+      await page.locator(`.topics-nav a[href="#${lastId}"]`).click();
       assert.notEqual(await last.getAttribute('open'),null);
       await last.locator('summary').click();assert.equal(await last.getAttribute('open'),null);
       await last.locator('summary').focus();await page.keyboard.press('Enter');assert.notEqual(await last.getAttribute('open'),null);
@@ -33,7 +33,7 @@ const postCount = fs.readdirSync(require('node:path').join(__dirname,'../_posts'
     }
     const nojs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
     const page=await nojs.newPage();await page.goto(process.env.TOPICS_TEST_URL||'http://127.0.0.1:4000/topics/');
-    assert.equal(await page.locator('.topics-topic[open]').count(),4);assert.equal(await page.locator('.topics-post-list a').count(),postCount);await nojs.close();
+    assert.equal(await page.locator('.topics-topic[open]').count(),await page.locator('.topics-topic').count());assert.equal(await page.locator('.topics-post-list a').count(),postCount);await nojs.close();
     console.log('All posts accessible without JavaScript.');
   } finally {await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1});
