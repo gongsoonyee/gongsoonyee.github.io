@@ -453,6 +453,7 @@
   groups:
     - id: gt505
       title: "[GT505] 유한요소해석과 최적설계"
+      short_title: 유한요소해석과 최적설계
       sequential: true
       posts:
         - /gt505-01-introduction
@@ -478,6 +479,7 @@
         - /gt505-24-steepest-descent
     - id: re510-intelligent-robot-lab
       title: "[RE510] 지능 로봇 설계 공학 실험"
+      short_title: 지능 로봇 설계 공학 실험
       sequential: true
       posts:
         - /re510-01-manipulator-teleoperation
