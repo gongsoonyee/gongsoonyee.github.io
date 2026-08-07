@@ -5,6 +5,7 @@
     - id: development-tools
       title: 개발 도구
       posts:
+        - /frontend-design-skill-vs-design-apps
         - /visualization-animation-libraries
         - /maigret-osint
         - /vscode-install-setup
