@@ -12,23 +12,48 @@ image: assets/images/2026-08-07-frontend-design-skill-vs-design-apps/ai-slop-pur
 
 ## 들어가며
 
-AI에게 화면을 맡기면 기능은 잘 돌아가는데 디자인은 어디서 본 것 같은 모습이 되기 쉽습니다. 바이브코딩할 때 그냥 만들어 달라고만 하면 위 이미지처럼 너무 흔한 AI slop 디자인이 나오는 경우가 많은 것 같습니다.
+AI에게 화면을 맡기면 기능은 잘 돌아가는데 디자인은 어디서 본 것 같은 모습이 되기 쉽습니다. 바이브코딩할 때 "그냥 만들어 줘"라고만 하면 위 이미지처럼 흔한 AI slop 디자인이 반복해서 나옵니다.
 
 *위 이미지 출처: [LinkedIn - Paul Bakaus](https://www.linkedin.com/posts/paulbakaus_ai-slop-design-tells-design-anti-patterns-ugcPost-7416272382014816256-2cs5/)*
 
-**AI slop design tells**
+## AI slop 디자인이 나오는 이유
 
-The obvious ones:
+바이브코딩을 하다 보면 비슷한 디자인을 자주 발견합니다.
 
-- purple gradients / everything
-- over-used fonts like Inter
+- 보라색이나 핑크색 그라데이션, 과한 그림자, 글래스모피즘 같은 장식
+- 가운데 정렬 히어로, 똑같은 3열 카드 그리드, 카드 안에 카드를 넣는 중첩 레이아웃
+- 무난한 산세리프와 흔히 쓰이는 디스플레이 폰트, 추상적인 찬사와 이모지가 많은 카피
 
-이런 티를 줄이는 방법은 크게 두 가지입니다.
+이처럼 익숙한 선택이 반복되는 디자인을 AI slop이라고 부릅니다.
+
+그럼 AI slop 디자인은 왜 나올까요? 다양한 추론이 있지만, 프론트엔드 생태계의 기본값과 AI가 학습한 코드의 분포가 함께 영향을 줬다는 설명이 설득력 있습니다.
+
+### 1. Tailwind UI의 기본 색상
+
+2020년경 Tailwind CSS의 공식 컴포넌트 라이브러리인 Tailwind UI가 공개됐을 때, 예제 버튼에는 `bg-indigo-500`이 자주 쓰였습니다. 당시 인디고와 보라색 계열은 세련된 테크 기업의 브랜드 화면에서 자주 보였고, 예제에 넣기에도 무난한 색이었습니다.
+
+Tailwind CSS를 만든 Adam Wathan은 2025년 8월 X에 다음과 같이 썼습니다.
+
+> I'd like to formally apologize for making every button in Tailwind UI `bg-indigo-500` five years ago, leading to every AI generated UI on earth also being indigo.
+
+이 글은 인디고 하나만으로 AI 생성 화면을 설명하는 연구 결과가 아닙니다. 다만 하나의 컴포넌트 라이브러리에서 반복된 기본값이 수많은 예제와 프로젝트에 퍼지는 과정을 보여 줍니다.
+
+### 2. 학습 데이터의 분포 수렴
+
+개발자는 튜토리얼과 오픈소스 예제의 코드를 그대로 가져와 쓰는 경우가 많습니다. `bg-indigo-500`을 다른 색으로 바꾸지 않은 코드가 GitHub와 웹에 반복해서 올라가면서, 특정 색상과 카드 레이아웃이 프론트엔드 코드에서 흔한 선택이 됐습니다.
+
+Claude나 GPT 같은 대규모 언어 모델은 이런 웹의 코드를 학습합니다. 사용자가 별다른 디자인 기준 없이 "웹사이트를 만들어 줘"라고 요청하면, 모델은 학습 데이터에서 자주 등장하고 무난하게 작동하는 선택을 조합합니다. 그 결과 Inter 같은 익숙한 폰트, 둥근 카드, 보라색이나 인디고 계열의 그라데이션이 함께 나옵니다.
+
+모델에 보라색을 좋아하는 미학적 취향이 있어서가 아닙니다. 제약이 적은 요청에서 학습 데이터의 빈도가 높은 선택으로 수렴하기 때문입니다.
+
+## 그럼 이걸 해결하기 위한 방법은 어떤 게 있을까요?
+
+생성 전에 디자인 방향을 정하고, 결과를 보면서 수정할 환경을 갖추면 이런 반복을 줄일 수 있습니다. 방법은 두 가지입니다.
 
 1. 쓰던 코딩 에이전트에 디자인 스킬을 얹는 방법
 2. 디자인 작업에 맞춰 하네스가 갖춰진 앱을 쓰는 방법
 
-Claude 쪽에서는 1번이 Anthropic이 공개한 frontend-design 스킬이고, 2번은 Claude Design과 오픈소스 Open Design입니다.
+Claude 쪽에서는 첫 번째가 Anthropic이 공개한 frontend-design 스킬이고, 두 번째는 Claude Design과 오픈소스 Open Design입니다.
 
 ## 1. frontend-design 스킬
 
@@ -90,5 +115,6 @@ Open Design은 2026년 4월 말에 나온 오픈소스(Apache-2.0) 프로젝트�
 
 - [anthropics/skills - frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)
 - [Improving frontend design through Skills - Claude](https://claude.com/blog/improving-frontend-design-through-skills)
+- [Adam Wathan on X](https://x.com/adamwathan/status/1953510802159219096)
 - [Claude Design](https://claude.com/product/design)
 - [nexu-io/open-design](https://github.com/nexu-io/open-design)
