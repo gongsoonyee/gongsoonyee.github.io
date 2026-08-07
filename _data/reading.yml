@@ -27,27 +27,6 @@
       posts:
         - /icml-2026-review
         - /iclr-2027-submission-cap
-        - /icaiic-2025-excellent-paper-award
-    - id: papers
-      title: 논문과 발표
-      posts:
-        - /iclr-2025-adaptive-transformer-programs
-        - /rag-anything
-        - /llms-in-robotics-trend
-        - /ijcai-2024-multi-uav-nlu
-        - /aaai-24-student-program-ocr-bert
-        - /practical-ai-conference-2022-poster
-    - id: paper-reviews
-      title: 논문 리뷰와 세미나 발표
-      posts:
-        - /paper-review-diffcse
-        - /paper-review-llm2vec
-        - /llm-model-roadmap
-        - /paper-review-language-conditioned-imitation-learning
-        - /hf-krew-nlp-course-question-answering
-        - /paper-review-g2o
-        - /paper-review-dqn
-        - /paper-review-lora
     - id: projects
       title: 연구 연수와 프로젝트
       posts:
@@ -55,6 +34,31 @@
         - /abacus-smart-contract-demand-forecast
         - /etri-winter-research-intern
         - /kisti-paper-fulltext-data
+- id: papers-topic
+  title: 논문
+  description: 읽고 정리한 논문 리뷰와 직접 참여한 논문·발표
+  groups:
+    - id: paper-reviews
+      title: 논문 리뷰
+      posts:
+        - /paper-review-diffcse
+        - /paper-review-llm2vec
+        - /paper-review-language-conditioned-imitation-learning
+        - /paper-review-g2o
+        - /paper-review-dqn
+        - /paper-review-lora
+    - id: papers
+      title: 발표
+      posts:
+        - /icaiic-2025-excellent-paper-award
+        - /iclr-2025-adaptive-transformer-programs
+        - /rag-anything
+        - /llms-in-robotics-trend
+        - /ijcai-2024-multi-uav-nlu
+        - /aaai-24-student-program-ocr-bert
+        - /practical-ai-conference-2022-poster
+        - /llm-model-roadmap
+        - /hf-krew-nlp-course-question-answering
 - id: development-tools
   title: 개발 도구와 블로그
   description: 직접 써보고 설정한 개발 도구와 블로그 기록
