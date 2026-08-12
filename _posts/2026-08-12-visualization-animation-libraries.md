@@ -4,6 +4,7 @@ title: "[AI·도구] 웹을 움직이게 만드는 시각화 라이브러리 3�
 categories: [ AI, Development ]
 tags: [ 프론트엔드, JavaScript, UI 디자인 ]
 cover: "차트는 bklit UI, 인터랙션은 Motion, 연출은 anime.js"
+image: assets/images/2026-08-12-visualization-animation-libraries/bklit-ui.png
 ---
 
 2026년 8월 12일 · @gongsoonyee
@@ -31,6 +32,10 @@ bklit UI는 React용 오픈소스 차트 라이브러리입니다. 처음 보면
 일반적인 차트 라이브러리는 npm으로 설치해서 정해진 옵션만 바꿔 쓰잖아요. bklit UI는 **shadcn/ui처럼 차트의 소스 코드 자체를 내 프로젝트로 복사**해 줍니다. 그래서 마음에 안 드는 부분이 있으면 코드를 직접 고치면 끝이에요.
 
 내부적으로는 그리기는 visx, 애니메이션은 Motion이 담당하고 있어서 기본 디자인과 움직임이 꽤 세련됐습니다. Line, Area, Bar, Pie, Ring, Radar, Sankey, Candlestick 등 웬만한 차트는 다 있어요.
+
+![bklit UI 공식 소개 이미지]({{ '/assets/images/2026-08-12-visualization-animation-libraries/bklit-ui.png' | relative_url }})
+
+*출처: bklit/bklit-ui 저장소, MIT License*
 
 ### 세팅하기
 
@@ -86,6 +91,10 @@ GitHub: [github.com/motiondivision/motion](https://github.com/motiondivision/mot
 이름이 낯설다면, **Framer Motion**이라고 하면 아실 거예요. Framer에서 독립하면서 이름이 Motion으로 바뀌었고, 지금은 React뿐 아니라 바닐라 JS와 Vue에서도 쓸 수 있습니다.
 
 Motion의 핵심은 **스프링 물리**입니다. 애니메이션 시간이나 곡선을 일일이 정하지 않아도 실제 물체처럼 탄력 있게 움직여요. 그래서 "뭔가 어색한데 뭐가 문제인지 모르겠는" 애니메이션이 잘 안 나옵니다.
+
+![Motion 공식 사이트 대표 이미지]({{ '/assets/images/2026-08-12-visualization-animation-libraries/motion.png' | relative_url }})
+
+*출처: motion.dev*
 
 ### 세팅하기
 
@@ -144,6 +153,10 @@ Motion이 "사용자 행동에 반응하는" 애니메이션에 강하다면, an
 CSS, SVG, DOM 속성, 심지어 일반 JS 객체 값까지 움직일 수 있고, 프레임워크와 상관없이 쓸 수 있습니다.
 
 한 가지 꼭 알아둘 점은, **현재 v4이고 v3과 문법이 완전히 다르다**는 겁니다. 검색해서 나오는 `anime({ targets: ... })` 형태의 예제는 대부분 옛날 버전이라 v4에서는 동작하지 않아요.
+
+![anime.js 공식 사이트 대표 이미지]({{ '/assets/images/2026-08-12-visualization-animation-libraries/animejs.png' | relative_url }})
+
+*출처: animejs.com*
 
 ### 세팅하기
 
