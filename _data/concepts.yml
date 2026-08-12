@@ -6,11 +6,11 @@
   posts: [aiot-korea-exhibition, nvidia-dli-anomaly-detection]
 - id: llm
   label: "LLM"
-  posts: [knowledge-graph-indexing-methods, andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, ollama-vs-vllm, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec, llms-in-robotics-trend, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features]
+  posts: [knowledge-graph-indexing-methods, andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, ollama-vs-vllm, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec, llms-in-robotics-trend, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features, graphify-code-knowledge-graph]
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
-  posts: [icml-2026-review, lipcoding-contest, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review, google-stitch-ui-design, design-md-ai-design-system]
+  posts: [icml-2026-review, lipcoding-contest, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review, google-stitch-ui-design, design-md-ai-design-system, graphify-code-knowledge-graph]
   related: [llm]
 - id: claude
   label: "Claude"
@@ -114,7 +114,7 @@
   related: [github_pages]
 - id: open_source
   label: "오픈소스"
-  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, rag-anything, pseudo-lab-hf-krew-translation-kickoff, github-awesome-lists, gitdiagram]
+  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, rag-anything, pseudo-lab-hf-krew-translation-kickoff, github-awesome-lists, gitdiagram, graphify-code-knowledge-graph]
 - id: terminal
   label: "터미널·zsh"
   posts: [mac-terminal-alias]
