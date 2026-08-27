@@ -10,7 +10,7 @@
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
-  posts: [icml-2026-review, lipcoding-contest, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review]
+  posts: [icml-2026-review, lipcoding-contest, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review, google-stitch-ui-design]
   related: [llm]
 - id: claude
   label: "Claude"
@@ -56,7 +56,7 @@
   related: [security]
 - id: frontend
   label: "프론트엔드"
-  posts: [visualization-animation-libraries, shadcn-ui-vs-daangn-seed, mini-games-daily-puzzles, assci-art, planet-merge-game, vcard-qr-maker, boj-workbook-progress]
+  posts: [visualization-animation-libraries, shadcn-ui-vs-daangn-seed, mini-games-daily-puzzles, assci-art, planet-merge-game, vcard-qr-maker, boj-workbook-progress, google-stitch-ui-design]
 - id: javascript
   label: "JavaScript"
   posts: [visualization-animation-libraries, mini-games-daily-puzzles, assci-art, planet-merge-game, vcard-qr-maker, boj-workbook-progress]
@@ -67,7 +67,7 @@
   related: [javascript]
 - id: design_system
   label: "디자인 시스템"
-  posts: [shadcn-ui-vs-daangn-seed]
+  posts: [shadcn-ui-vs-daangn-seed, google-stitch-ui-design]
   related: [frontend]
 - id: shadcn
   label: "shadcn/ui"
