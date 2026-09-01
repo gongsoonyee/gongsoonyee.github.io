@@ -11,6 +11,7 @@
         - /vscode-extension-recommendations
         - /jupyter-notebook-install-guide
         - /google-stitch-ui-design
+        - /design-md-ai-design-system
     - id: dev-logs
       title: "[개발기] 직접 만든 게임과 도구"
       posts:
