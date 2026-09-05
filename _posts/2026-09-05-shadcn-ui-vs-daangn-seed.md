@@ -1,6 +1,6 @@
 ---
 layout: post
-title: '[AI·도구] shadcn/ui vs 당근 SEED: "해줘"로 만든 밋밋한 화면을 예쁘게 바꾸는 디자인 세팅'
+title: '[Design] shadcn/ui vs 당근 SEED: "해줘"로 만든 밋밋한 화면을 예쁘게 바꾸는 디자인 세팅'
 categories: [ Design, AI ]
 tags: [ 프론트엔드, UI 디자인, AI 에이전트 ]
 image: assets/images/2026-09-05-shadcn-ui-vs-daangn-seed/shadcn-ui-superbig.png
