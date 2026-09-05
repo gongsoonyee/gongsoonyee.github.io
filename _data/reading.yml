@@ -12,6 +12,7 @@
         - /jupyter-notebook-install-guide
         - /google-stitch-ui-design
         - /design-md-ai-design-system
+        - /shadcn-ui-vs-daangn-seed
     - id: dev-logs
       title: "[개발기] 직접 만든 게임과 도구"
       posts:
@@ -190,7 +191,6 @@
         - /pickle-ai-agent-review
         - /aiot-korea-exhibition
         - /coding-agent-skills
-        - /shadcn-ui-vs-daangn-seed
         - /orca-multi-agent-guide
         - /andrej-karpathy-skills
         - /ollama-vs-vllm
