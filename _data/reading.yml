@@ -873,6 +873,7 @@
         - /claude-code-security-skills
         - /ast-call-graph-mcp
         - /ai-agent-terminal-workspace
+        - /artex-ai-penetration-testing
 
     - id: tips
       title: "[팁·노트] 기술 노트·개발 도구·팁"

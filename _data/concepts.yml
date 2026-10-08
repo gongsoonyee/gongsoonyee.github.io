@@ -10,7 +10,7 @@
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
-  posts: [icml-2026-review, lipcoding-contest, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review, google-stitch-ui-design, design-md-ai-design-system, graphify-code-knowledge-graph, browser-use-agent-aside, acl-2025-review, iclr-2026-review]
+  posts: [icml-2026-review, lipcoding-contest, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review, google-stitch-ui-design, design-md-ai-design-system, graphify-code-knowledge-graph, browser-use-agent-aside, acl-2025-review, iclr-2026-review, artex-ai-penetration-testing]
   related: [llm]
 - id: claude
   label: "Claude"
@@ -40,7 +40,7 @@
   posts: [mac-terminal-alias, andrej-karpathy-skills, pickle-ai-agent-review, vcard-qr-maker, vscode-install-setup, vscode-extension-recommendations, github-actions-queued-status, github-actions-failure-diagnosis, windows-mac-key-remap, obsidian-install-sync, browser-use-agent-aside]
 - id: security
   label: "보안"
-  posts: [nvidia-dli-anomaly-detection-03-gan, maigret-osint, coding-agent-skills, paper-review-adversarial-evasion-llm, claude-code-security-skills]
+  posts: [nvidia-dli-anomaly-detection-03-gan, maigret-osint, coding-agent-skills, paper-review-adversarial-evasion-llm, claude-code-security-skills, artex-ai-penetration-testing]
   related: [code_quality]
 - id: osint
   label: "OSINT"
@@ -114,7 +114,7 @@
   related: [github_pages]
 - id: open_source
   label: "오픈소스"
-  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, rag-anything, pseudo-lab-hf-krew-translation-kickoff, github-awesome-lists, gitdiagram, graphify-code-knowledge-graph, mermaid-diagram, papers-with-code, papers-with-code-closure]
+  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, rag-anything, pseudo-lab-hf-krew-translation-kickoff, github-awesome-lists, gitdiagram, graphify-code-knowledge-graph, mermaid-diagram, papers-with-code, papers-with-code-closure, artex-ai-penetration-testing]
 - id: terminal
   label: "터미널·zsh"
   posts: [mac-terminal-alias]
