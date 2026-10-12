@@ -10,7 +10,7 @@
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
-  posts: [icml-2026-review, lipcoding-contest, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review, google-stitch-ui-design, design-md-ai-design-system, graphify-code-knowledge-graph]
+  posts: [icml-2026-review, lipcoding-contest, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review, google-stitch-ui-design, design-md-ai-design-system, graphify-code-knowledge-graph, browser-use-agent-aside]
   related: [llm]
 - id: claude
   label: "Claude"
@@ -37,7 +37,7 @@
   posts: [andrej-karpathy-skills, coding-agent-skills]
 - id: productivity
   label: "개발 생산성"
-  posts: [mac-terminal-alias, andrej-karpathy-skills, pickle-ai-agent-review, vcard-qr-maker, vscode-install-setup, vscode-extension-recommendations, github-actions-queued-status, github-actions-failure-diagnosis, windows-mac-key-remap, obsidian-install-sync]
+  posts: [mac-terminal-alias, andrej-karpathy-skills, pickle-ai-agent-review, vcard-qr-maker, vscode-install-setup, vscode-extension-recommendations, github-actions-queued-status, github-actions-failure-diagnosis, windows-mac-key-remap, obsidian-install-sync, browser-use-agent-aside]
 - id: security
   label: "보안"
   posts: [nvidia-dli-anomaly-detection-03-gan, maigret-osint, coding-agent-skills, paper-review-adversarial-evasion-llm]
