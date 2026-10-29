@@ -527,6 +527,7 @@
         - /web-performance-lcp-fid
         - /react-flow
         - /npm-commands
+        - /pele-mermaid-renderer
     - id: security
       title: "[보안] 웹·AI 보안"
       posts:
