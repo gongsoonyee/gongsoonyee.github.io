@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[boj] BOJ is Back"
+title: "[일상] BOJ is Back"
 description: "성인 교육 콘텐츠 기업 데이원컴퍼니가 지난 2026년 4월 28일 서비스가 종료되었던 알고리즘 학습 플랫폼 백준 온라인 저지(BOJ)를 인수했습니다. 당초 2026년 10월 26일 재오픈을 목표로 데이터 이관 등을 진행했으나, PHP 보안 취약점(PHP2Shell) 이슈에 따른 전체적인 보안 점검 및 안정성 확보를..."
 date: 2026-11-17 12:00:00 +0900
 categories: [ Essay ]
