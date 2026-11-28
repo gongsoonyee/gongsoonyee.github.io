@@ -5,6 +5,7 @@ date: 2026-11-28 12:00:00 +0900
 description: "스모크·새니티·회귀 테스트부터 성능·부하·보안 테스트까지 자주 사용하는 소프트웨어 테스트 유형과 혼동하기 쉬운 차이를 정리했습니다."
 categories: [Development]
 tags: [개발 기초, 코드 품질]
+image: assets/images/2026-11-28-software-testing-types/software-test-types-by-purpose.png
 ---
 
 2026년 11월 28일 · @gongsoonyee
