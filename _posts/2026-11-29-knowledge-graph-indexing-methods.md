@@ -5,6 +5,7 @@ date: 2026-11-29 12:00:00 +0900
 description: "Kafka 복제 장애를 다룬 짧은 글 세 편을 예제로, 태그 그래프와 KGGen·AutoSchemaKG·MS GraphRAG·LightRAG·fast-graphrag·HippoRAG 2가 노드와 엣지를 어떻게 다르게 만드는지 정리했습니다."
 categories: [ AI, Study ]
 tags: [ LLM, 자연어 처리 ]
+image: assets/images/2026-11-29-knowledge-graph-indexing-methods/hipporag2-method.png
 ---
 
 2026년 11월 29일 · @gongsoonyee
@@ -214,6 +215,10 @@ MS GraphRAG 논문에서는 LLM이 엔티티와 관계를 찾고 각각의 설�
 
 LightRAG도 엔티티와 관계를 추출한다. 논문에서 엔티티는 이름을 검색 키로 쓰고, 관계에는 검색 키와 설명을 붙인다. 질의에서 뽑은 구체적인 단서는 엔티티 후보에, 넓은 주제 단서는 관계 후보에 매칭한 뒤 검색된 요소의 한 홉 이웃을 가져온다.
 
+![LightRAG의 전체 구조. 그래프 기반 인덱싱과 이중 수준 검색으로 이루어진다]({{ '/assets/images/2026-11-29-knowledge-graph-indexing-methods/lightrag-architecture.png' | relative_url }})
+
+*출처: Guo et al., 2024, Fig. 1 (HKUDS/LightRAG 저장소, MIT License)*
+
 | 그래프 요소 | 검색 키 예시 | 연결된 맥락 |
 |---|---|---|
 | orders 토픽 노드 | orders | 복제 대상 토픽 |
@@ -242,6 +247,10 @@ Circlemind의 fast-graphrag는 공식 저장소에서 도메인 설명, 예시 �
 ## HippoRAG 2 · 원문 문단도 그래프의 노드가 된다
 
 HippoRAG 2에서 가장 눈에 띈 부분은 원문 문단이 노드라는 점이다. 그래프에 있는 선도 세 가지 의미를 갖는다. 트리플에서 나온 **사실 관계**, 임베딩 유사도 기준으로 만든 **구절 간 연결**, 문단에서 어떤 구절을 추출했는지 나타내는 **contains 연결**이다.
+
+![HippoRAG 2의 오프라인 인덱싱과 온라인 검색 과정]({{ '/assets/images/2026-11-29-knowledge-graph-indexing-methods/hipporag2-method.png' | relative_url }})
+
+*출처: OSU-NLP-Group/HippoRAG 저장소, MIT License*
 
 | 시작 노드 | 엣지 | 도착 노드 | 선의 의미 |
 |---|---|---|---|
