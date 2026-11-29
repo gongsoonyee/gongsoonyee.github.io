@@ -17,6 +17,7 @@
     - id: tech-notes
       title: 기술 노트
       posts:
+        - /knowledge-graph-indexing-methods
         - /visualization-animation-libraries
         - /github-achievements
         - /github-awesome-lists
