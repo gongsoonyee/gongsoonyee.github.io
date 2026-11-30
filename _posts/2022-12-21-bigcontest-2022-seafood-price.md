@@ -4,7 +4,7 @@ title: "2022 빅콘테스트 데이터활용아이디어리그 최우수상 수�
 date: 2022-12-21 18:00:00 +0900
 description: "제10회 2022 빅콘테스트 데이터활용아이디어리그 지정주제부문에서 수산물 수입가격 예측으로 최우수상(한국지능정보사회진흥원장상)을 받은 기록."
 categories: [ Study ]
-tags: [ 데이터 분석, 대회·행사, 후기 ]
+tags: [ 데이터 분석, 대회·행사, 후기, 대학교 ]
 image: assets/images/2022-12-21-bigcontest-2022-seafood-price/award.png
 ---
 
