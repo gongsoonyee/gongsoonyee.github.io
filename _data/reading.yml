@@ -39,6 +39,18 @@
       title: 블로그 운영
       posts:
         - /github-pages-is-a-dev-domain
+        - /google-search-console-github-pages
+    - id: blog-builds
+      title: 블로그에 직접 만든 도구와 게임
+      posts:
+        - /assci-art
+        - /mini-games-daily-puzzles
+    - id: dev-basics
+      title: 개발 기초와 팁
+      posts:
+        - /git-vs-github
+        - /mac-terminal-alias
+        - /csv-utf8-bom-excel
 - id: life-and-experience
   title: 경험과 회고
   description: 참여하고, 공부하고, 돌아보며 남긴 이야기
@@ -53,6 +65,7 @@
       title: 공부와 회고
       posts:
         - /adsp-50-pass-review
+        - /palantir-foundry-basics
         - /baekjoon-service-end
         - /boj-is-back
     - id: about
