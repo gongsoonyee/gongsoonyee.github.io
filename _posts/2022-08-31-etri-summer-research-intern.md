@@ -4,7 +4,7 @@ title: "ETRI 하계연구연수생: 생활 가전 AI 서비스 데이터 플랫�
 date: 2022-08-31 12:00:00 +0900
 description: "한국전자통신연구원(ETRI) 지능제조융합연구실 하계연구연수생으로 가전 센싱 데이터 분석, Metabase UI, Kubeflow 모델 서빙을 다룬 기록."
 categories: [ Research ]
-tags: [ 데이터 분석, 연구 ]
+tags: [ 데이터 분석, 연구, 인턴 ]
 ---
 
 2022년 8월 31일 · @gongsoonyee
