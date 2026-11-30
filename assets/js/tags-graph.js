@@ -31,25 +31,45 @@
     return Object.assign({}, post, { type: 'post', radius: 5 });
   });
   var postsById = new Map(postNodes.map(function (post) { return [post.id, post]; }));
-  var tagNodes = graphData.tags.map(function (tag) {
-    var relatedPosts = tag.posts.map(function (id) { return postsById.get(id); }).filter(Boolean);
-    return Object.assign({}, tag, {
-      type: 'tag',
-      posts: relatedPosts
+  // "tags" draws tag-post links; "concepts" draws concept-post links plus concept-concept relations.
+  // Both kinds of keyword node use type 'tag' so layouts, sizing and labels work unchanged.
+  var graphSource = 'tags';
+  var tagNodes, nodes, edges, maximumDegree;
+  function buildGraph(source) {
+    graphSource = source;
+    var keywords = source === 'concepts' ? (graphData.concepts || []) : graphData.tags;
+    tagNodes = keywords.map(function (tag) {
+      var relatedPosts = tag.posts.map(function (id) { return postsById.get(id); }).filter(Boolean);
+      return Object.assign({}, tag, { type: 'tag', posts: relatedPosts });
     });
-  });
-  var nodes = tagNodes.concat(postNodes);
-  var edges = [];
-  tagNodes.forEach(function (tag) {
-    tag.posts.forEach(function (post) {
-      edges.push({ source: tag, target: post });
+    nodes = tagNodes.concat(postNodes);
+    edges = [];
+    tagNodes.forEach(function (tag) {
+      tag.posts.forEach(function (post) {
+        edges.push({ source: tag, target: post });
+      });
     });
-  });
-  nodes.forEach(function (node) { node.degree = 0; });
-  edges.forEach(function (edge) {
-    edge.source.degree += 1;
-    edge.target.degree += 1;
-  });
+    var keywordsById = new Map(tagNodes.map(function (tag) { return [tag.id, tag]; }));
+    tagNodes.forEach(function (tag) {
+      tag.relatedConcepts = [];
+    });
+    tagNodes.forEach(function (tag) {
+      (tag.related || []).forEach(function (id) {
+        var other = keywordsById.get(id);
+        if (!other) return;
+        edges.push({ source: tag, target: other, relation: true });
+        tag.relatedConcepts.push(other);
+        other.relatedConcepts.push(tag);
+      });
+    });
+    nodes.forEach(function (node) { node.degree = 0; });
+    edges.forEach(function (edge) {
+      edge.source.degree += 1;
+      edge.target.degree += 1;
+    });
+    maximumDegree = Math.max.apply(null, nodes.map(function (node) { return node.degree; }));
+  }
+  buildGraph('tags');
   var nodeSize = { min: 6, max: 8 };
   function applyNodeSizes() {
     ['tag', 'post'].forEach(function (type) {
@@ -65,7 +85,6 @@
     });
   }
   applyNodeSizes();
-  var maximumDegree = Math.max.apply(null, nodes.map(function (node) { return node.degree; }));
   if (!nodes.length) {
     console.error('The tags graph contains no nodes.');
     return;
@@ -277,7 +296,9 @@
         ? (isRelated ? 'rgba(77, 134, 101, 0.72)' : 'rgba(151, 160, 153, 0.1)')
         : 'rgba(133, 145, 137, 0.34)';
       context.lineWidth = isRelated ? 1.5 : 1;
+      context.setLineDash(edge.relation ? [5, 4] : []);
       context.stroke();
+      context.setLineDash([]);
     });
 
     nodes.forEach(function (node) {
@@ -413,11 +434,20 @@
         });
       popoverContent.appendChild(list);
 
-      var allPosts = document.createElement('a');
-      allPosts.className = 'tags-graph-popover-all';
-      allPosts.href = node.href;
-      allPosts.textContent = '전체 글 보기 ↗';
-      popoverContent.appendChild(allPosts);
+      if (node.relatedConcepts && node.relatedConcepts.length) {
+        var relatedSummary = document.createElement('p');
+        relatedSummary.className = 'tags-graph-popover-summary';
+        relatedSummary.textContent = '관련 개념: ' + node.relatedConcepts.map(function (other) { return other.label; }).join(', ');
+        popoverContent.appendChild(relatedSummary);
+      }
+
+      if (node.href) {
+        var allPosts = document.createElement('a');
+        allPosts.className = 'tags-graph-popover-all';
+        allPosts.href = node.href;
+        allPosts.textContent = '전체 글 보기 ↗';
+        popoverContent.appendChild(allPosts);
+      }
     } else {
       var date = document.createElement('p');
       date.className = 'tags-graph-popover-summary';
@@ -678,6 +708,20 @@
       }
     });
   });
+
+  var sourceSelect = document.getElementById('tags-graph-source');
+  var legendKeyword = graphView.querySelector('.tags-graph-legend .tag-node-key');
+  if (sourceSelect) {
+    sourceSelect.addEventListener('change', function () {
+      buildGraph(sourceSelect.value);
+      nodes.forEach(seedPosition);
+      applyNodeSizes();
+      if (legendKeyword && legendKeyword.nextSibling) {
+        legendKeyword.nextSibling.textContent = sourceSelect.value === 'concepts' ? '개념 (점선: 개념 간 관계)' : '태그';
+      }
+      relayout(layoutSelect.value);
+    });
+  }
 
   layoutSelect.addEventListener('change', function () {
     relayout(layoutSelect.value);

@@ -1,0 +1,221 @@
+# Concept graph for the tags page "개념" view.
+# Each concept lists the posts that cover it (post slugs) and related concepts (concept ids).
+# When adding a post, add its slug to the concepts it covers (or add a new concept).
+- id: ai
+  label: "인공지능"
+  posts: [aiot-korea-exhibition]
+- id: llm
+  label: "LLM"
+  posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap]
+  related: [ai, peer_review]
+- id: ai_agent
+  label: "AI 에이전트"
+  posts: [icml-2026-review, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review]
+  related: [llm]
+- id: claude
+  label: "Claude"
+  posts: [claude-customer-support-agent]
+  related: [llm]
+- id: claude_code
+  label: "Claude Code"
+  posts: [andrej-karpathy-skills, orca-multi-agent-guide, coding-agent-skills]
+  related: [claude, ai_agent]
+- id: codex
+  label: "Codex"
+  posts: [orca-multi-agent-guide]
+  related: [ai_agent]
+- id: orca
+  label: "Orca"
+  posts: [orca-multi-agent-guide]
+  related: [ai_agent]
+- id: agent_skills
+  label: "에이전트 스킬"
+  posts: [andrej-karpathy-skills, coding-agent-skills]
+  related: [ai_agent, code_quality, productivity]
+- id: code_quality
+  label: "코드 품질·리뷰"
+  posts: [andrej-karpathy-skills, coding-agent-skills]
+- id: productivity
+  label: "개발 생산성"
+  posts: [mac-terminal-alias, andrej-karpathy-skills, pickle-ai-agent-review]
+- id: security
+  label: "보안"
+  posts: [maigret-osint, coding-agent-skills]
+  related: [code_quality]
+- id: osint
+  label: "OSINT"
+  posts: [maigret-osint]
+  related: [security]
+- id: maigret
+  label: "Maigret"
+  posts: [maigret-osint]
+  related: [osint]
+- id: privacy
+  label: "개인정보"
+  posts: [maigret-osint, pickle-ai-agent-review]
+  related: [security]
+- id: frontend
+  label: "프론트엔드"
+  posts: [visualization-animation-libraries, shadcn-ui-vs-daangn-seed, mini-games-daily-puzzles, assci-art]
+- id: javascript
+  label: "JavaScript"
+  posts: [visualization-animation-libraries, mini-games-daily-puzzles, assci-art]
+  related: [frontend]
+- id: canvas
+  label: "Canvas"
+  posts: [assci-art]
+  related: [javascript]
+- id: design_system
+  label: "디자인 시스템"
+  posts: [shadcn-ui-vs-daangn-seed]
+  related: [frontend]
+- id: shadcn
+  label: "shadcn/ui"
+  posts: [shadcn-ui-vs-daangn-seed]
+  related: [design_system, seed]
+- id: seed
+  label: "당근 SEED"
+  posts: [shadcn-ui-vs-daangn-seed]
+  related: [design_system]
+- id: data_viz
+  label: "데이터 시각화·애니메이션"
+  posts: [visualization-animation-libraries]
+  related: [frontend]
+- id: git
+  label: "Git"
+  posts: [git-vs-github]
+  related: [terminal]
+- id: github
+  label: "GitHub"
+  posts: [git-vs-github, github-pages-jekyll-blog, github-achievements, github-pages-is-a-dev-domain]
+  related: [git, open_source]
+- id: github_pages
+  label: "GitHub Pages"
+  posts: [github-pages-jekyll-blog, github-pages-is-a-dev-domain, mini-games-daily-puzzles, google-search-console-github-pages]
+  related: [github, jekyll]
+- id: jekyll
+  label: "Jekyll"
+  posts: [github-pages-jekyll-blog]
+  related: [static_site]
+- id: static_site
+  label: "정적 사이트"
+  posts: [github-pages-jekyll-blog]
+- id: domain_dns
+  label: "도메인·DNS"
+  posts: [github-pages-is-a-dev-domain]
+  related: [github_pages]
+- id: seo
+  label: "SEO·검색 노출"
+  posts: [google-search-console-github-pages]
+  related: [blog]
+- id: blog
+  label: "블로그 운영"
+  posts: [github-pages-jekyll-blog, github-pages-is-a-dev-domain, google-search-console-github-pages]
+  related: [github_pages]
+- id: open_source
+  label: "오픈소스"
+  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain]
+- id: terminal
+  label: "터미널·zsh"
+  posts: [mac-terminal-alias]
+  related: [productivity]
+- id: macos
+  label: "macOS"
+  posts: [mac-terminal-alias]
+  related: [terminal]
+- id: encoding
+  label: "문자 인코딩(UTF-8·BOM)"
+  posts: [csv-utf8-bom-excel]
+- id: csv_excel
+  label: "CSV·Excel"
+  posts: [csv-utf8-bom-excel]
+  related: [encoding, dbeaver]
+- id: dbeaver
+  label: "DBeaver"
+  posts: [csv-utf8-bom-excel]
+  related: [data_analysis]
+- id: algorithm
+  label: "알고리즘"
+  posts: [hepc-2019-rookie-league, baekjoon-service-end, boj-is-back]
+- id: baekjoon
+  label: "백준 온라인 저지"
+  posts: [hepc-2019-rookie-league, baekjoon-service-end, boj-is-back]
+  related: [algorithm]
+- id: programming_contest
+  label: "프로그래밍 대회"
+  posts: [hepc-2019-rookie-league]
+  related: [algorithm, event_review]
+- id: dp
+  label: "다이나믹 프로그래밍"
+  posts: [hepc-2019-rookie-league]
+  related: [algorithm]
+- id: puzzle_game
+  label: "퍼즐 게임"
+  posts: [mini-games-daily-puzzles]
+  related: [algorithm, seeded_random, javascript]
+- id: seeded_random
+  label: "시드 난수"
+  posts: [mini-games-daily-puzzles]
+- id: conference
+  label: "학회"
+  posts: [icml-2026-review, iclr-2027-submission-cap]
+  related: [peer_review, ml_research]
+- id: icml
+  label: "ICML"
+  posts: [icml-2026-review]
+  related: [conference]
+- id: iclr
+  label: "ICLR"
+  posts: [iclr-2027-submission-cap]
+  related: [conference]
+- id: peer_review
+  label: "피어 리뷰"
+  posts: [icml-2026-review, iclr-2027-submission-cap]
+- id: ml_research
+  label: "머신러닝 연구"
+  posts: [icml-2026-review]
+  related: [ai]
+- id: research_tools
+  label: "연구 도구"
+  posts: [research-tools-for-masters]
+  related: [paper_writing]
+- id: paper_writing
+  label: "논문 작성"
+  posts: [research-tools-for-masters, iclr-2027-submission-cap]
+  related: [peer_review]
+- id: data_analysis
+  label: "데이터 분석"
+  posts: [adsp-50-pass-review, palantir-foundry-basics]
+- id: certification
+  label: "자격증·교육 과정"
+  posts: [adsp-50-pass-review, palantir-foundry-basics]
+  related: [data_analysis]
+- id: palantir_foundry
+  label: "Palantir Foundry"
+  posts: [palantir-foundry-basics]
+  related: [data_platform, ontology]
+- id: ontology
+  label: "온톨로지"
+  posts: [palantir-foundry-basics]
+- id: data_platform
+  label: "데이터 플랫폼"
+  posts: [palantir-foundry-basics]
+  related: [data_analysis]
+- id: aiot
+  label: "AIoT"
+  posts: [aiot-korea-exhibition]
+  related: [ai]
+- id: digital_twin
+  label: "디지털 트윈"
+  posts: [aiot-korea-exhibition]
+  related: [aiot]
+- id: event_review
+  label: "대회·행사 참가"
+  posts: [hepc-2019-rookie-league, claude-customer-support-agent, aiot-korea-exhibition]
+- id: hanyang
+  label: "한양대학교 ERICA"
+  posts: [hepc-2019-rookie-league]
+  related: [programming_contest]
+- id: career
+  label: "경력"
+  posts: [intro]
