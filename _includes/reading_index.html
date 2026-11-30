@@ -1,25 +1,29 @@
 {% capture classified %}|{% for topic in site.data.reading %}{% for group in topic.groups %}{% for post_id in group.posts %}{{ post_id | remove_first: '/' }}|{% endfor %}{% endfor %}{% endfor %}{% endcapture %}
 {% assign unclassified_count = 0 %}{% for entry in site.posts %}{% assign lookup = entry.slug | prepend: '|' | append: '|' %}{% unless classified contains lookup %}{% assign unclassified_count = unclassified_count | plus: 1 %}{% endunless %}{% endfor %}
+{% comment %}Topics, groups and posts are all listed newest first. Sort keys are "latest-post-timestamp:index" strings.{% endcomment %}
+{% capture topic_keys %}{% for topic in site.data.reading %}{% assign latest = '00000000000000' %}{% for group in topic.groups %}{% for post_id in group.posts %}{% assign slug = post_id | remove_first: '/' %}{% assign entry = site.posts | where: 'slug', slug | first %}{% if entry %}{% assign stamp = entry.date | date: '%Y%m%d%H%M%S' %}{% if stamp > latest %}{% assign latest = stamp %}{% endif %}{% endif %}{% endfor %}{% endfor %}{{ latest }}:{{ forloop.index0 }},{% endfor %}{% endcapture %}
+{% assign topic_order = topic_keys | split: ',' | sort | reverse %}
 <main class="topics-page" id="topics" lang="ko">
   <header class="topics-heading"><p class="topics-eyebrow">READ BY TOPIC</p><h1>주제별 글 모음<span>.</span></h1><p>궁금한 주제부터, 연결해서 읽어 보세요.</p><span class="topics-total">{{ site.posts.size }}편의 기록 · {{ site.data.reading.size }}개의 주제</span></header>
   <div class="topics-workspace">
     <nav class="topics-nav" aria-label="주제별로 읽기"><h2>주제별로 읽기</h2>
-      {% for topic in site.data.reading %}<a href="#{{ topic.id }}">{{ topic.title }}</a>{% endfor %}
+      {% for key in topic_order %}{% assign topic_index = key | split: ':' | last | plus: 0 %}{% assign topic = site.data.reading[topic_index] %}<a href="#{{ topic.id }}">{{ topic.title }}</a>{% endfor %}
       {% if unclassified_count > 0 %}<a href="#unclassified">아직 분류하지 않은 글</a>{% endif %}
     </nav>
     <div class="topics-content">
-      {% for topic in site.data.reading %}
+      {% for key in topic_order %}{% assign topic_index = key | split: ':' | last | plus: 0 %}{% assign topic = site.data.reading[topic_index] %}
       {% assign topic_count = 0 %}{% for group in topic.groups %}{% for post_id in group.posts %}{% assign slug = post_id | remove_first: '/' %}{% assign entry = site.posts | where: 'slug', slug | first %}{% if entry %}{% assign topic_count = topic_count | plus: 1 %}{% endif %}{% endfor %}{% endfor %}
+      {% capture group_keys %}{% for group in topic.groups %}{% assign latest = '00000000000000' %}{% for post_id in group.posts %}{% assign slug = post_id | remove_first: '/' %}{% assign entry = site.posts | where: 'slug', slug | first %}{% if entry %}{% assign stamp = entry.date | date: '%Y%m%d%H%M%S' %}{% if stamp > latest %}{% assign latest = stamp %}{% endif %}{% endif %}{% endfor %}{{ latest }}:{{ forloop.index0 }},{% endfor %}{% endcapture %}
+      {% assign group_order = group_keys | split: ',' | sort | reverse %}
       <details class="topics-topic" id="{{ topic.id }}" open>
         <summary><span class="topics-topic-number">0{{ forloop.index }}</span><span><h2>{{ topic.title }}</h2><span class="topics-description">{{ topic.description }}</span></span><span class="topics-count">{{ topic_count }}편</span><span class="topics-chevron" aria-hidden="true"></span></summary>
         <div class="topics-groups">
-          {% for group in topic.groups %}
+          {% for group_key in group_order %}{% assign group_index = group_key | split: ':' | last | plus: 0 %}{% assign group = topic.groups[group_index] %}
           <section class="topics-group" id="{{ group.id }}" aria-labelledby="heading-{{ group.id }}">
-            <h3 id="heading-{{ group.id }}">{{ group.title }}{% if group.sequential %}<small>추천 읽기 순서</small>{% endif %}</h3>
-            <ol class="topics-post-list{% if group.sequential %} is-sequential{% endif %}">
+            <h3 id="heading-{{ group.id }}">{{ group.title }}</h3>
+            <ol class="topics-post-list">
               {% assign group_entries = '' | split: '' %}{% for post_id in group.posts %}{% assign slug = post_id | remove_first: '/' %}{% assign entry = site.posts | where: 'slug', slug | first %}{% if entry %}{% assign group_entries = group_entries | push: entry %}{% endif %}{% endfor %}
-              {% comment %}Sequential groups keep their curated reading order; others list newest first.{% endcomment %}
-              {% unless group.sequential %}{% assign group_entries = group_entries | sort: 'date' | reverse %}{% endunless %}
+              {% assign group_entries = group_entries | sort: 'date' | reverse %}
               {% for entry in group_entries %}<li><a href="{{ entry.url | relative_url }}"><span class="topics-post-title">{{ entry.title | escape }}</span><time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%Y.%m.%d' }}</time><span class="topics-post-arrow" aria-hidden="true">↗</span></a></li>
               {% endfor %}
             </ol>
