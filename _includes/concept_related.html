@@ -1,0 +1,19 @@
+{% comment %}Related posts from the concept graph (_data/concepts.yml): ranked by number of shared concepts, then by date.{% endcomment %}
+{% assign my_concepts = '' | split: '' %}
+{% for concept in site.data.concepts %}{% if concept.posts contains page.slug %}{% assign my_concepts = my_concepts | push: concept %}{% endif %}{% endfor %}
+{% if my_concepts.size > 0 %}
+{% capture hits %}{% for concept in my_concepts %}{% for slug in concept.posts %}{% unless slug == page.slug %}|{{ slug }}|{% endunless %}{% endfor %}{% endfor %}END{% endcapture %}
+{% assign candidate_slugs = hits | remove: 'END' | split: '|' | uniq %}
+{% capture ranked %}{% for slug in candidate_slugs %}{% if slug != '' %}{% assign entry = site.posts | where: 'slug', slug | first %}{% if entry %}{% assign marker = slug | prepend: '|' | append: '|' %}{% assign shared = hits | split: marker | size | minus: 1 %}{{ shared | plus: 100 }}{{ entry.date | date: '%Y%m%d%H%M%S' }}:{{ slug }},{% endif %}{% endif %}{% endfor %}{% endcapture %}
+{% assign ranked_rows = ranked | split: ',' | sort | reverse %}
+{% if ranked_rows.size > 0 %}
+<nav class="topic-related concept-related" aria-label="개념으로 연결된 글">
+  <p>개념 그래프 / 같은 개념을 다루는 글</p>
+  <h2>함께 읽으면 좋은 글</h2>
+  <ul>{% for row in ranked_rows limit: 5 %}{% assign slug = row | split: ':' | last %}{% assign entry = site.posts | where: 'slug', slug | first %}
+    <li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a><small>{% assign shared_labels = '' | split: '' %}{% for concept in my_concepts %}{% if concept.posts contains slug %}{% assign shared_labels = shared_labels | push: concept.label %}{% endif %}{% endfor %}{{ shared_labels | join: ' · ' }}</small></li>
+  {% endfor %}</ul>
+  <a href="{{ '/tags/' | relative_url }}">개념 그래프로 보기 <span aria-hidden="true">↗</span></a>
+</nav>
+{% endif %}
+{% endif %}
