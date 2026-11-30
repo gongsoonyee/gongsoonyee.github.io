@@ -259,3 +259,26 @@
 
 #home-featured .listfeaturedtag a:focus-visible { outline: 3px solid #235b9b; outline-offset: 3px; }
 @media (min-width: 992px) { #home-featured .listfeaturedtag { min-height: 180px; } }
+
+// Markdown tables in posts (rouge line-number tables excluded)
+.article-post table:not(.rouge-table) {
+	display: block;
+	max-width: 100%;
+	overflow-x: auto;
+	margin: 0 0 1.5rem;
+	border-collapse: collapse;
+	font-size: 0.95em;
+}
+
+.article-post table:not(.rouge-table) th,
+.article-post table:not(.rouge-table) td {
+	padding: 0.5rem 0.9rem;
+	border: 1px solid #dee2e6;
+	vertical-align: top;
+}
+
+.article-post table:not(.rouge-table) thead th {
+	background: #f6f7f9;
+	font-weight: 700;
+	white-space: nowrap;
+}
