@@ -4,7 +4,7 @@ title: "팔란티어 파운드리 기초 과정 수료 후기"
 date: 2026-11-26 12:00:00 +0900
 description: "Palantir Learn 파운드리 기초 과정을 수료하며 영상 8개와 별도 리소스의 핵심 내용을 정리하고, 15문항 퀴즈 결과를 기록했다."
 categories: [ Study ]
-tags: [ Palantir, Foundry, 파운드리, 온톨로지, 데이터 플랫폼, 수료 후기 ]
+tags: [ 데이터 분석, 자격증, 후기 ]
 image: assets/images/2026-11-26-palantir-foundry-basics/completion.png
 ---
 

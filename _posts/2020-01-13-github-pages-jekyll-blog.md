@@ -4,7 +4,7 @@ title: "GitHub Pages와 Jekyll 테마로 블로그 시작하기"
 date: 2020-01-13 20:37:00 +0900
 description: "GitHub Pages의 동작 방식을 정리하고, Jekyll 테마 Mediumish를 포크해 username.github.io 블로그를 만들고 설정·글 작성·로컬 미리보기까지 해 본 과정을 기록했다."
 categories: [ Development ]
-tags: [ GitHub Pages, Jekyll, 블로그, 정적 사이트, Mediumish ]
+tags: [ GitHub Pages, 블로그, GitHub ]
 image: assets/images/2020-01-13-github-pages-jekyll-blog/forked-repo.png
 ---
 

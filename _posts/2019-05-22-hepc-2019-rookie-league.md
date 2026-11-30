@@ -4,7 +4,7 @@ title: "2019 HEPC Rookie League 우수상 후기"
 date: 2019-05-22 21:54:00 +0900
 description: "한양대학교 ERICA 프로그래밍 경진대회 2019 HEPC에 소프트웨어융합대학 신입생으로 Rookie League에 개인 참가해 우수상을 받은 후기와, 백준에 공개된 Rookie League 7문제의 풀이 아이디어를 정리했다."
 categories: [ Study ]
-tags: [ HEPC, 프로그래밍 대회, 알고리즘, 백준, 수상 후기, 한양대학교 ERICA ]
+tags: [ 알고리즘, 백준, 대회·행사, 후기 ]
 image: assets/images/2019-05-22-hepc-2019-rookie-league/award-ceremony.png
 ---
 

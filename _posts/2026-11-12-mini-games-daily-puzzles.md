@@ -4,7 +4,7 @@ title: "미니 게임 개발기"
 date: 2026-11-12 13:00:00 +0900
 description: "LinkedIn에서 매일 하던 퍼즐 게임을 블로그에서도 즐길 수 있도록, 날짜를 시드로 매일 새 퍼즐을 만드는 Tango·Shikaku·Zip과 2048을 Mini Games 메뉴에 추가한 과정을 정리했다."
 categories: [ Development ]
-tags: [ 미니게임, 퍼즐, JavaScript, 웹 게임, 시드 난수, GitHub Pages ]
+tags: [ JavaScript, 프론트엔드, GitHub Pages, 알고리즘 ]
 image: assets/images/2026-11-12-mini-games-daily-puzzles/tango-board.png
 ---
 

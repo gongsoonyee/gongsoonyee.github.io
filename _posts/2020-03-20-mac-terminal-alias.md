@@ -4,7 +4,7 @@ title: "맥 터미널 alias로 자주 쓰는 명령어 줄이기"
 date: 2020-03-20 13:25:00 +0900
 description: "맥 터미널(zsh)에서 alias로 긴 명령어를 짧게 줄이는 방법과, 여러 명령어를 &&로 묶어 한 번에 실행하는 방법, Finder에서 바로 터미널을 여는 단축키 설정을 정리했다."
 categories: [ Development ]
-tags: [ macOS, 터미널, zsh, alias, 단축키, 생산성 ]
+tags: [ 개발 기초, 개발 생산성 ]
 ---
 
 2020년 3월 20일 · @gongsoonyee
