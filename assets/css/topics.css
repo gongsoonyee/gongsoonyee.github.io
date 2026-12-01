@@ -69,3 +69,6 @@
 .all-tags-workspace .topics-nav .tags-nav-parent{margin:18px 0 4px;padding:0 12px;font-size:11px;font-weight:700;letter-spacing:.1em;color:#216546}
 .all-tags-workspace .topics-nav h2+.tags-nav-parent{margin-top:4px}
 @media(max-width:767px){.all-tags-group h3{font-size:21px}.all-tags-workspace .topics-nav .tags-nav-parent{grid-column:1/-1;margin:10px 0 2px;padding:0 9px}}
+.tags-graph-legend{flex-wrap:wrap;gap:8px 20px}
+.tags-graph-legend .group-node-key{width:13px;height:13px;background:conic-gradient(#3a6fd8 0 25%,#2f9a74 0 50%,#c2591d 0 75%,#8a4fd0 0)}
+.tags-graph-legend .group-legend[hidden]{display:none}
