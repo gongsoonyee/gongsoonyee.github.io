@@ -240,7 +240,7 @@
   related: [llm, nlp]
 - id: python
   label: "Python"
-  posts: [python]
+  posts: [python, hepc-2019-rookie-league, statistics-ai-contest-2022, abacus-smart-contract-demand-forecast, etri-summer-research-intern, bigcontest-2022-seafood-price, hf-krew-hackathon-2023-aibert]
 - id: music_programming
   label: "음악 프로그래밍(ChucK)"
   posts: [music-programming-chuck]

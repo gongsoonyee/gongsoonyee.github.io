@@ -61,3 +61,11 @@
 .tags-graph-legend .post-node-key{background:#6fa982}
 @media(max-width:900px){.tags-graph-layout{grid-template-columns:minmax(0,1fr) 240px;gap:14px}}
 @media(max-width:767px){.tags-graph-layout{grid-template-columns:1fr}.tags-graph-canvas-wrap{height:65vh;min-height:420px}.tags-graph-layout-control{align-items:stretch;flex-wrap:wrap}.tags-graph-layout-control label{width:100%}.tags-graph-layout-control select{flex:1;min-width:0}}
+.tags-parent{padding-top:34px}
+.tags-parent:first-child{padding-top:0}
+.tags-parent-title{margin:0;padding-bottom:6px;font-size:12px;font-weight:700;letter-spacing:.12em;color:#216546}
+.tags-parent-title+.all-tags-group{border-top:0}
+.all-tags-group h3{margin:0 0 10px;font-size:24px;line-height:1.4;font-weight:700;letter-spacing:-.035em}
+.all-tags-workspace .topics-nav .tags-nav-parent{margin:18px 0 4px;padding:0 12px;font-size:11px;font-weight:700;letter-spacing:.1em;color:#216546}
+.all-tags-workspace .topics-nav h2+.tags-nav-parent{margin-top:4px}
+@media(max-width:767px){.all-tags-group h3{font-size:21px}.all-tags-workspace .topics-nav .tags-nav-parent{grid-column:1/-1;margin:10px 0 2px;padding:0 9px}}

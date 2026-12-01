@@ -20,27 +20,39 @@ permalink: "/tags.html"
     <span class="topics-total">{{ site.tags.size }}개의 키워드 · {{ site.posts.size }}편의 기록</span>
   </header>
   <div class="topics-workspace all-tags-workspace" id="tags-list-view">
+    {% comment %}Tags are listed under the two-level groups in _data/tag_groups.yml; tags not in any group go under "기타".{% endcomment %}
+    {% capture grouped_tags %}|{% for group in site.data.tag_groups %}{% for t in group.tags %}{{ t }}|{% endfor %}{% endfor %}{% endcapture %}
     <nav class="topics-nav" aria-label="키워드 목록">
       <h2>키워드별로 읽기</h2>
-      {% for row in tag_rows %}
-        {% assign parts = row | strip | split: '|' %}
-        {% assign tag_name = parts | last | strip %}
-        {% if tag_name != '' %}<a href="#{{ tag_name | slugify }}">{{ tag_name | escape }}</a>{% endif %}
+      {% for group in site.data.tag_groups %}
+        {% capture group_links %}{% for row in tag_rows %}{% assign parts = row | strip | split: '|' %}{% assign tag_name = parts | last | strip %}{% if tag_name != '' and group.tags contains tag_name %}<a href="#{{ tag_name | slugify }}">{{ tag_name | escape }}</a>{% endif %}{% endfor %}{% endcapture %}
+        {% assign group_links = group_links | strip %}
+        {% if group_links != '' %}<p class="tags-nav-parent">{{ group.name | escape }}</p>{{ group_links }}{% endif %}
       {% endfor %}
+      {% capture other_links %}{% for row in tag_rows %}{% assign parts = row | strip | split: '|' %}{% assign tag_name = parts | last | strip %}{% assign lookup = tag_name | prepend: '|' | append: '|' %}{% if tag_name != '' %}{% unless grouped_tags contains lookup %}<a href="#{{ tag_name | slugify }}">{{ tag_name | escape }}</a>{% endunless %}{% endif %}{% endfor %}{% endcapture %}
+      {% assign other_links = other_links | strip %}
+      {% if other_links != '' %}<p class="tags-nav-parent">기타</p>{{ other_links }}{% endif %}
     </nav>
     <div class="topics-content all-tags-list-view">
-    {% for row in tag_rows %}
-      {% assign parts = row | strip | split: '|' %}
-      {% assign tag_name = parts | last | strip %}
-      {% if tag_name != '' %}
+    {% assign other_group = '' | split: '' %}{% assign other_group = other_group | push: '__other__' %}
+    {% assign list_groups = site.data.tag_groups | concat: other_group %}
+    {% for group in list_groups %}
+      {% capture group_sections %}{% for row in tag_rows %}{% assign parts = row | strip | split: '|' %}{% assign tag_name = parts | last | strip %}{% assign lookup = tag_name | prepend: '|' | append: '|' %}{% if tag_name != '' %}{% if group == '__other__' %}{% if grouped_tags contains lookup %}{% continue %}{% endif %}{% else %}{% unless group.tags contains tag_name %}{% continue %}{% endunless %}{% endif %}
       {% assign tagged_posts = site.tags[tag_name] | sort: 'date' | reverse %}
       <section class="all-tags-group" id="{{ tag_name | slugify }}" aria-labelledby="tag-heading-{{ tag_name | slugify }}">
-        <h2 id="tag-heading-{{ tag_name | slugify }}">{{ tag_name | escape }}</h2>
+        <h3 id="tag-heading-{{ tag_name | slugify }}">{{ tag_name | escape }}</h3>
         <ol class="topics-post-list">
           {% for post in tagged_posts %}
           <li><a href="{{ post.url | relative_url }}"><span class="topics-post-title">{{ post.title | escape }}</span><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y.%m.%d' }}</time><span class="topics-post-arrow" aria-hidden="true">↗</span></a></li>
           {% endfor %}
         </ol>
+      </section>{% endif %}{% endfor %}{% endcapture %}
+      {% assign group_sections = group_sections | strip %}
+      {% if group_sections != '' %}
+      {% if group == '__other__' %}{% assign group_label = '기타' %}{% else %}{% assign group_label = group.name %}{% endif %}
+      <section class="tags-parent" aria-labelledby="tags-parent-{{ forloop.index }}">
+        <h2 class="tags-parent-title" id="tags-parent-{{ forloop.index }}">{{ group_label | escape }}</h2>
+        {{ group_sections }}
       </section>
       {% endif %}
     {% endfor %}
