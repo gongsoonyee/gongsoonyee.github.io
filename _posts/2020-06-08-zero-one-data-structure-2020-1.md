@@ -5,6 +5,7 @@ date: 2020-06-08 20:00:00 +0900
 description: "한양대학교 ERICA 컴퓨터 전공 학회 0&1의 2020년 1학기 자료구조 스터디 백준 그룹 문제집을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 알고리즘, 백준 ]
+image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
 2020년 6월 8일 · @gongsoonyee
