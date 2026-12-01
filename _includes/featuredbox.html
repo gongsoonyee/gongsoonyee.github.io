@@ -36,7 +36,9 @@
                                 {% endif %}
                             </h2>
 
-                            <h4 class="card-text">{{ featured_item.description | default: featured_item.excerpt | strip_html | truncatewords:25 }}</h4>
+                            {% capture featured_byline %}{{ featured_item.date | date: "%Y년 %-m월 %-d일" }} · @gongsoonyee{% endcapture %}
+                            {% assign featured_excerpt = featured_item.excerpt | strip_html | strip | remove_first: featured_byline | strip %}
+                            <h4 class="card-text">{{ featured_item.description | default: featured_excerpt | strip_html | truncatewords:25 }}</h4>
                         </div>
                         <div class="card-footer b-0 bg-white mt-auto">
                             <div class="wrapfooter">
@@ -51,7 +53,7 @@
                                 <span class="author-meta">
                                 <span class="post-name"><a target="_blank" href="{{ author.web }}">{{ author.display_name }}</a></span><br/>
                                 {% endif %}
-                                <span class="post-date"><time datetime="{{ featured_item.date | date: '%Y-%m-%d' }}">{{ featured_item.date | date: '%b %d %Y' }}</time></span>
+                                <span class="post-date"><time datetime="{{ featured_item.date | date: '%Y-%m-%d' }}">{{ featured_item.date | date: "%Y년 %-m월 %-d일" }}</time></span>
                                 </span>
                                 <div class="clearfix"></div>
                             </div>
