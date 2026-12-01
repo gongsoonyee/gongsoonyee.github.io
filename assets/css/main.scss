@@ -306,10 +306,15 @@
 	overflow: hidden;
 }
 
+/* 제목 3줄(1.3rem × 1.25 × 3)과 위아래 여백이 들어가는 높이. 미리보기 문구가 없으면 줄을 비우지 않음 */
 .listrecent .card-body {
 	flex: 0 0 auto;
-	height: 9.5rem;
+	height: 7.5rem;
 	overflow: hidden;
+}
+
+.listrecent h4.card-text:empty {
+	display: none;
 }
 
 .listrecent h2.card-title {
