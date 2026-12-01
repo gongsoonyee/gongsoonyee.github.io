@@ -6,7 +6,7 @@
   posts: [aiot-korea-exhibition, nvidia-dli-anomaly-detection]
 - id: llm
   label: "LLM"
-  posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap]
+  posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, rag-anything]
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
@@ -87,34 +87,30 @@
   related: [terminal]
 - id: github
   label: "GitHub"
-  posts: [git-vs-github, github-pages-jekyll-blog, github-achievements, github-pages-is-a-dev-domain]
+  posts: [git-vs-github, github-pages-jekyll-blog, github-achievements, github-pages-is-a-dev-domain, lab-homepage-renewal]
   related: [git, open_source]
 - id: github_pages
   label: "GitHub Pages"
-  posts: [github-pages-jekyll-blog, github-pages-is-a-dev-domain, mini-games-daily-puzzles, google-search-console-github-pages]
+  posts: [github-pages-jekyll-blog, github-pages-is-a-dev-domain, mini-games-daily-puzzles, google-search-console-github-pages, lab-homepage-renewal]
   related: [github, jekyll]
 - id: jekyll
   label: "Jekyll"
-  posts: [github-pages-jekyll-blog]
+  posts: [github-pages-jekyll-blog, lab-homepage-renewal]
   related: [static_site]
 - id: static_site
   label: "정적 사이트"
-  posts: [github-pages-jekyll-blog]
+  posts: [github-pages-jekyll-blog, lab-homepage-renewal]
 - id: domain_dns
   label: "도메인·DNS"
-  posts: [github-pages-is-a-dev-domain]
+  posts: [github-pages-is-a-dev-domain, lab-homepage-renewal]
   related: [github_pages]
 - id: seo
   label: "SEO·검색 노출"
   posts: [google-search-console-github-pages]
-  related: [blog]
-- id: blog
-  label: "블로그 운영"
-  posts: [github-pages-jekyll-blog, github-pages-is-a-dev-domain, google-search-console-github-pages]
   related: [github_pages]
 - id: open_source
   label: "오픈소스"
-  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, pseudo-lab-hf-krew-8th]
+  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, pseudo-lab-hf-krew-8th, rag-anything]
 - id: terminal
   label: "터미널·zsh"
   posts: [mac-terminal-alias]
@@ -173,11 +169,11 @@
   posts: [icml-2026-review, iclr-2027-submission-cap]
 - id: ml_research
   label: "머신러닝 연구"
-  posts: [icml-2026-review, icaiic-2025-excellent-paper-award, practical-ai-conference-2022-poster, aaai-24-student-program-ocr-bert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs]
+  posts: [icml-2026-review, icaiic-2025-excellent-paper-award, practical-ai-conference-2022-poster, aaai-24-student-program-ocr-bert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything]
   related: [ai]
 - id: grad_school
   label: "대학원"
-  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023, kaist-ccs-pr-team-ta]
+  posts: [research-tools-for-masters, kaist-ccs-course-award, icaiic-2025-excellent-paper-award, ai-education-one-day-class-2023, kaist-ccs-pr-team-ta, lab-homepage-renewal]
   related: [research_tools]
 - id: research_tools
   label: "연구 도구"
@@ -215,17 +211,17 @@
   related: [aiot]
 - id: event_review
   label: "대회·행사 참가"
-  posts: [hepc-2019-rookie-league, claude-customer-support-agent, aiot-korea-exhibition, kaist-ccs-course-award, ossca-2024-hugging-face, bigcontest-2022-seafood-price, barrier-free-app-contest, statistics-ai-contest-2022, microsoft-ai4a-hackathon-2022, nextrise-2023-ai-soccer-education, hf-krew-hackathon-2023-aibert]
+  posts: [hepc-2019-rookie-league, claude-customer-support-agent, aiot-korea-exhibition, kaist-ccs-course-award, ossca-2024-hugging-face, bigcontest-2022-seafood-price, barrier-free-app-contest, statistics-ai-contest-2022, microsoft-ai4a-hackathon-2022, nextrise-2023-ai-soccer-education, hf-krew-hackathon-2023-aibert, music-programming-chuck]
 - id: hanyang
   label: "한양대학교 ERICA"
-  posts: [hepc-2019-rookie-league, barrier-free-app-contest]
+  posts: [hepc-2019-rookie-league, barrier-free-app-contest, music-programming-chuck]
   related: [programming_contest]
 - id: career
   label: "경력"
   posts: [intro]
 - id: nlp
   label: "자연어 처리"
-  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs]
+  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything]
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
@@ -238,3 +234,14 @@
   label: "Hugging Face"
   posts: [hf-krew-hackathon-2023-aibert, pseudo-lab-hf-krew-8th, ossca-2024-hugging-face]
   related: [open_source, nlp]
+- id: rag
+  label: "RAG·검색 증강 생성"
+  posts: [rag-anything]
+  related: [llm, nlp]
+- id: python
+  label: "Python"
+  posts: [python]
+- id: music_programming
+  label: "음악 프로그래밍(ChucK)"
+  posts: [music-programming-chuck]
+  related: [hanyang]

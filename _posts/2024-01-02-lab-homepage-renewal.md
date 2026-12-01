@@ -4,7 +4,7 @@ title: "연구실 홈페이지 리뉴얼하기"
 date: 2024-01-02 12:00:00 +0900
 description: "외부 업체가 운영하던 연구실 홈페이지를 Jekyll과 GitHub Pages로 옮겼습니다. 플랫폼 선택 이유, 멤버·논문·갤러리 페이지 구성, 학교 도메인 연결, 관리용 코드 구조를 정리했습니다."
 categories: [ Development ]
-tags: [ GitHub Pages, Jekyll, 대학원 ]
+tags: [ GitHub Pages, Jekyll, GitHub, 대학원 ]
 image: assets/images/2024-01-02-lab-homepage-renewal/homepage.png
 ---
 

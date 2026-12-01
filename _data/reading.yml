@@ -32,6 +32,7 @@
       title: 논문과 발표
       posts:
         - /iclr-2025-adaptive-transformer-programs
+        - /rag-anything
         - /ijcai-2024-multi-uav-nlu
         - /aaai-24-student-program-ocr-bert
         - /practical-ai-conference-2022-poster
@@ -67,6 +68,8 @@
       title: 개발 기초와 팁
       posts:
         - /git-vs-github
+        - /python
+        - /lab-homepage-renewal
         - /github-achievements
         - /mac-terminal-alias
         - /csv-utf8-bom-excel
@@ -103,6 +106,7 @@
         - /palantir-foundry-basics
         - /nvidia-dli-anomaly-detection
         - /kaist-ccs-course-award
+        - /music-programming-chuck
         - /baekjoon-service-end
         - /boj-is-back
     - id: about

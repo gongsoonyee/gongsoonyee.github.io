@@ -4,7 +4,7 @@ title: "RAG-Anything: 표와 그림까지 검색하는 멀티모달 RAG"
 date: 2025-07-24 12:00:00 +0900
 description: "LightRAG 기반의 오픈소스 멀티모달 RAG 프레임워크 RAG-Anything이 문서를 파싱하고 표·그림·수식을 지식 그래프에 연결하는 방식을 정리하고, LightRAG 논문을 넣어 실행한 사례와 벤치마크 결과를 살펴봤습니다."
 categories: [ AI, Research ]
-tags: [ 자연어 처리, 오픈소스, 논문 ]
+tags: [ LLM, 자연어 처리, 논문, 연구, 오픈소스 ]
 image: assets/images/2025-07-24-rag-anything/screen.png
 ---
 
