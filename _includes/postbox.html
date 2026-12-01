@@ -25,9 +25,6 @@
                 </div>
                 {% endif %}
             </h2>
-            {% capture byline %}{{ post.date | date: "%Y년 %-m월 %-d일" }} · @gongsoonyee{% endcapture %}
-            {% assign card_excerpt = post.excerpt | strip_html | strip | remove_first: byline | strip %}
-            <h4 class="card-text">{{ card_excerpt | truncatewords:30 }}</h4>
         </div>
         <div class="card-footer bg-white">
             <div class="wrapfooter">

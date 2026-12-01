@@ -306,29 +306,17 @@
 	overflow: hidden;
 }
 
-/* 제목 3줄(1.3rem × 1.25 × 3)과 위아래 여백이 들어가는 높이. 미리보기 문구가 없으면 줄을 비우지 않음 */
+/* 제목 2줄(1.3rem × 1.25 × 2)과 위아래 여백(1.25rem × 2)만 들어가는 높이 */
 .listrecent .card-body {
 	flex: 0 0 auto;
-	height: 7.5rem;
+	height: 5.75rem;
 	overflow: hidden;
-}
-
-.listrecent h4.card-text:empty {
-	display: none;
 }
 
 .listrecent h2.card-title {
 	display: -webkit-box;
 	-webkit-box-orient: vertical;
-	-webkit-line-clamp: 3;
-	line-clamp: 3;
-	overflow: hidden;
-}
-
-.listrecent h4.card-text {
-	display: -webkit-box;
-	-webkit-box-orient: vertical;
-	-webkit-line-clamp: 1;
-	line-clamp: 1;
+	-webkit-line-clamp: 2;
+	line-clamp: 2;
 	overflow: hidden;
 }
