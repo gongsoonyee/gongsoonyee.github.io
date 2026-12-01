@@ -21,6 +21,11 @@
         - /vcard-qr-maker
         - /webots-simulator-tutorial
         - /planet-merge-game
+    - id: chrome-extension
+      title: "[크롬 확장 프로그램] 개발과 스토어 등록"
+      sequential: true
+      posts:
+        - /chrome-extension-development
     - id: tips
       title: "[팁] 개발 팁과 연구 툴"
       posts:
