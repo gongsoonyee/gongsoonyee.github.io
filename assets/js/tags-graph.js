@@ -34,7 +34,14 @@
   // "tags" draws tag-post links; "concepts" draws concept-post links plus concept-concept relations.
   // Both kinds of keyword node use type 'tag' so layouts, sizing and labels work unchanged.
   var graphSource = 'tags';
-  var tagNodes, nodes, edges, maximumDegree;
+  var tagNodes, groupNodes, nodes, edges, maximumDegree;
+  // Parent keyword groups (_data/tag_groups.yml) are drawn as larger colored nodes linked to their tags.
+  var GROUP_COLORS = ['#3a6fd8', '#2f9a74', '#c2591d', '#8a4fd0', '#c03d7a', '#8f8417', '#1d8fa8', '#b33a3a', '#5a7a1f'];
+  function groupColor(group) { return GROUP_COLORS[group.colorIndex % GROUP_COLORS.length]; }
+  function withAlpha(hex, alphaValue) {
+    var value = parseInt(hex.slice(1), 16);
+    return 'rgba(' + (value >> 16 & 255) + ', ' + (value >> 8 & 255) + ', ' + (value & 255) + ', ' + alphaValue + ')';
+  }
   function buildGraph(source) {
     graphSource = source;
     var keywords = source === 'concepts' ? (graphData.concepts || []) : graphData.tags;
@@ -42,8 +49,28 @@
       var relatedPosts = tag.posts.map(function (id) { return postsById.get(id); }).filter(Boolean);
       return Object.assign({}, tag, { type: 'tag', posts: relatedPosts });
     });
-    nodes = tagNodes.concat(postNodes);
+    groupNodes = [];
+    if (source === 'tags') {
+      var tagsById = new Map(tagNodes.map(function (tag) { return [tag.id, tag]; }));
+      groupNodes = (graphData.groups || []).map(function (group, index) {
+        var children = (group.tags || []).map(function (id) { return tagsById.get(id); }).filter(Boolean);
+        var groupNode = { id: group.id, label: group.label, type: 'group', colorIndex: index, children: children, posts: [], radius: 11 };
+        var postIds = new Set();
+        children.forEach(function (tag) {
+          tag.group = groupNode;
+          tag.posts.forEach(function (post) { postIds.add(post.id); });
+        });
+        groupNode.postCount = postIds.size;
+        return groupNode;
+      }).filter(function (groupNode) { return groupNode.children.length; });
+    }
+    nodes = groupNodes.concat(tagNodes, postNodes);
     edges = [];
+    groupNodes.forEach(function (groupNode) {
+      groupNode.children.forEach(function (tag) {
+        edges.push({ source: groupNode, target: tag, group: groupNode });
+      });
+    });
     tagNodes.forEach(function (tag) {
       tag.posts.forEach(function (post) {
         edges.push({ source: tag, target: post });
@@ -292,10 +319,15 @@
       context.beginPath();
       context.moveTo(edge.source.x, edge.source.y);
       context.lineTo(edge.target.x, edge.target.y);
-      context.strokeStyle = relatedIds
-        ? (isRelated ? 'rgba(77, 134, 101, 0.72)' : 'rgba(151, 160, 153, 0.1)')
-        : 'rgba(133, 145, 137, 0.34)';
-      context.lineWidth = isRelated ? 1.5 : 1;
+      if (edge.group) {
+        context.strokeStyle = withAlpha(groupColor(edge.group), relatedIds ? (isRelated ? 0.8 : 0.08) : 0.45);
+        context.lineWidth = isRelated ? 2 : 1.5;
+      } else {
+        context.strokeStyle = relatedIds
+          ? (isRelated ? 'rgba(77, 134, 101, 0.72)' : 'rgba(151, 160, 153, 0.1)')
+          : 'rgba(133, 145, 137, 0.34)';
+        context.lineWidth = isRelated ? 1.5 : 1;
+      }
       context.setLineDash(edge.relation ? [5, 4] : []);
       context.stroke();
       context.setLineDash([]);
@@ -308,17 +340,25 @@
       context.globalAlpha = isRelated ? 1 : 0.16;
       context.beginPath();
       context.arc(node.x, node.y, radius + (node === activeNode ? 2 : 0), 0, Math.PI * 2);
-      context.fillStyle = node.type === 'tag' ? '#929a96' : '#6fa982';
+      var nodeColor = node.type === 'group' ? groupColor(node)
+        : node.type === 'tag' ? (node.group ? groupColor(node.group) : '#929a96') : '#6fa982';
+      context.fillStyle = nodeColor;
       context.fill();
+      if (node.type === 'group') {
+        context.strokeStyle = '#ffffff';
+        context.lineWidth = 2;
+        context.stroke();
+      }
       if (isActive) {
-        context.strokeStyle = node.type === 'tag' ? '#69716d' : '#39734f';
+        context.strokeStyle = node.type === 'post' ? '#39734f' : '#4b524e';
         context.lineWidth = 1.5;
         context.stroke();
       }
       context.globalAlpha = isRelated ? 1 : 0.16;
-      if (node.type === 'tag' || isActive) {
-        context.font = node.type === 'tag' ? '12px system-ui, sans-serif' : '11px system-ui, sans-serif';
-        context.fillStyle = node.type === 'tag' ? '#656d68' : '#426b50';
+      if (node.type !== 'post' || isActive) {
+        context.font = node.type === 'group' ? '700 14px system-ui, sans-serif'
+          : node.type === 'tag' ? '12px system-ui, sans-serif' : '11px system-ui, sans-serif';
+        context.fillStyle = node.type === 'group' ? nodeColor : node.type === 'tag' ? '#656d68' : '#426b50';
         context.textAlign = 'left';
         context.textBaseline = 'middle';
         context.fillText(node.label, node.x + radius + 5, node.y);
@@ -419,10 +459,25 @@
     heading.textContent = node.label;
     popoverContent.appendChild(heading);
 
-    if (node.type === 'tag') {
+    if (node.type === 'group') {
+      var groupSummary = document.createElement('p');
+      groupSummary.className = 'tags-graph-popover-summary';
+      groupSummary.textContent = '상위 묶음 · 키워드 ' + node.children.length + '개 · 글 ' + node.postCount + '편';
+      popoverContent.appendChild(groupSummary);
+      var tagList = document.createElement('ul');
+      node.children.slice().sort(function (a, b) { return b.posts.length - a.posts.length; }).forEach(function (tag) {
+        var item = document.createElement('li');
+        var link = document.createElement('a');
+        link.href = tag.href;
+        link.textContent = tag.label + ' (' + tag.posts.length + ')';
+        item.appendChild(link);
+        tagList.appendChild(item);
+      });
+      popoverContent.appendChild(tagList);
+    } else if (node.type === 'tag') {
       var summary = document.createElement('p');
       summary.className = 'tags-graph-popover-summary';
-      summary.textContent = '연결된 글 ' + node.posts.length + '편';
+      summary.textContent = (node.group ? node.group.label + ' › ' : '') + '연결된 글 ' + node.posts.length + '편';
       popoverContent.appendChild(summary);
 
       var list = document.createElement('ul');
@@ -573,6 +628,52 @@
         setPosition(tag, post.x + Math.cos(angle) * radius, post.y + Math.sin(angle) * radius);
       });
     });
+    groupNodes.forEach(function (groupNode) {
+      var x = 0, y = 0;
+      groupNode.children.forEach(function (tag) { x += tag.x; y += tag.y; });
+      setPosition(groupNode, x / groupNode.children.length * 1.15, y / groupNode.children.length * 1.15);
+    });
+  }
+
+  function arrangeByGroups() {
+    if (!groupNodes.length) {
+      arrangeTagClusters();
+      return;
+    }
+    var ungrouped = tagNodes.filter(function (tag) { return !tag.group; });
+    var ringRadius = Math.max(300, groupNodes.length * 70);
+    groupNodes.forEach(function (groupNode, index) {
+      var angle = -Math.PI / 2 + index * Math.PI * 2 / groupNodes.length;
+      setPosition(groupNode, Math.cos(angle) * ringRadius, Math.sin(angle) * ringRadius);
+      var children = groupNode.children;
+      var childRadius = 60 + children.length * 6;
+      children.forEach(function (tag, childIndex) {
+        var childAngle = angle + childIndex * Math.PI * 2 / children.length;
+        setPosition(tag, groupNode.x + Math.cos(childAngle) * childRadius, groupNode.y + Math.sin(childAngle) * childRadius);
+      });
+    });
+    ungrouped.forEach(function (tag, index) {
+      var angle = index * Math.PI * 2 / Math.max(1, ungrouped.length);
+      setPosition(tag, Math.cos(angle) * 60, Math.sin(angle) * 60);
+    });
+    // Each post sits between its tags, pulled slightly toward the middle so it does not cover them.
+    var tagsByPost = new Map(postNodes.map(function (post) { return [post, []]; }));
+    tagNodes.forEach(function (tag) {
+      tag.posts.forEach(function (post) { tagsByPost.get(post).push(tag); });
+    });
+    postNodes.forEach(function (post, index) {
+      var tags = tagsByPost.get(post);
+      var jitterAngle = index * 2.399963229728653;
+      if (!tags.length) {
+        setPosition(post, Math.cos(jitterAngle) * 30, Math.sin(jitterAngle) * 30);
+        return;
+      }
+      var x = 0, y = 0;
+      tags.forEach(function (tag) { x += tag.x; y += tag.y; });
+      x = x / tags.length * 0.82;
+      y = y / tags.length * 0.82;
+      setPosition(post, x + Math.cos(jitterAngle) * 14, y + Math.sin(jitterAngle) * 14);
+    });
   }
 
   function relayout(mode) {
@@ -594,6 +695,7 @@
       if (mode === 'radial') arrangeByDegree();
       else if (mode === 'circle') arrangeOnCircle();
       else if (mode === 'clusters') arrangeTagClusters();
+      else if (mode === 'groups') arrangeByGroups();
       nodes.forEach(function (node, index) {
         targets[index] = { x: node.x, y: node.y };
         node.x = savedPositions[index].x;
@@ -716,6 +818,8 @@
       buildGraph(sourceSelect.value);
       nodes.forEach(seedPosition);
       applyNodeSizes();
+      var groupLegend = graphView.querySelector('.tags-graph-legend .group-legend');
+      if (groupLegend) groupLegend.hidden = sourceSelect.value === 'concepts';
       if (legendKeyword && legendKeyword.nextSibling) {
         legendKeyword.nextSibling.textContent = sourceSelect.value === 'concepts' ? '개념 (점선: 개념 간 관계)' : '태그';
       }

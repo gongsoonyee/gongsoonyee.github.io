@@ -79,6 +79,7 @@ permalink: "/tags.html"
             <option value="force">힘 기반 (연결 수 중심)</option>
             <option value="radial">연결 수 동심원</option>
             <option value="circle">원형</option>
+            <option value="groups">상위 묶음별</option>
             <option value="clusters">태그 군집</option>
           </select>
           <button type="button" data-graph-action="relayout">다시 정렬</button>
@@ -90,7 +91,7 @@ permalink: "/tags.html"
             <div class="tags-graph-popover-content"></div>
           </section>
         </div>
-        <div class="tags-graph-legend"><span><i class="tag-node-key"></i>태그</span><span><i class="post-node-key"></i>글</span></div>
+        <div class="tags-graph-legend"><span class="group-legend"><i class="group-node-key"></i>상위 묶음 (같은 색 = 같은 묶음)</span><span><i class="tag-node-key"></i>태그</span><span><i class="post-node-key"></i>글</span></div>
       </div>
       <aside class="tags-graph-settings-panel" aria-label="그래프 표시 설정">
         <details class="tags-graph-settings" open>
@@ -159,6 +160,16 @@ permalink: "/tags.html"
             "related": [
               {% for related in concept.related %}{% unless forloop.first %},{% endunless %}{{ "concept:" | append: related | jsonify }}{% endfor %}
             ]
+          }
+          {% endfor %}
+        ],
+        "groups": [
+          {% for group in site.data.tag_groups %}
+          {% unless forloop.first %},{% endunless %}
+          {
+            "id": {{ "group:" | append: group.name | jsonify }},
+            "label": {{ group.name | jsonify }},
+            "tags": [{% for t in group.tags %}{% unless forloop.first %},{% endunless %}{{ "tag:" | append: t | jsonify }}{% endfor %}]
           }
           {% endfor %}
         ],
