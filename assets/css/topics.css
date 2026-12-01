@@ -72,3 +72,19 @@
 .tags-graph-legend{flex-wrap:wrap;gap:8px 20px}
 .tags-graph-legend .group-node-key{width:13px;height:13px;background:conic-gradient(#3a6fd8 0 25%,#2f9a74 0 50%,#c2591d 0 75%,#8a4fd0 0)}
 .tags-graph-legend .group-legend[hidden]{display:none}
+.tags-graph-group-fieldset{margin:0;padding:2px 14px 14px;border:0;min-width:0}
+.tags-graph-group-legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tags-graph-group-list{display:grid;gap:2px}
+.tags-graph-group-option{display:flex;align-items:center;gap:9px;min-height:34px;padding:0 4px;border-radius:4px;color:#303a33;font-size:13px;cursor:pointer}
+.tags-graph-group-option:hover{background:#f5f8f5}
+.tags-graph-group-option input{width:16px;height:16px;margin:0;accent-color:#216546;flex:0 0 auto}
+.tags-graph-group-option:focus-within{outline:3px solid #216546;outline-offset:1px}
+.tags-graph-group-swatch{width:11px;height:11px;border-radius:3px;flex:0 0 auto}
+.tags-graph-group-option input:not(:checked)~.tags-graph-group-swatch{opacity:.35}
+.tags-graph-group-option input:not(:checked)~.tags-graph-group-name{color:#8a948c}
+.tags-graph-group-count{margin-left:auto;color:#657268;font-size:11px;font-variant-numeric:tabular-nums}
+.tags-graph-group-actions{display:flex;gap:8px;margin-top:10px}
+.tags-graph-group-actions button{min-height:36px;padding:6px 10px;border:1px solid #dfe4df;border-radius:4px;background:#fff;color:#3b5141;font-size:12px;cursor:pointer}
+.tags-graph-group-actions button:hover{border-color:#9eafa2;background:#f5f8f5}
+.tags-graph-group-actions button:focus-visible{outline:3px solid #216546;outline-offset:2px}
+.tags-graph-group-filter[hidden]{display:none}

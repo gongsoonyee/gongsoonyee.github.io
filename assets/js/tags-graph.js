@@ -35,6 +35,10 @@
   // Both kinds of keyword node use type 'tag' so layouts, sizing and labels work unchanged.
   var graphSource = 'tags';
   var tagNodes, groupNodes, nodes, edges, maximumDegree;
+  // allNodes/allEdges hold the whole graph; nodes/edges are the part shown under the group filter.
+  var allNodes = [], allEdges = [];
+  var hiddenGroups = new Set();
+  var OTHER_GROUP = 'group:__other__';
   // Parent keyword groups (_data/tag_groups.yml) are drawn as larger colored nodes linked to their tags.
   var GROUP_COLORS = ['#3a6fd8', '#2f9a74', '#c2591d', '#8a4fd0', '#c03d7a', '#8f8417', '#1d8fa8', '#b33a3a', '#5a7a1f'];
   function groupColor(group) { return GROUP_COLORS[group.colorIndex % GROUP_COLORS.length]; }
@@ -95,12 +99,33 @@
       edge.target.degree += 1;
     });
     maximumDegree = Math.max.apply(null, nodes.map(function (node) { return node.degree; }));
+    postNodes.forEach(function (post) { post.keywordNodes = []; });
+    tagNodes.forEach(function (tag) {
+      tag.posts.forEach(function (post) { post.keywordNodes.push(tag); });
+    });
+    allNodes = nodes;
+    allEdges = edges;
+    applyVisibility();
+  }
+
+  function groupKeyOf(tag) { return tag.group ? tag.group.id : OTHER_GROUP; }
+  function isNodeVisible(node) {
+    if (graphSource !== 'tags' || !hiddenGroups.size) return true;
+    if (node.type === 'group') return !hiddenGroups.has(node.id);
+    if (node.type === 'tag') return !hiddenGroups.has(groupKeyOf(node));
+    if (!node.keywordNodes.length) return true;
+    return node.keywordNodes.some(function (tag) { return !hiddenGroups.has(groupKeyOf(tag)); });
+  }
+  function applyVisibility() {
+    nodes = allNodes.filter(isNodeVisible);
+    var shown = new Set(nodes);
+    edges = allEdges.filter(function (edge) { return shown.has(edge.source) && shown.has(edge.target); });
   }
   buildGraph('tags');
   var nodeSize = { min: 6, max: 8 };
   function applyNodeSizes() {
     ['tag', 'post'].forEach(function (type) {
-      var group = nodes.filter(function (node) { return node.type === type; });
+      var group = allNodes.filter(function (node) { return node.type === type; });
       var degrees = group.map(function (node) { return node.degree; });
       var minDegree = Math.min.apply(null, degrees);
       var maxDegree = Math.max.apply(null, degrees);
@@ -177,7 +202,7 @@
     node.vx = 0;
     node.vy = 0;
   }
-  nodes.forEach(seedPosition);
+  allNodes.forEach(seedPosition);
 
   function kickSimulation() {
     alpha = Math.max(alpha, 0.22);
@@ -193,6 +218,10 @@
 
   function transitionToPositions(targets) {
     stopLayoutTransition();
+    if (!targets.length) {
+      draw();
+      return;
+    }
     if (animationFrame) {
       window.cancelAnimationFrame(animationFrame);
       animationFrame = 0;
@@ -399,7 +428,7 @@
   }
 
   function fitGraph() {
-    if (!width || !height) return;
+    if (!width || !height || !nodes.length) return;
     var minX = Math.min.apply(null, nodes.map(function (node) { return node.x; }));
     var maxX = Math.max.apply(null, nodes.map(function (node) { return node.x; }));
     var minY = Math.min.apply(null, nodes.map(function (node) { return node.y; }));
@@ -811,12 +840,74 @@
     });
   });
 
+  var groupFilterPanel = document.getElementById('tags-graph-group-filter');
+  var groupFilterList = document.getElementById('tags-graph-group-list');
+  function onGroupFilterChanged() {
+    applyVisibility();
+    if (activeNode && nodes.indexOf(activeNode) === -1) {
+      popover.hidden = true;
+      popoverNode = null;
+      setActiveNode(null);
+    }
+    if (layoutMode === 'force') kickSimulation();
+    draw();
+  }
+  function renderGroupFilter() {
+    if (!groupFilterPanel || !groupFilterList) return;
+    var options = groupNodes.map(function (groupNode) {
+      return { id: groupNode.id, label: groupNode.label, color: groupColor(groupNode), count: groupNode.children.length };
+    });
+    var ungroupedCount = tagNodes.filter(function (tag) { return !tag.group; }).length;
+    if (ungroupedCount) options.push({ id: OTHER_GROUP, label: '기타', color: '#929a96', count: ungroupedCount });
+    groupFilterPanel.hidden = graphSource !== 'tags' || !options.length;
+    groupFilterList.replaceChildren();
+    options.forEach(function (option, index) {
+      var label = document.createElement('label');
+      label.className = 'tags-graph-group-option';
+      var input = document.createElement('input');
+      input.type = 'checkbox';
+      input.id = 'graph-group-filter-' + index;
+      input.checked = !hiddenGroups.has(option.id);
+      input.addEventListener('change', function () {
+        if (input.checked) hiddenGroups.delete(option.id);
+        else hiddenGroups.add(option.id);
+        onGroupFilterChanged();
+      });
+      var swatch = document.createElement('span');
+      swatch.className = 'tags-graph-group-swatch';
+      swatch.style.background = option.color;
+      var name = document.createElement('span');
+      name.className = 'tags-graph-group-name';
+      name.textContent = option.label;
+      var count = document.createElement('span');
+      count.className = 'tags-graph-group-count';
+      count.textContent = '키워드 ' + option.count;
+      label.append(input, swatch, name, count);
+      groupFilterList.appendChild(label);
+    });
+  }
+  if (groupFilterPanel) {
+    groupFilterPanel.querySelectorAll('[data-group-filter]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        hiddenGroups.clear();
+        if (button.dataset.groupFilter === 'none') {
+          groupNodes.forEach(function (groupNode) { hiddenGroups.add(groupNode.id); });
+          if (tagNodes.some(function (tag) { return !tag.group; })) hiddenGroups.add(OTHER_GROUP);
+        }
+        renderGroupFilter();
+        onGroupFilterChanged();
+      });
+    });
+  }
+  renderGroupFilter();
+
   var sourceSelect = document.getElementById('tags-graph-source');
   var legendKeyword = graphView.querySelector('.tags-graph-legend .tag-node-key');
   if (sourceSelect) {
     sourceSelect.addEventListener('change', function () {
       buildGraph(sourceSelect.value);
-      nodes.forEach(seedPosition);
+      renderGroupFilter();
+      allNodes.forEach(seedPosition);
       applyNodeSizes();
       var groupLegend = graphView.querySelector('.tags-graph-legend .group-legend');
       if (groupLegend) groupLegend.hidden = sourceSelect.value === 'concepts';
