@@ -5,6 +5,7 @@ date: 2019-11-08 20:00:00 +0900
 description: "한양대학교 ERICA 컴퓨터 전공 학회 0&1의 2019년 2학기 알고리즘 스터디 백준 그룹 문제집을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 알고리즘, 백준 ]
+image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 
 2019년 11월 8일 · @gongsoonyee
