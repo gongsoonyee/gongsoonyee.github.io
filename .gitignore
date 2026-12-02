@@ -6,3 +6,6 @@ _site
 
 # Local design verification renders
 .omd/.cache/
+
+# Local source files (lecture PDFs etc.)
+temp/
