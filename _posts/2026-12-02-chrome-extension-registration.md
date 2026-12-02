@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[크롬 확장 프로그램] 2. 크롬 확장 프로그램 등록"
+title: "[개발기] 크롬 확장 프로그램 등록"
 date: 2026-12-02 12:00:00 +0900
 description: "BOJ Workbook Progress를 Chrome 웹 스토어에 올리면서 거친 개발자 계정 등록, zip 업로드, 스토어 등록정보와 개인정보 보호 항목 작성, 검토 제출 과정을 정리했습니다."
 categories: [ Development ]
