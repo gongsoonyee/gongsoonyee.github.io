@@ -56,14 +56,14 @@
   related: [security]
 - id: frontend
   label: "프론트엔드"
-  posts: [visualization-animation-libraries, shadcn-ui-vs-daangn-seed, mini-games-daily-puzzles, assci-art, planet-merge-game, vcard-qr-maker, boj-workbook-progress, google-stitch-ui-design, design-md-ai-design-system, chrome-extension-development]
+  posts: [visualization-animation-libraries, shadcn-ui-vs-daangn-seed, mini-games-daily-puzzles, assci-art, planet-merge-game, vcard-qr-maker, boj-workbook-progress, google-stitch-ui-design, design-md-ai-design-system, chrome-extension-development, chrome-extension-registration]
 - id: javascript
   label: "JavaScript"
   posts: [visualization-animation-libraries, mini-games-daily-puzzles, assci-art, planet-merge-game, vcard-qr-maker, boj-workbook-progress, chrome-extension-development]
   related: [frontend]
 - id: chrome_extension
   label: "크롬 확장 프로그램"
-  posts: [chrome-extension-development]
+  posts: [chrome-extension-development, chrome-extension-registration]
   related: [javascript, frontend]
 - id: canvas
   label: "Canvas"
