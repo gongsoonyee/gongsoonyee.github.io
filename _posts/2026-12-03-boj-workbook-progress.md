@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[크롬 확장 프로그램] 3. 백준 문제집 진행도를 되살리는 BOJ Workbook Progress"
+title: "[개발기] 백준 문제집 진행도를 되살리는 BOJ Workbook Progress"
 date: 2026-12-03 12:00:00 +0900
 description: "백준 문제집 목록에서 사라진 진행도 바를 다시 그려주는 크롬 확장 프로그램 BOJ Workbook Progress를 만들고, 동작 방식과 로컬 테스트, 브라우저별 빌드를 정리했습니다."
 categories: [ Development ]
