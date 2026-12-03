@@ -94,10 +94,12 @@ for (i = 1; i < n; i++) {
 
 Java의 2차원 배열은 **배열의 배열**입니다.
 
+{% raw %}
 ```java
 double[][] M = new double[2][3];
 double[][] M2 = {{0, 1, 2}, {1, 2, 3}};
 ```
+{% endraw %}
 
 `M.length`는 행 수, `M[i].length`는 i행의 열 수입니다. 첫 번째 차원만 정해 두고(`new double[2][]`) 행마다 따로 만들 수도 있습니다(`M[i] = new double[3]`).
 
