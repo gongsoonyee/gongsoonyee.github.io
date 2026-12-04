@@ -40,8 +40,82 @@
   var hiddenGroups = new Set();
   var OTHER_GROUP = 'group:__other__';
   // Parent keyword groups (_data/tag_groups.yml) are drawn as larger colored nodes linked to their tags.
-  var GROUP_COLORS = ['#3a6fd8', '#2f9a74', '#c2591d', '#8a4fd0', '#c03d7a', '#8f8417', '#1d8fa8', '#b33a3a', '#5a7a1f'];
-  function groupColor(group) { return GROUP_COLORS[group.colorIndex % GROUP_COLORS.length]; }
+  // Palette built from the color chips #E65747 #90DCCA #F5C46B #FAEB95, followed by blends and shades of them.
+  // Bigger groups (tags view) and bigger communities (concepts view) take the earlier colors.
+  var PALETTE = ['#E65747', '#90DCCA', '#F5C46B', '#FAEB95', '#EE8A5B', '#5DB8A4', '#F29C8F', '#C4E4B2', '#D9A04A', '#B07A4F'];
+  var FALLBACK_COLOR = '#a7ada9';
+  var LABEL_COLOR = '#4b524e';
+  var INSIDE_LABEL_COLOR = '#2b2723';
+  var BACKGROUND_COLOR = '#fbfcfb';
+  function paletteColor(index) { return PALETTE[index % PALETTE.length]; }
+  function groupColor(group) { return paletteColor(group.paletteIndex !== undefined ? group.paletteIndex : group.colorIndex); }
+  // Darker version of a color, used to outline light chip colors on the white background.
+  function shade(hex, factor) {
+    var value = parseInt(hex.slice(1), 16);
+    var channels = [value >> 16 & 255, value >> 8 & 255, value & 255].map(function (channel) {
+      return Math.round(channel * factor).toString(16).padStart(2, '0');
+    });
+    return '#' + channels.join('');
+  }
+  // Concept communities: label propagation over concept relations (weight 3) and shared posts (weight 1).
+  function conceptCommunities(concepts) {
+    var labels = new Map(concepts.map(function (concept, index) { return [concept, index]; }));
+    var neighbors = new Map(concepts.map(function (concept) { return [concept, new Map()]; }));
+    function link(a, b, weight) {
+      if (a === b) return;
+      neighbors.get(a).set(b, (neighbors.get(a).get(b) || 0) + weight);
+      neighbors.get(b).set(a, (neighbors.get(b).get(a) || 0) + weight);
+    }
+    concepts.forEach(function (concept) {
+      concept.relatedConcepts.forEach(function (other) { if (concepts.indexOf(other) > concepts.indexOf(concept)) link(concept, other, 3); });
+    });
+    postNodes.forEach(function (post) {
+      for (var i = 0; i < post.keywordNodes.length; i += 1) {
+        for (var j = i + 1; j < post.keywordNodes.length; j += 1) link(post.keywordNodes[i], post.keywordNodes[j], 1);
+      }
+    });
+    for (var round = 0; round < 12; round += 1) {
+      var changed = false;
+      concepts.forEach(function (concept) {
+        var scores = new Map();
+        neighbors.get(concept).forEach(function (weight, other) {
+          var label = labels.get(other);
+          scores.set(label, (scores.get(label) || 0) + weight);
+        });
+        var best = labels.get(concept), bestScore = -1;
+        scores.forEach(function (score, label) {
+          if (score > bestScore || (score === bestScore && label < best)) { best = label; bestScore = score; }
+        });
+        if (bestScore > 0 && best !== labels.get(concept)) { labels.set(concept, best); changed = true; }
+      });
+      if (!changed) break;
+    }
+    var sizes = new Map();
+    labels.forEach(function (label) { sizes.set(label, (sizes.get(label) || 0) + 1); });
+    var order = Array.from(sizes.keys()).sort(function (a, b) { return sizes.get(b) - sizes.get(a) || a - b; });
+    concepts.forEach(function (concept) { concept.community = order.indexOf(labels.get(concept)); });
+  }
+  function assignColors() {
+    if (graphSource === 'concepts') conceptCommunities(tagNodes);
+    // Bigger groups get the first (base) palette colors.
+    groupNodes.slice().sort(function (a, b) { return b.postCount - a.postCount || a.colorIndex - b.colorIndex; })
+      .forEach(function (groupNode, rank) { groupNode.paletteIndex = rank; });
+    tagNodes.forEach(function (tag) {
+      tag.color = graphSource === 'concepts' ? paletteColor(tag.community)
+        : tag.group ? groupColor(tag.group) : FALLBACK_COLOR;
+    });
+    groupNodes.forEach(function (groupNode) { groupNode.color = groupColor(groupNode); });
+    tagNodes.concat(groupNodes).forEach(function (node) { node.outline = shade(node.color, 0.72); });
+    // A post takes the color of its most specific keyword (fewest posts), so broad hubs do not swallow everything.
+    postNodes.forEach(function (post) {
+      var candidates = post.keywordNodes.filter(function (tag) { return tag.color !== FALLBACK_COLOR; });
+      if (!candidates.length) candidates = post.keywordNodes;
+      var specific = candidates.slice().sort(function (a, b) { return a.posts.length - b.posts.length; })[0];
+      post.color = specific ? specific.color : FALLBACK_COLOR;
+      post.outline = shade(post.color, 0.78);
+      post.anchor = specific || null;
+    });
+  }
   function withAlpha(hex, alphaValue) {
     var value = parseInt(hex.slice(1), 16);
     return 'rgba(' + (value >> 16 & 255) + ', ' + (value >> 8 & 255) + ', ' + (value & 255) + ', ' + alphaValue + ')';
@@ -105,6 +179,7 @@
     });
     allNodes = nodes;
     allEdges = edges;
+    assignColors();
     applyVisibility();
   }
 
@@ -122,8 +197,13 @@
     edges = allEdges.filter(function (edge) { return shown.has(edge.source) && shown.has(edge.target); });
   }
   buildGraph('tags');
-  var nodeSize = { min: 6, max: 8 };
+  var nodeSize = { min: 5, max: 26 };
   function applyNodeSizes() {
+    var maxPostCount = Math.max.apply(null, allNodes.filter(function (node) { return node.type === 'group'; })
+      .map(function (node) { return node.postCount; }).concat([1]));
+    allNodes.forEach(function (node) {
+      if (node.type === 'group') node.radius = 14 + 14 * Math.sqrt(node.postCount / maxPostCount);
+    });
     ['tag', 'post'].forEach(function (type) {
       var group = allNodes.filter(function (node) { return node.type === type; });
       var degrees = group.map(function (node) { return node.degree; });
@@ -132,7 +212,10 @@
       group.forEach(function (node) {
         var degreeRatio = maxDegree === minDegree ? 0 : (node.degree - minDegree) / (maxDegree - minDegree);
         var sizeRatio = Math.sqrt(degreeRatio);
-        node.radius = nodeSize.min + sizeRatio * (nodeSize.max - nodeSize.min);
+        // Posts stay small so keyword hubs stand out; the size sliders apply to keywords.
+        node.radius = type === 'post'
+          ? 2.5 + sizeRatio * 3
+          : nodeSize.min + sizeRatio * (nodeSize.max - nodeSize.min);
       });
     });
   }
@@ -189,12 +272,7 @@
     return;
   }
   var layoutMode = 'force';
-  var forceSettings = {
-    center: 0.52,
-    repulsion: 10,
-    linkStrength: 1,
-    linkDistance: 250
-  };
+  var forceSettings = { center: 0.4, repulsion: 6, linkStrength: 1, linkDistance: 60 };
 
   function seedPosition(node, index) {
     var angle = index * 2.399963229728653;
@@ -205,6 +283,42 @@
     node.vy = 0;
   }
   allNodes.forEach(seedPosition);
+  // Layouts start each community in its own sector and settle before the first frame,
+  // so posts gather around their keywords instead of staying on the seed spiral.
+  function seedLayout() {
+    var seed = 7;
+    function random() {
+      seed = (seed * 1664525 + 1013904223) % 4294967296;
+      return seed / 4294967296;
+    }
+    function clusterKey(keyword) {
+      return graphSource === 'concepts' ? 'c' + keyword.community : keyword.group ? keyword.group.id : OTHER_GROUP;
+    }
+    var keys = [];
+    tagNodes.forEach(function (tag) { if (keys.indexOf(clusterKey(tag)) === -1) keys.push(clusterKey(tag)); });
+    var ring = 120 + keys.length * 38;
+    function center(key) {
+      var angle = keys.indexOf(key) / keys.length * Math.PI * 2;
+      return { x: Math.cos(angle) * ring, y: Math.sin(angle) * ring };
+    }
+    function place(node, origin, spread) {
+      var angle = random() * Math.PI * 2;
+      var distance = spread * Math.sqrt(random());
+      node.x = origin.x + Math.cos(angle) * distance;
+      node.y = origin.y + Math.sin(angle) * distance;
+      node.vx = 0;
+      node.vy = 0;
+    }
+    groupNodes.forEach(function (groupNode) { place(groupNode, center(groupNode.id), 10); });
+    tagNodes.forEach(function (tag) { place(tag, center(clusterKey(tag)), 90); });
+    postNodes.forEach(function (post) { place(post, post.anchor || { x: 0, y: 0 }, post.anchor ? 60 : ring); });
+  }
+  function settleLayout() {
+    seedLayout();
+    alpha = 1;
+    for (var step = 0; step < 220; step += 1) stepSimulation();
+    alpha = 0.2;
+  }
 
   function kickSimulation() {
     alpha = Math.max(alpha, 0.22);
@@ -284,7 +398,7 @@
       var dx = edge.target.x - edge.source.x;
       var dy = edge.target.y - edge.source.y;
       var distance = Math.max(1, Math.sqrt(dx * dx + dy * dy));
-      var force = (distance - forceSettings.linkDistance) * 0.003 * forceSettings.linkStrength * alpha;
+      var force = (distance - forceSettings.linkDistance) * 0.003 * forceSettings.linkStrength * alpha * linkWeight(edge);
       var fx = dx / distance * force;
       var fy = dy / distance * force;
       forces[sourceIndex].x += fx;
@@ -311,18 +425,23 @@
 
     nodes.forEach(function (node, index) {
       var force = forces[index];
-      var distanceFromCenter = Math.sqrt(node.x * node.x + node.y * node.y) || 1;
-      var degreeRatio = maximumDegree ? Math.sqrt(node.degree / maximumDegree) : 0;
-      var targetRadius = 45 + (1 - degreeRatio) * 340;
-      var radialForce = (distanceFromCenter - targetRadius) * forceSettings.center * 0.004;
-      force.x -= node.x / distanceFromCenter * radialForce;
-      force.y -= node.y / distanceFromCenter * radialForce;
+      // Plain gravity toward the center lets communities form their own clusters.
+      force.x -= node.x * forceSettings.center * 0.0012;
+      force.y -= node.y * forceSettings.center * 0.0012;
       node.vx = (node.vx + force.x) * 0.82;
       node.vy = (node.vy + force.y) * 0.82;
       node.x += node.vx;
       node.y += node.vy;
     });
-    alpha *= 0.985;
+    alpha *= 0.992;
+  }
+
+  // Edges into hub keywords pull weakly so each post settles near its specific keywords.
+  function linkWeight(edge) {
+    if (edge.group) return 0.35;
+    if (edge.relation) return 0.6;
+    var keyword = edge.target.type === 'post' ? edge.source : edge.target;
+    return Math.min(1, 2.5 / Math.sqrt(Math.max(1, keyword.degree)));
   }
 
   function worldToScreen(node) {
@@ -345,20 +464,20 @@
       context.beginPath();
       context.moveTo(edge.source.x, edge.source.y);
       context.lineTo(edge.target.x, edge.target.y);
-      if (edge.group) {
-        context.strokeStyle = withAlpha(groupColor(edge.group), relatedIds ? (isRelated ? 0.8 : 0.08) : 0.45);
-        context.lineWidth = isRelated ? 2 : 1.5;
-      } else {
-        context.strokeStyle = relatedIds
-          ? (isRelated ? 'rgba(77, 134, 101, 0.72)' : 'rgba(151, 160, 153, 0.1)')
-          : 'rgba(133, 145, 137, 0.34)';
-        context.lineWidth = isRelated ? 1.5 : 1;
-      }
+      var edgeColor = edge.target.type === 'post' ? edge.target.color : edge.source.color;
+      context.strokeStyle = withAlpha(edgeColor, relatedIds ? (isRelated ? 0.9 : 0.05) : 0.42);
+      context.lineWidth = isRelated ? 1.6 : 0.8;
       context.setLineDash(edge.relation ? [5, 4] : []);
       context.stroke();
       context.setLineDash([]);
     });
 
+    // Labels are queued and drawn after every node and edge so text always sits on top;
+    // labels of the focused node and its neighbours go last.
+    var labelQueue = [];
+    function queueLabel(node, isActive, isRelated, paint) {
+      labelQueue.push({ priority: isActive ? 2 : (relatedIds && isRelated ? 1 : 0), alpha: isRelated ? 1 : 0.16, paint: paint });
+    }
     nodes.forEach(function (node) {
       var isActive = node === activeNode || node === hoveredNode;
       var isRelated = !relatedIds || relatedIds.has(node.id);
@@ -366,33 +485,59 @@
       context.globalAlpha = isRelated ? 1 : 0.16;
       context.beginPath();
       context.arc(node.x, node.y, radius + (node === activeNode ? 2 : 0), 0, Math.PI * 2);
-      var nodeColor = node.type === 'group' ? groupColor(node)
-        : node.type === 'tag' ? (node.group ? groupColor(node.group) : '#929a96') : '#6fa982';
-      context.fillStyle = nodeColor;
+      context.fillStyle = node.color;
       context.fill();
-      if (node.type === 'group') {
-        context.strokeStyle = '#ffffff';
-        context.lineWidth = 2;
-        context.stroke();
-      }
+      context.strokeStyle = node.outline;
+      context.lineWidth = node.type === 'group' ? 1.5 : node.type === 'tag' ? 1 : 0.8;
+      context.stroke();
       if (isActive) {
-        context.strokeStyle = node.type === 'post' ? '#39734f' : '#4b524e';
+        context.strokeStyle = '#2b302d';
         context.lineWidth = 1.5;
         context.stroke();
       }
-      context.globalAlpha = isRelated ? 1 : 0.16;
-      if (node.type !== 'post' || isActive) {
-        context.font = labelFont(node);
-        context.fillStyle = node.type === 'group' ? nodeColor : node.type === 'tag' ? '#656d68' : '#426b50';
-        context.textAlign = 'left';
-        context.textBaseline = 'middle';
-        context.fillText(node.label, node.x + radius + 5, node.y);
-      }
+      queueLabel(node, isActive, isRelated, function () { drawLabel(node, radius, isActive, isRelated); });
       context.globalAlpha = 1;
     });
+    labelQueue.sort(function (a, b) { return a.priority - b.priority; }).forEach(function (label) {
+      context.globalAlpha = label.alpha;
+      label.paint();
+    });
+    context.globalAlpha = 1;
     context.restore();
 
     if (popoverNode) positionPopover(popoverNode);
+  }
+
+  // Large nodes carry their label inside the circle; small keywords show labels only when zoomed in or focused.
+  function drawLabel(node, radius, isActive, isRelated) {
+    var focused = isActive || (relatedIds && isRelated);
+    if (node.type === 'post' && !isActive) return;
+    if (node.type === 'tag' && radius < 9 && zoom < 0.9 && !focused) return;
+    context.textBaseline = 'middle';
+    if (node.type !== 'post' && radius >= 12) {
+      var size = Math.max(10, Math.min(16, radius * 0.55));
+      context.font = (node.type === 'group' ? '700 ' : '600 ') + size + 'px system-ui, sans-serif';
+      if (context.measureText(node.label).width <= radius * 2.3) {
+        context.fillStyle = INSIDE_LABEL_COLOR;
+        context.textAlign = 'center';
+        context.fillText(node.label, node.x, node.y);
+        return;
+      }
+    }
+    context.font = labelFont(node);
+    context.textAlign = 'left';
+    haloText(node.label, node.x + radius + 4, node.y, BACKGROUND_COLOR);
+    context.fillStyle = LABEL_COLOR;
+    context.fillText(node.label, node.x + radius + 4, node.y);
+  }
+  // A background-colored outline keeps labels readable where they cross edges.
+  function haloText(text, x, y, color) {
+    context.save();
+    context.lineWidth = 3.5 / Math.max(zoom, 0.5);
+    context.lineJoin = 'round';
+    context.strokeStyle = color;
+    context.strokeText(text, x, y);
+    context.restore();
   }
 
   function animate() {
@@ -419,6 +564,8 @@
     if (initialized) fitGraph();
     else {
       initialized = true;
+      // Settle lazily: only when the graph is first shown, not on every page load.
+      settleLayout();
       kickSimulation();
     }
     draw();
@@ -760,7 +907,7 @@
     if (mode === 'force') {
       stopLayoutTransition();
       autoFit = true;
-      alpha = 1;
+      alpha = 0.3;
       kickSimulation();
     } else {
       if (animationFrame) {
@@ -927,6 +1074,7 @@
       var swatch = document.createElement('span');
       swatch.className = 'tags-graph-group-swatch';
       swatch.style.background = option.color;
+      swatch.style.boxShadow = 'inset 0 0 0 1px ' + shade(option.color, 0.72);
       var name = document.createElement('span');
       name.className = 'tags-graph-group-name';
       name.textContent = option.label;
@@ -960,6 +1108,7 @@
       renderGroupFilter();
       allNodes.forEach(seedPosition);
       applyNodeSizes();
+      settleLayout();
       var groupLegend = graphView.querySelector('.tags-graph-legend .group-legend');
       if (groupLegend) groupLegend.hidden = sourceSelect.value === 'concepts';
       if (legendKeyword && legendKeyword.nextSibling) {
