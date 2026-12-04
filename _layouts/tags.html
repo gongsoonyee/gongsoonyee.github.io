@@ -15,6 +15,13 @@ permalink: "/tags.html"
         <input id="tags-graph-toggle" type="checkbox" aria-controls="tags-graph-view">
         <span>그래프 보기</span>
       </label>
+      <script>
+        // Graph view is the default; a #tag link (e.g. from a post's tag) opens the list at that tag instead.
+        if (!window.location.hash) {
+          document.getElementById('tags-graph-toggle').checked = true;
+          document.getElementById('tags').classList.add('graph-first');
+        }
+      </script>
     </div>
     <p>궁금한 키워드부터, 연결해서 읽어 보세요.</p>
     <span class="topics-total">{{ site.tags.size }}개의 키워드 · {{ site.posts.size }}편의 기록</span>
@@ -200,4 +207,4 @@ permalink: "/tags.html"
     </script>
   </div>
 </main>
-<script src="{{ '/assets/js/tags-graph.js' | relative_url }}?v=16" defer></script>
+<script src="{{ '/assets/js/tags-graph.js' | relative_url }}?v=17" defer></script>

@@ -2,6 +2,7 @@
   'use strict';
 
   var toggle = document.getElementById('tags-graph-toggle');
+  var page = document.getElementById('tags');
   var listView = document.getElementById('tags-list-view');
   var graphView = document.getElementById('tags-graph-view');
   var canvas = document.getElementById('tags-graph-canvas');
@@ -1254,16 +1255,35 @@
     });
   });
 
-  toggle.addEventListener('change', function () {
-    listView.hidden = toggle.checked;
-    graphView.hidden = !toggle.checked;
-    if (toggle.checked) {
+  function showView(graph, focusCanvas) {
+    toggle.checked = graph;
+    listView.hidden = graph;
+    graphView.hidden = !graph;
+    page.classList.remove('graph-first');
+    if (graph) {
       resizeCanvas();
-      canvas.focus({ preventScroll: true });
+      if (focusCanvas) canvas.focus({ preventScroll: true });
     } else if (!popover.hidden) {
       popover.hidden = true;
       popoverNode = null;
     }
+  }
+
+  toggle.addEventListener('change', function () {
+    showView(toggle.checked, true);
+  });
+
+  // The page opens on the graph unless the URL targets a tag section (set before paint in the layout).
+  if (toggle.checked) showView(true, false);
+
+  // A tag link followed while the graph is shown (or back/forward to one) switches to the list.
+  window.addEventListener('hashchange', function () {
+    var hash = decodeURIComponent(window.location.hash.slice(1));
+    var section = hash ? document.getElementById(hash) : null;
+    if (!section || !toggle.checked || !listView.contains(section)) return;
+    showView(false, false);
+    section.scrollIntoView({ block: 'start' });
+    highlightTag(hash);
   });
 
   window.addEventListener('resize', function () {

@@ -102,3 +102,4 @@
 .topics-group[hidden]{display:none}
 @media(max-width:767px){.topics-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:20px}.topics-card-thumb{height:92px}.topics-card-thumb .text-cover{font-size:.85rem;padding:10px}.topics-card-body{padding:10px 11px 12px}.topics-card-title{font-size:13px}}
 .tags-graph-legend .group-node-key{background:conic-gradient(#E65747 0 25%,#90DCCA 0 50%,#F5C46B 0 75%,#FAEB95 0);box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}.tags-graph-legend .tag-node-key{background:#F5C46B;box-shadow:inset 0 0 0 1px #b89351}.tags-graph-legend .post-node-key{width:7px;height:7px;background:#90DCCA;box-shadow:inset 0 0 0 1px #6fa99b}
+.all-tags-page.graph-first #tags-list-view{display:none}.all-tags-page.graph-first #tags-graph-view[hidden]{display:block}
