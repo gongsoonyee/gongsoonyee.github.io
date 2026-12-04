@@ -414,6 +414,9 @@
         var distanceSquared = Math.max(25, dx * dx + dy * dy);
         var distance = Math.sqrt(distanceSquared);
         var force = Math.min(1.2, forceSettings.repulsion * 110 / distanceSquared) * alpha;
+        // Collision: circles (plus a small gap) never overlap, whatever the other settings.
+        var minimumDistance = nodes[i].radius + nodes[j].radius + 4;
+        if (distance < minimumDistance) force += (minimumDistance - distance) * 0.25;
         var fx = dx / distance * force;
         var fy = dy / distance * force;
         forces[i].x -= fx;
@@ -475,8 +478,13 @@
     // Labels are queued and drawn after every node and edge so text always sits on top;
     // labels of the focused node and its neighbours go last.
     var labelQueue = [];
-    function queueLabel(node, isActive, isRelated, paint) {
-      labelQueue.push({ priority: isActive ? 2 : (relatedIds && isRelated ? 1 : 0), alpha: isRelated ? 1 : 0.16, paint: paint });
+    function queueLabel(node, isActive, isRelated) {
+      var label = layoutLabel(node, node.radius, isActive, isRelated);
+      if (!label) return;
+      label.node = node;
+      label.focus = isActive ? 2 : (relatedIds && isRelated ? 1 : 0);
+      label.alpha = isRelated ? 1 : 0.16;
+      labelQueue.push(label);
     }
     nodes.forEach(function (node) {
       var isActive = node === activeNode || node === hoveredNode;
@@ -495,12 +503,12 @@
         context.lineWidth = 1.5;
         context.stroke();
       }
-      queueLabel(node, isActive, isRelated, function () { drawLabel(node, radius, isActive, isRelated); });
+      queueLabel(node, isActive, isRelated);
       context.globalAlpha = 1;
     });
-    labelQueue.sort(function (a, b) { return a.priority - b.priority; }).forEach(function (label) {
+    placeLabels(labelQueue).forEach(function (label) {
       context.globalAlpha = label.alpha;
-      label.paint();
+      paintLabel(label);
     });
     context.globalAlpha = 1;
     context.restore();
@@ -509,26 +517,90 @@
   }
 
   // Large nodes carry their label inside the circle; small keywords show labels only when zoomed in or focused.
-  function drawLabel(node, radius, isActive, isRelated) {
+  // Returns where the label would go (box in graph coordinates) without drawing it.
+  function layoutLabel(node, radius, isActive, isRelated) {
     var focused = isActive || (relatedIds && isRelated);
-    if (node.type === 'post' && !isActive) return;
-    if (node.type === 'tag' && radius < 9 && zoom < 0.9 && !focused) return;
-    context.textBaseline = 'middle';
+    if (node.type === 'post' && !isActive) return null;
+    if (node.type === 'tag' && radius < 9 && zoom < 0.9 && !focused) return null;
+    var font, width, height, x, y, inside = false;
     if (node.type !== 'post' && radius >= 12) {
       var size = Math.max(10, Math.min(16, radius * 0.55));
-      context.font = (node.type === 'group' ? '700 ' : '600 ') + size + 'px system-ui, sans-serif';
-      if (context.measureText(node.label).width <= radius * 2.3) {
-        context.fillStyle = INSIDE_LABEL_COLOR;
-        context.textAlign = 'center';
-        context.fillText(node.label, node.x, node.y);
-        return;
+      font = (node.type === 'group' ? '700 ' : '600 ') + size + 'px system-ui, sans-serif';
+      context.font = font;
+      width = context.measureText(node.label).width;
+      if (width <= radius * 2.3) {
+        inside = true;
+        height = size;
+        x = node.x - width / 2;
+        y = node.y - height / 2;
       }
     }
-    context.font = labelFont(node);
-    context.textAlign = 'left';
-    haloText(node.label, node.x + radius + 4, node.y, BACKGROUND_COLOR);
-    context.fillStyle = LABEL_COLOR;
-    context.fillText(node.label, node.x + radius + 4, node.y);
+    if (inside) {
+      return { font: font, inside: true, candidates: [{ box: padBox(x, y, width, height), x: node.x, y: node.y, align: 'center' }] };
+    }
+    font = labelFont(node);
+    context.font = font;
+    width = context.measureText(node.label).width;
+    height = node.type === 'group' ? 15 : 13;
+    var gap = radius + 4;
+    // Right of the node first, then left, above and below.
+    return { font: font, inside: false, candidates: [
+      { box: padBox(node.x + gap, node.y - height / 2, width, height), x: node.x + gap, y: node.y, align: 'left' },
+      { box: padBox(node.x - gap - width, node.y - height / 2, width, height), x: node.x - gap, y: node.y, align: 'right' },
+      { box: padBox(node.x - width / 2, node.y - radius - 3 - height, width, height), x: node.x, y: node.y - radius - 3 - height / 2, align: 'center' },
+      { box: padBox(node.x - width / 2, node.y + radius + 3, width, height), x: node.x, y: node.y + radius + 3 + height / 2, align: 'center' }
+    ] };
+  }
+  function padBox(x, y, width, height) {
+    return { x: x - 2, y: y - 1, width: width + 4, height: height + 2 };
+  }
+  function boxesOverlap(a, b) {
+    return a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+  }
+  // Greedy placement: focused labels first, then groups, then larger keywords. A label that would
+  // cover an already placed label, or another keyword's circle, is skipped (zoom in to see it).
+  function placeLabels(labels) {
+    var typeRank = { group: 2, tag: 1, post: 0 };
+    var ordered = labels.slice().sort(function (a, b) {
+      return b.focus - a.focus || typeRank[b.node.type] - typeRank[a.node.type] || b.node.radius - a.node.radius;
+    });
+    var circles = nodes.filter(function (node) { return node.type !== 'post'; }).map(function (node) {
+      return { node: node, box: { x: node.x - node.radius, y: node.y - node.radius, width: node.radius * 2, height: node.radius * 2 } };
+    });
+    var placed = [];
+    ordered.forEach(function (label) {
+      // Group labels only avoid other labels; keyword labels also keep off other keyword circles.
+      var avoidCircles = !label.inside && label.node.type !== 'group';
+      var spot = label.candidates.filter(function (candidate) {
+        if (placed.some(function (other) { return boxesOverlap(candidate.box, other.box); })) return false;
+        // While a node is selected, its labels may cover faded (unrelated) circles.
+        return !avoidCircles || !circles.some(function (circle) {
+          if (circle.node === label.node) return false;
+          if (label.focus && relatedIds && !relatedIds.has(circle.node.id)) return false;
+          return boxesOverlap(candidate.box, circle.box);
+        });
+      })[0];
+      if (!spot && label.focus === 2) spot = label.candidates[0];
+      if (!spot) return;
+      label.box = spot.box;
+      label.spot = spot;
+      placed.push(label);
+    });
+    return placed.sort(function (a, b) { return a.focus - b.focus; });
+  }
+  function paintLabel(label) {
+    var node = label.node;
+    context.font = label.font;
+    context.textBaseline = 'middle';
+    context.textAlign = label.spot.align;
+    if (label.inside) {
+      context.fillStyle = INSIDE_LABEL_COLOR;
+      context.fillText(node.label, label.spot.x, label.spot.y);
+      return;
+    }
+    haloText(node.label, label.spot.x, label.spot.y, BACKGROUND_COLOR);
+    context.fillStyle = node.type === 'group' ? shade(node.color, 0.7) : LABEL_COLOR;
+    context.fillText(node.label, label.spot.x, label.spot.y);
   }
   // A background-colored outline keeps labels readable where they cross edges.
   function haloText(text, x, y, color) {
@@ -722,6 +794,20 @@
         allPosts.className = 'tags-graph-popover-all';
         allPosts.href = node.href;
         allPosts.textContent = '전체 글 보기 ↗';
+        // The link targets a section of the list view, which is hidden while the graph is shown:
+        // switch back to the list and scroll to that section.
+        allPosts.addEventListener('click', function (event) {
+          var hash = allPosts.hash ? decodeURIComponent(allPosts.hash.slice(1)) : '';
+          var section = hash && allPosts.pathname === window.location.pathname ? document.getElementById(hash) : null;
+          if (!section) return;
+          event.preventDefault();
+          closePopover();
+          toggle.checked = false;
+          toggle.dispatchEvent(new Event('change'));
+          window.history.pushState(null, '', '#' + encodeURIComponent(hash));
+          section.scrollIntoView({ block: 'start' });
+          highlightTag(hash);
+        });
         popoverContent.appendChild(allPosts);
       }
     } else {
