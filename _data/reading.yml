@@ -1,23 +1,28 @@
 - id: ai-development
   title: AI와 개발
-  description: 에이전트와 함께 개발하고, 화면을 만드는 방법
+  description: AI 에이전트 활용, 개발과 아키텍처, 기술 노트
   groups:
     - id: coding-agents
-      title: AI 코딩 에이전트 활용기
+      title: AI와 에이전트
       posts:
         - /andrej-karpathy-skills
         - /orca-multi-agent-guide
         - /coding-agent-skills
         - /pickle-ai-agent-review
-    - id: ui-visualization
-      title: UI와 시각화
-      posts:
-        - /shadcn-ui-vs-daangn-seed
-        - /visualization-animation-libraries
-    - id: llm-serving
-      title: LLM 서빙
+    - id: dev-architecture
+      title: 개발과 아키텍처
       posts:
         - /ollama-vs-vllm
+        - /shadcn-ui-vs-daangn-seed
+    - id: tech-notes
+      title: 기술 노트
+      posts:
+        - /visualization-animation-libraries
+        - /python
+        - /github-achievements
+        - /mac-terminal-alias
+        - /csv-utf8-bom-excel
+        - /numerical-analysis-fortran-syntax
 - id: research
   title: 연구와 대학원
   description: 연구 도구, 학회 이야기, 논문 리뷰와 논문 발표
@@ -100,14 +105,6 @@
         - /git-vs-github
         - /git-commands-git-flow
         - /github-desktop-branch
-    - id: dev-basics
-      title: 개발 기초와 팁
-      posts:
-        - /python
-        - /github-achievements
-        - /mac-terminal-alias
-        - /csv-utf8-bom-excel
-        - /numerical-analysis-fortran-syntax
 - id: life-and-experience
   title: 경험과 회고
   description: 참여하고, 공부하고, 돌아보며 남긴 이야기
