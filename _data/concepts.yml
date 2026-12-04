@@ -279,6 +279,10 @@
   label: "텍스트 임베딩·대조학습"
   posts: [paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse]
   related: [nlp]
+- id: self_supervised
+  label: "자기지도 표현학습"
+  posts: [paper-review-moco, paper-review-simclr, paper-review-byol, paper-review-simsiam]
+  related: [computer_vision, text_embedding, deep_learning]
 - id: fem
   label: "유한요소해석"
   posts: [gt505-01-introduction, gt505-02-solid-mechanics-1, gt505-03-solid-mechanics-2, gt505-04-solid-mechanics-3, gt505-05-truss-element, gt505-06-beam-element, gt505-07-beam-fea-by-hand, gt505-08-bilinear-quadrilateral, gt505-09-solid-element, gt505-10-gauss-quadrature, gt505-11-isoparametric-elements-1, gt505-12-isoparametric-elements-2, gt505-13-stiffness-matrix-topics, gt505-14-load-stress-calculation, gt505-term-project-parking-system, gt505-18-q4-mass-matrix, gt505-19-modal-analysis]
