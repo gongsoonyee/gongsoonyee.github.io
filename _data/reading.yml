@@ -55,6 +55,14 @@
         - /paper-review-geo-structural-features
         - /rag-anything
         - /llm-model-roadmap
+    - id: ssl-paper-reviews
+      title: Self-supervised Learning
+      sequential: true
+      posts:
+        - /paper-review-moco
+        - /paper-review-simclr
+        - /paper-review-byol
+        - /paper-review-simsiam
     - id: publications
       title: 내 논문
       publications: true
