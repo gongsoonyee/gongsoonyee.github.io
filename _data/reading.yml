@@ -20,7 +20,7 @@
         - /ollama-vs-vllm
 - id: research
   title: 연구와 대학원
-  description: 연구에 쓰는 도구와 학회에서 얻은 생각
+  description: 연구 도구, 학회 이야기, 논문 리뷰와 논문 발표
   groups:
     - id: research-tools
       title: 연구 도구
@@ -38,18 +38,14 @@
         - /abacus-smart-contract-demand-forecast
         - /etri-winter-research-intern
         - /kisti-paper-fulltext-data
-- id: papers-topic
-  title: 논문
-  description: 읽고 정리한 논문 리뷰와 직접 참여한 논문·발표
-  groups:
     - id: paper-reviews-llm
-      title: LLM
+      title: "[논문 리뷰] LLM"
       posts:
         - /llm-model-roadmap
         - /paper-review-style-vectors
         - /paper-review-lora
     - id: paper-reviews-rag
-      title: RAG·검색
+      title: "[논문 리뷰] RAG·검색"
       posts:
         - /paper-review-geo-structural-features
         - /paper-review-kerag
@@ -57,12 +53,12 @@
         - /paper-review-dat-hybrid-retrieval
         - /paper-review-llm-kg-search-engines
     - id: paper-reviews-embedding
-      title: Embedding
+      title: "[논문 리뷰] Embedding"
       posts:
         - /paper-review-diffcse
         - /paper-review-llm2vec
     - id: paper-reviews-rl
-      title: 강화학습
+      title: "[논문 리뷰] 강화학습"
       sequential: true
       posts:
         - /paper-review-q-learning
@@ -70,17 +66,17 @@
         - /paper-review-sac
         - /paper-review-her
     - id: paper-reviews-robotics
-      title: 로보틱스
+      title: "[논문 리뷰] 로보틱스"
       posts:
         - /paper-review-language-conditioned-imitation-learning
         - /paper-review-g2o
     - id: paper-reviews-nlp
-      title: NLP 응용
+      title: "[논문 리뷰] NLP 응용"
       posts:
         - /paper-review-adversarial-evasion-llm
         - /paper-review-scim
     - id: ssl-paper-reviews
-      title: Self-supervised Learning
+      title: "[논문 리뷰] Self-supervised Learning"
       sequential: true
       posts:
         - /paper-review-moco
@@ -88,7 +84,7 @@
         - /paper-review-byol
         - /paper-review-simsiam
     - id: papers
-      title: 내 논문·발표
+      title: 논문 발표
       posts:
         - /icaiic-2025-excellent-paper-award
         - /iclr-2025-adaptive-transformer-programs
