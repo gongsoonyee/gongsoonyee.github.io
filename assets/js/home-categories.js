@@ -21,7 +21,9 @@
       pagination.appendChild(button);
     }
     pageButton('← 이전', page - 1, page === 1, false);
-    for (var i = 1; i <= pages; i++) pageButton(String(i), i, false, i === page);
+    var blockStart = Math.floor((page - 1) / 10) * 10 + 1;
+    var blockEnd = Math.min(pages, blockStart + 9);
+    for (var i = blockStart; i <= blockEnd; i++) pageButton(String(i), i, false, i === page);
     pageButton('다음 →', page + 1, page === pages, false);
     buttons.forEach(function (button) {
       var active = button.dataset.topic === topic;
