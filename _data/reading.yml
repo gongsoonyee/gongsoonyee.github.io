@@ -41,20 +41,12 @@
         - /vcard-qr-maker
 - id: research
   title: 연구와 대학원
-  description: 연구 도구, 학회 이야기, 논문 리뷰와 논문 발표
+  description: 연구 프로젝트와 도구, 논문 리뷰, 학회와 논문 발표
   groups:
-    - id: research-tools
-      title: 연구 도구
+    - id: projects
+      title: 연구 프로젝트와 도구
       posts:
         - /research-tools-for-masters
-    - id: conferences
-      title: 학회 이야기
-      posts:
-        - /icml-2026-review
-        - /iclr-2027-submission-cap
-    - id: projects
-      title: 연구 연수와 프로젝트
-      posts:
         - /etri-summer-research-intern
         - /abacus-smart-contract-demand-forecast
         - /etri-winter-research-intern
@@ -85,8 +77,10 @@
         - /paper-review-byol
         - /paper-review-simsiam
     - id: papers
-      title: 논문 발표
+      title: 학회와 논문 발표
       posts:
+        - /iclr-2027-submission-cap
+        - /icml-2026-review
         - /icaiic-2025-excellent-paper-award
         - /iclr-2025-adaptive-transformer-programs
         - /llms-in-robotics-trend
