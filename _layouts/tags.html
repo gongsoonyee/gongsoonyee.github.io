@@ -91,27 +91,27 @@ permalink: "/tags.html"
             <div class="tags-graph-popover-content"></div>
           </section>
         </div>
-        <div class="tags-graph-legend"><span class="group-legend"><i class="group-node-key"></i>상위 묶음 (같은 색 = 같은 묶음)</span><span><i class="tag-node-key"></i>태그</span><span><i class="post-node-key"></i>글</span></div>
+        <div class="tags-graph-legend"><span class="group-legend"><i class="group-node-key"></i>상위 묶음 (같은 색 = 같은 묶음)</span><span><i class="tag-node-key"></i>태그</span><span><i class="post-node-key"></i>글 (가장 구체적인 키워드의 색)</span></div>
       </div>
       <aside class="tags-graph-settings-panel" aria-label="그래프 표시 설정">
         <details class="tags-graph-settings" open>
           <summary>장력 설정 <span>(힘 기반 정렬)</span></summary>
           <div class="tags-graph-settings-grid">
             <label class="tags-graph-setting" for="graph-center-strength">
-              <span>중심 장력 <output data-setting-output="center">0.52</output></span>
-              <input id="graph-center-strength" type="range" min="0" max="1" step="0.01" value="0.52" data-setting="center" aria-label="중심 장력">
+              <span>중심 장력 <output data-setting-output="center">0.40</output></span>
+              <input id="graph-center-strength" type="range" min="0" max="1" step="0.01" value="0.4" data-setting="center" aria-label="중심 장력">
             </label>
             <label class="tags-graph-setting" for="graph-repulsion">
-              <span>반발력 <output data-setting-output="repulsion">10.00</output></span>
-              <input id="graph-repulsion" type="range" min="0" max="20" step="0.1" value="10" data-setting="repulsion" aria-label="반발력">
+              <span>반발력 <output data-setting-output="repulsion">6.00</output></span>
+              <input id="graph-repulsion" type="range" min="0" max="20" step="0.1" value="6" data-setting="repulsion" aria-label="반발력">
             </label>
             <label class="tags-graph-setting" for="graph-link-strength">
               <span>링크 장력 <output data-setting-output="link-strength">1.00</output></span>
               <input id="graph-link-strength" type="range" min="0" max="1" step="0.01" value="1" data-setting="link-strength" aria-label="링크 장력">
             </label>
             <label class="tags-graph-setting" for="graph-link-distance">
-              <span>링크 거리 <output data-setting-output="link-distance">250</output></span>
-              <input id="graph-link-distance" type="range" min="50" max="500" step="10" value="250" data-setting="link-distance" aria-label="링크 거리">
+              <span>링크 거리 <output data-setting-output="link-distance">60</output></span>
+              <input id="graph-link-distance" type="range" min="20" max="500" step="10" value="60" data-setting="link-distance" aria-label="링크 거리">
             </label>
           </div>
         </details>
@@ -119,12 +119,12 @@ permalink: "/tags.html"
           <summary>노드 크기 <span>(연결 수 기준)</span></summary>
           <div class="tags-graph-settings-grid">
             <label class="tags-graph-setting" for="graph-node-size-min">
-              <span>최소 노드 크기 <output data-size-output="min">6</output></span>
-              <input id="graph-node-size-min" type="range" min="4" max="28" step="1" value="6" data-node-size="min" aria-label="최소 노드 크기">
+              <span>최소 노드 크기 <output data-size-output="min">5</output></span>
+              <input id="graph-node-size-min" type="range" min="4" max="28" step="1" value="5" data-node-size="min" aria-label="최소 노드 크기">
             </label>
             <label class="tags-graph-setting" for="graph-node-size-max">
-              <span>최대 노드 크기 <output data-size-output="max">8</output></span>
-              <input id="graph-node-size-max" type="range" min="4" max="28" step="1" value="8" data-node-size="max" aria-label="최대 노드 크기">
+              <span>최대 노드 크기 <output data-size-output="max">26</output></span>
+              <input id="graph-node-size-max" type="range" min="4" max="28" step="1" value="26" data-node-size="max" aria-label="최대 노드 크기">
             </label>
           </div>
         </details>
@@ -200,4 +200,4 @@ permalink: "/tags.html"
     </script>
   </div>
 </main>
-<script src="{{ '/assets/js/tags-graph.js' | relative_url }}?v=14" defer></script>
+<script src="{{ '/assets/js/tags-graph.js' | relative_url }}?v=15" defer></script>
