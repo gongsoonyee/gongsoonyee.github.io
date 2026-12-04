@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "Webots 시뮬레이터 튜토리얼: 설치부터 e-puck 장애물 회피까지"
-date: 2025-11-20 12:00:00 +0900
+date: 2023-03-02 12:00:00 +0900
 description: "오픈소스 로봇 시뮬레이터 Webots를 설치하고, 월드와 노드 개념을 익힌 뒤 e-puck 로봇에 Python 컨트롤러를 붙여 전진과 거리 센서 기반 장애물 회피까지 만들어 봅니다. 프로젝트 폴더 구조와 ROS 2 연동 방법도 간단히 정리했습니다."
 categories: [ Development ]
 tags: [ 로보틱스, ROS, Python ]
 ---
 
-2025년 11월 20일 · @gongsoonyee
+2023년 3월 2일 · @gongsoonyee
 
 **Webots**는 Cyberbotics가 만든 오픈소스 로봇 시뮬레이터입니다. 2018년 말부터 Apache 2.0 라이선스로 공개되어 무료로 쓸 수 있고, Windows, Linux, macOS에서 모두 돌아갑니다. e-puck, TurtleBot3, UR 로봇팔, 드론 같은 로봇 모델이 기본으로 들어 있어서, 로봇을 직접 만들지 않아도 바로 컨트롤러를 짜 볼 수 있습니다.
 
@@ -17,7 +17,7 @@ ROS를 쓴다면 Gazebo를 먼저 떠올리기 쉽지만, Webots는 설치 파�
 |---|---|
 | 개발 | Cyberbotics (스위스) |
 | 라이선스 | Apache 2.0 |
-| 지원 OS | Windows 10/11, Ubuntu 22.04/24.04, macOS |
+| 지원 OS | Windows 10/11, Ubuntu 20.04/22.04, macOS |
 | 컨트롤러 언어 | C, C++, Python, Java, MATLAB, ROS 2 |
 | 물리·렌더링 | ODE 기반 물리 엔진, OpenGL 3.3 렌더러 |
 
@@ -25,7 +25,7 @@ ROS를 쓴다면 Gazebo를 먼저 떠올리기 쉽지만, Webots는 설치 파�
 
 [cyberbotics.com](https://cyberbotics.com/)이나 [GitHub Releases](https://github.com/cyberbotics/webots/releases)에서 OS에 맞는 파일을 받습니다.
 
-- **Windows**: `webots-R2025a_setup.exe`를 실행합니다.
+- **Windows**: `webots-R2023a_setup.exe`를 실행합니다.
 - **macOS**: `.dmg`를 열고 Applications로 옮깁니다.
 - **Ubuntu**: `.deb`, tarball, snap, Docker 이미지 중 고를 수 있습니다. APT 저장소를 등록해 두면 업데이트가 편합니다.
 
@@ -275,7 +275,7 @@ my_first_simulation/
 
 ## 7. ROS 2와 연동하기
 
-Webots를 ROS 2와 함께 쓰려면 `webots_ros2` 패키지를 설치합니다. `<distro>`에는 쓰는 ROS 2 배포판 이름(humble, jazzy 등)을 넣습니다.
+Webots를 ROS 2와 함께 쓰려면 `webots_ros2` 패키지를 설치합니다. `<distro>`에는 쓰는 ROS 2 배포판 이름(foxy, humble 등)을 넣습니다.
 
 ```bash
 sudo apt install ros-<distro>-webots-ros2
