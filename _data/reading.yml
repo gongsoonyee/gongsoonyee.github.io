@@ -63,11 +63,8 @@
         - /paper-review-simclr
         - /paper-review-byol
         - /paper-review-simsiam
-    - id: publications
-      title: 내 논문
-      publications: true
     - id: papers
-      title: 발표
+      title: 내 논문·발표
       posts:
         - /icaiic-2025-excellent-paper-award
         - /iclr-2025-adaptive-transformer-programs
