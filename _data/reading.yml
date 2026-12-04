@@ -55,6 +55,9 @@
         - /paper-review-geo-structural-features
         - /rag-anything
         - /llm-model-roadmap
+    - id: publications
+      title: 내 논문
+      publications: true
     - id: papers
       title: 발표
       posts:
