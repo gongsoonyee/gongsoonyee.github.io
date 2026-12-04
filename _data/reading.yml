@@ -1,6 +1,6 @@
 - id: ai-development
   title: AI와 개발
-  description: AI 에이전트 활용, 개발과 아키텍처, 기술 노트
+  description: AI 에이전트 활용, 개발과 아키텍처, 기술 노트, 블로그 운영
   groups:
     - id: coding-agents
       title: AI와 에이전트
@@ -23,6 +23,22 @@
         - /mac-terminal-alias
         - /csv-utf8-bom-excel
         - /numerical-analysis-fortran-syntax
+        - /maigret-osint
+        - /git-vs-github
+        - /git-commands-git-flow
+        - /github-desktop-branch
+    - id: blogging
+      title: 블로그 운영
+      posts:
+        - /intro
+        - /github-pages-jekyll-blog
+        - /lab-homepage-renewal
+        - /github-pages-is-a-dev-domain
+        - /google-search-console-github-pages
+        - /assci-art
+        - /mini-games-daily-puzzles
+        - /planet-merge-game
+        - /vcard-qr-maker
 - id: research
   title: 연구와 대학원
   description: 연구 도구, 학회 이야기, 논문 리뷰와 논문 발표
@@ -77,34 +93,6 @@
         - /ijcai-2024-multi-uav-nlu
         - /aaai-24-student-program-ocr-bert
         - /practical-ai-conference-2022-poster
-- id: development-tools
-  title: 개발 도구와 블로그
-  description: 직접 써보고 설정한 개발 도구와 블로그 기록
-  groups:
-    - id: security
-      title: 보안·OSINT
-      posts:
-        - /maigret-osint
-    - id: blogging
-      title: 웹 운영
-      posts:
-        - /github-pages-jekyll-blog
-        - /lab-homepage-renewal
-        - /github-pages-is-a-dev-domain
-        - /google-search-console-github-pages
-    - id: blog-builds
-      title: 블로그에 직접 만든 도구와 게임
-      posts:
-        - /assci-art
-        - /mini-games-daily-puzzles
-        - /planet-merge-game
-        - /vcard-qr-maker
-    - id: git-series
-      title: "[Git] Git과 GitHub"
-      posts:
-        - /git-vs-github
-        - /git-commands-git-flow
-        - /github-desktop-branch
 - id: life-and-experience
   title: 경험과 회고
   description: 참여하고, 공부하고, 돌아보며 남긴 이야기
@@ -145,10 +133,6 @@
         - /baekjoon-service-end
         - /boj-is-back
         - /jpg-jpeg-png
-    - id: about
-      title: 소개
-      posts:
-        - /intro
 - id: ai-deep-learning
   title: AI·딥러닝
   description: 머신러닝과 딥러닝, 컴퓨터 비전 강의 정리
