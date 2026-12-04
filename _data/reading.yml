@@ -4,11 +4,11 @@
   groups:
     - id: coding-agents
       title: AI 코딩 에이전트 활용기
-      sequential: true
       posts:
         - /andrej-karpathy-skills
         - /orca-multi-agent-guide
         - /coding-agent-skills
+        - /pickle-ai-agent-review
     - id: ui-visualization
       title: UI와 시각화
       posts:
@@ -81,9 +81,10 @@
       posts:
         - /maigret-osint
     - id: blogging
-      title: 블로그 운영
+      title: 웹 운영
       posts:
         - /github-pages-jekyll-blog
+        - /lab-homepage-renewal
         - /github-pages-is-a-dev-domain
         - /google-search-console-github-pages
     - id: blog-builds
@@ -95,7 +96,6 @@
         - /vcard-qr-maker
     - id: git-series
       title: "[Git] Git과 GitHub"
-      sequential: true
       posts:
         - /git-vs-github
         - /git-commands-git-flow
@@ -104,7 +104,6 @@
       title: 개발 기초와 팁
       posts:
         - /python
-        - /lab-homepage-renewal
         - /github-achievements
         - /mac-terminal-alias
         - /csv-utf8-bom-excel
@@ -118,18 +117,16 @@
       posts:
         - /hf-krew-hackathon-2023-aibert
         - /microsoft-ai4a-hackathon-2022
+        - /cleantopia-marketing-contest
         - /statistics-ai-contest-2022
         - /hepc-2019-rookie-league
         - /claude-customer-support-agent
         - /aiot-korea-exhibition
-        - /pickle-ai-agent-review
         - /bigcontest-2022-seafood-price
         - /barrier-free-app-contest
         - /ossca-2024-hugging-face
-    - id: contests
-      title: 공모전
-      posts:
-        - /cleantopia-marketing-contest
+        - /capstone-design-1-internship
+        - /capstone-design-1-inventory-report
     - id: activities
       title: 교육과 대외 활동
       posts:
@@ -138,12 +135,6 @@
         - /pseudo-lab-hf-krew-translation-kickoff
         - /nextrise-2023-ai-soccer-education
         - /ai-education-one-day-class-2023
-    - id: capstone-design-1
-      title: "[캡스톤 디자인 1] 캡스톤 디자인"
-      sequential: true
-      posts:
-        - /capstone-design-1-internship
-        - /capstone-design-1-inventory-report
     - id: study-essays
       title: 공부와 회고
       posts:
