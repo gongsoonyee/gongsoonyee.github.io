@@ -16,5 +16,6 @@ tags: [ 논문, 자연어 처리, 연구 ]
 | 학회 | AAAI-24 Student Program |
 | 논문 | Enhanced Optical Character Recognition by Optical Sensor Combined with BERT and Cosine Similarity Scoring |
 | 국문 | BERT 및 코사인 유사성과 결합된 광학 센서를 통한 향상된 광학 문자 인식 |
+| 게재 | Proceedings of the AAAI Conference on Artificial Intelligence (Student Abstract) |
 | 역할 | 공동저자 (Co-author) |
 | 날짜 | 2023년 9월 |
