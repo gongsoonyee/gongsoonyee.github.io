@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ICLR 2025 논문 공동저자: Adaptive Transformer Programs"
+title: "[ICLR 2025] 논문 공동저자: Adaptive Transformer Programs"
 date: 2025-04-15 12:00:00 +0900
 description: "ICLR 2025 논문 Adaptive Transformer Programs: Bridging the Gap Between Performance and Interpretability in Transformers에 공동저자로 참여한 기록."
 categories: [ Research ]

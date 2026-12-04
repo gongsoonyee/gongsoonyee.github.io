@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "2022 실용 인공지능 학술대회 포스터 발표: Q-Learning으로 적정 재고 산출"
+title: "[AAiCON 2022] 포스터 발표: Q-Learning으로 적정 재고 산출"
 date: 2022-07-01 12:00:00 +0900
 description: "에이아이프렌즈학회 2022 실용 인공지능 학술대회에서 Q-Learning 강화학습으로 적정 재고를 산출하는 연구를 포스터로 발표한 기록."
 categories: [ Research ]
