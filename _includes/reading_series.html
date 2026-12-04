@@ -30,7 +30,9 @@
 <nav class="topic-related" aria-label="{{ group.title | escape }} 관련 글">
   <p>{{ topic.title }} / 같은 주제의 글</p>
   <h2>{{ group.title }}</h2>
-  <ul>{% for post_id in group.posts %}{% assign slug = post_id | remove_first: '/' %}{% assign entry = site.posts | where: 'slug', slug | first %}{% if entry %}
+  {% assign related_entries = '' | split: '' %}{% for post_id in group.posts %}{% assign slug = post_id | remove_first: '/' %}{% assign entry = site.posts | where: 'slug', slug | first %}{% if entry %}{% assign related_entries = related_entries | push: entry %}{% endif %}{% endfor %}
+  {% assign related_entries = related_entries | sort: 'date' | reverse %}
+  <ul>{% for entry in related_entries %}{% if entry %}
     <li>{% if entry.slug == page.slug %}<span aria-current="page">{{ entry.title | escape }}<small>지금 읽는 글</small></span>{% else %}<a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>{% endif %}</li>
   {% endif %}{% endfor %}</ul>
   <a href="{{ '/topics/' | relative_url }}#{{ group.id }}">주제별 목차로 <span aria-hidden="true">↗</span></a>
