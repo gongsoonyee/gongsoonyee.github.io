@@ -21,7 +21,7 @@ image: assets/images/2024-04-05-pseudo-lab-hf-krew-translation-kickoff/krew-grou
 
 ## KREW 리서치팀
 
-Hugging Face KREW는 🤗 Transformers 문서 한국어 번역, 오픈소스 컨트리뷰션 아카데미, Hugging Face가 후원한 커뮤니티 행사인 "일상에서의 AI 해커톤" 등을 진행해 온 팀입니다. Hugging Face 팀과도 Slack 채널과 온라인 미팅으로 직접 소통합니다.
+Hugging Face KREW는 Transformers 문서 한국어 번역, 오픈소스 컨트리뷰션 아카데미, Hugging Face가 후원한 커뮤니티 행사인 "일상에서의 AI 해커톤" 등을 진행해 온 팀입니다. Hugging Face 팀과도 Slack 채널과 온라인 미팅으로 직접 소통합니다.
 
 OT에서는 참가자들의 지원서를 LangChain의 pandas DataFrame agent로 요약해 보여 준 부분이 재미있었습니다. 지원서 엑셀 파일을 LLM에 넘겨 참여 동기와 실력, 기대하는 점을 정리한 결과는 다음과 같았습니다.
 
