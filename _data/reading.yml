@@ -55,7 +55,6 @@
         - /paper-review-geo-structural-features
         - /rag-anything
         - /llm-model-roadmap
-        - /hf-krew-nlp-course-question-answering
     - id: papers
       title: 발표
       posts:
@@ -158,6 +157,18 @@
   title: AI·딥러닝
   description: 머신러닝과 딥러닝, 컴퓨터 비전 강의 정리
   groups:
+    - id: hf-krew-nlp-course
+      title: "[스터디] 가짜연구소 Hugging Face KREW NLP Course"
+      short_title: 가짜연구소 Hugging Face KREW 활동
+      sequential: true
+      posts:
+        - /hf-krew-nlp-course-01-transformer-models
+        - /hf-krew-nlp-course-02-using-transformers
+        - /hf-krew-nlp-course-03-fine-tuning
+        - /hf-krew-nlp-course-04-sharing-models
+        - /hf-krew-nlp-course-05-datasets
+        - /hf-krew-nlp-course-06-tokenizers
+        - /hf-krew-nlp-course-question-answering
     - id: ai-2021
       title: "[인공지능] 머신러닝"
       sequential: true

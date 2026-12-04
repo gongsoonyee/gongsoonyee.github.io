@@ -241,7 +241,7 @@
   posts: [intro, capstone-design-1-internship]
 - id: nlp
   label: "자연어 처리"
-  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse, hf-krew-nlp-course-question-answering, llms-in-robotics-trend, paper-review-scim, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features]
+  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse, hf-krew-nlp-course-question-answering, llms-in-robotics-trend, paper-review-scim, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features, hf-krew-nlp-course-01-transformer-models, hf-krew-nlp-course-02-using-transformers, hf-krew-nlp-course-03-fine-tuning, hf-krew-nlp-course-04-sharing-models, hf-krew-nlp-course-05-datasets, hf-krew-nlp-course-06-tokenizers]
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
@@ -252,7 +252,7 @@
   posts: [ai-education-one-day-class-2023, nextrise-2023-ai-soccer-education, sw-coding-instructor-certificate, after-school-instructor-certificate, kaist-ccs-pr-team-ta]
 - id: hugging_face
   label: "Hugging Face"
-  posts: [hf-krew-hackathon-2023-aibert, pseudo-lab-hf-krew-8th, ossca-2024-hugging-face, hf-krew-nlp-course-question-answering, pseudo-lab-hf-krew-translation-kickoff]
+  posts: [hf-krew-hackathon-2023-aibert, pseudo-lab-hf-krew-8th, ossca-2024-hugging-face, hf-krew-nlp-course-question-answering, pseudo-lab-hf-krew-translation-kickoff, hf-krew-nlp-course-01-transformer-models, hf-krew-nlp-course-02-using-transformers, hf-krew-nlp-course-03-fine-tuning, hf-krew-nlp-course-04-sharing-models, hf-krew-nlp-course-05-datasets, hf-krew-nlp-course-06-tokenizers]
   related: [open_source, nlp]
 - id: rag
   label: "RAG·검색 증강 생성"
@@ -269,7 +269,7 @@
   posts: [numerical-analysis-fortran-syntax]
 - id: transformer
   label: "Transformer"
-  posts: [paper-review-lora, llm-model-roadmap, paper-review-llm2vec]
+  posts: [paper-review-lora, llm-model-roadmap, paper-review-llm2vec, hf-krew-nlp-course-01-transformer-models, hf-krew-nlp-course-02-using-transformers, hf-krew-nlp-course-03-fine-tuning]
   related: [llm, nlp]
 - id: peft
   label: "PEFT·LoRA"
