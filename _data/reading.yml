@@ -47,18 +47,18 @@
         - /paper-review-g2o
         - /paper-review-dqn
         - /paper-review-lora
+        - /rag-anything
+        - /llm-model-roadmap
+        - /hf-krew-nlp-course-question-answering
     - id: papers
       title: 발표
       posts:
         - /icaiic-2025-excellent-paper-award
         - /iclr-2025-adaptive-transformer-programs
-        - /rag-anything
         - /llms-in-robotics-trend
         - /ijcai-2024-multi-uav-nlu
         - /aaai-24-student-program-ocr-bert
         - /practical-ai-conference-2022-poster
-        - /llm-model-roadmap
-        - /hf-krew-nlp-course-question-answering
 - id: development-tools
   title: 개발 도구와 블로그
   description: 직접 써보고 설정한 개발 도구와 블로그 기록
