@@ -83,11 +83,11 @@
   related: [frontend]
 - id: git
   label: "Git"
-  posts: [git-vs-github]
+  posts: [git-vs-github, git-commands-git-flow, github-desktop-branch]
   related: [terminal]
 - id: github
   label: "GitHub"
-  posts: [git-vs-github, github-pages-jekyll-blog, github-achievements, github-pages-is-a-dev-domain, lab-homepage-renewal]
+  posts: [git-vs-github, git-commands-git-flow, github-desktop-branch, github-pages-jekyll-blog, github-achievements, github-pages-is-a-dev-domain, lab-homepage-renewal]
   related: [git, open_source]
 - id: github_pages
   label: "GitHub Pages"
