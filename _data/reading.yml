@@ -42,24 +42,39 @@
   title: 논문
   description: 읽고 정리한 논문 리뷰와 직접 참여한 논문·발표
   groups:
-    - id: paper-reviews
-      title: 논문 리뷰
+    - id: paper-reviews-llm
+      title: LLM
+      posts:
+        - /llm-model-roadmap
+        - /paper-review-style-vectors
+        - /paper-review-lora
+    - id: paper-reviews-rag
+      title: RAG·검색
+      posts:
+        - /paper-review-geo-structural-features
+        - /paper-review-kerag
+        - /rag-anything
+        - /paper-review-dat-hybrid-retrieval
+        - /paper-review-llm-kg-search-engines
+    - id: paper-reviews-embedding
+      title: Embedding
       posts:
         - /paper-review-diffcse
         - /paper-review-llm2vec
-        - /paper-review-adversarial-evasion-llm
+    - id: paper-reviews-rl
+      title: 강화학습
+      posts:
+        - /paper-review-dqn
+    - id: paper-reviews-robotics
+      title: 로보틱스
+      posts:
         - /paper-review-language-conditioned-imitation-learning
         - /paper-review-g2o
-        - /paper-review-dqn
-        - /paper-review-lora
+    - id: paper-reviews-nlp
+      title: NLP 응용
+      posts:
+        - /paper-review-adversarial-evasion-llm
         - /paper-review-scim
-        - /paper-review-style-vectors
-        - /paper-review-llm-kg-search-engines
-        - /paper-review-dat-hybrid-retrieval
-        - /paper-review-kerag
-        - /paper-review-geo-structural-features
-        - /rag-anything
-        - /llm-model-roadmap
     - id: ssl-paper-reviews
       title: Self-supervised Learning
       sequential: true
