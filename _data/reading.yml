@@ -137,11 +137,7 @@
         - /music-programming-chuck
         - /baekjoon-service-end
         - /boj-is-back
-        - /zero-one-data-structure-2020-1
-        - /zero-one-algorithm-2019-2
-        - /zero-one-c-basics-2019-2
         - /jpg-jpeg-png
-        - /zero-one-c-basics-2019-1
     - id: about
       title: 소개
       posts:
@@ -451,6 +447,53 @@
         - /algorithm-design-05-backtracking
         - /algorithm-design-06-branch-and-bound
         - /algorithm-design-07-sorting-lower-bound
+- id: zero-one-study
+  title: 0&1 학회 스터디
+  description: 학회 스터디에서 주차별로 정리한 C언어·알고리즘·자료구조
+  groups:
+    - id: zero-one-c-basics-2019-1
+      title: "[0&1 C언어 기초 2019-1] C언어 기초"
+      sequential: true
+      posts:
+        - /zero-one-c-basics-2019-1-01-io-operators
+        - /zero-one-c-basics-2019-1-02-conditionals-loops
+        - /zero-one-c-basics-2019-1-03-nested-loops
+        - /zero-one-c-basics-2019-1-04-arrays
+        - /zero-one-c-basics-2019-1-05-strings
+        - /zero-one-c-basics-2019-1-06-2d-arrays
+        - /zero-one-c-basics-2019-1
+    - id: zero-one-c-basics-2019-2
+      title: "[0&1 C언어 기초 2019-2] C언어 기초"
+      sequential: true
+      posts:
+        - /zero-one-c-basics-2019-2-01-io-operators
+        - /zero-one-c-basics-2019-2-02-conditionals-loops
+        - /zero-one-c-basics-2019-2-03-arrays-sorting
+        - /zero-one-c-basics-2019-2-04-strings
+        - /zero-one-c-basics-2019-2-05-2d-arrays
+        - /zero-one-c-basics-2019-2-06-functions
+        - /zero-one-c-basics-2019-2
+    - id: zero-one-algorithm-2019-2
+      title: "[0&1 알고리즘 2019-2] 알고리즘"
+      sequential: true
+      posts:
+        - /zero-one-algorithm-2019-2-01-basic-data-structures
+        - /zero-one-algorithm-2019-2-02-brute-force
+        - /zero-one-algorithm-2019-2-03-recursion-divide-conquer
+        - /zero-one-algorithm-2019-2-04-dynamic-programming
+        - /zero-one-algorithm-2019-2-05-dynamic-programming-2
+        - /zero-one-algorithm-2019-2-06-binary-search
+        - /zero-one-algorithm-2019-2
+    - id: zero-one-data-structure-2020-1
+      title: "[0&1 자료구조 2020-1] 자료구조"
+      sequential: true
+      posts:
+        - /zero-one-data-structure-2020-1-01-stl
+        - /zero-one-data-structure-2020-1-02-stack-queue
+        - /zero-one-data-structure-2020-1-03-flood-fill
+        - /zero-one-data-structure-2020-1-04-graph
+        - /zero-one-data-structure-2020-1-05-tree
+        - /zero-one-data-structure-2020-1
 - id: robotics
   title: 로보틱스
   description: 유한요소해석과 최적설계, 지능 로봇 실험 정리
