@@ -112,7 +112,6 @@
         - /github-achievements
         - /mac-terminal-alias
         - /csv-utf8-bom-excel
-        - /webots-simulator-tutorial
         - /numerical-analysis-fortran-syntax
 - id: life-and-experience
   title: 경험과 회고
@@ -520,7 +519,7 @@
         - /zero-one-data-structure-2020-1
 - id: robotics
   title: 로보틱스
-  description: 유한요소해석과 최적설계, 지능 로봇 실험 정리
+  description: 유한요소해석과 최적설계, 지능 로봇 실험, 로봇 시뮬레이터 정리
   groups:
     - id: gt505
       title: "[GT505] 유한요소해석과 최적설계"
@@ -560,3 +559,7 @@
         - /re510-05-graph-slam
         - /re510-06-waypoint-following
         - /re510-07-carla-end-to-end-driving
+    - id: robot-simulation
+      title: 로봇 시뮬레이션
+      posts:
+        - /webots-simulator-tutorial
