@@ -178,6 +178,8 @@
   var hoveredNode = null;
   var relatedIds = null;
   var initialized = false;
+  // Keep the whole graph in view until the user pans or zooms by hand.
+  var autoFit = true;
   var popoverNode = null;
   var popoverContent = popover.querySelector('.tags-graph-popover-content');
   var closeButton = popover.querySelector('.tags-graph-popover-close');
@@ -230,16 +232,11 @@
     var starts = nodes.map(function (node) {
       return { x: node.x, y: node.y };
     });
-    var minX = Math.min.apply(null, targets.map(function (position) { return position.x; }));
-    var maxX = Math.max.apply(null, targets.map(function (position) { return position.x; }));
-    var minY = Math.min.apply(null, targets.map(function (position) { return position.y; }));
-    var maxY = Math.max.apply(null, targets.map(function (position) { return position.y; }));
-    var targetZoom = Math.max(0.35, Math.min(4, Math.min(
-      (width - 48) / Math.max(240, maxX - minX + 120),
-      (height - 48) / Math.max(180, maxY - minY + 120)
-    )));
-    var targetPanX = -((minX + maxX) / 2) * targetZoom;
-    var targetPanY = -((minY + maxY) / 2) * targetZoom;
+    autoFit = true;
+    var view = computeFit(targets) || { zoom: zoom, panX: panX, panY: panY };
+    var targetZoom = view.zoom;
+    var targetPanX = view.panX;
+    var targetPanY = view.panY;
     var startZoom = zoom;
     var startPanX = panX;
     var startPanY = panY;
@@ -385,8 +382,7 @@
       }
       context.globalAlpha = isRelated ? 1 : 0.16;
       if (node.type !== 'post' || isActive) {
-        context.font = node.type === 'group' ? '700 14px system-ui, sans-serif'
-          : node.type === 'tag' ? '12px system-ui, sans-serif' : '11px system-ui, sans-serif';
+        context.font = labelFont(node);
         context.fillStyle = node.type === 'group' ? nodeColor : node.type === 'tag' ? '#656d68' : '#426b50';
         context.textAlign = 'left';
         context.textBaseline = 'middle';
@@ -401,13 +397,14 @@
 
   function animate() {
     stepSimulation();
+    if (autoFit) followFit();
     draw();
     if (alpha > 0.015) {
       animationFrame = window.requestAnimationFrame(animate);
     } else {
       alpha = 0;
       animationFrame = 0;
-      fitGraph();
+      if (autoFit) fitGraph();
     }
   }
 
@@ -427,18 +424,66 @@
     draw();
   }
 
+  var FIT_PADDING = 24;
+  var MIN_FIT_ZOOM = 0.08;
+  function labelFont(node) {
+    return node.type === 'group' ? '700 14px system-ui, sans-serif'
+      : node.type === 'tag' ? '12px system-ui, sans-serif' : '11px system-ui, sans-serif';
+  }
+  function labelWidth(node) {
+    if (node.type === 'post') return 0;
+    if (node.labelWidthFor !== node.label) {
+      context.save();
+      context.font = labelFont(node);
+      node.labelWidth = context.measureText(node.label).width;
+      context.restore();
+      node.labelWidthFor = node.label;
+    }
+    return node.labelWidth;
+  }
+  // View (zoom, pan) that shows every node, its circle and its label.
+  function computeFit(positions) {
+    if (!width || !height || !nodes.length) return null;
+    var minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    nodes.forEach(function (node, index) {
+      var position = positions ? positions[index] : node;
+      var radius = node.radius || 4;
+      minX = Math.min(minX, position.x - radius);
+      maxX = Math.max(maxX, position.x + radius + (labelWidth(node) ? 5 + labelWidth(node) : 0));
+      minY = Math.min(minY, position.y - Math.max(radius, 9));
+      maxY = Math.max(maxY, position.y + Math.max(radius, 9));
+    });
+    var graphWidth = Math.max(120, maxX - minX);
+    var graphHeight = Math.max(90, maxY - minY);
+    var fitZoom = Math.max(MIN_FIT_ZOOM, Math.min(4, Math.min(
+      (width - FIT_PADDING * 2) / graphWidth,
+      (height - FIT_PADDING * 2) / graphHeight
+    )));
+    return {
+      zoom: fitZoom,
+      panX: -((minX + maxX) / 2) * fitZoom,
+      panY: -((minY + maxY) / 2) * fitZoom
+    };
+  }
+
   function fitGraph() {
-    if (!width || !height || !nodes.length) return;
-    var minX = Math.min.apply(null, nodes.map(function (node) { return node.x; }));
-    var maxX = Math.max.apply(null, nodes.map(function (node) { return node.x; }));
-    var minY = Math.min.apply(null, nodes.map(function (node) { return node.y; }));
-    var maxY = Math.max.apply(null, nodes.map(function (node) { return node.y; }));
-    var graphWidth = Math.max(240, maxX - minX + 120);
-    var graphHeight = Math.max(180, maxY - minY + 120);
-    zoom = Math.max(0.35, Math.min(4, Math.min((width - 48) / graphWidth, (height - 48) / graphHeight)));
-    panX = -((minX + maxX) / 2) * zoom;
-    panY = -((minY + maxY) / 2) * zoom;
+    autoFit = true;
+    var view = computeFit();
+    if (!view) return;
+    zoom = view.zoom;
+    panX = view.panX;
+    panY = view.panY;
     draw();
+  }
+
+  // Ease the view toward the fitted one while the simulation is still moving nodes.
+  function followFit() {
+    var view = computeFit();
+    if (!view) return;
+    var ease = 0.18;
+    zoom += (view.zoom - zoom) * ease;
+    panX += (view.panX - panX) * ease;
+    panY += (view.panY - panY) * ease;
   }
 
   function screenToWorld(x, y) {
@@ -570,8 +615,9 @@
   }
 
   function zoomAt(factor, x, y) {
+    autoFit = false;
     var point = screenToWorld(x, y);
-    zoom = Math.max(0.25, Math.min(6, zoom * factor));
+    zoom = Math.max(MIN_FIT_ZOOM, Math.min(6, zoom * factor));
     panX = x - width / 2 - point.x * zoom;
     panY = y - height / 2 - point.y * zoom;
     draw();
@@ -627,7 +673,8 @@
     var orderedNodes = nodes.slice().sort(function (a, b) {
       return nodeDegree(b) - nodeDegree(a) || a.type.localeCompare(b.type) || a.id.localeCompare(b.id);
     });
-    var radius = Math.max(180, orderedNodes.length * 8);
+    // About 16px of arc per node, so the ring stays a reasonable size as posts are added.
+    var radius = Math.max(180, orderedNodes.length * 16 / (Math.PI * 2));
     orderedNodes.forEach(function (node, index) {
       var angle = -Math.PI / 2 + index * Math.PI * 2 / orderedNodes.length;
       setPosition(node, Math.cos(angle) * radius, Math.sin(angle) * radius);
@@ -636,7 +683,7 @@
 
   function arrangeTagClusters() {
     var postAngles = new Map();
-    var postsRadius = Math.max(210, postNodes.length * 12);
+    var postsRadius = Math.max(210, postNodes.length * 18 / (Math.PI * 2));
     postNodes.forEach(function (post, index) {
       var angle = -Math.PI / 2 + index * Math.PI * 2 / postNodes.length;
       postAngles.set(post, angle);
@@ -653,8 +700,8 @@
       var postAngle = postAngles.get(post);
       tags.forEach(function (tag, index) {
         var angle = postAngle + (index - (tags.length - 1) / 2) * 0.32;
-        var radius = postsRadius + 65 + Math.min(35, tag.posts.length * 8);
-        setPosition(tag, post.x + Math.cos(angle) * radius, post.y + Math.sin(angle) * radius);
+        var offset = 65 + Math.min(35, tag.posts.length * 8);
+        setPosition(tag, post.x + Math.cos(angle) * offset, post.y + Math.sin(angle) * offset);
       });
     });
     groupNodes.forEach(function (groupNode) {
@@ -712,6 +759,7 @@
     setActiveNode(null);
     if (mode === 'force') {
       stopLayoutTransition();
+      autoFit = true;
       alpha = 1;
       kickSimulation();
     } else {
@@ -763,6 +811,7 @@
     var dx = x - pointer.lastX;
     var dy = y - pointer.lastY;
     if (Math.abs(x - pointer.x) + Math.abs(y - pointer.y) > 4) pointer.moved = true;
+    if (pointer.moved) autoFit = false;
     if (pointer.moved && pointer.node) {
       var point = screenToWorld(x, y);
       pointer.node.x = point.x;
@@ -849,7 +898,9 @@
       popoverNode = null;
       setActiveNode(null);
     }
+    autoFit = true;
     if (layoutMode === 'force') kickSimulation();
+    else fitGraph();
     draw();
   }
   function renderGroupFilter() {
@@ -936,6 +987,7 @@
         layoutSelect.value = 'force';
         relayout('force');
       } else {
+        autoFit = true;
         kickSimulation();
       }
     });
