@@ -47,6 +47,12 @@
         - /paper-review-g2o
         - /paper-review-dqn
         - /paper-review-lora
+        - /paper-review-scim
+        - /paper-review-style-vectors
+        - /paper-review-llm-kg-search-engines
+        - /paper-review-dat-hybrid-retrieval
+        - /paper-review-kerag
+        - /paper-review-geo-structural-features
         - /rag-anything
         - /llm-model-roadmap
         - /hf-krew-nlp-course-question-answering

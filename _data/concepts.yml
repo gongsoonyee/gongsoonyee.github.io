@@ -6,7 +6,7 @@
   posts: [aiot-korea-exhibition, nvidia-dli-anomaly-detection]
 - id: llm
   label: "LLM"
-  posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec, llms-in-robotics-trend]
+  posts: [andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec, llms-in-robotics-trend, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features]
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
@@ -106,7 +106,7 @@
   related: [github_pages]
 - id: seo
   label: "SEO·검색 노출"
-  posts: [google-search-console-github-pages]
+  posts: [google-search-console-github-pages, paper-review-geo-structural-features]
   related: [github_pages]
 - id: open_source
   label: "오픈소스"
@@ -185,7 +185,7 @@
   related: [research_tools]
 - id: research_tools
   label: "연구 도구"
-  posts: [research-tools-for-masters]
+  posts: [research-tools-for-masters, paper-review-scim]
   related: [paper_writing]
 - id: paper_writing
   label: "논문 작성"
@@ -241,7 +241,7 @@
   posts: [intro, capstone-design-1-internship]
 - id: nlp
   label: "자연어 처리"
-  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse, hf-krew-nlp-course-question-answering, llms-in-robotics-trend]
+  posts: [kisti-paper-fulltext-data, statistics-ai-contest-2022, aaai-24-student-program-ocr-bert, hf-krew-hackathon-2023-aibert, ijcai-2024-multi-uav-nlu, iclr-2025-adaptive-transformer-programs, rag-anything, paper-review-lora, paper-review-language-conditioned-imitation-learning, llm-model-roadmap, paper-review-llm2vec, paper-review-diffcse, hf-krew-nlp-course-question-answering, llms-in-robotics-trend, paper-review-scim, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features]
   related: [ml_research]
 - id: reinforcement_learning
   label: "강화학습"
@@ -256,7 +256,7 @@
   related: [open_source, nlp]
 - id: rag
   label: "RAG·검색 증강 생성"
-  posts: [rag-anything]
+  posts: [rag-anything, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features]
   related: [llm, nlp]
 - id: python
   label: "Python"
