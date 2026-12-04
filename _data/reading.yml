@@ -80,10 +80,16 @@
         - /mini-games-daily-puzzles
         - /planet-merge-game
         - /vcard-qr-maker
+    - id: git-series
+      title: "[Git] Git과 GitHub"
+      sequential: true
+      posts:
+        - /git-vs-github
+        - /git-commands-git-flow
+        - /github-desktop-branch
     - id: dev-basics
       title: 개발 기초와 팁
       posts:
-        - /git-vs-github
         - /python
         - /lab-homepage-renewal
         - /github-achievements
