@@ -470,10 +470,6 @@
         - /algorithm-design-05-backtracking
         - /algorithm-design-06-branch-and-bound
         - /algorithm-design-07-sorting-lower-bound
-- id: zero-one-study
-  title: 0&1 학회 스터디
-  description: 학회 스터디에서 주차별로 정리한 C언어·알고리즘·자료구조
-  groups:
     - id: zero-one-c-basics-2019-1
       title: "[0&1 C언어 기초 2019-1] C언어 기초"
       sequential: true
