@@ -5,7 +5,7 @@ date: 2024-04-04 12:00:00 +0900
 description: "가짜연구소 Hugging Face KREW NLP Course 스터디 2주차. pipeline() 내부를 토크나이저·모델·후처리 세 단계로 나눠 보고, AutoModel과 from_pretrained, 토큰화와 input ID, 여러 문장을 패딩·attention mask·truncation으로 묶는 방법을 정리했습니다."
 categories: [ AI ]
 tags: [ Hugging Face, 자연어 처리, Python ]
-image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.webp
+image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
 2024년 4월 4일 · @gongsoonyee

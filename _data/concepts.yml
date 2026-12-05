@@ -110,7 +110,7 @@
   related: [github_pages]
 - id: open_source
   label: "오픈소스"
-  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, pseudo-lab-hf-krew-8th, rag-anything, pseudo-lab-hf-krew-translation-kickoff, github-awesome-lists]
+  posts: [git-vs-github, github-achievements, github-pages-is-a-dev-domain, ossca-2024-hugging-face, rag-anything, pseudo-lab-hf-krew-translation-kickoff, github-awesome-lists]
 - id: terminal
   label: "터미널·zsh"
   posts: [mac-terminal-alias]
@@ -260,7 +260,7 @@
   related: [sw_education]
 - id: hugging_face
   label: "Hugging Face"
-  posts: [hf-krew-hackathon-2023-aibert, pseudo-lab-hf-krew-8th, ossca-2024-hugging-face, hf-krew-nlp-course-question-answering, pseudo-lab-hf-krew-translation-kickoff, hf-krew-nlp-course-01-transformer-models, hf-krew-nlp-course-02-using-transformers, hf-krew-nlp-course-03-fine-tuning, hf-krew-nlp-course-04-sharing-models, hf-krew-nlp-course-05-datasets, hf-krew-nlp-course-06-tokenizers]
+  posts: [hf-krew-hackathon-2023-aibert, ossca-2024-hugging-face, hf-krew-nlp-course-question-answering, pseudo-lab-hf-krew-translation-kickoff, hf-krew-nlp-course-01-transformer-models, hf-krew-nlp-course-02-using-transformers, hf-krew-nlp-course-03-fine-tuning, hf-krew-nlp-course-04-sharing-models, hf-krew-nlp-course-05-datasets, hf-krew-nlp-course-06-tokenizers]
   related: [open_source, nlp]
 - id: rag
   label: "RAG·검색 증강 생성"

@@ -100,5 +100,3 @@ Hugging Face 공식 사이트 메뉴의 **Discord**로 들어가서, **채널 �
 - 번역은 `docs: ko:` → `feat: draft` → `fix: manual edits` → `fix: resolve suggestions` 순서의 커밋으로 진행하고, PR은 Draft로 올립니다.
 - 용어는 Glossary를 기준으로 맞추고, 없으면 근거와 함께 추가·제안합니다.
 - 번역만큼 리뷰도 중요합니다. 다른 사람의 번역을 많이 읽는 것이 가장 좋은 연습입니다.
-
-활동을 마무리하며 쓴 글: [가짜연구소 8기 Hugging Face KREW: 공식 문서 번역 ↗]({{ '/pseudo-lab-hf-krew-8th/' | relative_url }})

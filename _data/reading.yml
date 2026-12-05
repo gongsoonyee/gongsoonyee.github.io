@@ -112,8 +112,6 @@
       title: 교육과 대외 활동
       posts:
         - /kaist-ccs-pr-team-ta
-        - /pseudo-lab-hf-krew-8th
-        - /pseudo-lab-hf-krew-translation-kickoff
         - /nextrise-2023-ai-soccer-education
         - /ai-education-one-day-class-2023
     - id: study-essays
@@ -162,6 +160,7 @@
         - /hf-krew-nlp-course-05-datasets
         - /hf-krew-nlp-course-06-tokenizers
         - /hf-krew-nlp-course-question-answering
+        - /pseudo-lab-hf-krew-translation-kickoff
     - id: ai-2021
       title: "[인공지능] 머신러닝"
       sequential: true

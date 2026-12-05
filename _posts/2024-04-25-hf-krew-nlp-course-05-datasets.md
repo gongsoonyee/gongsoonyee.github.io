@@ -5,7 +5,7 @@ date: 2024-04-25 12:00:00 +0900
 description: "가짜연구소 Hugging Face KREW NLP Course 스터디 5주차. 로컬·원격 파일 불러오기, filter·map·shuffle로 데이터 다듬기, Apache Arrow 메모리 매핑과 스트리밍으로 대용량 데이터 다루기, GitHub 이슈 데이터셋 만들기, FAISS 의미 검색을 정리했습니다."
 categories: [ AI ]
 tags: [ Hugging Face, 자연어 처리, Python ]
-image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.webp
+image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
 2024년 4월 25일 · @gongsoonyee

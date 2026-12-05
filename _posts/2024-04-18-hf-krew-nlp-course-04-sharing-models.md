@@ -5,7 +5,7 @@ date: 2024-04-18 12:00:00 +0900
 description: "가짜연구소 Hugging Face KREW NLP Course 스터디 4주차. Hugging Face Hub의 모델 저장소 구조, 사전학습 모델을 고르고 불러오는 방법, push_to_hub·huggingface_hub·git으로 모델을 올리는 세 가지 방법, 좋은 모델 카드에 들어갈 내용을 정리했습니다."
 categories: [ AI ]
 tags: [ Hugging Face, 자연어 처리, Python ]
-image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.webp
+image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
 2024년 4월 18일 · @gongsoonyee
