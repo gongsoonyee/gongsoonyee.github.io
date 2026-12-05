@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[Git] Git과 GitHub는 무엇이 다를까"
+title: "[GitHub] Git과 GitHub는 무엇이 다를까"
 date: 2019-05-10 19:41:00 +0900
 description: "Git과 GitHub가 함께 동작하는 흐름을 add·commit·push·pull·clone 명령어로 따라가 보고, 종류·설치·소유·용도·기능 측면에서 두 도구의 차이를 정리했습니다."
 categories: [ Development, Study ]

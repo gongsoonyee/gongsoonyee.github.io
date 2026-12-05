@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[Git] 기본 Git 명령어와 Git Flow 브랜치 전략"
+title: "[GitHub] 기본 Git 명령어와 Git Flow 브랜치 전략"
 date: 2019-07-11 20:00:00 +0900
 description: "init·add·commit·push로 이어지는 기본 Git 명령어 흐름과 함께 쓰는 status·log·diff·clone·pull, master·develop·feature·release·hotfix 다섯 브랜치로 역할을 나누는 Git Flow 전략과 GitHub Flow를 정리했습니다."
 categories: [ Development, Study ]
