@@ -17,3 +17,13 @@ tags: [ 자격증, 교육 ]
 | 취득일 | 2023년 11월 14일 |
 
 [SW코딩지도사 1급 취득 ↗]({{ '/sw-coding-instructor-certificate/' | relative_url }})
+
+**교재 정리**
+
+준비하면서 본 교재(생활지도와 상담, 스크래치 프로그래밍 지도, 독서지도, 아동미술 지도)를 다섯 편으로 나눠 정리했습니다.
+
+- [1장_생활지도와 상담 ↗]({{ '/after-school-instructor-01-guidance-counseling/' | relative_url }})
+- [2장_스크래치 프로그래밍 지도 ↗]({{ '/after-school-instructor-02-scratch/' | relative_url }})
+- [3장_독서지도 ① ↗]({{ '/after-school-instructor-03-reading-guidance-1/' | relative_url }})
+- [3장_독서지도 ② ↗]({{ '/after-school-instructor-04-reading-guidance-2/' | relative_url }})
+- [4장_방과후 아동미술 지도 ↗]({{ '/after-school-instructor-05-children-art/' | relative_url }})

@@ -117,8 +117,6 @@
     - id: study-essays
       title: 공부와 회고
       posts:
-        - /after-school-instructor-certificate
-        - /sw-coding-instructor-certificate
         - /adsp-50-pass-review
         - /palantir-foundry-basics
         - /nvidia-dli-anomaly-detection
@@ -131,10 +129,21 @@
       title: "[SW코딩지도사] SW 교육과 블록 코딩"
       sequential: true
       posts:
+        - /sw-coding-instructor-certificate
         - /sw-coding-instructor-lessons-01-ct-algorithm
         - /sw-coding-instructor-lessons-02-unplugged
         - /sw-coding-instructor-lessons-03-scratch
         - /sw-coding-instructor-lessons-04-entry
+    - id: after-school-instructor
+      title: "[방과후학교지도사] 생활지도·스크래치·독서·미술 지도"
+      sequential: true
+      posts:
+        - /after-school-instructor-certificate
+        - /after-school-instructor-01-guidance-counseling
+        - /after-school-instructor-02-scratch
+        - /after-school-instructor-03-reading-guidance-1
+        - /after-school-instructor-04-reading-guidance-2
+        - /after-school-instructor-05-children-art
 - id: ai-deep-learning
   title: AI·딥러닝
   description: 머신러닝과 딥러닝, 컴퓨터 비전 강의 정리
