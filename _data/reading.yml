@@ -65,24 +65,23 @@
     - id: study-essays
       title: 공부와 회고
       posts:
-        - /kaist-ccs-course-award
         - /music-programming-chuck
         - /baekjoon-service-end
         - /boj-is-back
         - /boj-workbook-progress
         - /jpg-jpeg-png
+        - /etri-summer-research-intern
+        - /abacus-smart-contract-demand-forecast
+        - /etri-winter-research-intern
+        - /kisti-paper-fulltext-data
 - id: research
   title: 연구와 대학원
-  description: 연구 프로젝트와 도구, 논문 리뷰, 학회와 논문 발표
+  description: 연구 도구, 논문 리뷰, 학회 발표와 대학원 생활
   groups:
     - id: projects
       title: 연구 프로젝트와 도구
       posts:
         - /research-tools-for-masters
-        - /etri-summer-research-intern
-        - /abacus-smart-contract-demand-forecast
-        - /etri-winter-research-intern
-        - /kisti-paper-fulltext-data
     - id: paper-reviews
       title: 논문 리뷰
       posts:
@@ -109,12 +108,13 @@
         - /paper-review-byol
         - /paper-review-simsiam
     - id: papers
-      title: 학회와 논문 발표
+      title: 대학원 생활
       posts:
         - /iclr-2027-submission-cap
         - /icml-2026-review
         - /icaiic-2025-excellent-paper-award
         - /iclr-2025-adaptive-transformer-programs
+        - /kaist-ccs-course-award
         - /llms-in-robotics-trend
         - /ijcai-2024-multi-uav-nlu
         - /aaai-24-student-program-ocr-bert
