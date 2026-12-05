@@ -101,6 +101,14 @@
     // Bigger groups get the first (base) palette colors.
     groupNodes.slice().sort(function (a, b) { return b.postCount - a.postCount || a.colorIndex - b.colorIndex; })
       .forEach(function (groupNode, rank) { groupNode.paletteIndex = rank; });
+    // 연구 and 개발 trade colors, whatever their size rank.
+    var research = groupNodes.find(function (g) { return g.label === '연구'; });
+    var development = groupNodes.find(function (g) { return g.label === '개발'; });
+    if (research && development) {
+      var swap = research.paletteIndex;
+      research.paletteIndex = development.paletteIndex;
+      development.paletteIndex = swap;
+    }
     tagNodes.forEach(function (tag) {
       tag.color = graphSource === 'concepts' ? paletteColor(tag.community)
         : tag.group ? groupColor(tag.group) : FALLBACK_COLOR;
