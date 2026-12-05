@@ -18,7 +18,6 @@
       title: 기술 노트
       posts:
         - /visualization-animation-libraries
-        - /python
         - /github-achievements
         - /mac-terminal-alias
         - /csv-utf8-bom-excel
@@ -467,6 +466,14 @@
         - /algorithm-design-05-backtracking
         - /algorithm-design-06-branch-and-bound
         - /algorithm-design-07-sorting-lower-bound
+    - id: programming-basics
+      title: "[프로그래밍 기초] 파이썬"
+      sequential: true
+      posts:
+        - /python
+        - /programming-basics-hw1-functions-recursion-loops
+        - /programming-basics-hw2-sudoku
+        - /programming-basics-hw3-blackjack
     - id: zero-one-c-basics-2019-1
       title: "[0&1 C언어 기초 2019-1] C언어 기초"
       sequential: true
