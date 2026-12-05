@@ -6,7 +6,7 @@ description: "Hugging Face KREW NLP Course 스터디에서 맡은 7장 Question 
 categories: [ AI ]
 tags: [ Hugging Face, 자연어 처리, Python ]
 math: true
-image: assets/images/2024-05-09-hf-krew-nlp-course-question-answering/header.png
+image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
 2024년 5월 9일 · @gongsoonyee

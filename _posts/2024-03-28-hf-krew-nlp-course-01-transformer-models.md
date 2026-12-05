@@ -5,7 +5,7 @@ date: 2024-03-28 12:00:00 +0900
 description: "가짜연구소 Hugging Face KREW NLP Course 스터디 1주차. pipeline()으로 해 보는 NLP 태스크, Transformer의 사전학습과 전이학습, 인코더·디코더·인코더-디코더 세 가지 구조와 대표 모델, 사전학습 데이터에서 오는 편향을 정리했습니다."
 categories: [ AI ]
 tags: [ Hugging Face, 자연어 처리, Python ]
-image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.webp
+image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
 2024년 3월 28일 · @gongsoonyee

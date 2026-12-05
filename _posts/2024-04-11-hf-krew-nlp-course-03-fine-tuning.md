@@ -5,7 +5,7 @@ date: 2024-04-11 12:00:00 +0900
 description: "가짜연구소 Hugging Face KREW NLP Course 스터디 3주차. GLUE MRPC 데이터셋을 Dataset.map()으로 토큰화하고 DataCollatorWithPadding으로 동적 패딩한 뒤, Trainer API와 직접 짠 학습 루프, Accelerate로 BERT를 파인튜닝하는 과정을 정리했습니다."
 categories: [ AI ]
 tags: [ Hugging Face, 자연어 처리, Python ]
-image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.webp
+image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
 2024년 4월 11일 · @gongsoonyee
