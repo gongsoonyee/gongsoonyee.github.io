@@ -23,6 +23,7 @@
         - /knowledge-graph-vs-embeddings
         - /ollama-vs-vllm
         - /graphify-code-knowledge-graph
+        - /claude-code-security-skills
 
     - id: dev-logs
       title: "[개발기] 직접 만든 게임과 도구"

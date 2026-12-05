@@ -3,10 +3,10 @@
 # When adding a post, add its slug to the concepts it covers (or add a new concept).
 - id: ai
   label: "인공지능"
-  posts: [aiot-korea-exhibition, nvidia-dli-anomaly-detection, ai506-ai506-1-intro, ai506-ai506-2-basic-ds, ai506-ai506-3-btree, ai506-ai506-4-hash, ai506-s23-ai506-project, ai506-ai506-5-lsh, ai506-ai506-6-rtree, ai506-ai506-7-mapreduce, ai506-s23-ai506-hw1, ai506-ai506-8-graph-intro, ai506-ai506-9-pagerank, ai506-ai506-10-community-detection, ai506-ai506-11-node-embedding, ai506-ai506-12-gnns, ai506-s23-ai506-hw2, ai506-ai506-13-1-tools, ai506-ai506-13-2-tools, ai506-ai506-14-frequent, ai506-s23-ai506-midterm, ai506-ai506-15-recommend-basic, ai506-ai506-16-recommend-adv, ai506-ai506-18-svd, ai506-ai506-19-tensors, ai506-ai506-20-stream-mining, ai506-ai506-21-stream-mining-adv, ai506-ai506-22-course-wrapup, ai506-s23-ai506-hw3, ai506-s23-ai506-final, ai504-readme, ai504-01-numpy, ai504-02-basic-ml, ai504-03-neural-net, ai504-04-autoencoders, ai504-05-vae, ai504-06-gan, ai504-07-cnn, ai504-project-1, ai504-08-word2vec, ai504-09-rnn-seq2seq, ai504-10-transformer, ai504-11-bert-gpt, ai504-12-gpt-bert, ai504-project-2, ai504-run-in-colab, ai504-13-diffusion, ai504-14-image-text, ai504-project-3]
+  posts: [aiot-korea-exhibition, nvidia-dli-anomaly-detection, ai506-ai506-1-intro, ai506-ai506-2-basic-ds, ai506-ai506-3-btree, ai506-ai506-4-hash, ai506-s23-ai506-project, ai506-ai506-5-lsh, ai506-ai506-6-rtree, ai506-ai506-7-mapreduce, ai506-s23-ai506-hw1, ai506-ai506-8-graph-intro, ai506-ai506-9-pagerank, ai506-ai506-10-community-detection, ai506-ai506-11-node-embedding, ai506-ai506-12-gnns, ai506-s23-ai506-hw2, ai506-ai506-13-1-tools, ai506-ai506-13-2-tools, ai506-ai506-14-frequent, ai506-s23-ai506-midterm, ai506-ai506-15-recommend-basic, ai506-ai506-16-recommend-adv, ai506-ai506-18-svd, ai506-ai506-19-tensors, ai506-ai506-20-stream-mining, ai506-ai506-21-stream-mining-adv, ai506-ai506-22-course-wrapup, ai506-s23-ai506-hw3, ai506-s23-ai506-final, ai504-readme, ai504-01-numpy, ai504-02-basic-ml, ai504-03-neural-net, ai504-04-autoencoders, ai504-05-vae, ai504-06-gan, ai504-07-cnn, ai504-project-1, ai504-08-word2vec, ai504-09-rnn-seq2seq, ai504-10-transformer, ai504-11-bert-gpt, ai504-12-gpt-bert, ai504-project-2, ai504-run-in-colab, ai504-13-diffusion, ai504-14-image-text, ai504-project-3, claude-code-security-skills]
 - id: llm
   label: "LLM"
-  posts: [knowledge-graph-indexing-methods, andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, ollama-vs-vllm, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec, llms-in-robotics-trend, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features, graphify-code-knowledge-graph, pseudocon-8th-hf-krew-supernova-rag, acl-2025-review, kdd-2025-review, iclr-2026-review]
+  posts: [knowledge-graph-indexing-methods, andrej-karpathy-skills, icml-2026-review, iclr-2027-submission-cap, ollama-vs-vllm, rag-anything, paper-review-lora, llm-model-roadmap, paper-review-llm2vec, llms-in-robotics-trend, paper-review-style-vectors, paper-review-llm-kg-search-engines, paper-review-dat-hybrid-retrieval, paper-review-kerag, paper-review-geo-structural-features, graphify-code-knowledge-graph, pseudocon-8th-hf-krew-supernova-rag, acl-2025-review, kdd-2025-review, iclr-2026-review, claude-code-security-skills]
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
@@ -14,11 +14,11 @@
   related: [llm]
 - id: claude
   label: "Claude"
-  posts: [claude-customer-support-agent]
+  posts: [claude-customer-support-agent, claude-code-security-skills]
   related: [llm]
 - id: claude_code
   label: "Claude Code"
-  posts: [andrej-karpathy-skills, orca-multi-agent-guide, coding-agent-skills]
+  posts: [andrej-karpathy-skills, orca-multi-agent-guide, coding-agent-skills, claude-code-security-skills]
   related: [claude, ai_agent]
 - id: codex
   label: "Codex"
@@ -30,17 +30,17 @@
   related: [ai_agent]
 - id: agent_skills
   label: "에이전트 스킬"
-  posts: [andrej-karpathy-skills, coding-agent-skills]
+  posts: [andrej-karpathy-skills, coding-agent-skills, claude-code-security-skills]
   related: [ai_agent, code_quality, productivity]
 - id: code_quality
   label: "코드 품질·리뷰"
-  posts: [andrej-karpathy-skills, coding-agent-skills]
+  posts: [andrej-karpathy-skills, coding-agent-skills, claude-code-security-skills]
 - id: productivity
   label: "개발 생산성"
   posts: [mac-terminal-alias, andrej-karpathy-skills, pickle-ai-agent-review, vcard-qr-maker, vscode-install-setup, vscode-extension-recommendations, github-actions-queued-status, github-actions-failure-diagnosis, windows-mac-key-remap, obsidian-install-sync, browser-use-agent-aside]
 - id: security
   label: "보안"
-  posts: [nvidia-dli-anomaly-detection-03-gan, maigret-osint, coding-agent-skills, paper-review-adversarial-evasion-llm]
+  posts: [nvidia-dli-anomaly-detection-03-gan, maigret-osint, coding-agent-skills, paper-review-adversarial-evasion-llm, claude-code-security-skills]
   related: [code_quality]
 - id: osint
   label: "OSINT"
