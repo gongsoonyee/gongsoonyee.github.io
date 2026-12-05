@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "BOJ is Back"
+title: "[boj] BOJ is Back"
 date: 2026-11-17 12:00:00 +0900
 categories: [ Essay ]
 tags: [ 백준, 알고리즘, 회고 ]
-image: assets/images/2026-11-17-boj-is-back/boj-is-back.jpeg
+image: assets/images/baekjoon/baekjoon-logo.png
 
 ---
 

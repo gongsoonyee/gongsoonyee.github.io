@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "백준 서비스 종료"
+title: "[boj] 백준 서비스 종료"
 categories: [ Essay ]
 tags: [ 백준, 알고리즘, 회고 ]
-image: assets/images/2026-04-28-baekjoon-service-end/baekjoon-repo.jpg
+image: assets/images/baekjoon/baekjoon-logo.png
 ---
 
 2026년 4월 28일 · @gongsoonyee
