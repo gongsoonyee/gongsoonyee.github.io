@@ -252,7 +252,7 @@
   posts: [ai-education-one-day-class-2023, nextrise-2023-ai-soccer-education, sw-coding-instructor-certificate, after-school-instructor-certificate, kaist-ccs-pr-team-ta, webots-soccer-robot-lecture-simulator, sw-coding-instructor-lessons-01-ct-algorithm, sw-coding-instructor-lessons-02-unplugged, sw-coding-instructor-lessons-03-scratch, sw-coding-instructor-lessons-04-entry]
 - id: sw_education
   label: "SW 교육"
-  posts: [sw-coding-instructor-certificate, after-school-instructor-certificate, sw-coding-instructor-lessons-01-ct-algorithm, sw-coding-instructor-lessons-02-unplugged, sw-coding-instructor-lessons-03-scratch, sw-coding-instructor-lessons-04-entry]
+  posts: [sw-coding-instructor-certificate, sw-coding-instructor-lessons-01-ct-algorithm, sw-coding-instructor-lessons-02-unplugged, sw-coding-instructor-lessons-03-scratch, sw-coding-instructor-lessons-04-entry]
   related: [education, certification, algorithm]
 - id: block_coding
   label: "블록 코딩"
