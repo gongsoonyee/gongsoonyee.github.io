@@ -542,3 +542,13 @@
       posts:
         - /webots-simulator-tutorial
         - /webots-soccer-robot-lecture-simulator
+    - id: embedded-software-design
+      title: "[임베디드소프트웨어디자인] EV3 자율주행 PBL"
+      short_title: EV3 자율주행 PBL
+      sequential: true
+      posts:
+        - /embedded-software-design-01-introduction
+        - /embedded-software-design-02-line-tracer
+        - /embedded-software-design-03-self-driving-car
+        - /embedded-software-design-04-platooning
+        - /embedded-software-design-05-retrospective
