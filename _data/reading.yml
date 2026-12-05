@@ -262,6 +262,10 @@
         - /big-data-04-resampling-methods
         - /big-data-05-knhanes-chi-square-test
         - /big-data-07-tree-based-methods
+        - /big-data-team-project-1-research-plan
+        - /big-data-team-project-2-preprocessing
+        - /big-data-team-project-3-modeling
+        - /big-data-team-project-4-final-results
     - id: data-processing
       title: "[데이터처리] 데이터 전처리"
       sequential: true
