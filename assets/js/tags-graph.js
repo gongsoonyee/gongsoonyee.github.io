@@ -97,7 +97,7 @@
     concepts.forEach(function (concept) { concept.community = order.indexOf(labels.get(concept)); });
   }
   function assignColors() {
-    if (graphSource === 'concepts') conceptCommunities(tagNodes);
+    if (graphSource !== 'tags') conceptCommunities(tagNodes);
     // Bigger groups get the first (base) palette colors.
     groupNodes.slice().sort(function (a, b) { return b.postCount - a.postCount || a.colorIndex - b.colorIndex; })
       .forEach(function (groupNode, rank) { groupNode.paletteIndex = rank; });
@@ -110,7 +110,7 @@
       development.paletteIndex = swap;
     }
     tagNodes.forEach(function (tag) {
-      tag.color = graphSource === 'concepts' ? paletteColor(tag.community)
+      tag.color = graphSource !== 'tags' ? paletteColor(tag.community)
         : tag.group ? groupColor(tag.group) : FALLBACK_COLOR;
     });
     groupNodes.forEach(function (groupNode) { groupNode.color = groupColor(groupNode); });
@@ -131,7 +131,8 @@
   }
   function buildGraph(source) {
     graphSource = source;
-    var keywords = source === 'concepts' ? (graphData.concepts || []) : graphData.tags;
+    // Index graphs (LightRAG, GraphRAG, ...) are fetched on demand into graphData[source]; they use the concepts shape.
+    var keywords = graphData[source] || [];
     tagNodes = keywords.map(function (tag) {
       var relatedPosts = tag.posts.map(function (id) { return postsById.get(id); }).filter(Boolean);
       return Object.assign({}, tag, { type: 'tag', posts: relatedPosts });
@@ -151,7 +152,12 @@
         return groupNode;
       }).filter(function (groupNode) { return groupNode.children.length; });
     }
-    nodes = groupNodes.concat(tagNodes, postNodes);
+    // Index graphs cover only the pilot posts, so leave out posts no entity links to.
+    var linkedPosts = new Set();
+    tagNodes.forEach(function (tag) { tag.posts.forEach(function (post) { linkedPosts.add(post); }); });
+    var graphPosts = source === 'tags' || source === 'concepts' ? postNodes
+      : postNodes.filter(function (post) { return linkedPosts.has(post); });
+    nodes = groupNodes.concat(tagNodes, graphPosts);
     edges = [];
     groupNodes.forEach(function (groupNode) {
       groupNode.children.forEach(function (tag) {
@@ -301,7 +307,7 @@
       return seed / 4294967296;
     }
     function clusterKey(keyword) {
-      return graphSource === 'concepts' ? 'c' + keyword.community : keyword.group ? keyword.group.id : OTHER_GROUP;
+      return graphSource !== 'tags' ? 'c' + keyword.community : keyword.group ? keyword.group.id : OTHER_GROUP;
     }
     var keys = [];
     tagNodes.forEach(function (tag) { if (keys.indexOf(clusterKey(tag)) === -1) keys.push(clusterKey(tag)); });
@@ -1197,19 +1203,45 @@
 
   var sourceSelect = document.getElementById('tags-graph-source');
   var legendKeyword = graphView.querySelector('.tags-graph-legend .tag-node-key');
-  if (sourceSelect) {
-    sourceSelect.addEventListener('change', function () {
-      buildGraph(sourceSelect.value);
+  var indexMeta = {};
+  function showSource(source) {
+      buildGraph(source);
       renderGroupFilter();
       allNodes.forEach(seedPosition);
       applyNodeSizes();
       settleLayout();
       var groupLegend = graphView.querySelector('.tags-graph-legend .group-legend');
-      if (groupLegend) groupLegend.hidden = sourceSelect.value === 'concepts';
+      if (groupLegend) groupLegend.hidden = source !== 'tags';
       if (legendKeyword && legendKeyword.nextSibling) {
-        legendKeyword.nextSibling.textContent = sourceSelect.value === 'concepts' ? '개념 (점선: 개념 간 관계)' : '태그';
+        var meta = indexMeta[source];
+        legendKeyword.nextSibling.textContent = source === 'tags' ? '태그'
+          : source === 'concepts' ? '개념 (점선: 개념 간 관계)'
+          : '엔티티 (점선: 추출된 관계) · ' + meta.label + ' · ' + meta.model + ' · 파일럿 ' + meta.postCount + '편, 상위 ' + meta.shown + '/' + meta.total + '개';
       }
       relayout(layoutSelect.value);
+  }
+  if (sourceSelect) {
+    var currentSource = sourceSelect.value;
+    sourceSelect.addEventListener('change', function () {
+      var source = sourceSelect.value;
+      var option = sourceSelect.selectedOptions[0];
+      if (graphData[source] || !option.dataset.src) { currentSource = source; showSource(source); return; }
+      sourceSelect.disabled = true;
+      fetch(option.dataset.src).then(function (response) {
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        return response.json();
+      }).then(function (index) {
+        graphData[source] = index.nodes;
+        var postIds = new Set();
+        index.nodes.forEach(function (node) { node.posts.forEach(function (id) { postIds.add(id); }); });
+        indexMeta[source] = { label: option.textContent, model: index.model, postCount: postIds.size,
+          shown: index.nodes.length, total: index.stats.entities };
+        currentSource = source;
+        showSource(source);
+      }).catch(function (error) {
+        console.error('Unable to load the ' + source + ' index graph.', error);
+        sourceSelect.value = currentSource;
+      }).then(function () { sourceSelect.disabled = false; });
     });
   }
 
