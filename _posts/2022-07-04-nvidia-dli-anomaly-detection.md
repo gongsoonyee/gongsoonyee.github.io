@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "NVIDIA DLI Applications of AI for Anomaly Detection 수료"
+title: "[NVIDIA] DLI Applications of AI for Anomaly Detection 수료"
 date: 2022-07-04 12:00:00 +0900
 description: "NVIDIA Deep Learning Institute의 Applications of AI for Anomaly Detection 과정을 수료하고, 네트워크 데이터 이상 탐지를 XGBoost·오토인코더·GAN 세 가지 방법으로 다뤄 본 내용을 정리했습니다."
 categories: [ Study ]
 tags: [ 자격증, 데이터 분석, 후기 ]
-image: assets/images/2022-07-04-nvidia-dli-anomaly-detection/certificate.png
+image: assets/images/2022-07-04-nvidia-dli-anomaly-detection-01-xgboost/nvidia-logo.png
 ---
 
 2022년 7월 4일 · @gongsoonyee
@@ -35,3 +35,27 @@ NVIDIA Deep Learning Institute(DLI)의 **Applications of AI for Anomaly Detectio
 | 과정 | Applications of AI for Anomaly Detection |
 | 주관 | NVIDIA Deep Learning Institute |
 | 수료일 | 2022년 7월 4일 |
+| 시간 | 8시간 |
+| 언어 | 영어 |
+| 선수 지식 | Python 데이터 분석, 심층 신경망 학습 경험 |
+| 사용 기술 | RAPIDS, XGBoost, TensorFlow, Keras, pandas |
+| 수료 조건 | 최종 평가 통과 시 수료증 발급 |
+| 링크 | [과정 페이지 ↗](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-TC-01+V1#) |
+
+## 과정 순서
+
+| 순서 | 내용 |
+|---|---|
+| 1 | 소개 |
+| 2 | XGBoost로 이진·다중 분류 이상 탐지 |
+| 3 | 오토인코더로 이상 탐지 |
+| 4 | GAN 프로젝트 |
+| 5 | 최종 평가와 Q&A |
+
+## 내용 정리
+
+| 글 | 내용 |
+|---|---|
+| 1 | [이상 탐지 소개와 XGBoost]({{ '/nvidia-dli-anomaly-detection-01-xgboost/' | relative_url }}) |
+| 2 | [오토인코더]({{ '/nvidia-dli-anomaly-detection-02-autoencoder/' | relative_url }}) |
+| 3 | [GAN과 최종 평가]({{ '/nvidia-dli-anomaly-detection-03-gan/' | relative_url }}) |
