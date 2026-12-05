@@ -1,6 +1,6 @@
 - id: ai-development
-  title: AI와 개발
-  description: AI 에이전트 활용, 개발과 아키텍처, 기술 노트, 블로그 운영
+  title: 개발과 경험
+  description: AI 에이전트 활용, 개발과 기술 노트, 블로그 운영, 대회·활동 후기와 회고
   groups:
     - id: coding-agents
       title: AI와 에이전트
@@ -39,6 +39,38 @@
         - /mini-games-daily-puzzles
         - /planet-merge-game
         - /vcard-qr-maker
+    - id: experiences
+      title: 대회·전시·서비스 후기
+      posts:
+        - /hf-krew-hackathon-2023-aibert
+        - /microsoft-ai4a-hackathon-2022
+        - /cleantopia-marketing-contest
+        - /statistics-ai-contest-2022
+        - /hepc-2019-rookie-league
+        - /claude-customer-support-agent
+        - /aiot-korea-exhibition
+        - /bigcontest-2022-seafood-price
+        - /barrier-free-app-contest
+        - /ossca-2024-hugging-face
+        - /capstone-design-1-internship
+        - /capstone-design-1-inventory-report
+        - /capstone-design-1-final-presentation
+        - /capstone-design-2-q-learning-inventory
+    - id: activities
+      title: 교육과 대외 활동
+      posts:
+        - /kaist-ccs-pr-team-ta
+        - /nextrise-2023-ai-soccer-education
+        - /ai-education-one-day-class-2023
+    - id: study-essays
+      title: 공부와 회고
+      posts:
+        - /kaist-ccs-course-award
+        - /music-programming-chuck
+        - /baekjoon-service-end
+        - /boj-is-back
+        - /boj-workbook-progress
+        - /jpg-jpeg-png
 - id: research
   title: 연구와 대학원
   description: 연구 프로젝트와 도구, 논문 리뷰, 학회와 논문 발표
@@ -87,42 +119,6 @@
         - /ijcai-2024-multi-uav-nlu
         - /aaai-24-student-program-ocr-bert
         - /practical-ai-conference-2022-poster
-- id: life-and-experience
-  title: 경험과 회고
-  description: 참여하고, 공부하고, 돌아보며 남긴 이야기
-  groups:
-    - id: experiences
-      title: 대회·전시·서비스 후기
-      posts:
-        - /hf-krew-hackathon-2023-aibert
-        - /microsoft-ai4a-hackathon-2022
-        - /cleantopia-marketing-contest
-        - /statistics-ai-contest-2022
-        - /hepc-2019-rookie-league
-        - /claude-customer-support-agent
-        - /aiot-korea-exhibition
-        - /bigcontest-2022-seafood-price
-        - /barrier-free-app-contest
-        - /ossca-2024-hugging-face
-        - /capstone-design-1-internship
-        - /capstone-design-1-inventory-report
-        - /capstone-design-1-final-presentation
-        - /capstone-design-2-q-learning-inventory
-    - id: activities
-      title: 교육과 대외 활동
-      posts:
-        - /kaist-ccs-pr-team-ta
-        - /nextrise-2023-ai-soccer-education
-        - /ai-education-one-day-class-2023
-    - id: study-essays
-      title: 공부와 회고
-      posts:
-        - /kaist-ccs-course-award
-        - /music-programming-chuck
-        - /baekjoon-service-end
-        - /boj-is-back
-        - /boj-workbook-progress
-        - /jpg-jpeg-png
 - id: certificates
   title: 자격증
   description: 자격증 취득과 수료 후기, 지도사 교재 정리
