@@ -1,7 +1,7 @@
 # Two-level keyword groups for the tags page (/tags/).
 # Each tag used in a post's front matter should appear under exactly one group; tags not listed here show under "기타".
 - name: "공부"
-  tags: ["대학교", "대학원", "자격증", "교육", "인턴"]
+  tags: ["대학교", "대학원", "자격증", "교육", "SW 교육", "블록 코딩", "인턴"]
 - name: "연구"
   tags: ["연구", "논문", "학회"]
 - name: "AI"

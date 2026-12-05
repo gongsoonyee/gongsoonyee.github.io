@@ -250,6 +250,14 @@
 - id: education
   label: "교육 활동"
   posts: [ai-education-one-day-class-2023, nextrise-2023-ai-soccer-education, sw-coding-instructor-certificate, after-school-instructor-certificate, kaist-ccs-pr-team-ta, webots-soccer-robot-lecture-simulator, sw-coding-instructor-lessons-01-ct-algorithm, sw-coding-instructor-lessons-02-unplugged, sw-coding-instructor-lessons-03-scratch, sw-coding-instructor-lessons-04-entry]
+- id: sw_education
+  label: "SW 교육"
+  posts: [sw-coding-instructor-certificate, after-school-instructor-certificate, sw-coding-instructor-lessons-01-ct-algorithm, sw-coding-instructor-lessons-02-unplugged, sw-coding-instructor-lessons-03-scratch, sw-coding-instructor-lessons-04-entry]
+  related: [education, certification, algorithm]
+- id: block_coding
+  label: "블록 코딩"
+  posts: [sw-coding-instructor-lessons-03-scratch, sw-coding-instructor-lessons-04-entry]
+  related: [sw_education]
 - id: hugging_face
   label: "Hugging Face"
   posts: [hf-krew-hackathon-2023-aibert, pseudo-lab-hf-krew-8th, ossca-2024-hugging-face, hf-krew-nlp-course-question-answering, pseudo-lab-hf-krew-translation-kickoff, hf-krew-nlp-course-01-transformer-models, hf-krew-nlp-course-02-using-transformers, hf-krew-nlp-course-03-fine-tuning, hf-krew-nlp-course-04-sharing-models, hf-krew-nlp-course-05-datasets, hf-krew-nlp-course-06-tokenizers]

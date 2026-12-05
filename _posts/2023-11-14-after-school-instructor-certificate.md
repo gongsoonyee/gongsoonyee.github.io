@@ -4,7 +4,7 @@ title: "방과후학교지도사 1급 취득"
 date: 2023-11-14 12:00:00 +0900
 description: "방과후학교지도사(After-school instructor) 1급 자격을 취득한 기록."
 categories: [ Study ]
-tags: [ 자격증, 교육 ]
+tags: [ 자격증, 교육, SW 교육 ]
 ---
 
 2023년 11월 14일 · @gongsoonyee
