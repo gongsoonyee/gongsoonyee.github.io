@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "GitHub Achievements 배지 모으기"
+title: "[GitHub] GitHub Achievements 배지 모으기"
 date: 2024-02-20 14:30:00 +0900
 description: "GitHub 프로필에 표시되는 Achievements 배지의 획득 조건과 등급(x2·x3·x4)의 의미, 앞으로 받을 수 있는 배지와 Highlights 배지, 더 이상 받을 수 없는 배지까지 정리했습니다."
 categories: [ Development ]
