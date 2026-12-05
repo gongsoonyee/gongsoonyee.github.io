@@ -5,6 +5,7 @@ date: 2026-12-05 12:00:00 +0900
 description: "Claude Code의 코드 리뷰와 보안 감사 Skills를 살펴보고, 개발 단계에 맞는 활용 방법을 정리했습니다."
 categories: [ AI, Development ]
 tags: [ AI 에이전트, Claude Code, 에이전트 스킬, 코드 품질, 보안 ]
+image: assets/images/2026-12-05-claude-code-security-skills/caveman-logo-banner.png
 ---
 
 2026년 12월 5일, @gongsoonyee
