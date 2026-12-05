@@ -127,6 +127,14 @@
         - /baekjoon-service-end
         - /boj-is-back
         - /jpg-jpeg-png
+    - id: sw-coding-instructor-lessons
+      title: "[SW코딩지도사] SW 교육과 블록 코딩"
+      sequential: true
+      posts:
+        - /sw-coding-instructor-lessons-01-ct-algorithm
+        - /sw-coding-instructor-lessons-02-unplugged
+        - /sw-coding-instructor-lessons-03-scratch
+        - /sw-coding-instructor-lessons-04-entry
 - id: ai-deep-learning
   title: AI·딥러닝
   description: 머신러닝과 딥러닝, 컴퓨터 비전 강의 정리
