@@ -38,6 +38,7 @@
   var tagNodes, groupNodes, nodes, edges, maximumDegree;
   // allNodes/allEdges hold the whole graph; nodes/edges are the part shown under the group filter.
   var allNodes = [], allEdges = [];
+  var indexGroups = {};
   var hiddenGroups = new Set();
   var OTHER_GROUP = 'group:__other__';
   // Parent keyword groups (_data/tag_groups.yml) are drawn as larger colored nodes linked to their tags.
@@ -110,8 +111,8 @@
       development.paletteIndex = swap;
     }
     tagNodes.forEach(function (tag) {
-      tag.color = graphSource !== 'tags' ? paletteColor(tag.community)
-        : tag.group ? groupColor(tag.group) : FALLBACK_COLOR;
+      tag.color = tag.group ? groupColor(tag.group)
+        : graphSource !== 'tags' && !groupNodes.length ? paletteColor(tag.community) : FALLBACK_COLOR;
     });
     groupNodes.forEach(function (groupNode) { groupNode.color = groupColor(groupNode); });
     tagNodes.concat(groupNodes).forEach(function (node) { node.outline = shade(node.color, 0.72); });
@@ -138,9 +139,11 @@
       return Object.assign({}, tag, { type: 'tag', posts: relatedPosts });
     });
     groupNodes = [];
-    if (source === 'tags') {
+    // Tag groups come from _data/tag_groups.yml; index graphs bring Louvain groups in their JSON.
+    var groupList = source === 'tags' ? graphData.groups : indexGroups[source];
+    if (groupList) {
       var tagsById = new Map(tagNodes.map(function (tag) { return [tag.id, tag]; }));
-      groupNodes = (graphData.groups || []).map(function (group, index) {
+      groupNodes = groupList.map(function (group, index) {
         var children = (group.tags || []).map(function (id) { return tagsById.get(id); }).filter(Boolean);
         var groupNode = { id: group.id, label: group.label, type: 'group', colorIndex: index, children: children, posts: [], radius: 11 };
         var postIds = new Set();
@@ -200,7 +203,7 @@
 
   function groupKeyOf(tag) { return tag.group ? tag.group.id : OTHER_GROUP; }
   function isNodeVisible(node) {
-    if (graphSource !== 'tags' || !hiddenGroups.size) return true;
+    if (!groupNodes.length || !hiddenGroups.size) return true;
     if (node.type === 'group') return !hiddenGroups.has(node.id);
     if (node.type === 'tag') return !hiddenGroups.has(groupKeyOf(node));
     if (!node.keywordNodes.length) return true;
@@ -307,7 +310,7 @@
       return seed / 4294967296;
     }
     function clusterKey(keyword) {
-      return graphSource !== 'tags' ? 'c' + keyword.community : keyword.group ? keyword.group.id : OTHER_GROUP;
+      return keyword.group ? keyword.group.id : graphSource !== 'tags' && !groupNodes.length ? 'c' + keyword.community : OTHER_GROUP;
     }
     var keys = [];
     tagNodes.forEach(function (tag) { if (keys.indexOf(clusterKey(tag)) === -1) keys.push(clusterKey(tag)); });
@@ -1158,7 +1161,7 @@
     });
     var ungroupedCount = tagNodes.filter(function (tag) { return !tag.group; }).length;
     if (ungroupedCount) options.push({ id: OTHER_GROUP, label: '기타', color: '#929a96', count: ungroupedCount });
-    groupFilterPanel.hidden = graphSource !== 'tags' || !options.length;
+    groupFilterPanel.hidden = !groupNodes.length;
     groupFilterList.replaceChildren();
     options.forEach(function (option, index) {
       var label = document.createElement('label');
@@ -1205,13 +1208,14 @@
   var legendKeyword = graphView.querySelector('.tags-graph-legend .tag-node-key');
   var indexMeta = {};
   function showSource(source) {
+      hiddenGroups.clear();
       buildGraph(source);
       renderGroupFilter();
       allNodes.forEach(seedPosition);
       applyNodeSizes();
       settleLayout();
       var groupLegend = graphView.querySelector('.tags-graph-legend .group-legend');
-      if (groupLegend) groupLegend.hidden = source !== 'tags';
+      if (groupLegend) groupLegend.hidden = !groupNodes.length;
       if (legendKeyword && legendKeyword.nextSibling) {
         var meta = indexMeta[source];
         legendKeyword.nextSibling.textContent = source === 'tags' ? '태그'
@@ -1232,6 +1236,7 @@
         return response.json();
       }).then(function (index) {
         graphData[source] = index.nodes;
+        indexGroups[source] = index.groups;
         var postIds = new Set();
         index.nodes.forEach(function (node) { node.posts.forEach(function (id) { postIds.add(id); }); });
         indexMeta[source] = { label: option.textContent, model: index.model, postCount: postIds.size,
