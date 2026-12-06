@@ -1216,7 +1216,7 @@
         var meta = indexMeta[source];
         legendKeyword.nextSibling.textContent = source === 'tags' ? '태그'
           : source === 'concepts' ? '개념 (점선: 개념 간 관계)'
-          : '엔티티 (점선: 추출된 관계) · ' + meta.label + ' · ' + meta.model + ' · 파일럿 ' + meta.postCount + '편, 상위 ' + meta.shown + '/' + meta.total + '개';
+          : '엔티티 (점선: 추출된 관계) · ' + meta.label + ' · ' + meta.model + ' · ' + meta.corpusLabel + ' ' + meta.postCount + '편, 상위 ' + meta.shown + '/' + meta.total + '개';
       }
       relayout(layoutSelect.value);
   }
@@ -1235,7 +1235,7 @@
         var postIds = new Set();
         index.nodes.forEach(function (node) { node.posts.forEach(function (id) { postIds.add(id); }); });
         indexMeta[source] = { label: option.textContent, model: index.model, postCount: postIds.size,
-          shown: index.nodes.length, total: index.stats.entities };
+          shown: index.nodes.length, total: index.stats.entities, corpusLabel: index.corpus === 'all' ? '전체 글 중' : '파일럿' };
         currentSource = source;
         showSource(source);
       }).catch(function (error) {
