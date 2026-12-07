@@ -87,9 +87,14 @@ struct birthday *createBirthday(int day, int month, int year) {
 int simple_init(void) {
   struct birthday *birthday, *temp;
   printk("INSTALL MODULE: bdlist\n");
-  birthday = createBirthday(/* day, month, year */);
+  birthday = createBirthday(13, 4, 1987);
   list_add_tail(&birthday->list, &birthday_list);
-  /* ... 생일 4개를 같은 방식으로 추가 ... */
+  birthday = createBirthday(2, 2, 2001);
+  list_add_tail(&birthday->list, &birthday_list);
+  birthday = createBirthday(3, 6, 2001);
+  list_add_tail(&birthday->list, &birthday_list);
+  birthday = createBirthday(14, 8, 1975);
+  list_add_tail(&birthday->list, &birthday_list);
   list_for_each_entry(temp, &birthday_list, list) {
     printk("Day %d.%d.%d\n", temp->day, temp->month, temp->year);
   }
@@ -116,6 +121,8 @@ void simple_exit(void) {
 스켈레톤에는 "제거하면서 연결 리스트를 탐색하면 문제가 생길 텐데 어떻게 해결할 수 있을지" 생각해 보라는 주석이 있었습니다. `list_for_each_entry`로 돌면서 노드를 지우면 지운 노드의 `next`를 따라가야 하므로, 다음 노드를 `next`에 미리 저장해 두는 `list_for_each_safe`를 썼습니다. 리스트가 비어 있으면 `List is Empty`만 찍고 끝냅니다.
 
 모듈을 적재하면 `dmesg`에 `INSTALL MODULE: bdlist` 다음으로 넣은 순서대로 `Day 일.월.연도` 4줄이 찍히고, 제거하면 같은 순서로 `Removing 일.월.연도` 4줄과 `REMOVE MODULE: bdlist`가 찍혔습니다. 3차 때처럼 out-of-tree 모듈이라 서명이 없다는 taint 경고도 함께 나왔습니다.
+
+![bdlist 모듈 적재와 제거 후 dmesg 출력: Day 13.4.1987부터 14.8.1975까지 4줄과 Removing 4줄]({{ '/assets/images/2021-03-25-operating-system-04-kernel-linked-list/bdlist-dmesg.png' | relative_url }})
 
 > `kfree(temp)`에서 `temp`는 구조체 안의 `list_head` 멤버 주소라, `kmalloc`이 돌려준 구조체 시작 주소와 다릅니다. `list_entry`로 구한 `kfree(birthday)`를 해야 맞습니다.
 
