@@ -103,7 +103,7 @@ ROS 1은 단일 로봇, 워크스테이션급 컴퓨터, Linux, 안정된 네트
 
 - **Node 1 (Number Generator)**: 1부터 1씩 늘어나는 정수를 1 Hz로 publish
 - **Node 2 (Game Logic)**: 받은 수에 3, 6, 9가 들어 있으면 "Clap", 아니면 "Pass"를 수와 함께 **custom 메시지**로 publish
-- **Node 3 (Game Output)**: "3 is a clap", "5 is a pass" 형식으로 출력
+- **Node 3 (Game Output)**: "3 is a Clap", "5 is a Pass" 형식으로 출력
 - launch 파일로 실행했을 때 **Node 3의 결과만** 터미널에 나와야 함
 
 ### 메시지 정의
@@ -135,12 +135,12 @@ while (ros::ok()) {
 }
 ```
 
-Node 2는 이를 구독해 숫자를 문자열로 바꾼 뒤 3, 6, 9가 들어 있는지 확인합니다. 출력 형식("3 is a clap")에 맞춰 결과 문자열은 소문자로 보냅니다.
+Node 2는 이를 구독해 숫자를 문자열로 바꾼 뒤 3, 6, 9가 들어 있는지 확인합니다. 결과 문자열은 출력 형식("3 is a Clap")에 맞춰 "Clap" 또는 "Pass"로 보냅니다.
 
 ```cpp
 std::string result = (ss.str().find('3') != std::string::npos ||
                       ss.str().find('6') != std::string::npos ||
-                      ss.str().find('9') != std::string::npos) ? "clap" : "pass";
+                      ss.str().find('9') != std::string::npos) ? "Clap" : "Pass";
 ros_tutorials::IsClap msg2;
 msg2.data = number;
 msg2.isclap = result;
@@ -166,6 +166,8 @@ Node 3은 `result_topic`을 구독해 콜백에서 `ROS_INFO("%d is a %s", ...)`
 ```bash
 roslaunch ros_tutorials tutorial.launch
 ```
+
+![launch 실행 직후 터미널: /ns1 아래 세 노드가 뜬 모습]({{ '/assets/images/2024-03-18-re510-02-ros-multi-node/launch-ns1-nodes.png' | relative_url }})
 
 이렇게 하면 나중에 Node 1·2에 디버깅용 출력을 넣어도 터미널에는 여전히 Node 3의 결과만 보입니다. 노드 간 흐름은 `chatter → result_topic` 두 단계의 publish/subscribe 체인입니다.
 

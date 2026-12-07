@@ -88,11 +88,17 @@ rostopic pub -1 /simple_model/joint1_position_controller/command std_msgs/Float6
 
 저는 **회전하는 머리**, 바퀴 달린 하부를 가진 몸통, **두 팔**로 이뤄진 휴머노이드 모양의 로봇을 만들었습니다. 두 눈은 각각 LiDAR와 depth 카메라입니다.
 
+![Gazebo에 띄운 로봇 외관과 눈에서 나가는 LiDAR 빔]({{ '/assets/images/2024-04-01-re510-03-gazebo-mobile-robot/my-robot-exterior-lidar.png' | relative_url }})
+
 - 머리는 처음에 직육면체였다가, Tinkercad로 만든 반구 메시(STL → DAE 변환)로 바꿨습니다.
 - 링크 17개(머리, 몸통, 하부, 눈 2, 바퀴 4, 팔 8), 관절 16개(revolute 9, fixed 7)
 - 팔 관절은 ±45°로 제한하고, 머리 관절(`body_to_head`)은 사실상 무제한으로 돌게 했습니다.
 - 무게중심을 낮추려고 하부 링크만 20 kg, 나머지는 대부분 1 kg 이하로 두었습니다.
 - `teleop_twist_keyboard_cpp`로 키보드 조종하며 영상을 녹화했습니다.
+
+![링크 연결 구조(파란 선 revolute, 빨간 선 fixed)]({{ '/assets/images/2024-04-01-re510-03-gazebo-mobile-robot/my-robot-link-structure.png' | relative_url }})
+
+![로봇의 관절 위치(파란색 revolute, 빨간색 fixed)]({{ '/assets/images/2024-04-01-re510-03-gazebo-mobile-robot/my-robot-joints.png' | relative_url }})
 
 ### launch 파일
 
@@ -109,3 +115,5 @@ roslaunch mobile_robot spawn.launch
 - `libgazebo_ros_skid_steer_drive.so`: 4바퀴 skid steer, `cmd_vel` 구독·`odom` 발행
 
 RViz에서 LiDAR 점군과 카메라 영상이 들어오는 것을 확인했습니다.
+
+![RViz에서 본 LiDAR 점(오른쪽)과 카메라 영상(왼쪽 아래)]({{ '/assets/images/2024-04-01-re510-03-gazebo-mobile-robot/my-robot-rviz-lidar-camera.png' | relative_url }})

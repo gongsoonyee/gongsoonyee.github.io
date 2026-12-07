@@ -83,16 +83,15 @@ $$\hat d = \sum_{d=0}^{D_{max}} d \cdot \sigma(-c_d)$$
 
 $$\mathcal{L} = 0.2\,\mathrm{SL1}(\hat d_1) + 0.3\,\mathrm{SL1}(\hat d_2) + 0.5\,\mathrm{SL1}(\hat d_3)$$
 
-Adam으로 학습하고 epoch마다 checkpoint를 저장했습니다. 여기에 validation loss가 5 epoch 연속 좋아지지 않으면 멈추는 **early stopping**을 추가했습니다. Colab 사용 시간 제한 때문에 코드는 로컬에서 작성하고, 최종 실행은 Colab에서 했습니다.
+하이퍼파라미터는 기본 설정에서 epoch를 1에서 35로, learning rate를 0.001에서 0.002로 늘리고, optimizer는 RMSprop(alpha 0.99)을 썼습니다. epoch마다 checkpoint를 저장했습니다. 여기에 validation loss가 5 epoch 연속 좋아지지 않으면 멈추는 **early stopping**을 추가했습니다. Colab 사용 시간 제한 때문에 코드는 로컬에서 작성하고, 최종 실행은 Colab에서 했습니다.
+
+![제출용 학습 설정: epoch 35, RMSprop(lr 0.002, alpha 0.99)]({{ '/assets/images/2024-04-12-re510-04-psmnet-stereo-matching/final-training-config-code.png' | relative_url }})
 
 ## 5. 결과
 
-노트북에 남은 학습 로그의 epoch별 평균 test EPE는 다음과 같습니다.
+32번째 epoch에서 total test loss는 **14.055**였습니다. 목표인 13.0에는 조금 못 미쳤습니다.
 
-- 20 epoch 설정: 6.601 → **6.044** → 6.781 → 31.112 → 6.201 → 7.473 → 6.923, epoch 7에서 early stopping
-- 30 epoch 설정: 대부분 7 안팎을 오가다 epoch 8에서 최저 6.791, epoch 14에서 early stopping
-
-중간에 31.1이나 14.3처럼 갑자기 튀는 epoch가 있긴 하지만 대부분 목표(13.0)보다 낮았습니다.
+![32번째 epoch의 iteration별 test loss와 total test loss 14.055]({{ '/assets/images/2024-04-12-re510-04-psmnet-stereo-matching/final-test-loss-result.png' | relative_url }})
 
 ## 6. PSMNet의 장점과 한계
 

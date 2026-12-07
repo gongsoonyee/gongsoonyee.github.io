@@ -69,19 +69,29 @@ pip install pygame opencv-python
 
 ## 4. 시도한 것들
 
-데이터는 총 **21,179장**을 모았습니다. 여러 번 시도한 끝에 한 바퀴를 스스로 도는 가중치를 얻었지만 두 가지 문제가 남았습니다.
+데이터는 총 **21,179장**을 모았습니다.
+
+![수집한 전방 카메라 영상 수: 21,179장]({{ '/assets/images/2024-06-05-re510-07-carla-end-to-end-driving/dataset-image-count.png' | relative_url }})
+
+여러 번 시도한 끝에 한 바퀴를 스스로 도는 가중치를 얻었지만 두 가지 문제가 남았습니다.
 
 - 같은 코드와 데이터로 학습해도 **모델마다 성능 편차**가 컸습니다.
 - 도로 한가운데 서 있는 차량을 **어느 쪽으로 피할지** 결정하지 못하고 머뭇거렸습니다.
+
+![자율주행 모드에서 앞 차량을 피하지 못하고 멈춘 장면(속도 0 km/h)]({{ '/assets/images/2024-06-05-re510-07-carla-end-to-end-driving/stuck-behind-obstacle-car.jpg' | relative_url }})
 
 이를 개선하려고 몇 가지를 시도했습니다.
 
 1. **Canny edge + Hough transform**으로 차선 정보를 강조
 2. 사전학습된 **DeepLabV3 (ResNet-101)** 분할 결과를 함께 사용
 
+![입력 영상, Canny edge, Hough 직선, DeepLabV3 차량 마스크와 이를 합친 결과]({{ '/assets/images/2024-06-05-re510-07-carla-end-to-end-driving/combined-preprocessing-example.png' | relative_url }})
+
 둘 다 큰 개선이 없었고, 특히 ResNet-101은 너무 느려 실시간 주행에 맞지 않았고 멀리 있는 장애물을 잘 잡지 못했습니다.
 
 최종적으로는 단순한 **edge 전처리**에 집중했습니다. Gaussian blur(5×5, σ=1.4)로 노이즈를 줄인 뒤 Canny(50, 150)로 edge를 뽑고, 건물이나 산의 edge가 방해되지 않도록 **이미지 위쪽 절반을 가린** 뒤 특징 추출기에 넣었습니다.
+
+![blur를 적용한 입력 영상과, 위쪽 절반을 가린 뒤 남은 edge]({{ '/assets/images/2024-06-05-re510-07-carla-end-to-end-driving/upper-half-masked-edges.png' | relative_url }})
 
 ```python
 edge_detected_images = []
