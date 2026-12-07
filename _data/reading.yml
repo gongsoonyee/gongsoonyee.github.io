@@ -1,28 +1,36 @@
 - id: ai-development
   title: 개발과 경험
-  description: AI 에이전트 활용, 개발과 기술 노트, GitHub, 블로그 운영, 대회·활동 후기와 회고
+  description: AI 도구, 개발기와 팁, GitHub, 블로그 운영, 대회·수상과 활동 후기
   groups:
     - id: coding-agents
-      title: AI와 에이전트
-      posts:
-        - /andrej-karpathy-skills
-        - /orca-multi-agent-guide
-        - /coding-agent-skills
-        - /pickle-ai-agent-review
-    - id: dev-architecture
-      title: 개발과 아키텍처
-      posts:
-        - /ollama-vs-vllm
-        - /shadcn-ui-vs-daangn-seed
-    - id: tech-notes
-      title: 기술 노트
+      title: "[AI·도구] AI 에이전트와 개발 도구"
       posts:
         - /knowledge-graph-indexing-methods
+        - /pickle-ai-agent-review
+        - /aiot-korea-exhibition
+        - /coding-agent-skills
+        - /shadcn-ui-vs-daangn-seed
+        - /orca-multi-agent-guide
         - /visualization-animation-libraries
-        - /mac-terminal-alias
-        - /csv-utf8-bom-excel
-        - /numerical-analysis-fortran-syntax
         - /maigret-osint
+        - /andrej-karpathy-skills
+        - /ollama-vs-vllm
+    - id: dev-logs
+      title: "[개발기] 직접 만든 게임과 도구"
+      posts:
+        - /assci-art
+        - /mini-games-daily-puzzles
+        - /webots-soccer-robot-lecture-simulator
+        - /vcard-qr-maker
+        - /webots-simulator-tutorial
+        - /planet-merge-game
+    - id: tips
+      title: "[팁] 개발 팁과 연구 툴"
+      posts:
+        - /csv-utf8-bom-excel
+        - /research-tools-for-masters
+        - /mac-terminal-alias
+        - /jpg-jpeg-png
     - id: github
       title: GitHub
       posts:
@@ -44,52 +52,50 @@
         - /lab-homepage-renewal
         - /github-pages-is-a-dev-domain
         - /google-search-console-github-pages
-        - /assci-art
-        - /mini-games-daily-puzzles
-        - /planet-merge-game
-        - /vcard-qr-maker
     - id: experiences
-      title: 대회·전시·서비스 후기
+      title: "[대회·수상] 대회·공모전·해커톤"
       posts:
-        - /hf-krew-hackathon-2023-aibert
-        - /microsoft-ai4a-hackathon-2022
-        - /cleantopia-marketing-contest
-        - /statistics-ai-contest-2022
-        - /hepc-2019-rookie-league
         - /claude-customer-support-agent
-        - /aiot-korea-exhibition
+        - /kaist-ccs-course-award
+        - /hf-krew-hackathon-2023-aibert
+        - /nextrise-2023-ai-soccer-education
         - /bigcontest-2022-seafood-price
+        - /microsoft-ai4a-hackathon-2022
+        - /statistics-ai-contest-2022
         - /barrier-free-app-contest
+        - /cleantopia-marketing-contest
+        - /hepc-2019-rookie-league
+    - id: activities
+      title: "[활동] 연구 연수와 교육·대외 활동"
+      posts:
+        - /kaist-ccs-pr-team-ta
         - /ossca-2024-hugging-face
+        - /ai-education-one-day-class-2023
+        - /etri-summer-research-intern
+        - /abacus-smart-contract-demand-forecast
+        - /etri-winter-research-intern
+        - /kisti-paper-fulltext-data
+    - id: capstone
+      title: 캡스톤 디자인
+      posts:
         - /capstone-design-1-internship
         - /capstone-design-1-inventory-report
         - /capstone-design-1-final-presentation
         - /capstone-design-2-q-learning-inventory
-    - id: activities
-      title: 교육과 대외 활동
-      posts:
-        - /kaist-ccs-pr-team-ta
-        - /nextrise-2023-ai-soccer-education
-        - /ai-education-one-day-class-2023
     - id: study-essays
       title: 공부와 회고
       posts:
         - /baekjoon-service-end
         - /boj-is-back
         - /boj-workbook-progress
-        - /jpg-jpeg-png
-        - /etri-summer-research-intern
-        - /abacus-smart-contract-demand-forecast
-        - /etri-winter-research-intern
-        - /kisti-paper-fulltext-data
+    - id: tech-notes
+      title: 기술 노트
+      posts:
+        - /numerical-analysis-fortran-syntax
 - id: research
   title: 연구와 대학원
-  description: 연구 도구, 논문 리뷰, 학회 발표와 대학원 생활
+  description: 논문 리뷰, 학회 발표와 대학원 생활
   groups:
-    - id: projects
-      title: 연구 프로젝트와 도구
-      posts:
-        - /research-tools-for-masters
     - id: paper-reviews
       title: 논문 리뷰
       posts:
@@ -122,7 +128,6 @@
         - /icml-2026-review
         - /icaiic-2025-excellent-paper-award
         - /iclr-2025-adaptive-transformer-programs
-        - /kaist-ccs-course-award
         - /llms-in-robotics-trend
         - /ijcai-2024-multi-uav-nlu
         - /aaai-24-student-program-ocr-bert
@@ -159,7 +164,7 @@
         - /nvidia-dli-anomaly-detection-02-autoencoder
         - /nvidia-dli-anomaly-detection-03-gan
     - id: certificate-reviews
-      title: 자격증·수료 후기
+      title: "[자격증] 자격증·수료 후기"
       posts:
         - /adsp-50-pass-review
         - /palantir-foundry-basics
@@ -556,7 +561,7 @@
         - /music-programming-chuck
 - id: robotics
   title: 로보틱스
-  description: 유한요소해석과 최적설계, 지능 로봇 실험, 로봇 시뮬레이터 정리
+  description: 유한요소해석과 최적설계, 지능 로봇 실험 정리
   groups:
     - id: gt505
       title: "[GT505] 유한요소해석과 최적설계"
@@ -596,11 +601,6 @@
         - /re510-05-graph-slam
         - /re510-06-waypoint-following
         - /re510-07-carla-end-to-end-driving
-    - id: robot-simulation
-      title: 로봇 시뮬레이션
-      posts:
-        - /webots-simulator-tutorial
-        - /webots-soccer-robot-lecture-simulator
     - id: embedded-software-design
       title: "[임베디드소프트웨어디자인] EV3 자율주행 PBL"
       short_title: EV3 자율주행 PBL

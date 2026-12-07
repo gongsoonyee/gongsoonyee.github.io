@@ -124,8 +124,12 @@
   posts: [csv-utf8-bom-excel]
 - id: csv_excel
   label: "CSV·Excel"
-  posts: [csv-utf8-bom-excel]
-  related: [encoding, dbeaver]
+  posts: [csv-utf8-bom-excel, advanced-computer-01-excel-format, advanced-computer-02-excel-chart, advanced-computer-03-excel-filter, advanced-computer-04-excel-conditional-formatting, advanced-computer-05-excel-basic-functions, advanced-computer-06-excel-advanced-functions-1, advanced-computer-07-excel-advanced-functions-2, advanced-computer-08-excel-what-if-analysis, advanced-computer-09-excel-consolidate-macro, advanced-computer-10-excel-external-data-pivot-table]
+  related: [encoding, dbeaver, data_analysis]
+- id: image_format
+  label: "이미지 포맷(JPG·PNG)"
+  posts: [jpg-jpeg-png]
+  related: [encoding, computer_vision]
 - id: dbeaver
   label: "DBeaver"
   posts: [csv-utf8-bom-excel]
