@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "KISTI 논문전문 텍스트 데이터 구축 사업 참여"
+title: "[활동] KISTI 논문전문 텍스트 데이터 구축 사업 참여"
 date: 2021-02-28 12:00:00 +0900
 description: "한국과학기술정보연구원(KISTI)의 논문전문 텍스트 데이터 구축 사업에 참여해 BERT 학습용 텍스트 데이터를 만들고 교정·검수한 기록."
 categories: [ Research ]

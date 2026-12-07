@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "2022 Microsoft AI4A Hackathon 본선 진출"
+title: "[대회·수상] 2022 Microsoft AI4A Hackathon 본선 진출"
 date: 2022-05-04 12:00:00 +0900
 description: "Microsoft AI4A Hackathon에서 구화 교육 앱 구구절절의 International version을 개발해 75개 팀 중 본선에 진출한 국내 유일 팀이 된 기록."
 categories: [ Development ]

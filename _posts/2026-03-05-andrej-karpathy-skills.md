@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "andrej-karpathy-skills"
+title: "[AI·도구] andrej-karpathy-skills"
 date: 2026-03-05 12:00:00 +0900
 categories: [ Development ]
 tags: [ AI 에이전트, Claude Code, 에이전트 스킬, LLM, 코드 품질, 개발 생산성 ]

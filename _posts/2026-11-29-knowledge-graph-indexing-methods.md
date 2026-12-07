@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "같은 글을 넣으면 어떤 지식 그래프가 만들어질까?"
+title: "[AI·도구] 같은 글을 넣으면 어떤 지식 그래프가 만들어질까?"
 date: 2026-11-29 12:00:00 +0900
 description: "Kafka 복제 장애를 다룬 짧은 글 세 편을 예제로, 태그 그래프와 KGGen·AutoSchemaKG·MS GraphRAG·LightRAG·fast-graphrag·HippoRAG 2가 노드와 엣지를 어떻게 다르게 만드는지 정리했습니다."
 categories: [ AI, Study ]

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "vCard QR Maker 만들기"
+title: "[개발기] vCard QR Maker 만들기"
 date: 2023-07-25 21:30:00 +0900
 description: "ICML 2023에 가면서 연락처를 빠르게 주고받으려고 vCard QR 생성 도구를 만들었습니다. vCard 형식, QR 코드가 만들어지는 과정, 라이브러리 없이 구현한 QR 인코더를 검증한 방법을 정리했습니다."
 categories: [ Development, Tools ]

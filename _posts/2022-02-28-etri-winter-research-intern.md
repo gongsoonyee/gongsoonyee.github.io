@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ETRI 동계연구연수생: 국내 인터넷 상호접속 데이터 분석"
+title: "[활동] ETRI 동계연구연수생: 국내 인터넷 상호접속 데이터 분석"
 date: 2022-02-28 12:00:00 +0900
 description: "한국전자통신연구원(ETRI) 산업제도 연구실 동계연구연수생으로 CAIDA 데이터를 활용해 국내외 인터넷 상호접속 구조를 분석한 기록."
 categories: [ Research ]

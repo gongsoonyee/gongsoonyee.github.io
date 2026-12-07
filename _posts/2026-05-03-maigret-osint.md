@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "닉네임 하나로 수천 개 사이트를 뒤지는 OSINT 도구, Maigret 사용기"
+title: "[AI·도구] 닉네임 하나로 수천 개 사이트를 뒤지는 OSINT 도구, Maigret 사용기"
 categories: [ Development ]
 tags: [ 보안, 개인정보, 오픈소스 ]
 ---

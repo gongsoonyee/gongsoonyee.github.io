@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI TOP 100 예선 참여 후기"
+title: "[대회·수상] AI TOP 100 예선 참여 후기"
 categories: [ AI, Development ]
 tags: [ AI 에이전트, 대회·행사, 후기 ]
 image: assets/images/2026-10-01-claude-customer-support-agent/ai-top100-2026-banner.png

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "석사 생활을 버티게 해준 연구 툴 정리"
+title: "[팁] 석사 생활을 버티게 해준 연구 툴 정리"
 date: 2025-02-27 12:00:00 +0900
 categories: [ Research, Study ]
 tags: [ 연구, 논문, 개발 생산성, 대학원 ]

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "NextRise 2023에 AI 축구 로봇 교육 프로그램 출품"
+title: "[대회·수상] NextRise 2023에 AI 축구 로봇 교육 프로그램 출품"
 date: 2023-06-15 12:00:00 +0900
 description: "글로벌 스타트업 페어 NextRise 2023에 축구 로봇 시뮬레이션을 이용한 교육 프로그램을 출품한 기록."
 categories: [ AI ]

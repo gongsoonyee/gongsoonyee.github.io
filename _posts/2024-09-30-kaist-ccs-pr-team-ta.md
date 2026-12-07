@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "KAIST 조천식모빌리티대학원 학과 홍보팀 TA"
+title: "[활동] KAIST 조천식모빌리티대학원 학과 홍보팀 TA"
 date: 2024-09-30 12:00:00 +0900
 description: "KAIST 조천식모빌리티대학원 학과 홍보팀 TA로 활동한 기록."
 categories: [ Study ]
