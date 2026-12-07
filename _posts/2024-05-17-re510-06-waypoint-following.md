@@ -100,6 +100,8 @@ rosrun waypoint_follower controller.py          # 제어기
 
 $$x_l = \cos\psi\,\Delta x + \sin\psi\,\Delta y, \qquad y_l = -\sin\psi\,\Delta x + \cos\psi\,\Delta y$$
 
+![좌표축 회전 변환을 손으로 유도한 그림]({{ '/assets/images/2024-05-17-re510-06-waypoint-following/global-to-local-rotation.png' | relative_url }})
+
 `find_nearest_point`는 모든 waypoint까지 거리를 구해 `np.argmin`으로 고릅니다. `calc_error`는 가장 가까운 점에서 look-ahead 인덱스만큼 앞의 점을 잡고, 트랙이 이어지도록 인덱스를 순환시킵니다.
 
 ```python
