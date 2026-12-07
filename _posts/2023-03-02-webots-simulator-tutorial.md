@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Webots 시뮬레이터 튜토리얼: 설치부터 e-puck 장애물 회피까지"
+title: "[개발기] Webots 시뮬레이터 튜토리얼: 설치부터 e-puck 장애물 회피까지"
 date: 2023-03-02 12:00:00 +0900
 description: "오픈소스 로봇 시뮬레이터 Webots를 설치하고, 월드와 노드 개념을 익힌 뒤 e-puck 로봇에 Python 컨트롤러를 붙여 전진과 거리 센서 기반 장애물 회피까지 만들어 봅니다. 프로젝트 폴더 구조와 ROS 2 연동 방법도 간단히 정리했습니다."
 categories: [ Development ]

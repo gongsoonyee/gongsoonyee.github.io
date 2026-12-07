@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "KAIST 조천식모빌리티대학원 교과우수상 수상"
+title: "[대회·수상] KAIST 조천식모빌리티대학원 교과우수상 수상"
 date: 2024-10-11 18:30:00 +0900
 description: "KAIST 조천식모빌리티대학원(CCS) 2024년 가을학기 개강행사에서 교과우수상을 받은 기록."
 categories: [ Study ]

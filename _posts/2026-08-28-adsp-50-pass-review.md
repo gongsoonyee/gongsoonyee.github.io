@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ADsP 50회 합격 후기"
+title: "[자격증] ADsP 50회 합격 후기"
 categories: [ Study ]
 tags: [ 자격증, 데이터 분석, 후기 ]
 image: assets/images/2026-08-28-adsp-50-pass-review/adsp-result.jpg

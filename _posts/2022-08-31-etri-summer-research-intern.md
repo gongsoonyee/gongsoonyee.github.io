@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ETRI 하계연구연수생: 생활 가전 AI 서비스 데이터 플랫폼"
+title: "[활동] ETRI 하계연구연수생: 생활 가전 AI 서비스 데이터 플랫폼"
 date: 2022-08-31 12:00:00 +0900
 description: "한국전자통신연구원(ETRI) 지능제조융합연구실 하계연구연수생으로 가정용 보일러 부품 고장 수량을 ARIMA·LSTM·GRU·PyCaret으로 예측하고, 재수리 데이터 분석과 DB 구성, Kubeflow 모델 서빙을 다룬 기록."
 categories: [ Research ]

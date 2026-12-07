@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "JPG, JPEG, PNG는 무엇이 다를까"
+title: "[팁] JPG, JPEG, PNG는 무엇이 다를까"
 date: 2019-08-21 12:00:00 +0900
 description: "JPG와 JPEG가 사실 같은 형식인 이유, JPEG의 손실 압축 과정과 Generation Loss, PNG의 무손실 압축과 알파 채널을 정리하고, 파일 크기와 투명도 측면에서 두 형식을 비교했습니다."
 categories: [ Development, Study ]

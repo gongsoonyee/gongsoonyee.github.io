@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "수박게임 클론 만들기"
+title: "[개발기] 수박게임 클론 만들기"
 date: 2021-02-03 20:15:00 +0900
 description: "같은 행성끼리 부딪히면 한 단계 큰 행성이 되는 물리 퍼즐 Planet Merge를 순수 JavaScript와 Canvas로 만들고, 고정 시간 간격 물리·충돌 처리·게임 종료 판정을 구현한 과정을 정리했습니다."
 categories: [ Development ]

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "방과후학교지도사 1급 취득"
+title: "[방과후학교지도사] 방과후학교지도사 1급 취득"
 date: 2023-11-14 12:00:00 +0900
 description: "방과후학교지도사(After-school instructor) 1급 자격을 취득한 기록."
 categories: [ Study ]

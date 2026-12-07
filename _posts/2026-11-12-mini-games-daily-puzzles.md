@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "미니 게임 개발기"
+title: "[개발기] 미니 게임 개발기"
 date: 2026-11-12 13:00:00 +0900
 description: "LinkedIn에서 매일 하던 퍼즐 게임을 블로그에서도 즐길 수 있도록, 날짜를 시드로 매일 새 퍼즐을 만드는 Tango·Shikaku·Zip과 2048을 Mini Games 메뉴에 추가한 과정을 정리했습니다."
 categories: [ Development ]

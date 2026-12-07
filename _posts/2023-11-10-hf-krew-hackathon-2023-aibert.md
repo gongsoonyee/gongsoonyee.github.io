@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Hugging Face KREW 해커톤 2023: AI 용어를 설명해 주는 AIBERT"
+title: "[대회·수상] Hugging Face KREW 해커톤 2023: AI 용어를 설명해 주는 AIBERT"
 date: 2023-11-10 12:00:00 +0900
 description: "Hugging Face KREW 해커톤 2023 Everyday AI에서 AI 키워드를 입력하면 정의를 돌려주는 웹 애플리케이션 AIBERT를 만든 기록."
 categories: [ AI ]

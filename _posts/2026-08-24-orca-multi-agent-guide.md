@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Orca 핵심 정리: 여러 AI 에이전트를 한 화면에서 지휘하기"
+title: "[AI·도구] Orca 핵심 정리: 여러 AI 에이전트를 한 화면에서 지휘하기"
 categories: [ AI, Development ]
 tags: [ AI 에이전트, Claude Code, 개발 생산성 ]
 image: assets/images/2026-08-24-orca-multi-agent-guide/orca-overview.jpg

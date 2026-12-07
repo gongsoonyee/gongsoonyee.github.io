@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "요즘 잘 쓰고 있는 코딩 에이전트 스킬 2가지: Cloudflare security-audit & Ponytail"
+title: "[AI·도구] 요즘 잘 쓰고 있는 코딩 에이전트 스킬 2가지: Cloudflare security-audit & Ponytail"
 categories: [ AI, Development ]
 tags: [ AI 에이전트, 에이전트 스킬, 코드 품질, 보안 ]
 cover: "Cloudflare security-audit & Ponytail"

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AIoT Korea Exhibition 2026 참관기: AI 모델보다 '시스템'이 보였던 전시회"
+title: "[AI·도구] AIoT Korea Exhibition 2026 참관기: AI 모델보다 '시스템'이 보였던 전시회"
 categories: [ AI ]
 tags: [ 대회·행사, 후기 ]
 image: assets/images/2026-11-06-aiot-korea-exhibition/aiot-korea-2026.jpg

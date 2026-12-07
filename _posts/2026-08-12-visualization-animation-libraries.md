@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "웹을 움직이게 만드는 시각화 라이브러리 3종"
+title: "[AI·도구] 웹을 움직이게 만드는 시각화 라이브러리 3종"
 categories: [ AI, Development ]
 tags: [ 프론트엔드, JavaScript, UI 디자인 ]
 cover: "차트는 bklit UI, 인터랙션은 Motion, 연출은 anime.js"

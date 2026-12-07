@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "SW코딩지도사 1급 취득"
+title: "[SW코딩지도사] SW코딩지도사 1급 취득"
 date: 2023-09-25 12:00:00 +0900
 description: "SW코딩지도사(SW Coding Instructor) 1급 자격을 취득한 기록."
 categories: [ Study ]
