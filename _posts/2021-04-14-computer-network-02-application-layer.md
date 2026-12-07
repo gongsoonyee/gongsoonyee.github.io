@@ -456,6 +456,12 @@ close(file);
 
 Part A는 크롬 개발자 도구의 Network 탭에서 요청·응답 메시지를 확인했고, PDF, JPEG, GIF, MP3, HTML(그리고 png, ico)을 브라우저에서 여는 데 성공했습니다. 정리하면, 없는 파일을 예외 처리해 서버가 계속 돌게 하는 것, 형식별로 Content-Type을 정확히 분기하는 것, 버퍼보다 큰 파일을 반복해서 `write`하는 것이 핵심이었습니다.
 
+![크롬 개발자 도구 Network 탭: 없는 파일 요청에 404.html이 200 OK로 응답된 모습]({{ '/assets/images/2021-04-14-computer-network-02-application-layer/devtools-404-headers.png' | relative_url }})
+
+![브라우저에서 kitty.gif를 연 화면]({{ '/assets/images/2021-04-14-computer-network-02-application-layer/browser-gif.png' | relative_url }})
+
+![브라우저에서 mp3 파일을 재생하는 화면]({{ '/assets/images/2021-04-14-computer-network-02-application-layer/browser-mp3.png' | relative_url }})
+
 > 명세의 제목은 "동시(Concurrent) 웹 서버"이지만, 이번 구현은 `fork`나 스레드 없이 `while(1)`로 요청을 하나씩 처리하는 구조입니다. 동시 처리는 다음 개선 과제로 남겼습니다.
 
 그 밖에 더 다듬을 점도 두 가지 있습니다.

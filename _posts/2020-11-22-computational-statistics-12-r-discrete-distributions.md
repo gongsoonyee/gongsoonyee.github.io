@@ -117,6 +117,8 @@ if(max(srp)==s){ sprintf("scissor, %f", s)
 
 실행 결과는 다음과 같습니다.
 
+![dpois와 dbinom 계산 결과 RStudio 콘솔 출력]({{ '/assets/images/2020-11-22-computational-statistics-12-r-discrete-distributions/dpois-dbinom-console.png' | relative_url }})
+
 - 1번: `a`는 **5.167582e-24**로, 하루 결함 100개는 사실상 일어나지 않습니다.
 - 2번: 가위 0.007946146, 바위 0.003789719, 보 0.05200438이 나와 `"paper, 0.052004"`가 출력되었습니다.
 

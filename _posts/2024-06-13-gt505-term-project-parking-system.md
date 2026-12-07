@@ -127,6 +127,8 @@ $$F_{wheel}=550\times9.81\approx5.40\ \text{kN}$$
 
 6월 13일 ANSYS 14.0 Static Structural로 포크 구조의 정적 해석을 했습니다. 최종 정적 해석 결과 최대 변형은 0.80082 mm였습니다.
 
+![ANSYS 정적 해석 결과: 포크 구조의 전체 변형(Total Deformation), 최대 0.80082 mm]({{ '/assets/images/2024-06-13-gt505-term-project-parking-system/ansys-total-deformation.png' | relative_url }})
+
 | 항목 | 값 |
 |---|---|
 | 해석 | ANSYS 14.0 Static Structural, Total Deformation |

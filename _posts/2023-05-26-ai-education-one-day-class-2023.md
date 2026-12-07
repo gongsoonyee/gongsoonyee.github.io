@@ -22,5 +22,7 @@ tags: [ 교육, 강화학습, 대학원 ]
 
 프로그램은 SW 교육센터의 AI 개념·활용 기초 교육, 자율주행 로봇 전문가 특강, 조천식모빌리티대학원의 "AI Soccer로 배우는 딥러닝" 체험·실습으로 구성되었습니다. 체험·실습 시간 중 AI Soccer 플랫폼 소개는 대학원 팀장님이, 딥러닝 학습 방법 소개와 실습은 제가 맡았습니다.
 
+![2023 AI 교육 원데이 클래스 2기 운영 결과]({{ '/assets/images/2023-05-26-ai-education-one-day-class-2023/class-result-summary.png' | relative_url }})
+
 - 강화학습 등 딥러닝 학습 방법 소개
 - AI Soccer 체험 실습

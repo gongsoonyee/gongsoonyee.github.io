@@ -29,6 +29,10 @@ always @(posedge clock) b = a;      always @(posedge clock) b <= a;
 | Blocking | 첫 에지 이후 a, b가 같은 값(파형상 둘 다 1)으로 고정 → 스와핑 실패 | 두 always 블록이 같은 에지에서 차례로 실행되어, 뒤에 실행되는 쪽이 이미 바뀐 값을 읽음 |
 | Non-blocking | 매 상승 에지마다 a와 b가 값을 맞바꾸며 토글 → 스와핑 성공 | 우변을 먼저 모두 읽어 두고 갱신은 동시에 일어남 |
 
+![Blocking 스와핑 파형: 첫 에지 이후 a와 b가 모두 1로 고정]({{ '/assets/images/2021-11-13-microprocessor-interface-07-blocking-nonblocking/blocking-waveform.png' | relative_url }})
+
+![Non-blocking 스와핑 파형: 매 상승 에지마다 a와 b가 맞바뀜]({{ '/assets/images/2021-11-13-microprocessor-interface-07-blocking-nonblocking/nonblocking-waveform.png' | relative_url }})
+
 ## 2. begin-end 블록 + blocking + 지연
 
 ```verilog
@@ -41,6 +45,8 @@ end
 ```
 
 테스트벤치는 `#5 clock = ~clock`으로 클럭을 만들고 110 시점에 `$stop`했습니다.
+
+![begin-end 블록 지연 파형: z=01, w=10이 차례로 정해짐]({{ '/assets/images/2021-11-13-microprocessor-interface-07-blocking-nonblocking/begin-end-delay-waveform.png' | relative_url }})
 
 파형에서 x=0(첫 에지 직후), y=1(약 +10), z=`01`(약 35ps), w=`10`(약 75ps)으로 값이 정해졌습니다. `begin-end` 안에서는 각 지연이 앞 문장이 끝난 시점부터 시작되므로 10 → 30 → 70처럼 **누적**되어 순차적으로 실행됩니다.
 

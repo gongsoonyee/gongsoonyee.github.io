@@ -109,6 +109,8 @@ if(A <= 0 | B <= 0) break
 
 `repgame(100000)`의 실행 결과는 다음과 같았습니다.
 
+![repgame(100000) 실행 결과 R 콘솔 출력]({{ '/assets/images/2020-11-08-computational-statistics-10-r-math-simulation/repgame-output.png' | relative_url }})
+
 | 규칙 | 평균 승률 |
 |---|---|
 | A (6의 약수, 500원) | 0.00078 |

@@ -183,7 +183,7 @@ SHOW USER;                                    -- USER is "<이니셜>"
 
 ### SQL Quiz 3: 조인·집합·서브쿼리
 
-3차 실습의 사무용 기기 스키마(PRODUCT, PC, LAPTOP, PRINTER)로 푼 12문제입니다. 답안은 캡처 이미지라 문제와 힌트만 적습니다.
+3차 실습의 사무용 기기 스키마(PRODUCT, PC, LAPTOP, PRINTER)로 푼 12문제입니다. 문제와 힌트를 정리하고, 몇 문제는 실행 결과를 함께 붙였습니다.
 
 | # | 문제 | 힌트 |
 |---|---|---|
@@ -199,3 +199,11 @@ SHOW USER;                                    -- USER is "<이니셜>"
 | 10 | Printer와 PC를 모두 만드는 제조업체 (중복 없이) | in 또는 exists, distinct |
 | 11 | 화면 ≥ 11이고 어떤 PC보다 빠른 Laptop의 모델 번호와 가격 | any |
 | 12 | 어떤 Laptop보다 RAM이 크고 CD가 '8x'인 PC의 모델 번호, HD, 평균 가격 (평균 가격 > 2000달러만) | any, having |
+
+그중 2번(natural join), 10번(IN 서브쿼리), 12번(ANY·HAVING)을 SQL*Plus에서 실행한 결과입니다.
+
+![2번: natural join과 order by로 속도 170 초과 PC의 제조업체와 모델 번호 조회]({{ '/assets/images/2020-09-22-database-04-intermediate-sql/quiz3-q2-natural-join.png' | relative_url }})
+
+![10번: IN 서브쿼리로 Printer와 PC를 모두 만드는 제조업체 조회]({{ '/assets/images/2020-09-22-database-04-intermediate-sql/quiz3-q10-in-subquery.png' | relative_url }})
+
+![12번: ANY 서브쿼리와 HAVING으로 평균 가격 2000달러 초과 PC 조회]({{ '/assets/images/2020-09-22-database-04-intermediate-sql/quiz3-q12-any-having.png' | relative_url }})
