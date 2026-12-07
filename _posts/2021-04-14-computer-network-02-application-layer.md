@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-04-14-computer-network-02-application-layer/devtools-404-headers.png
 layout: post
 title: "[컴퓨터 네트워크] 2차_Application Layer"
 date: 2021-04-14 20:00:00 +0900

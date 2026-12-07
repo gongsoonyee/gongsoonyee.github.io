@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-04-24-dl-2022-project1-mnist/mnist-vs-test-examples.png
 layout: post
 title: "[딥러닝] 프로젝트1_MNIST 숫자 분류"
 date: 2022-04-24 12:00:00 +0900

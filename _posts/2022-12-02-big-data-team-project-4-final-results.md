@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-12-02-big-data-team-project-4-final-results/knn-test-auc-by-k.png
 layout: post
 title: "[빅데이터분석] 팀프로젝트 4_주간 회의와 최종 결과"
 date: 2022-12-02 15:00:00 +0900

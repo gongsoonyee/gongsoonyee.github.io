@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-09-21-data-communication-03-data-and-signals/hw-p3-5-periodic-spectrum.jpg
 layout: post
 title: "[데이타통신공학] 3차_Data and Signals"
 date: 2021-09-21 09:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-12-22-deep-learning-final-project-luna16/preprocessing-ct-to-patch.png
 layout: post
 title: "[딥러닝의기초및응용] 기말 프로젝트_LUNA16 폐 결절 분류"
 date: 2022-12-22 12:00:00 +0900

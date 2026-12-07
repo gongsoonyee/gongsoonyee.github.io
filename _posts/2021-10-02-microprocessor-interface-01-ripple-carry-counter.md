@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-10-02-microprocessor-interface-01-ripple-carry-counter/ripple-counter-waveform.png
 layout: post
 title: "[마이크로프로세서인터페이스] 과제1_Ripple Carry Counter"
 date: 2021-10-02 10:00:00 +0900

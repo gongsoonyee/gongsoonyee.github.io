@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-10-16-microprocessor-interface-03-sr-latch-4bit-adder/sr-latch-waveform.png
 layout: post
 title: "[마이크로프로세서인터페이스] 과제3_SR latch·4bit adder"
 date: 2021-10-16 10:00:00 +0900

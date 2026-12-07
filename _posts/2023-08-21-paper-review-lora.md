@@ -1,4 +1,5 @@
 ---
+image: assets/images/2023-08-21-paper-review-lora/lora-reparametrization.png
 layout: post
 title: "[논문리뷰] LoRA: Low-Rank Adaptation of Large Language Models"
 date: 2023-08-21 12:00:00 +0900

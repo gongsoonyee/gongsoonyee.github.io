@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-09-28-data-communication-04-digital-transmission/hw-p4-6-differential-manchester.jpg
 layout: post
 title: "[데이타통신공학] 4차_Digital Transmission"
 date: 2021-09-28 09:00:00 +0900

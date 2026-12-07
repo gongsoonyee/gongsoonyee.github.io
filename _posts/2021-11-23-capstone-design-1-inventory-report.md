@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-11-23-capstone-design-1-inventory-report/scenario-diagram.png
 layout: post
 title: "[캡스톤 디자인 1] 강화학습을 통한 적정재고 산출 보고서"
 date: 2021-11-23 17:00:00 +0900

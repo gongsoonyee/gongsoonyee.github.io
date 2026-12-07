@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-11-22-computational-statistics-12-r-discrete-distributions/dpois-dbinom-console.png
 layout: post
 title: "[전산통계학] 12차_R 확률분포 1"
 date: 2020-11-22 12:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-10-25-computational-statistics-08-r-data-processing/results-table.png
 layout: post
 title: "[전산통계학] 8차_R 데이터처리"
 date: 2020-10-25 12:00:00 +0900

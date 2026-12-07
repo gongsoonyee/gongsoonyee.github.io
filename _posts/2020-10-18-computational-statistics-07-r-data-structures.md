@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-10-18-computational-statistics-07-r-data-structures/cars93-price-results.png
 layout: post
 title: "[전산통계학] 7차_R 데이터구조"
 date: 2020-10-18 12:00:00 +0900

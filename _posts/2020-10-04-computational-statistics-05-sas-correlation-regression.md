@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-10-04-computational-statistics-05-sas-correlation-regression/baseball-nhits-nruns-scatter-matrix.png
 layout: post
 title: "[전산통계학] 5차_SAS 상관 · 회귀분석"
 date: 2020-10-04 12:00:00 +0900

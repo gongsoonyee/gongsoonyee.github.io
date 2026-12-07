@@ -1,4 +1,5 @@
 ---
+image: assets/images/2023-10-09-sw-coding-instructor-lessons-02-unplugged/binary-dot-cards.png
 layout: post
 title: "[SW코딩지도사] 4~5차시_언플러그드 활동"
 date: 2023-10-09 12:00:00 +0900

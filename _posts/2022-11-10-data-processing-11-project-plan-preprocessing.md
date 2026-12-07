@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-11-10-data-processing-11-project-plan-preprocessing/injuries-two-wheeler-vs-all.png
 layout: post
 title: "[데이터처리] 기말 프로젝트 1_계획·전처리"
 date: 2022-11-10 15:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-10-23-microprocessor-interface-04-alu-mod5-counter/alu-block-diagram.jpg
 layout: post
 title: "[마이크로프로세서인터페이스] 과제4_ALU·mod-5 카운터"
 date: 2021-10-23 10:00:00 +0900

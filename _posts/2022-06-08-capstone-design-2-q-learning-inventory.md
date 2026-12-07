@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-06-08-capstone-design-2-q-learning-inventory/input-variables-and-generated-sales.png
 layout: post
 title: "[캡스톤 디자인 2] Q-Learning을 통한 적정재고 산출"
 date: 2022-06-08 17:00:00 +0900

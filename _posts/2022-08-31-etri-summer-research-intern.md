@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-08-31-etri-summer-research-intern/monthly-failures-by-part.png
 layout: post
 title: "[활동] ETRI 하계연구연수생: 생활 가전 AI 서비스 데이터 플랫폼"
 date: 2022-08-31 12:00:00 +0900

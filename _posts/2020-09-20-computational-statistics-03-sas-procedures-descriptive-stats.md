@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-09-20-computational-statistics-03-sas-procedures-descriptive-stats/fish-weight-by-species-proc-plot.png
 layout: post
 title: "[전산통계학] 3차_SAS 프로시저 · 기술통계량"
 date: 2020-09-20 12:00:00 +0900

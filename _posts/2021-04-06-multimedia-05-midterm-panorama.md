@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-04-06-multimedia-05-midterm-panorama/stitcher-panorama.jpg
 layout: post
 title: "[멀티미디어정보처리] 5차_중간고사대체과제_영상 파노라마 생성"
 date: 2021-04-06 11:00:00 +0900

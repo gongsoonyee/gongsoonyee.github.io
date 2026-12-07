@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-11-18-big-data-team-project-2-preprocessing/boxplot-by-obesity.png
 layout: post
 title: "[빅데이터분석] 팀프로젝트 2_데이터 통합과 전처리"
 date: 2022-11-18 15:00:00 +0900

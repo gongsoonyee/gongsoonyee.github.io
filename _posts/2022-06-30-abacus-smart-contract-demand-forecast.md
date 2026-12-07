@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-06-30-abacus-smart-contract-demand-forecast/aaicon-2022-poster.jpg
 layout: post
 title: "[활동] 소상공인을 위한 스마트 컨트랙트 플랫폼: 판매율 예측과 적정 재고 분석"
 date: 2022-06-30 12:00:00 +0900

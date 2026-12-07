@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-05-11-computer-architecture-14-processor-structure/hw6-pipeline-timing-diagrams.jpg
 layout: post
 title: "[컴퓨터 구조] 14차_Processor Structure and Function"
 date: 2021-05-11 19:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+image: assets/images/2024-06-13-gt505-term-project-parking-system/ansys-total-deformation.png
 layout: post
 title: "[GT505] 텀프로젝트_기계식 주차장 설계"
 date: 2024-06-13 10:00:00 +0900

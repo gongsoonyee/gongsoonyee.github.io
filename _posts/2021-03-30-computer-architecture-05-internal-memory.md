@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-03-30-computer-architecture-05-internal-memory/hw4-hamming-check-bits-5-11.jpg
 layout: post
 title: "[컴퓨터 구조] 5차_Internal Memory"
 date: 2021-03-30 19:00:00 +0900

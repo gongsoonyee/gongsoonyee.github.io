@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-05-04-computer-architecture-13-addressing-modes/hw6-addressing-mode-solutions.jpg
 layout: post
 title: "[컴퓨터 구조] 13차_Addressing Modes and Formats"
 date: 2021-05-04 19:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-10-17-artificial-intelligence-07-clustering-2/kmeans-result.png
 layout: post
 title: "[인공지능] 7차_Clustering 2"
 date: 2021-10-17 16:00:00 +0900

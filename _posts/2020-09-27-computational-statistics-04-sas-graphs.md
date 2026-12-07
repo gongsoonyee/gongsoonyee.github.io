@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-09-27-computational-statistics-04-sas-graphs/holidays-by-month-bar.png
 layout: post
 title: "[전산통계학] 4차_SAS 그래프"
 date: 2020-09-27 12:00:00 +0900

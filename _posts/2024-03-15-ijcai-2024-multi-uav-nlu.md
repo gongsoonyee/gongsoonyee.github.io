@@ -1,4 +1,5 @@
 ---
+image: assets/images/2024-03-15-ijcai-2024-multi-uav-nlu/bert-loss-curve.png
 layout: post
 title: "[IJCAI 2024] 논문 제출: 자연어로 여러 대의 무인항공기 지휘하기"
 date: 2024-03-15 12:00:00 +0900

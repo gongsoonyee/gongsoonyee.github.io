@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-04-01-operating-system-06-simple-shell/simple-shell-run.png
 layout: post
 title: "[운영체제론] 6차_Simple Shell"
 date: 2021-04-01 14:00:00 +0900

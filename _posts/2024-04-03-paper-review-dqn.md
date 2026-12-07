@@ -1,4 +1,5 @@
 ---
+image: assets/images/2024-04-03-paper-review-dqn/algorithm1-experience-replay.png
 layout: post
 title: "[논문리뷰] Playing Atari with Deep Reinforcement Learning (DQN)"
 date: 2024-04-03 12:00:00 +0900

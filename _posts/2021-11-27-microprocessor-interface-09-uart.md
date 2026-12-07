@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-11-27-microprocessor-interface-09-uart/uart-transmitter-waveform.png
 layout: post
 title: "[마이크로프로세서인터페이스] 과제9_UART 송수신기"
 date: 2021-11-27 10:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-11-20-microprocessor-interface-08-clock-divider/clock-divider-waveform.png
 layout: post
 title: "[마이크로프로세서인터페이스] 과제8_Clock Divider"
 date: 2021-11-20 10:00:00 +0900

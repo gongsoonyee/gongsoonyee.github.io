@@ -1,4 +1,5 @@
 ---
+image: assets/images/2024-09-26-paper-review-diffcse/equivariant-ssl-framework.png
 layout: post
 title: "[논문리뷰] DiffCSE: Difference-based Contrastive Learning for Sentence Embeddings"
 date: 2024-09-26 12:00:00 +0900
