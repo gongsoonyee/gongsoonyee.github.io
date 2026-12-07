@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "[음악프로그래밍] 2차_STK 악기"
+title: "[음악프로그래밍] 7차_STK 악기"
 date: 2020-11-05 12:00:00 +0900
-description: "음악프로그래밍 2차. ChucK에 내장된 Synthesis ToolKit(STK) 물리 모델링 악기를 정리했습니다. 클라리넷·금관·플루트 같은 관악기, StifKarp·Sitar·Mandolin·Bowed 현악기, ModalBar와 BandedWG 타악기, Shakers 입자 모델, Moog와 FM 악기, 포먼트 필터로 만든 목소리와 VoicForm까지 다룹니다."
+description: "음악프로그래밍 7차. ChucK에 내장된 Synthesis ToolKit(STK) 물리 모델링 악기를 정리했습니다. 클라리넷·금관·플루트 같은 관악기, StifKarp·Sitar·Mandolin·Bowed 현악기, ModalBar와 BandedWG 타악기, Shakers 입자 모델, Moog와 FM 악기, 포먼트 필터로 만든 목소리와 VoicForm까지 다룹니다."
 categories: [ Study ]
 tags: [ 대학교, ChucK ]
 ---
 
 2020년 11월 5일 · @gongsoonyee
 
-1차에서는 오실레이터와 딜레이로 악기를 직접 조립했다면, 2차는 이미 잘 만들어진 악기를 가져다 쓰는 시간입니다. ChucK에는 **Synthesis ToolKit(STK)**의 물리 모델링 악기가 UGen으로 들어 있습니다.
+6차에서는 오실레이터와 딜레이로 악기를 직접 조립했다면, 7차는 이미 잘 만들어진 악기를 가져다 쓰는 시간입니다. ChucK에는 **Synthesis ToolKit(STK)**의 물리 모델링 악기가 UGen으로 들어 있습니다.
 
 STK는 Perry R. Cook이 1995년 스탠퍼드 CCRMA에서 만들기 시작한 C++ 라이브러리입니다. 여러 언어로 흩어져 있던 자신의 악기 모델을 하나의 오픈소스 코드로 모아 누구나 쓸 수 있게 했고, 그 대부분이 ChucK에 포함되어 있습니다.
 
@@ -64,7 +64,7 @@ for (0 => int i; i < notes.cap(); i++)
 
 ## 3. 현악기: StifKarp, Sitar, Mandolin, Bowed
 
-1차에서 만든 Karplus-Strong 모델을 발전시킨 악기들입니다.
+6차에서 만든 Karplus-Strong 모델을 발전시킨 악기들입니다.
 
 | 악기 | 특징 | 주요 파라미터 |
 |---|---|---|
@@ -159,7 +159,7 @@ while (true)
 
 **Moog**는 Bob Moog의 아날로그 신시사이저 Minimoog에 대한 오마주입니다. 파형 두 개와 ADSR에 스윕 가능한 포먼트 필터 두 개를 더한 구조로, `.filterQ`와 `.filterSweepRate`를 바꾸면 특유의 '뿌웅' 하는 소리가 납니다.
 
-1차에서 본 FM 악기도 STK 악기입니다. `PercFlut`(타악기 같은 플루트), `BeeThree`(해먼드 B3 오르간), `HevyMetl`(디스토션 기타)는 야마하 TX81Z 신시사이저의 알고리즘을 구현한 것입니다. `HevyMetl`에 리버브와 긴 딜레이를 걸고 마지막 음의 주파수를 계속 0.98배씩 낮추면 기타 연주 끝의 화려한 글리산도처럼 들립니다.
+6차에서 본 FM 악기도 STK 악기입니다. `PercFlut`(타악기 같은 플루트), `BeeThree`(해먼드 B3 오르간), `HevyMetl`(디스토션 기타)는 야마하 TX81Z 신시사이저의 알고리즘을 구현한 것입니다. `HevyMetl`에 리버브와 긴 딜레이를 걸고 마지막 음의 주파수를 계속 0.98배씩 낮추면 기타 연주 끝의 화려한 글리산도처럼 들립니다.
 
 ```chuck
 HevyMetl jimi => PRCRev r => dac;

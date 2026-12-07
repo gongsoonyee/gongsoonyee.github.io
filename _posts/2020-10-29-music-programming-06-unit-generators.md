@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "[음악프로그래밍] 1차_유닛 제너레이터"
+title: "[음악프로그래밍] 6차_유닛 제너레이터"
 date: 2020-10-29 12:00:00 +0900
-description: "음악프로그래밍 1차. ChucK의 유닛 제너레이터(UGen)로 소리를 만들고 다듬는 방법을 정리했습니다. adc·dac·blackhole, PulseOsc, Envelope와 ADSR, 비브라토와 FM 합성, Karplus-Strong 뜯는 현 모델, 필터와 리버브·코러스·피치 시프트까지 다룹니다."
+description: "음악프로그래밍 6차. ChucK의 유닛 제너레이터(UGen)로 소리를 만들고 다듬는 방법을 정리했습니다. adc·dac·blackhole, PulseOsc, Envelope와 ADSR, 비브라토와 FM 합성, Karplus-Strong 뜯는 현 모델, 필터와 리버브·코러스·피치 시프트까지 다룹니다."
 categories: [ Study ]
 tags: [ 대학교, ChucK ]
 ---
 
 2020년 10월 29일 · @gongsoonyee
 
-음악프로그래밍(CSE2020) 수업에서 ChucK의 **유닛 제너레이터(Unit Generator, UGen)**를 배운 내용을 정리합니다. UGen은 소리를 만들거나 가공하는 부품으로, `=>`로 이어 붙이면 하나의 악기가 됩니다.
+5차까지는 `SinOsc`, `SqrOsc` 같은 기본 오실레이터와 `SndBuf`만으로 소리를 냈고, 주로 배열과 함수로 악보와 연주 구조를 짜는 데 집중했습니다. 6차부터는 소리 자체를 다듬는 쪽으로 넘어가서, ChucK의 **유닛 제너레이터(Unit Generator, UGen)**를 본격적으로 배웠습니다. UGen은 소리를 만들거나 가공하는 부품으로, `=>`로 이어 붙이면 하나의 악기가 됩니다.
 
 UGen이라는 생각은 아날로그 신시사이저 시절로 거슬러 올라갑니다. 오실레이터와 노이즈 소스를 필터와 믹서에 케이블로 연결해 앰프와 스피커로 보내던 방식입니다. 1967년 벨 연구소의 Max Mathews가 이 연결을 디지털로 옮겨, UGen을 이어 악기를 만들고 별도의 악보 프로그램으로 연주하게 했습니다. ChucK을 포함한 대부분의 컴퓨터 음악 언어가 지금도 이 구조를 따릅니다.
 
@@ -91,6 +91,41 @@ while (clar.freq() < 441.0)     // 배음열을 따라 올라가기
 SawOsc viol => ADSR env => dac;
 env.set(0.1::second, 0.1::second, 0.5, 0.1::second);
 ```
+
+### 실습: Envelope와 ADSR로 「학교종」 연주하기
+
+실습(lab6)에서는 `SqrOsc`로 「학교종」을 연주하면서 엔벨로프만 바꿔 소리를 비교했습니다. lab6-1은 `Envelope`, lab6-2는 `ADSR`을 썼고, 나머지 코드는 같습니다.
+
+음 길이는 한 박(0.5초)을 소리 4/5와 쉼 1/5로 나누고, 2분음표와 점2분음표는 각각 2배, 3배로 만들었습니다. 쉼표는 음 번호 -1로 적어서, -1일 때는 `keyOn`을 보내지 않고 시간만 흘려보내게 했습니다.
+
+```chuck
+SqrOsc s => ADSR env => dac;                       // lab6-1은 Envelope env
+env.set(0.1::second, 0.4::second, 0.5, 0.1::second);
+
+0.5::second => dur beat;
+beat / 5    => dur rest;      // 음 사이 쉼
+beat - rest => dur qn;        // 4분음표 중 소리 나는 부분
+qn * 2 => dur hn;    rest * 2 => dur hn_rest;
+qn * 3 => dur q3n;   rest * 3 => dur q3n_rest;
+
+[67,67,69,69, 67,67,64, 67,67,64,64, 62,-1,
+ 67,67,69,69, 67,67,64, 67,64,62,64, 60,-1] @=> int melodyNotes[];
+// durNotes[], durRests[]에 음마다 소리 길이와 쉼 길이를 적어 둔다
+
+for (0 => int i; i < melodyNotes.cap(); i++)
+{
+    if (melodyNotes[i] != -1)
+    {
+        Std.mtof(melodyNotes[i]) => s.freq;
+        1 => env.keyOn;
+    }
+    durNotes[i] => now;
+    1 => env.keyOff;
+    durRests[i] => now;
+}
+```
+
+`Envelope`는 켜고 끌 때 정해진 시간 동안 직선으로 올라가고 내려가기만 해서 오르간처럼 평평한 소리가 납니다. `ADSR`로 바꾸면 0.1초 만에 최대로 올라갔다가 곧바로 Sustain 크기(0.5)를 향해 0.4초에 걸쳐 줄어들기 시작해서, 음 머리가 또렷하고 뒤가 작아지는 소리가 됩니다.
 
 ## 4. 비브라토와 FM 합성
 
@@ -198,6 +233,53 @@ while (true) 1::second => now;
 | `Chorus` | 딜레이 길이를 천천히 흔들어 음정이 살짝 변하는 코러스 효과 |
 | `PitShift` | 음높이 변경. `.shift`가 0.5면 한 옥타브 아래, 2.0이면 한 옥타브 위 |
 | `Dyno` | 리미터, 컴프레서, 노이즈 게이트, 더킹. `dac` 바로 앞에 두면 귀와 스피커를 보호할 수 있습니다 |
+
+### 과제: 무작위 이펙트를 거는 만돌린
+
+다섯 번째 과제(Homework #5)에서는 `Mandolin`으로 무작위 음 80개를 연주하면서, 음마다 세 가지 이펙트 중 하나를 무작위로 거는 코드를 짰습니다. 이펙트는 5차에서 배운 대로 함수로 하나씩 묶었습니다.
+
+| 함수 | 이펙트 |
+|---|---|
+| `D()` | 피드백 딜레이 세 개를 왼쪽·가운데·오른쪽에 두는 간단한 잔향. gain은 0.2, 0.15, 0.1, 지연은 0.2초에서 1ms씩 다르게 |
+| `E()` | 지연 0.2초, mix 0.3의 `Echo` |
+| `P()` | `PitShift`로 0.5~1.5배 사이의 무작위 피치 시프트 |
+
+```chuck
+Mandolin mand => dac;
+
+fun void D(Mandolin a)
+{
+    Delay del[3];
+    a => del[0] => dac.left;
+    a => del[1] => dac;
+    a => del[2] => dac.right;
+    for (0 => int i; i < 3; i++)
+    {
+        del[i] => del[i];                                   // 피드백
+        (0.2 - i * 0.05) => del[i].gain;
+        (0.2 + i * 0.001)::second => del[i].max => del[i].delay;
+    }
+}
+// E(): a => Echo e1 => dac;   P(): a => PitShift p => dac;
+
+Math.srandom(80);                       // 시드를 고정해 매번 같은 곡이 나오게
+for (0 => int i; i < 80; i++)
+{
+    Std.mtof(Math.random2(60, 89)) => mand.freq;
+    Math.random2(1, 3) => int pick;
+    if (pick == 1) D(mand);
+    else if (pick == 2) E(mand);
+    else P(mand, 0.5, 1.5);
+
+    1 => mand.noteOn;
+    Math.random2f(0.1, 0.8)::second => now;
+    1 => mand.noteOff;
+}
+```
+
+`Math.srandom()`으로 난수 시드를 정해 두면 무작위로 고른 음과 이펙트가 실행할 때마다 똑같이 나와서, 마음에 드는 결과를 다시 들을 수 있었습니다.
+
+함수 안에서 만든 UGen이라도 `dac`에 연결되어 있으면 함수가 끝난 뒤에도 사라지지 않습니다. 그래서 이 코드는 음마다 딜레이, 에코, 피치 시프트가 새로 생겨 계속 쌓이고, 곡이 진행될수록 울림이 점점 두꺼워집니다.
 
 ## 정리
 

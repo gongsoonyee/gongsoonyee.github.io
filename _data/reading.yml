@@ -555,12 +555,17 @@
       title: "[음악프로그래밍] ChucK"
       sequential: true
       posts:
-        - /music-programming-01-unit-generators
-        - /music-programming-02-stk-instruments
-        - /music-programming-03-concurrency
-        - /music-programming-04-objects-and-classes
-        - /music-programming-05-events
-        - /music-programming-06-midi-osc-serial
+        - /music-programming-01-chuck-basics-and-time
+        - /music-programming-02-scales-random-and-stereo
+        - /music-programming-03-arrays-and-melody
+        - /music-programming-04-sound-buffers-and-drum-machine
+        - /music-programming-05-functions-and-recursion
+        - /music-programming-06-unit-generators
+        - /music-programming-07-stk-instruments
+        - /music-programming-08-concurrency
+        - /music-programming-09-objects-and-classes
+        - /music-programming-10-events
+        - /music-programming-11-midi-osc-serial
         - /music-programming-chuck
 - id: robotics
   title: 로보틱스
