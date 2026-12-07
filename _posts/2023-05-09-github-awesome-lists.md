@@ -5,6 +5,7 @@ date: 2023-05-09 12:00:00 +0900
 description: "GitHub에서 자주 보이는 awesome- 저장소가 무엇인지, sindresorhus/awesome으로 시작된 Awesome List의 확산과 큐레이션의 의미, 대표적인 Awesome List와 활용 방법을 정리했습니다."
 categories: [ Development ]
 tags: [ GitHub, 오픈소스 ]
+image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
 2023년 5월 9일 · @gongsoonyee

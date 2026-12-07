@@ -5,6 +5,7 @@ date: 2025-06-15 12:00:00 +0900
 description: "회사에서 GitLab을 쓰게 되면서 GitHub과 GitLab을 비교했습니다. 용어 대응표, 인포그랩이 꼽은 핵심 차이 5가지, CI/CD 설정 방식과 조직 구조 차이, 상황별 선택 기준을 정리했습니다."
 categories: [ Development ]
 tags: [ GitHub, GitLab ]
+image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
 2025년 6월 15일 · @gongsoonyee

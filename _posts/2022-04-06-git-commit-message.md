@@ -5,6 +5,7 @@ date: 2022-04-06 12:00:00 +0900
 description: "협업에서 널리 쓰이는 Git 커밋 메시지 구조(type, scope, subject, body, footer)와 기본 규칙 7가지, Type 목록, 이슈 연결 키워드, 커밋 템플릿 설정 방법을 정리했습니다."
 categories: [ Development ]
 tags: [ GitHub, Git, 개발 생산성 ]
+image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
 2022년 4월 6일 · @gongsoonyee
