@@ -46,7 +46,7 @@ $$\text{Precision} = \frac{TP}{TP + FP}, \quad \text{Recall} = \frac{TP}{TP + FN
 
 ## 5. Decision Tree
 
-price, maintenance, safety로 decision을 정하는 4건짜리 데이터에서 $$\text{Info}_{price}(D)$$를 구하는 문제가 나왔습니다. 데이터와 답은 슬라이드 텍스트로 남아 있지 않습니다.
+price, maintenance, safety로 decision을 정하는 4건짜리 데이터에서 $$\text{Info}_{price}(D)$$를 구하는 문제가 나왔습니다.
 
 ## 6. Neural Network
 

@@ -48,7 +48,11 @@ $\text{AVG}_{30}$은 지난 30일 판매량 평균이고, 15℃에서 멀어질�
 - **연휴**: `holidays.KR()`로 표시
 - **기간**: 유가 자료가 있는 2015~2020년, 시간별 52,608행
 
+![2015~2020년 전일 유가, 강수량, 기온과 이 값들로 생성한 시간별 판매량]({{ '/assets/images/2022-06-08-capstone-design-2-q-learning-inventory/input-variables-and-generated-sales.png' | relative_url }})
+
 생성한 판매량은 순간적으로 튀는 값이 많아서 **Savitzky-Golay 필터**(`scipy.signal.savgol_filter`)로 다듬었습니다. 작은 창마다 최소제곱 다항식을 맞춰 가운데 점의 값을 정하는 방식이라, 이동평균보다 봉우리의 높이와 폭을 잘 보존합니다.
+
+![마지막 2,000시간의 생성 판매량(파란색)과 창 15, 6차 Savitzky-Golay 필터를 적용한 결과(빨간색)]({{ '/assets/images/2022-06-08-capstone-design-2-q-learning-inventory/savgol-filter-last-2000-hours.png' | relative_url }})
 
 ## 3. 왜 Q-Learning인가
 
@@ -94,13 +98,15 @@ def decide_action(self, observation, episode):
 
 같은 에이전트로 데이터 단위와 전처리를 바꿔 가며 실험했습니다.
 
-| 버전 | 바꾼 점 | 남은 결과 |
+| 버전 | 바꾼 점 | 결과 |
 |---|---|---|
 | 기본 | 시간별 6년 치 + 마지막 일주일, S-G 필터(창 15, 4차) | 예측표만 저장 |
 | 일별 | S-G 필터를 6차로, 다음 상태를 실제 수요 + 노이즈로 | 마지막 일주일 RMSE **5.52** |
 | 일주일 | 일주일 데이터(64행)만 학습 | 예측표 저장 |
 | 일주일 추가 | 실제값 없이 다음 일주일 수요만 예측 | 실제값이 없어 RMSE 없음 |
 | 필터 제거 | S-G 필터 없이 원본 판매량으로 두 번 반복 학습 | RMSE **10.59** |
+
+![일별 버전에서 마지막 168시간의 실제 주문량과 Q-Learning 예측 주문량]({{ '/assets/images/2022-06-08-capstone-design-2-q-learning-inventory/qlearning-last-week-orders.png' | relative_url }})
 
 필터를 뺀 버전의 오차가 가장 컸습니다. 판매량이 크게 튀는 데이터를 그대로 학습하면 Q-table이 안정되지 않아서, S-G 필터 전처리가 예측을 안정시키는 역할을 한 것으로 보입니다.
 

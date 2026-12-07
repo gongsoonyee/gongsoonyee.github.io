@@ -52,6 +52,8 @@ output = self.fc(self.dropout(outputs))
 
 **Epoch** (batch 64, 학습률 0.001): 뚜렷한 경향이 없었습니다. 테스트 정확도는 epoch 5(40)에서 가장 높았고, train loss는 epoch 18에서 가장 낮았습니다.
 
+![epoch별 train 정확도와 테스트 정확도(batch 64, 학습률 0.001)]({{ '/assets/images/2022-05-29-dl-2022-project2-text-classification/epoch-train-test-accuracy.png' | relative_url }})
+
 **학습률** (batch 64, epoch 5): 0.0001에서 loss가 가장 빨리 줄고 train 정확도도 가장 빨리 올랐습니다(epoch 5에서 loss 1.2156, 정확도 41.85).
 
 **배치 크기** (epoch 5, 학습률 0.0001): 배치가 작을수록 정확도가 높았습니다.
@@ -74,6 +76,10 @@ stop_words = stopwords.words('english')
 stop_words.extend([',', '.', 'may', '\'s', ')', '(', 'according', 'first'])
 ```
 
+![NLTK 토큰화만 했을 때(왼쪽)와 불용어까지 뺐을 때(오른쪽)의 상위 10개 토큰 빈도]({{ '/assets/images/2022-05-29-dl-2022-project2-text-classification/top10-tokens-stopwords.png' | relative_url }})
+
+불용어를 빼기 전에는 the, 마침표, 쉼표, of 같은 토큰이 상위를 차지했고, 뺀 뒤에는 device, information, unit, data처럼 분야를 가르는 데 쓸 만한 단어가 올라왔습니다.
+
 **어휘 크기**: 50,000부터 100까지 바꿔 봤고(batch 32), 10,000에서 테스트 정확도가 가장 높았습니다. vocab 10,000, epoch 10, batch 4에서는 train 정확도 78.1, 테스트 75였습니다.
 
 ## 6. 결과와 돌아보기
@@ -82,7 +88,9 @@ stop_words.extend([',', '.', 'may', '\'s', ')', '(', 'according', 'first'])
 
 보완할 점도 정리했습니다.
 
-- mechanics를 ict로 잘못 분류하는 경우가 많았습니다. 두 클래스에 공통으로 자주 나오는 단어를 불용어에 추가하면 나아질 것 같습니다.
+![최종 모델이 틀린 예측. 가로축이 정답, 막대 색이 예측한 라벨]({{ '/assets/images/2022-05-29-dl-2022-project2-text-classification/misclassified-labels.png' | relative_url }})
+
+- mechanics를 ict로 잘못 분류하는 경우가 많았습니다(mechanics 오분류 7개 중 5개가 ict). 두 클래스에 공통으로 자주 나오는 단어를 불용어에 추가하면 나아질 것 같습니다.
 - 클래스 비율(economy : education : ict : mechanics = 32,773 : 42,721 : 37,464 : 37,042)이 고르지 않아 불균형을 해소할 필요가 있습니다.
 
-> 보고서에는 economy가 상대적으로 많다고 적었는데, 제시한 숫자로 보면 economy가 가장 적고 education이 가장 많습니다.
+> 숫자로 보면 economy가 가장 적고 education이 가장 많습니다. 보고서에 economy가 상대적으로 많다고 쓴 부분은 잘못 적은 것입니다.

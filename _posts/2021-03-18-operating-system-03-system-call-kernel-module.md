@@ -82,6 +82,12 @@ gcc test_sys_hello.c -o test_sys_hello
 dmesg                # 커널 로그에서 호출 메시지 확인
 ```
 
-**모듈 사용.** `lsmod`로 설치된 모듈을 보고, `insmod`로 모듈을 넣은 뒤 `dmesg`로 초기화 메시지를, `rmmod`로 뺀 뒤 종료 메시지를 확인했습니다.
+![test_sys_hello 실행 결과: SYSCALL::SYS_HELLO::RETVAL=0]({{ '/assets/images/2021-03-18-operating-system-03-system-call-kernel-module/test-sys-hello-retval.png' | relative_url }})
 
-각 단계의 실행 결과는 스크린샷으로만 남아 있어 구체적인 출력 값은 옮기지 못했습니다.
+반환값은 `SYSCALL::SYS_HELLO::RETVAL=0`으로 정상이었고, `dmesg` 끝부분에는 호출할 때마다 `SYSCALL HELLO IS CALLED!`가 찍혀, 744.205310초와 1369.124611초 두 줄이 보였습니다.
+
+**모듈 사용.** `lsmod`로 설치된 모듈을 보고, `insmod`로 모듈을 넣은 뒤 `dmesg`로 초기화 메시지를, `rmmod`로 뺀 뒤 종료 메시지를 확인했습니다. 적재한 `mymodule`은 `lsmod` 목록 맨 위에 크기 16384, 사용 수 0으로 나타났습니다.
+
+![mymodule을 insmod, rmmod한 뒤의 dmesg 출력]({{ '/assets/images/2021-03-18-operating-system-03-system-call-kernel-module/mymodule-insmod-rmmod-dmesg.png' | relative_url }})
+
+`insmod` 직후에는 초기화 루틴의 `Loading My Module..........`보다 먼저 경고가 몇 줄 찍힙니다. 커널 트리 밖에서 빌드한 모듈(out-of-tree)이고, `MODULE_LICENSE`를 지정하지 않았고(`'unspecified'`), 서명도 없어서 커널이 tainted 상태로 표시된다는 내용입니다. 모듈 동작에는 문제가 없고, `rmmod` 후에는 종료 루틴의 `Removing My Module.........`이 찍혔습니다.

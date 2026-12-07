@@ -37,18 +37,71 @@ OpenCV의 `cv2.Stitcher_create()`를 쓰면 이 과정을 알아서 처리해 �
 1. 영상 4개로 파노라마 생성: (a) `cv2.Stitcher_create()` 사용, (b) OpenCV 함수 없이 생성
 2. 두 결과를 비교하고 문제점 분석 및 해결방안 논의
 
-파노라마 결과 영상과 코드는 제출물에 이미지로만 남아 있어 옮기지 못했습니다. 아래는 제출물에 서술한 관찰과 분석입니다.
+입력은 같은 장면을 옆으로 이어 찍은 `hotel-01.png`~`hotel-04.png` 4장입니다.
 
 ### 2.1 Stitcher 사용
 
-여러 영상이 자연스럽게 이어지는 것이 장점이었습니다. 다만 결과 가장자리에 검은 빈 공간이 남아서, crop 코드를 추가해 빈 공간이 보이지 않도록 잘라냈습니다.
+코드는 영상 4장을 읽어 Stitcher에 넘기는 것이 전부입니다. 제가 쓴 OpenCV 버전에서는 `cv2.createStitcher()`라는 이름으로 호출했습니다.
+
+```python
+img_names = ['hotel-01.png', 'hotel-02.png', 'hotel-03.png', 'hotel-04.png']
+imgs = [cv2.imread(name) for name in img_names]
+
+stitcher = cv2.createStitcher()
+status, dst = stitcher.stitch(imgs)
+```
+
+![위아래 가장자리에 검은 빈 공간이 남은 OpenCV Stitcher 파노라마]({{ '/assets/images/2021-04-06-multimedia-05-midterm-panorama/stitcher-panorama.jpg' | relative_url }})
+
+여러 영상이 자연스럽게 이어지는 것이 장점이었습니다. 다만 결과 가장자리에 검은 빈 공간이 남아서, crop 코드를 추가해 빈 공간이 보이지 않도록 잘라냈습니다. 영상을 이진화해 검은 영역을 마스크로 만든 뒤, 마스크에 검은 화소가 하나도 없을 때까지 상하좌우를 한 줄씩 깎는 방식입니다.
+
+```python
+gray = cv2.cvtColor(dst, cv2.COLOR_BGR2GRAY)
+thresh = cv2.bitwise_not(cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY)[1])
+thresh = cv2.medianBlur(thresh, 5)
+dst_copy, thresh_copy = dst.copy(), thresh.copy()
+
+while np.sum(thresh_copy) > 0:
+    thresh_copy = thresh_copy[1:-1, 1:-1]
+    dst_copy = dst_copy[1:-1, 1:-1]
+```
+
+![빈 공간을 잘라낸 Stitcher 파노라마]({{ '/assets/images/2021-04-06-multimedia-05-midterm-panorama/stitcher-panorama-cropped.jpg' | relative_url }})
 
 ### 2.2 Stitcher 미사용
 
+직접 구현할 때는 1절의 흐름을 그대로 따랐습니다. SIFT로 특징점과 기술자를 뽑고, BFMatcher의 `knnMatch(k=2)`로 후보 2개를 찾은 뒤 ratio test(0.79)를 통과한 쌍만 남깁니다. 쌍이 4개 이상이면 `cv2.findHomography`를 RANSAC(재투영 오차 임계값 4.0)으로 돌려 호모그래피를 구합니다.
+
+```python
+def KeypointsMatching(keyPoints_L, keyPoints_R, descriptors_L, descriptors_R):
+    bf = cv2.BFMatcher()
+    raw_matches = bf.knnMatch(descriptors_L, descriptors_R, k=2)
+    matches = []
+    for m in raw_matches:
+        if len(m) == 2 and m[0].distance < m[1].distance * 0.79:
+            matches.append((m[0].trainIdx, m[0].queryIdx))
+    if len(matches) >= 4:
+        keyPoints_L = np.float32([keyPoints_L[i] for (_, i) in matches])
+        keyPoints_R = np.float32([keyPoints_R[i] for (i, _) in matches])
+        H, status = cv2.findHomography(keyPoints_L, keyPoints_R, cv2.RANSAC, 4.0)
+    return matches, H, status
+```
+
+4장을 한 번에 합치지 않고, 앞에서 합친 결과에 다음 영상을 하나씩 붙였습니다. `hotel-01`을 호모그래피로 변환해 두 영상 폭을 더한 캔버스에 놓고, 왼쪽에 `hotel-02`를 덮어씁니다. 그 결과를 다시 `hotel-03`, `hotel-04`와 같은 방식으로 합쳤습니다.
+
+```python
+matches, H, status = KeypointsMatching(keyPoints_1, keyPoints_2, descriptors_1, descriptors_2)
+result1 = cv2.warpPerspective(image_1, H, (image_1.shape[1] + image_2.shape[1], image_1.shape[0]))
+result1[0:image_2.shape[0], 0:image_2.shape[1]] = image_2
+# result1 → hotel-03 → result2, result2 → hotel-04 → result3 반복
+```
+
+![사진 경계의 밝기 차이가 그대로 보이는, SIFT 매칭과 호모그래피로 직접 만든 파노라마]({{ '/assets/images/2021-04-06-multimedia-05-midterm-panorama/manual-sift-homography-panorama.jpg' | relative_url }})
+
 직접 구현한 결과에서는 세 가지가 눈에 띄었습니다.
 
-- 명도 차이가 큰 사진끼리는 경계의 연결부가 뚜렷하게 보였습니다.
-- Stitcher 결과보다 영상이 옆으로 길게 나왔습니다.
+- 명도 차이가 큰 사진끼리는 경계의 연결부가 뚜렷하게 보였습니다. 영상을 겹칠 때 블렌딩 없이 그대로 덮어썼기 때문입니다.
+- Stitcher 결과보다 영상이 옆으로 길게 나왔습니다. Stitcher 결과는 폭이 약 2,500픽셀이었는데, 직접 구현한 결과는 4,000픽셀이 넘었습니다.
 - 입력 사진의 순서에 따라 결과가 조금씩 다르게 왜곡되었습니다.
 
 ## 3. 문제점과 해결방안

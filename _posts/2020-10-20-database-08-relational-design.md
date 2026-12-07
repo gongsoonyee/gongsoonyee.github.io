@@ -302,7 +302,7 @@ $$t_3[\alpha] = t_4[\alpha] = t_1[\alpha],\quad t_3[\beta] = t_1[\beta],\quad t_
 
 같은 α 값에 대해 여러 β 값이 있고, 그 β 값들이 나머지 속성과 독립적으로 모든 조합으로 나타난다는 뜻입니다. inst_info에서는 ID →→ child_name, ID →→ phone_number가 성립합니다.
 
-**제4정규형(4NF)**은 함수 종속과 다중값 종속을 함께 고려하는 정규형입니다. 강의자료의 4NF 정의와 예제 슬라이드는 텍스트로 거의 남아 있지 않아, inst_info를 inst_child와 inst_phone으로 분해해야 한다는 결론만 적어 둡니다.
+**제4정규형(4NF)**은 함수 종속과 다중값 종속을 함께 고려하는 정규형입니다. inst_info는 inst_child와 inst_phone으로 분해해야 합니다.
 
 ## 8. 그 밖의 정규형과 설계 과정
 

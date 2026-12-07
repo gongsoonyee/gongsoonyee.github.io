@@ -38,6 +38,8 @@ class_names = ["T-shirt/top", "Trouser", "Pullover", "Dress", "Coat",
 - 픽셀을 255로 나눠 0~1 사이 실수로 맞춥니다. 경사 하강법은 입력 스케일이 고르면 더 잘 작동합니다.
 - 레이블은 0~9 정수이고, `class_names`로 이름을 붙입니다.
 
+![훈련 세트 첫 이미지 X_train[0]. class_names로 보면 Coat입니다]({{ '/assets/images/2022-10-13-deep-learning-06-keras-mlp/fashion-mnist-sample-coat.png' | relative_url }})
+
 ## 3. 시퀀셜 API로 모델 만들기
 
 ```python

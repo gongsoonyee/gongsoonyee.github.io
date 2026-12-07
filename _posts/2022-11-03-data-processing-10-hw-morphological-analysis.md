@@ -28,7 +28,7 @@ pattern = '<[^>]*>'           # HTML 태그 제거
 pattern = '[^\w\s]'           # 특수기호 제거
 ```
 
-저장된 셀 출력에는 첫 페이지 일부만 성공 로그가 남아 있어 전체 수집 과정은 확인할 수 없고, 엑셀을 보면 일부 행은 열이 한 칸씩 밀려(직무 자리에 "현직원"이 들어가는 등) 파싱 오차가 있었습니다.
+수집한 엑셀을 보면 일부 행은 열이 한 칸씩 밀려(직무 자리에 "현직원"이 들어가는 등) 파싱 오차가 있었습니다.
 
 ## 2. 장점/단점 텍스트 분리 (R)
 
@@ -52,9 +52,9 @@ frequency <- data %>% count(Type, word) %>% filter(str_count(word) > 1)
 top20 <- frequency %>% group_by(Type) %>% slice_max(n, n = 20, with_ties = F)
 ```
 
-의미 없는 단어(`하지`, `들이`, `로운`, `하기`)를 불용어로 뺀 뒤, Type별 상위 30개 단어 막대그래프(`facet_wrap`)와 상위 20개 단어 워드클라우드(`geom_text_wordcloud`, Black Han Sans 폰트)를 그렸습니다. 마지막으로 `unnest_tokens(token = "sentences")`로 문장 단위로 나누고 `str_detect(sentence, "자유")`처럼 특정 키워드가 들어간 원문 문장을 찾아 맥락을 확인했습니다.
+의미 없는 단어(`하지`, `들이`, `로운`, `하기`)를 불용어로 뺀 뒤, Type별 상위 단어 막대그래프(30개, 20개 두 가지, `facet_wrap`)와 상위 20개 단어 워드클라우드(`geom_text_wordcloud`, Black Han Sans 폰트)를 그렸습니다. 마지막으로 `unnest_tokens(token = "sentences")`로 문장 단위로 나누고 `str_detect(sentence, "자유")`처럼 특정 키워드가 들어간 원문 문장을 찾아 맥락을 확인했습니다.
 
-코드는 강의의 연설문 비교 실습 코드를 바탕으로 고쳐 쓴 것이라 "두 연설문" 같은 주석이 남아 있었습니다. 또 두 번째 막대그래프 코드는 정의하지 않은 객체(`top0`)를 참조하고 있어 그대로는 실행 오류가 납니다.
+코드는 강의의 연설문 비교 실습 코드를 바탕으로 고쳐 쓴 것이라 "두 연설문" 같은 주석이 그대로 남아 있습니다. 또 두 번째 막대그래프 코드는 정의하지 않은 객체(`top0`)를 참조하고 있어 그대로는 실행 오류가 납니다.
 
 ## 4. 분석 결과
 
@@ -66,10 +66,14 @@ top20 <- frequency %>% group_by(Type) %>% slice_max(n, n = 20, with_ties = F)
 |---|---|
 | 복지 201, 분위기 131, 회사 122, 자유 119, 문화 112, 연차 107 | 업무 154, 회사 145, 사람 119, 야근 104 |
 
+![장점과 단점 텍스트의 상위 명사 빈도 막대그래프]({{ '/assets/images/2022-11-03-data-processing-10-hw-morphological-analysis/noun-frequency-bar.png' | relative_url }})
+
 양쪽에 공통으로 많이 나온 단어를 빼고 보면 특징어는 다음과 같았습니다.
 
 - **장점**: 자유, 연차, 눈치, 지원, 출근, 월요일, 도서구입, 무제한
 - **단점**: 생각, 체계, 단점, 경우, 팀장, 조직
+
+![장점(왼쪽)과 단점(오른쪽)의 상위 20개 명사 워드클라우드]({{ '/assets/images/2022-11-03-data-processing-10-hw-morphological-analysis/wordcloud.png' | relative_url }})
 
 **해석**
 

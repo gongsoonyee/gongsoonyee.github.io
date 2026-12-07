@@ -52,10 +52,26 @@ tags: [ 대학교, 로보틱스, Python ]
 
 ### 3. 임계값과 비례 조향
 
-- 그림자 같은 외부 조건에 따른 오차를 줄이기 위해 임계값을 씁니다. 검은 선과 초록 바탕에서 반사광을 재고 그 **평균을 임계값**으로 정했습니다.
+- 그림자 같은 외부 조건에 따른 오차를 줄이기 위해 임계값을 씁니다. 검은 선과 흰 블록에서 반사광을 재 보니 각각 9와 75가 나와서, 그 **평균(42)을 임계값**으로 정했습니다.
 - 반사광과 임계값의 차이에 상수를 곱해 회전량을 정하는 **비례 방식**으로 조향합니다.
 - 모터 두 개의 속도를 따로 정하는 것보다 Pybricks의 `DriveBase`로 속도와 회전량을 지정하는 편이 다루기 쉬웠습니다.
-- 속도가 너무 빠르면 색 블록을 지나쳐 버려서 기본 속도를 낮게 잡았습니다.
+- 속도가 너무 빠르면 색 블록을 지나쳐 버려서 기본 속도를 낮게(30) 잡았습니다.
+
+![EV3 화면에 표시한 반사광 측정값: 검은 선 9(왼쪽), 흰 블록 75(오른쪽)]({{ '/assets/images/2022-09-20-embedded-software-design-03-self-driving-car/reflection-black-white.jpg' | relative_url }})
+
+```python
+BLACK = 9
+WHITE = 75
+threshold = (BLACK + WHITE) / 2
+DRIVE_SPEED = 30
+constant = 1.2
+
+temp = right_line_sensor.reflection() - threshold   # 임계값과의 차이
+turn_rate = constant * temp                          # 차이에 비례해서 회전
+robot.drive(DRIVE_SPEED, turn_rate)
+```
+
+이 값은 처음 정한 것이고, 트랙에서 계속 돌려 보며 최종 코드에서는 `WHITE = 45`, `DRIVE_SPEED = 70`, `constant = 0.8`로 바꿨습니다.
 
 ### 4. 장애물과 차선 변경
 
@@ -77,6 +93,8 @@ tags: [ 대학교, 로보틱스, Python ]
 
 검은 선의 폭은 2.5cm, 컬러 센서의 반지름은 1cm 정도입니다. 처음 차체처럼 모터 두 개를 가로로 배치하면 컬러 센서가 선을 제대로 읽지 못해서, 블록으로 차체를 고쳐 색 판별용 센서를 오른쪽에 따로 달았습니다. 코드를 바꾸는 것만큼 **센서를 어디에 어떤 높이로 다느냐**가 결과를 크게 좌우했습니다.
 
+![차체 앞쪽에 블록으로 고정한 컬러 센서 두 개]({{ '/assets/images/2022-09-20-embedded-software-design-03-self-driving-car/color-sensor-mount.jpg' | relative_url }})
+
 ## 어려웠던 점과 해결
 
 학기 말 회고에서 가장 어려웠던 PBL로 꼽은 것이 이 자율주행차였습니다.
@@ -84,17 +102,32 @@ tags: [ 대학교, 로보틱스, Python ]
 **차선 변경 각도.** 장애물을 보고 반대 차선으로 넘어갈 때, 장애물이 직선에 있느냐 곡선에 있느냐에 따라 필요한 회전 각도와 주행 시간이 달라서 값을 하나로 정할 수 없었습니다.
 → "몇 도 꺾고 몇 초 직진"을 버리고, **먼저 각도를 튼 뒤 초록색이 인식될 때까지 계속 직진**하도록 바꿔서 해결했습니다. 정해진 시간 대신 센서 조건으로 동작을 끝내니 장애물 위치가 달라져도 같은 코드로 대응할 수 있었습니다.
 
+```python
+if obstacle_sensor.distance() > 150:      # 15cm 안에 장애물이 없으면 선 추종
+    temp = left_line_sensor.reflection() - threshold
+    robot.drive(DRIVE_SPEED, constant * obstacle_flag * temp)
+else:                                     # 장애물이 있으면 차선 변경
+    robot.turn(obstacle_flag * 80)
+    robot.straight(20)
+    while right_line_sensor.reflection() < 30:   # 반사광이 30 이상이 될 때까지 직진
+        robot.drive(DRIVE_SPEED, 0)
+    robot.turn(obstacle_flag * 50 * (-1))
+    obstacle_flag = -1                    # 이제부터 반대쪽 센서로 선 추종
+```
+
+`obstacle_flag`로 어느 차선에 있는지 기억해 두고, 차선을 바꾸면 선 추종 센서와 색 판별 센서의 역할도 서로 바꿨습니다.
+
 **색 오인식.** 반대 차선으로 넘어간 컬러 센서가 초록 바탕을 파란색이나 노란색으로 잘못 읽어서 엉뚱한 곳에서 멈추거나 감속했습니다.
 → 팀원의 제안으로, **아주 짧게 이동한 뒤 한 번 더 측정해서 같은 색이 나올 때만 그 색으로 인정**하도록 했습니다. 이 방법으로 오인식이 크게 줄었습니다.
 
-```python
-def confirmed_color(sensor, robot):
-    first = sensor.color()
-    robot.straight(10)          # 1cm 정도 이동한 뒤
-    second = sensor.color()     # 다시 측정
-    return first if first == second else None
-```
+이 확인 방식은 PBL3 코드에 넣었습니다. 파란색이 읽히면 11mm를 더 간 뒤 다시 읽어서 그때도 파란색일 때만 멈추고, 노란색은 15mm 뒤에 다시 확인했습니다.
 
-(위 함수는 아이디어를 보여 주기 위한 예시이고, 실제로는 주행을 멈추지 않도록 짧은 간격으로 두 번 읽는 방식으로 넣을 수 있습니다.)
+```python
+if right_line_sensor.color() == Color.BLUE:
+    robot.straight(11)                            # 11mm 더 간 뒤
+    if right_line_sensor.color() == Color.BLUE:   # 다시 파랑이면 인정
+        wait(3000)                                # 3초 정지
+        robot.straight(35)
+```
 
 센서 값 하나를 그대로 믿지 않고 **두 번 확인하는 것**, 동작을 시간이 아니라 **센서 조건으로 끝내는 것**, 이 두 가지가 PBL2에서 얻은 가장 큰 교훈이었습니다.

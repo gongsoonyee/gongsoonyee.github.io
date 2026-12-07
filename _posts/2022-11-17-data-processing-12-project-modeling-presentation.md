@@ -23,6 +23,12 @@ tags: [ 대학교, 데이터 분석, R, Python ]
 
 ### 시각화 결과
 
+![가해 운전자 연령대별 사고 수: 전체 사고(왼쪽)와 이륜차 사고(오른쪽)]({{ '/assets/images/2022-11-17-data-processing-12-project-modeling-presentation/offender-age-all-vs-two-wheeler.png' | relative_url }})
+
+![시간대별 사고 수: 전체 사고(왼쪽)와 이륜차 사고(오른쪽)]({{ '/assets/images/2022-11-17-data-processing-12-project-modeling-presentation/hour-all-vs-two-wheeler.png' | relative_url }})
+
+![folium으로 그린 서울시 구별 ECLO(왼쪽)와 인구수(오른쪽) 지도]({{ '/assets/images/2022-11-17-data-processing-12-project-modeling-presentation/eclo-population-map.jpg' | relative_url }})
+
 | 관점 | 결과 |
 |---|---|
 | 가해 운전자 연령 | 전체 사고는 50대가 가장 많지만, 이륜차 사고는 20~30대가 50.5% |
@@ -50,6 +56,10 @@ R로도 `googledrive`로 분석 테이블을 받아 구별 ECLO 합계를 구하
 교차 검증(`cross_val_score`, `neg_mean_squared_error`, cv=10)으로 구한 RMSE 평균 ± 표준편차는 선형회귀 28.78 ± 16.62, 의사결정나무 48.67 ± 50.54, 랜덤포레스트 45.94 ± 56.28, XGBoost 50.96 ± 58.92였습니다.
 
 트리 계열은 train R²가 0.99에 가깝지만 valid 성능이 낮아 과적합이 뚜렷했고, 선형회귀가 교차 검증 RMSE가 가장 작고 편차도 작아 가장 안정적이었습니다. 그래서 선형회귀를 최종 모델로 골라 test 셋에서 평가했고, **RMSE 61.74, R² 0.523**이 나왔습니다. 예측값과 실제값을 line plot으로 겹쳐 그리고, test 동별 예측표(예: 강북구 번동 실제 162 / 예측 80)도 만들었습니다.
+
+![test 셋의 선형회귀 예측값(파랑)과 실제 ECLO(주황)]({{ '/assets/images/2022-11-17-data-processing-12-project-modeling-presentation/linear-regression-prediction-vs-actual.png' | relative_url }})
+
+대부분의 동에서는 흐름을 따라갔지만, 실제 ECLO가 400을 넘는 두 동은 예측이 200과 100 언저리에 그쳐 크게 빗나갔습니다.
 
 > 노트북 코드에는 짚어 둘 문제가 있습니다. 랜덤포레스트 셀에서 `rf.predict`가 아니라 `tree.predict`를 호출해서, 랜덤포레스트 점수가 의사결정나무와 똑같이 나왔습니다(발표의 RF R² 0.017도 이 값입니다). 또 교차 검증은 학습 데이터 전체가 아니라 작은 valid 셋에서 수행되었고, 발표자료에는 "5-fold"로 적었지만 코드는 cv=10입니다.
 

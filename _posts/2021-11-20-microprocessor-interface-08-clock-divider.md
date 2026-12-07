@@ -53,6 +53,8 @@ $$f_{bclk} = \frac{f_{sysclk}}{13 \cdot 2^{sel+1} \cdot 8}$$
 - `ctr1`은 `sysclk`마다 빠르게 순환하고, `ctr2`는 `00000010 → 00000011 → 00000100 …`처럼 천천히 증가했습니다.
 - `sel=001`이므로 `bclkX8`은 `ctr2[1]`을 따라 토글했고, `ctr3`가 `001 → … → 100`으로 증가하면서 `ctr3[2]`인 `bclk`가 1로 바뀌는 구간을 확인했습니다.
 
+![Clock_divider 시뮬레이션 파형. 위는 ctr2가 00000010에서 증가하는 초반, 아래는 ctr3가 100이 되며 bclk가 1로 바뀌는 구간]({{ '/assets/images/2021-11-20-microprocessor-interface-08-clock-divider/clock-divider-waveform.png' | relative_url }})
+
 ## 4. 정리
 
 카운터 비트를 다음 단의 클럭으로 쓰는 다단 분주기로, 시스템 클럭에서 UART용 보레이트 클럭(`bclkX8`, `bclk`)을 만드는 방법을 구현했습니다.

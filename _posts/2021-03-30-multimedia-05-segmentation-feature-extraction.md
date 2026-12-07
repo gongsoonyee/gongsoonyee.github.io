@@ -156,7 +156,35 @@ for i in range(N):                  # image1의 kp1[i]
 
 ## 7. 실습과제2: Harris Corner vs SIFT
 
-물체에 회전·위치 변화 등을 주어 찍은 사진에서 특징점을 찾고, Harris와 SIFT 결과를 비교하는 과제였습니다. 결과 그림과 코드는 이미지로만 남아 있어 서술 부분만 정리합니다.
+물체에 회전·위치 변화 등을 주어 찍은 사진에서 특징점을 찾고, Harris와 SIFT 결과를 비교하는 과제였습니다. 두 검출기는 OpenCV 함수를 감싸 이렇게 구현했습니다.
+
+```python
+def Harris(img, blockSize=2, apertureSize=3, k=0.04, thresh=0.02):
+    result_img = img.copy()
+    gray_img = cv2.cvtColor(img, cv2.COLOR_RGB2GRAY)
+    corner_response = cv2.cornerHarris(gray_img, blockSize, apertureSize, k)
+    corner_response /= np.max(corner_response)      # 최대값으로 정규화
+    h, w = gray_img.shape
+    for y in range(h):
+        for x in range(w):
+            if corner_response[y, x] > thresh:
+                cv2.circle(result_img, (x, y), 3, (255, 0, 0), 2)
+    return result_img
+
+def SIFT(img, nfeatures=0, nOctaveLayers=3, contrastThreshold=0.04,
+         edgeThreshold=10, sigma=1.6):
+    result_img = img.copy()
+    gray_img = cv2.cvtColor(img, cv2.COLOR_RGB2GRAY)
+    sift = cv2.xfeatures2d.SIFT_create()            # 파라미터를 넣은 버전은 주석 처리
+    kp = sift.detect(gray_img, None)
+    for x, y in cv2.KeyPoint_convert(kp):
+        cv2.circle(result_img, (x, y), 3, (255, 0, 0), 2)
+    return result_img
+```
+
+Harris는 윈도우 크기 2, Sobel 커널 크기 3, k = 0.04를 쓰고, 정규화한 코너 반응값이 0.02를 넘는 픽셀에 빨간 원을 그렸습니다. SIFT는 `nfeatures=50`으로 호출했지만 `SIFT_create()`에 인자를 넘기지 않았기 때문에 실제로는 기본값으로 동작했습니다. 아래는 사진 4장의 원본, Harris 결과, SIFT 결과를 나란히 놓은 것입니다.
+
+![집게핀 사진 4장의 원본, Harris corner, SIFT 특징점 비교]({{ '/assets/images/2021-03-30-multimedia-05-segmentation-feature-extraction/hairclip-original-harris-sift.jpg' | relative_url }})
 
 - **사진**: 머리 집게핀을 흑백 필터로 촬영했습니다. 흑백이 특징점을 더 잘 찾고 표시도 잘 보여서입니다. ① 기본, ② 플래시(조명 변화), ③ 회전, ④ 회전 + 크기 변화의 4장을 준비했습니다.
 - **Harris**: 회전이나 조명 변화에는 결과 차이가 크지 않았지만, 크기 변화가 있는 사진에서는 특징점이 적게 나와 **크기 변화에 민감**했습니다.

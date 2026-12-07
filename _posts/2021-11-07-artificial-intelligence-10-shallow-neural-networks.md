@@ -107,6 +107,8 @@ dW1 += np.outer((1-a1**2)*model.W2*diff, x)      # remove for loops
 | (0,1) | 0.388 | 1 |
 | (0,0) | 0.619 | 0 |
 
-0.5를 기준으로 보면 (1,1)과 (1,0)은 맞지만 (0,1)과 (0,0)은 반대로 나왔습니다. 제출물에서는 학습 반복 횟수 같은 설정은 확인할 수 없습니다.
+0.5를 기준으로 보면 (1,1)과 (1,0)은 맞지만 (0,1)과 (0,0)은 반대로 나왔습니다.
+
+![노이즈를 더한 XOR 데이터 산점도(빨간 삼각형 0, 파란 X 1)와 네 입력에 대한 예측값]({{ '/assets/images/2021-11-07-artificial-intelligence-10-shallow-neural-networks/xor-data-and-predictions.jpg' | relative_url }})
 
 이 과제의 벡터화 해설은 [12차 Deep Neural Networks](/artificial-intelligence-12-deep-neural-networks/)에서 이어집니다.

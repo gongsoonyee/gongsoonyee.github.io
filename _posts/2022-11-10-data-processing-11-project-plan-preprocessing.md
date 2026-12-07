@@ -41,6 +41,10 @@ math: true
 
 도로교통공단 분석(2022)에 따르면 최근 3년간 이륜차 사고는 62,754건으로 사망 1,482명, 부상 80,479명이 발생했습니다. 전체 교통사고 중 이륜차 사고 비율은 2017년 8.43%에서 2021년 10.14%로 늘었는데, 배달 수요 증가가 원인으로 추정됩니다. 그런데 기존 교통사고 취약지 예측 모델은 전체 교통사고를 대상으로 해서, 이륜차만 따로 본 연구는 부족했습니다.
 
+![2017~2021년 이륜차 교통사고 부상자 수(파랑, 왼쪽 축)와 전체 교통사고 부상자 수(빨강, 오른쪽 축)]({{ '/assets/images/2022-11-10-data-processing-11-project-plan-preprocessing/injuries-two-wheeler-vs-all.png' | relative_url }})
+
+전체 교통사고 부상자는 2019년 341,712명에서 2021년 291,608명으로 줄었는데, 이륜차 사고 부상자는 2018년 21,621명에서 2020년 27,348명까지 늘었고 2021년에도 26,617명이었습니다.
+
 ### 데이터 (2021년 서울)
 
 | 구분 | 데이터 | 출처 |
@@ -119,5 +123,9 @@ data4['ECLO'] = 10*data4['사망자수'] + 5*data4['중상자수'] + 3*data4['�
 sns.heatmap(df,  mask=np.triu(df), cmap='RdYlBu_r', annot=True, vmin=-1, vmax=1)   # 상관계수
 sns.heatmap(df2, mask=np.tril(df), cmap='YlGnBu',  annot=True, vmin=0,  vmax=1)    # p-value
 ```
+
+![동별 변수의 Pearson 상관계수(왼쪽 아래)와 p-value(오른쪽 위) heatmap]({{ '/assets/images/2022-11-10-data-processing-11-project-plan-preprocessing/correlation-pvalue-heatmap.png' | relative_url }})
+
+ECLO와의 상관계수는 전체 세대 0.78, 인구·1인 세대 0.75, 면적 0.49 순이었고, 식료품 사업체 수는 0.047에 p-value 0.44로 관계가 거의 없었습니다.
 
 결과는 다음 글에서 이어서 정리합니다.

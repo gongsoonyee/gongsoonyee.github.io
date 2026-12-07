@@ -58,4 +58,4 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import accuracy_score
 ```
 
-`load_iris`로 데이터를 불러와 `train_test_split`으로 나누고, 설정을 바꿔 가며 학습한 테스트 정확도로 0.933, 1.000, 0.978이 나왔습니다. 각 설정의 세부 코드는 슬라이드 이미지라 옮기지 못했습니다.
+`load_iris`로 데이터를 불러와 `train_test_split`으로 나누고, 설정을 바꿔 가며 학습한 테스트 정확도로 0.933, 1.000, 0.978이 나왔습니다.

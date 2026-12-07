@@ -162,11 +162,65 @@ pip install opencv-contrib-python
 
 ## 7. 실습과제1: 히스토그램·평활화·임계값
 
-실습 #3의 빈 칸 네 곳을 완성하고 각 결과를 분석하는 과제였습니다. 제출물의 코드와 결과 화면은 이미지로만 남아 있어 옮기지 못했고, 서술한 분석만 정리합니다.
+실습 #3의 빈 칸 네 곳을 완성하고 각 결과를 분석하는 과제였습니다. 채운 부분의 핵심은 다음과 같습니다.
+
+```python
+def make_hist(image):
+    assert len(image.shape) == 2, "graycale 영상을 입력해주세요."
+    histogram = np.zeros((256), dtype=np.int32)
+    h, w = image.shape
+    for i in range(h):
+        for j in range(w):
+            histogram[image[i, j]] = histogram[image[i, j]] + 1
+    return histogram
+
+# Stretching
+slope = 255 / (max_value - min_value)
+for i in range(h):
+    for j in range(w):
+        if lena_before[i, j] < min_value:
+            lena_after[i, j] = 0
+        elif lena_before[i, j] > max_value:
+            lena_after[i, j] = 255
+        else:
+            lena_after[i, j] = (lena_before[i, j] - min_value) * slope
+
+# Equalization
+unit = h * w / 256
+T = np.zeros((256))
+hist_sum = 0
+for i in range(256):
+    hist_sum = hist_sum + lena_hist[i]
+    T[i] = int(hist_sum / unit)
+for i in range(h):
+    for j in range(w):
+        lena_after[i, j] = T[lena_before[i, j]]
+
+# Threshold
+thresh_value = 120
+for i in range(h):
+    for j in range(w):
+        if finger_image[i, j] < thresh_value:
+            thresh_image[i, j] = 0
+        else:
+            thresh_image[i, j] = 255
+```
+
+`make_hist`로 512×512 Lena 영상의 히스토그램을 그리면 다음과 같습니다.
+
+![make_hist로 그린 Lena 영상의 히스토그램]({{ '/assets/images/2021-03-23-multimedia-04-image-enhancement/lena-histogram-make-hist.png' | relative_url }})
+
+명암대비가 낮은 영상에서는 slope가 6.538(= 255/39)로 나왔습니다. 밝기가 39단계 폭 안에 몰려 있었다는 뜻이고, 스트레칭 후에는 0–255 전체로 퍼졌습니다. 왼쪽이 스트레칭 전, 오른쪽이 후의 히스토그램입니다.
+
+![히스토그램 스트레칭 전(왼쪽)과 후(오른쪽)의 히스토그램]({{ '/assets/images/2021-03-23-multimedia-04-image-enhancement/stretching-histogram-before-after.png' | relative_url }})
+
+평활화에서는 영상 크기가 512×512라 unit이 1024.0이었고, 출력한 `T` 배열의 뒤쪽 값이 255가 아니라 256까지 올라갔습니다. 3.3절 표 아래에 적은 것처럼 `unit = N/256`으로 나누면 최대값이 256이 되는 문제입니다. 그리고 평활화 셀에서 결과 히스토그램을 그릴 때 `before_hist = make_hist(lena_after)`로 계산해 놓고 `plt.bar`에는 앞 셀의 `after_hist`를 넣어서, 평활화 결과 대신 스트레칭 결과의 히스토그램이 다시 그려졌습니다. 변수 이름을 맞추면 바로 고칠 수 있는 실수입니다.
+
+임계값 문항의 입력은 지문 영상이었고, 같은 영상에 OpenCV의 `cv2.threshold(..., cv2.THRESH_OTSU)`를 적용하면 Otsu 알고리즘이 찾은 임계값은 127.0이었습니다. 직접 정한 120과 거의 비슷한 값입니다.
 
 | 문항 | 구현 내용 | 분석 |
 |---|---|---|
 | 1. `make_hist` | 모든 픽셀을 돌며 밝기별 빈도를 `histogram[0~255]`에 누적해 그래프로 표시 | |
 | 2. Stretching | 명암대비가 낮은 Lena 영상에 적용 | 한 곳에 몰려 있던 밝기가 고르게 퍼져 표현이 좋아짐 |
-| 3. Equalization | 이중 for문으로 `hist_sum`에 밝기를 누적하고, 정규화한 값을 `T[i]`에 저장해 변환 | 분포가 균일해짐 |
+| 3. Equalization | `hist_sum`에 밝기별 빈도를 누적하고, unit으로 나눈 값을 `T[i]`에 저장한 뒤 이중 for문으로 모든 픽셀을 변환 | 명암값 분포를 재분배해 고른 분포의 히스토그램을 만듦 |
 | 4. Threshold | 임계값 120: 120 미만은 0, 이상은 255 | 이진화되어 원본보다 선명하게 보임 |

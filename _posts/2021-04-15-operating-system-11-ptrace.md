@@ -9,7 +9,7 @@ tags: [ 대학교, 운영체제, 리눅스, C ]
 
 2021년 4월 15일 · @gongsoonyee
 
-11차는 디버거와 strace의 기반이 되는 system call인 **ptrace**입니다. ptrace는 두 번에 걸쳐 다뤘는데, 첫 번째 시간(시스템 콜 추적)의 강의자료는 남아 있지 않아 과제8 기록으로 대신하고, 강의 내용은 두 번째 시간(프로세스 해킹)을 기준으로 정리합니다.
+11차는 디버거와 strace의 기반이 되는 system call인 **ptrace**입니다. ptrace는 두 번에 걸쳐 다뤘습니다. 첫 번째 시간(시스템 콜 추적)은 과제8의 예제 위주로 정리하고, 강의 내용은 두 번째 시간(프로세스 해킹)을 기준으로 정리합니다.
 
 ## 1. ptrace 원형과 request
 
@@ -75,7 +75,11 @@ if (child == 0) {
 
 `get_syscode()`는 `syscode_case(x)` 매크로(`case x: return #x`)로 번호를 이름 문자열로 바꿉니다. 결과로 `SYS_execve 59`, `SYS_brk 12`, `SYS_access 21`, `SYS_openat 257`, …, `SYS_write 1`, `SYS_exit_group 231`이 출력됩니다. `PTRACE_SYSCALL`은 시스템 콜 진입과 복귀 때 각각 멈추므로 같은 호출이 두 번씩 찍힙니다.
 
-> 참고: 코드에는 `orig_rax = ptrace(PTRACE_PEEKUSER, child, 8*orig_rax, NULL);` 줄이 남아 있습니다. 초기화되지 않은 `orig_rax`를 오프셋으로 쓰고 결과도 쓰지 않는 줄이라(출력은 `regs.orig_rax` 사용) 동작에는 영향이 없지만 필요 없는 코드입니다.
+![my_ptrace로 ls의 시스템 콜을 추적한 출력의 끝부분]({{ '/assets/images/2021-04-15-operating-system-11-ptrace/my-ptrace-syscall-trace.png' | relative_url }})
+
+끝부분을 보면 `ls`가 `getdents`(78)로 디렉터리 항목을 읽고, `write`(1)의 진입과 복귀 사이에 실제 `ls` 출력이 찍힌 뒤 `exit_group`(231)으로 끝나는 순서가 그대로 보입니다.
+
+> 참고: 제 코드에는 `orig_rax = ptrace(PTRACE_PEEKUSER, child, 8*orig_rax, NULL);` 줄도 들어 있습니다. 초기화되지 않은 `orig_rax`를 오프셋으로 쓰고 결과도 쓰지 않는 줄이라(출력은 `regs.orig_rax` 사용) 동작에는 영향이 없지만 필요 없는 코드입니다.
 
 `PTRACE_TRACEME` / `PTRACE_SYSCALL` / `PTRACE_GETREGS` 조합으로 strace의 핵심을 구현하고, x86-64에서 시스템 콜 번호가 `orig_rax`에 담긴다는 것을 확인했습니다.
 
@@ -104,4 +108,6 @@ P  → poke hexaddr: 55a83c600728
 q
 ```
 
-rip 주소에서 읽은 8바이트 워드 안의 즉시값 `abcd`를 `aaaa`로 바꿔 다시 기록했습니다. 변수(`my_flag`)의 메모리가 아니라 rip가 가리키는 **코드 영역**의 명령어 바이트를 바꿔 프로세스 동작을 조작할 수 있다는 것을 확인한 과제입니다. 해킹 후 tracee가 출력한 최종 flag 값의 화면은 제출물에 없어 옮기지 못했습니다.
+![tracee 실행, ps로 PID 확인, tracer로 레지스터를 보고 PEEK·POKE한 전체 과정]({{ '/assets/images/2021-04-15-operating-system-11-ptrace/tracer-peek-poke-session.png' | relative_url }})
+
+rip 주소에서 읽은 8바이트 워드 안의 즉시값 `abcd`를 `aaaa`로 바꿔 다시 기록했습니다. 변수(`my_flag`)의 메모리가 아니라 rip가 가리키는 **코드 영역**의 명령어 바이트를 바꿔 프로세스 동작을 조작할 수 있다는 것을 확인한 과제입니다. POKE까지 마친 뒤 `q`로 tracer를 종료했습니다.

@@ -10,7 +10,7 @@ math: true
 
 2021년 10월 23일 · @gongsoonyee
 
-과제4는 손으로 풀어 제출한 설계 문제 두 개입니다. 32bit ALU에 왼쪽 시프트(`<<`) 기능을 추가하는 문제와, JK 플립플롭으로 동기식 mod-5 카운터를 설계하는 문제입니다. 문제지 원문은 남아 있지 않아 문제 내용은 답안 제목에서 추론했습니다.
+과제4는 손으로 풀어 제출한 설계 문제 두 개입니다. 32bit ALU에 왼쪽 시프트(`<<`) 기능을 추가하는 문제와, JK 플립플롭으로 동기식 mod-5 카운터를 설계하는 문제입니다. 답안은 노트에 손으로 표와 회로를 그려 제출했습니다.
 
 ## 1. `<<` 기능을 추가한 32bit ALU
 
@@ -32,6 +32,8 @@ math: true
 - 덧셈기·뺄셈기 앞에는 두 번째 피연산자로 `B`와 `32'd1` 중 하나를 고르는 MUX를, 시프터 앞에는 `A`와 `B` 중 하나를 고르는 MUX를 두고, 모두 `F[0]`으로 선택합니다.
 - 네 연산 결과를 4:1 MUX(00/01/10/11)에 넣고 `F[2:1]`로 골라 `R[31:0]`으로 출력합니다.
 
+![손으로 그린 기능표와 32bit ALU 블록 다이어그램]({{ '/assets/images/2021-10-23-microprocessor-interface-04-alu-mod5-counter/alu-block-diagram.jpg' | relative_url }})
+
 ## 2. JK 플립플롭 동기식 mod-5 카운터
 
 상태 `000 → 001 → 010 → 011 → 100 → 000`을 반복하는 카운터입니다.
@@ -52,6 +54,8 @@ math: true
 $$J_2 = Q_1Q_0,\quad K_2 = 1,\quad J_1 = Q_0,\quad K_1 = Q_0,\quad J_0 = \overline{Q_2},\quad K_0 = 1$$
 
 논리회로는 JK 플립플롭 3개에 공통 클럭을 넣고, $$Q_1$$과 $$Q_0$$를 AND해 $$J_2$$에, $$\overline{Q_2}$$를 $$J_0$$에 피드백하며, $$K_0 = K_2 = 1$$로 고정한 형태입니다.
+
+![부울 식과 JK 플립플롭 3개로 그린 mod-5 카운터 회로]({{ '/assets/images/2021-10-23-microprocessor-interface-04-alu-mod5-counter/mod5-counter-circuit.jpg' | relative_url }})
 
 ## 3. 정리
 

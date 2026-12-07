@@ -44,7 +44,7 @@ $$u_{ik} \leftarrow u_{ik} + 2\eta\, e_{ij}v_{kj}, \quad v_{kj} \leftarrow v_{kj
 
 ## 5. PyTorch로 MF 구현
 
-MovieLens 데이터셋(100k, 1M, 10M, 20M, 25M 평점 버전)을 쓰고, 데이터 로드 → 초기화 → 학습 순서로 구현했습니다. 코드는 슬라이드 이미지라 옮기지 못했습니다.
+MovieLens 데이터셋(100k, 1M, 10M, 20M, 25M 평점 버전)을 쓰고, 데이터 로드 → 초기화 → 학습 순서로 구현했습니다.
 
 ## 6. Hybrid 추천 시스템
 

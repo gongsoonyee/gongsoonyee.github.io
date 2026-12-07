@@ -52,7 +52,7 @@ Vapnik 등(1992)이 제안했고, 선형·비선형 데이터 모두 분류할 �
 
 $$\min_{\mathbf{w}, b}\ \frac{1}{2}\lVert \mathbf{w} \rVert_2^2 \quad \text{s.t.}\ y_i(\mathbf{w}^\top\mathbf{x}_i + b) \ge 1,\ i = 1, \dots, n$$
 
-학습할 파라미터는 $$\mathbf{w}, b$$이고, 제약을 만족하면 학습 데이터를 완벽히 분리합니다. 이 문제를 Lagrangian formulation으로 바꾸고, 다시 **Lagrangian dual**로 바꾸면 quadratic programming(convex optimization)으로 풀 수 있습니다. 유도 과정은 슬라이드 이미지라 옮기지 못했고, dual 형태는 [23차 SVM 2](/artificial-intelligence-23-svm-2/)에 정리했습니다.
+학습할 파라미터는 $$\mathbf{w}, b$$이고, 제약을 만족하면 학습 데이터를 완벽히 분리합니다. 이 문제를 Lagrangian formulation으로 바꾸고, 다시 **Lagrangian dual**로 바꾸면 quadratic programming(convex optimization)으로 풀 수 있습니다. dual 형태는 [23차 SVM 2](/artificial-intelligence-23-svm-2/)에서 다룹니다.
 
 ## 5. 새 데이터 분류
 

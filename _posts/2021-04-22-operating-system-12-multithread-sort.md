@@ -51,6 +51,35 @@ int  pthread_join(pthread_t thread, void **retval);              // 종료 대�
 
 ## 5. 과제10: 다중 스레드 정렬
 
-4절의 프로젝트를 `mthread_sort.c`로 구현하고 보고서와 함께 제출했습니다. 소스와 보고서 내용은 이 글에 옮기지 못해서, 구현 세부와 실행 결과는 다루지 않습니다.
+4절의 프로젝트를 `mthread_sort.c`로 구현했습니다. 데이터는 1~16을 섞어 둔 16개 정수(`{5, 16, 4, 7, 1, 3, 2, 6, 8, 13, 11, 9, 10, 12, 15, 14}`)이고, 각 스레드에 넘길 구간은 구조체로 묶었습니다.
+
+```c
+struct range {
+    char *t_name;   // 출력용 스레드 이름
+    int index;      // 시작 인덱스 (merge_range에서는 mid)
+    int end;        // 끝 인덱스
+    int *data;
+};
+
+// first_half = {"thread_1", 0, mid}, second_half = {"thread_2", mid+1, DATA_SIZE-1}
+// merge_range = {"thread_3", mid, DATA_SIZE-1}
+pthread_create(&tid[0], NULL, sort_thread, &first_half);
+pthread_create(&tid[1], NULL, sort_thread, &second_half);
+
+pthread_join(tid[0], NULL);      // 두 정렬 스레드가 끝난 뒤에야
+pthread_join(tid[1], NULL);
+
+pthread_create(&tid[2], NULL, merge_thread, &merge_range);   // 병합 스레드 생성
+pthread_join(tid[2], NULL);
+```
+
+`sort_thread`는 자기 구간에 `merge_sort(data, index, end)`를 호출하고, `merge_thread`는 `merge(data, 0, mid, DATA_SIZE-1)`로 앞쪽 `[0, mid]`와 뒤쪽 `[mid+1, 15]`를 합칩니다. 각 스레드는 시작할 때 `t_print`로 이름, PID, `pthread_self()` 값을 찍습니다. 4절에서 말한 대로 Thread 1, 2의 `pthread_join`을 Thread 3 생성 앞에 두었습니다.
+
+![mthread_sort를 네 번 실행한 결과]({{ '/assets/images/2021-04-22-operating-system-12-multithread-sort/mthread-sort-four-runs.png' | relative_url }})
+
+네 번 실행해서 네 번 모두 `1 2 3 ... 16`으로 정렬되었습니다. 결과에서 두 가지를 볼 수 있습니다.
+
+- **thread_1과 thread_2의 출력 순서가 실행마다 다릅니다.** 네 번 중 세 번은 나중에 만든 thread_2가 먼저 찍혔습니다. 두 정렬 스레드는 동시에 돌기 때문에 어느 쪽이 먼저 스케줄될지 정해져 있지 않습니다. 그래도 병합은 둘 다 끝난 뒤에 하므로 결과는 항상 같습니다.
+- **모든 스레드의 PID는 같고, thread_3의 tid는 매번 thread_2의 tid와 같았습니다.** 스레드는 한 프로세스 안에서 만들어지므로 PID를 공유합니다. 그리고 thread_3은 앞의 두 스레드가 끝난 뒤에 만들어지기 때문에, 이미 종료된 스레드의 `pthread_t` 값이 다시 쓰였습니다.
 
 다음 실습 주제는 식사하는 철학자 문제입니다.

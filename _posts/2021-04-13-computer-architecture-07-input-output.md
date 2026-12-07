@@ -2,7 +2,7 @@
 layout: post
 title: "[컴퓨터 구조] 7차_Input Output"
 date: 2021-04-13 19:00:00 +0900
-description: "컴퓨터 구조 7차. 외부 장치와 I/O 모듈의 기능, Programmed I/O·Interrupt-driven I/O·DMA의 동작과 차이, Intel 82C59A·8255A·8237A 예시, Direct Cache Access와 Intel DDIO, I/O 채널, USB·FireWire·Thunderbolt 등 외부 인터페이스와 IBM zEC12의 I/O 구조를 정리했습니다."
+description: "컴퓨터 구조 7차. 외부 장치와 I/O 모듈의 기능, Programmed I/O·Interrupt-driven I/O·DMA의 동작과 차이, Intel 82C59A·8255A·8237A 예시, Direct Cache Access와 Intel DDIO, I/O 채널, USB·FireWire·Thunderbolt 등 외부 인터페이스와 IBM zEC12의 I/O 구조를 정리하고, 과제5 Chapter 7 풀이를 담았습니다."
 categories: [ Study ]
 tags: [ 대학교, 컴퓨터 구조 ]
 math: true
@@ -10,7 +10,7 @@ math: true
 
 2021년 4월 13일 · @gongsoonyee
 
-7차는 Stallings 교재 Chapter 7 **Input/Output**입니다. 프로세서와 메모리에 이어 컴퓨터 시스템의 세 번째 핵심 요소인 I/O 모듈을 다룹니다. 외부 장치와 I/O 모듈의 구조를 보고, 프로세서·메모리와 협력해 I/O를 수행하는 세 방식(Programmed I/O, Interrupt-driven I/O, DMA), 고속 네트워크를 위한 Direct Cache Access, I/O 채널, 그리고 외부 인터페이스 표준 순으로 정리합니다. 그림과 표(Table 7.1, 7.2 등)는 이미지라 옮기지 못했습니다.
+7차는 Stallings 교재 Chapter 7 **Input/Output**입니다. 프로세서와 메모리에 이어 컴퓨터 시스템의 세 번째 핵심 요소인 I/O 모듈을 다룹니다. 외부 장치와 I/O 모듈의 구조를 보고, 프로세서·메모리와 협력해 I/O를 수행하는 세 방식(Programmed I/O, Interrupt-driven I/O, DMA), 고속 네트워크를 위한 Direct Cache Access, I/O 채널, 그리고 외부 인터페이스 표준 순으로 정리합니다.
 
 ## 1. 왜 I/O 모듈이 필요한가
 
@@ -377,3 +377,37 @@ zEC12는 6코어 5.5GHz 프로세서 칩을 최대 101개(606코어)까지 쓰�
 - **Z frame**: 배터리와 전원, 플랫폼 관리용 support element, 현장에서 쉽게 교체할 수 있는 I/O drawer 슬롯
 
 각 processor book은 두 가지 내부 I/O 인프라(**fanout**)를 지원합니다. InfiniBand는 HCA fanout으로 I/O cage·drawer의 InfiniBand 멀티플렉서에 연결되며, 멀티플렉서는 ESCON(디스크·테이프·프린터용 독자 광섬유 기술)과 1·10Gbps 이더넷도 지원합니다. PCIe는 fanout에서 PCIe 스위치를 거쳐 이더넷, Fiber Channel 같은 장치 컨트롤러에 연결됩니다. book당 InfiniBand HCA와 PCIe fanout을 합쳐 최대 8개, fanout당 연결 32개로 book당 최대 256개 연결이 있고, 각 연결은 채널 프로세서가 제어합니다.
+
+## 12. 과제5 (Chapter 7)
+
+과제5는 Chapter 7과 8을 함께 다뤘고, 여기에는 Chapter 7 부분(Review Question 7.2–7.5, Problem 7.1, 7.3, 7.6, 7.9, 7.11)을 정리합니다.
+
+### 12.1 Review Question
+
+- **7.2 IRA(International Reference Alphabet)**: 가장 널리 쓰이는 텍스트 코드로, 문자마다 고유한 7비트 코드를 주므로 128개 문자를 표현합니다.
+- **7.3 I/O 모듈의 기능**: 3.1절의 다섯 가지(제어와 타이밍, 프로세서 통신, 장치 통신, 데이터 버퍼링, 오류 검출)입니다.
+- **7.4 세 가지 I/O 기법**: 4절의 표 그대로, programmed I/O는 프로세서가 I/O가 끝날 때까지 기다려야 해서 프로세서가 빠를수록 낭비가 크고, interrupt-driven I/O는 명령만 내리고 다른 일을 하다가 완료 인터럽트를 받으며, DMA는 I/O 모듈과 메모리가 프로세서 없이 직접 데이터를 주고받습니다.
+- **7.5 Memory-mapped I/O와 isolated I/O**: memory-mapped I/O는 장치와 메모리가 주소 공간을 공유해 I/O가 메모리 읽기·쓰기와 똑같아 보이고, I/O 전용 명령 없이 다양한 메모리 접근 명령을 그대로 씁니다. isolated I/O는 주소 공간이 분리되어 I/O/메모리 선택선이 필요하고, I/O 전용 명령은 몇 개로 제한됩니다.
+
+### 12.2 Problem
+
+| 문항 | 상황 | 답 |
+|---|---|---|
+| 7.1 | 8088의 I/O 명령: 8비트 포트 주소를 명령에 넣는 형식과 16비트 DX 레지스터로 지정하는 형식 | $$2^8 = 256$$개, $$2^{16} = 64K$$개 포트 |
+| 7.3 | Z8000 블록 I/O 전송에서 카운트 레지스터 Rc가 16비트일 때 한 번에 보낼 수 있는 블록 | $$2^{16}$$ = 64KB |
+| 7.6 (a) | 10cps 프린터의 상태를 200ms마다 확인 | 1초에 5번만 확인하므로 인쇄 속도가 **5cps**로 떨어짐 |
+| 7.6 (b) | 버퍼가 한 글자뿐인 키보드, 평균 10cps지만 키 입력 간격이 최소 60ms | 평균만 보면 100ms마다 확인해도 될 것 같지만, 덮어쓰기를 막으려면 **60ms 이하** 간격으로 확인해야 함 |
+| 7.9 (a) | 8시간 동안 명령 60개, 키보드를 100ms마다 확인 | 10 × 3600 × 8 = **288,000번** |
+| 7.9 (b) | 인터럽트 I/O로 바꾸면 | 방문이 60번이면 되므로 $$1 - 60/288000 \approx 99.98\%$$ 감소 |
+
+### 12.3 인터럽트 처리 시간 (7.11)
+
+8KB/s로 계속 데이터를 보내는 장치를 인터럽트 I/O로 처리할 때 프로세서 시간 중 얼마가 이 장치에 쓰이는지 구하는 문제입니다. 바이트 간격은 $$1/8192\text{ s} \approx 122\,\mu s$$입니다.
+
+| 경우 | 인터럽트 간격 | 인터럽트당 처리 시간 | 프로세서 점유율 |
+|---|---|---|---|
+| (a) 바이트마다 인터럽트, 처리 100µs | 122µs | 100µs | $$100/122 \approx$$ **0.82** |
+| (b) 16바이트 버퍼가 찰 때마다 인터럽트, 바이트 전송 8µs | 16 × 122 = 1952µs | 100 + 8 × 15 = 220µs | $$220/1952 \approx$$ **0.11** |
+| (c) 블록 전송 명령으로 바이트당 2µs | 1952µs | 220 − 16 × 6 = 124µs | $$124/1952 \approx$$ **0.064** |
+
+바이트마다 인터럽트를 받으면 프로세서 시간의 82%가 인터럽트 처리에 쓰이지만, 버퍼를 두고 한꺼번에 처리하면 11%, 블록 전송 명령까지 쓰면 6% 남짓으로 줄어듭니다. 인터럽트 한 번의 고정 비용(100µs)을 여러 바이트가 나눠 내는 것이 핵심이고, 이 방향을 끝까지 밀고 가면 7절의 DMA가 됩니다.

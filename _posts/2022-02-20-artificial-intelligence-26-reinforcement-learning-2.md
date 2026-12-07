@@ -49,5 +49,3 @@ $$Q(s, a) \leftarrow Q(s, a) + \alpha\left[r + \gamma\max_{a'} Q(s', a') - Q(s, 
 - Q-table 크기는 (상태 수, 행동 수) = (500, 6)입니다.
 - 학습: ε-greedy로 행동을 고르고 TD 업데이트를 반복합니다.
 - 테스트: $$\pi^*(s) = \arg\max_a Q(s, a)$$로 행동하고 결과를 출력합니다.
-
-구현 코드와 brute force와의 비교 결과는 슬라이드 이미지라 옮기지 못했습니다.

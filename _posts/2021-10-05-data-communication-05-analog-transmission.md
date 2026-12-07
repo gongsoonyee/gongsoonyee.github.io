@@ -23,8 +23,6 @@ $$S = N \times \frac{1}{r}\ \text{baud},\qquad r = \log_2 L$$
 - 예 5.1: $$r=4$$, $$S=1000$$이면 $$N = S \times r = 4000$$ bps입니다.
 - 예 5.2: $$N=8000$$, $$S=1000$$이면 $$r = 8$$, $$L = 2^8 = 256$$입니다.
 
-> 예제 풀이의 계산식은 슬라이드에서 이미지라 옮기지 못해, 슬라이드에 주어진 공식으로 계산한 값을 적었습니다.
-
 ## 2. ASK (Amplitude Shift Keying)
 
 반송파의 진폭만 바꾸고 주파수·위상은 고정합니다. 반송파는 1개입니다.
@@ -56,7 +54,7 @@ $$S = N \times \frac{1}{r}\ \text{baud},\qquad r = \log_2 L$$
 
 ## 6. QAM (Quadrature Amplitude Modulation)
 
-PSK는 작은 위상 차이를 구분하는 데 한계가 있습니다. QAM은 두 반송파(I, Q)의 진폭 레벨을 각각 다르게 써서 ASK와 PSK를 조합합니다. 4-QAM, 16-QAM, 32-QAM, 64-QAM 등이 있습니다. BPSK·QPSK·8-PSK·4/8/16-QAM의 시간영역 파형, 성상도, bit/baud rate 비교표는 그림으로 제시되어 옮기지 못했습니다.
+PSK는 작은 위상 차이를 구분하는 데 한계가 있습니다. QAM은 두 반송파(I, Q)의 진폭 레벨을 각각 다르게 써서 ASK와 PSK를 조합합니다. 4-QAM, 16-QAM, 32-QAM, 64-QAM 등이 있습니다.
 
 ## 7. 아날로그-아날로그 변환
 

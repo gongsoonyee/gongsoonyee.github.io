@@ -36,6 +36,10 @@ void dfs(struct task_struct *task) {
 
 `insmod` 후 `dmesg`를 보면 systemd, dbus-daemon, gnome-terminal, bash, sudo, insmod(STATE 0) 등이 PID와 함께 트리 순서대로 출력됩니다.
 
+![list_tasks_dfs 모듈을 적재한 뒤 dmesg에 출력된 프로세스 트리의 뒷부분]({{ '/assets/images/2021-04-08-operating-system-07-process-tree-sudoku/list-tasks-dfs-dmesg.png' | relative_url }})
+
+모듈을 적재한 `insmod` 자신만 STATE 0(실행 중)이고, 나머지는 STATE 1(대기)입니다. gnome-terminal → bash → sudo → insmod가 연달아 나오는 것도 DFS가 자식으로 먼저 내려가기 때문입니다.
+
 ### 1-2. ps lite: swapper부터 전체 출력
 
 두 번째 모듈은 부모를 따라 `pid != 0`인 동안 올라가며 각 PID를 출력하고, 맨 위의 swapper(PID 0)에서부터 모든 자식을 재귀로 출력합니다.
@@ -89,6 +93,8 @@ for (i = 0; i < num_threads; i++) pthread_join(threads[i], NULL);
 ```bash
 gcc -g -o sudoku_validator sudoku_validator.c -lpthread
 ```
+
+![sudoku_validator 실행 결과: 스레드 27개 생성·종료 후 invalid 판정]({{ '/assets/images/2021-04-08-operating-system-07-process-tree-sudoku/sudoku-validator-27-threads.png' | relative_url }})
 
 27개 스레드의 생성·종료 로그가 찍힌 뒤 `Sudoku solution is invalid!`가 출력됩니다. 코드에 들어 있는 퍼즐의 마지막 행이 `1, 8, 5, 4, 7, 3, 9, 1, 6`으로 1이 중복되어 있으므로, invalid 판정이 맞는 결과입니다.
 

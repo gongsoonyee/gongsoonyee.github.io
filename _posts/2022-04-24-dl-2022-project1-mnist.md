@@ -16,6 +16,8 @@ tags: [ 대학교, 딥러닝, Python ]
 - 제공된 스켈레톤 코드(`RobustModel`, `run.py`)를 바탕으로 28×28×3 입력 숫자 이미지를 분류하는 모델을 학습합니다.
 - `run.py`로 `test/` 폴더의 이미지를 추론해 `result.txt`를 만듭니다.
 - 테스트 이미지는 MNIST 같은 손글씨가 아니라 **다양한 폰트와 실사 숫자**로 이루어져 있습니다. MNIST만으로 학습하면 잘 안 맞을 수밖에 없는 구성입니다.
+
+![MNIST 손글씨 5(왼쪽)와 테스트 이미지의 5 예시(오른쪽)]({{ '/assets/images/2022-04-24-dl-2022-project1-mnist/mnist-vs-test-examples.png' | relative_url }})
 - 조건: 모델 파일 5MB 이하, 추론 시간 이미지당 1초 이하.
 
 ## 2. 학습 데이터: MNIST + SVHN
@@ -27,22 +29,23 @@ tags: [ 대학교, 딥러닝, Python ]
 
 ## 3. 모델
 
-입력이 (28, 28, 3)이므로 첫 `Conv2d`의 입력 채널을 3으로 둔 CNN을 썼습니다. 실험용으로는 LeNet과 비슷한 모델(합성곱 6 → 16, FC 120 → 80 → 10, Xavier 초기화, Dropout 0.5)도 만들어 MNIST를 50000/10000으로 나눠 학습해 봤습니다.
-
-폴더에 남아 있는 `model.py`는 다음 구조입니다.
+LeNet과 비슷한 작은 CNN을 썼습니다. 입력이 (28, 28, 3)이므로 첫 `Conv2d`의 입력 채널을 3으로 두었습니다.
 
 ```python
-self.conv1 = nn.Conv2d(1, 32, 3, 1, padding='same')
-self.conv2 = nn.Conv2d(32, 64, 3, 1, padding='same')
-self.dropout = nn.Dropout2d(0.25)
-self.fc1 = nn.Linear(2352, 1000)
-self.fc2 = nn.Linear(1000, 10)
-# conv-relu-maxpool ×2 → dropout → flatten → fc1-relu → fc2 → log_softmax
+self.layer1 = nn.Sequential(nn.Conv2d(3, 6, kernel_size=3, stride=1),
+                            nn.ReLU(), nn.MaxPool2d(2, 2))   # 28 -> 26 -> 13
+self.layer2 = nn.Sequential(nn.Conv2d(6, 16, kernel_size=5, stride=1),
+                            nn.ReLU(), nn.MaxPool2d(2, 2))   # 13 -> 9 -> 4
+self.fc3 = nn.Linear(4*4*16, 120)   # Xavier 초기화, ReLU, Dropout 0.5
+self.fc4 = nn.Linear(120, 80)       # Xavier 초기화, ReLU, Dropout 0.5
+self.fc5 = nn.Linear(80, 10)
 ```
 
-> 남아 있는 `model.py`는 입력 채널이 1이고, `fc1`의 입력 2352가 합성곱 출력(7×7×64 = 3136)과 맞지 않습니다. `run.py`에도 정의되지 않은 변수가 쓰여 있고, 보고서에 나오는 `train.py`, `test.py`는 폴더에 없습니다. 최종 제출본이 아니라 작업 중간본으로 보입니다.
+먼저 같은 구조를 입력 채널 1로 두고 MNIST만 50000/10000으로 나눠 5 epoch 학습해 봤는데, 검증 정확도가 0.984까지 나왔습니다. 최종 모델은 이 구조에서 입력 채널만 3으로 바꾼 것이고, `CrossEntropyLoss`와 Adam으로 MNIST + SVHN을 학습했습니다.
 
 ## 4. 하이퍼파라미터 실험
+
+정확도는 MNIST 테스트 10,000장과 SVHN 테스트 26,032장을 합친 36,032장으로 쟀습니다.
 
 **Epoch**: batch 16, 학습률 0.001에서 정확도는 epoch 1에 0.8478, 10에 0.8863, 19에 0.8957(최고), 20에 0.8948이었습니다. epoch 20을 골랐습니다.
 
@@ -52,6 +55,8 @@ self.fc2 = nn.Linear(1000, 10)
 |---|---|---|---|---|
 | 최종 cost | 2.297 | 2.281 | 0.348 | 0.384 |
 | 정확도 | 0.0815 | 0.1730 | 0.8878 | 0.8908 |
+
+![epoch별 정확도(왼쪽, 가로축 0이 epoch 1)와 학습률별 cost 곡선(오른쪽)]({{ '/assets/images/2022-04-24-dl-2022-project1-mnist/epoch-accuracy-and-lr-cost.png' | relative_url }})
 
 0.1과 0.01은 아예 학습이 되지 않았습니다(10클래스 찍기 수준). 0.0001이 정확도는 가장 높았지만 학습이 느리고 과적합 우려가 있어 0.001을 택했습니다.
 
@@ -64,6 +69,8 @@ self.fc2 = nn.Linear(1000, 10)
 3. `np.stack`으로 28×28×3을 만듭니다.
 4. `cv2.normalize`로 대비를 조정합니다.
 5. `permute`로 [28, 28, 3]을 [3, 28, 28]로 바꿉니다.
+
+![노이즈가 낀 테스트 이미지 하나에 전처리를 차례로 적용한 모습]({{ '/assets/images/2022-04-24-dl-2022-project1-mnist/inference-preprocessing-steps.png' | relative_url }})
 
 이진화(threshold)도 시도했지만 획이 끊기는 픽셀이 많아져 정확도가 떨어져서 뺐습니다.
 

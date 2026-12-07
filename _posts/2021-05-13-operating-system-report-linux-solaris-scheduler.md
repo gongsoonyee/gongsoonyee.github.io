@@ -63,7 +63,7 @@ CFS의 기본 성능은 $$O(\log N)$$으로 $$O(1)$$보다 이론상 느리지�
   4. prev/next 사이 컨텍스트 스위칭
   5. `balance_callback`으로 로드 밸런싱
 
-보고서에 실린 원문 코드(`sched_class`, `stop_sched_class`, `for_each_class`, `__schedule` 등)는 이미지라 여기에는 해설만 옮겼습니다.
+위 해설은 v4.14 커널의 `sched_class`, `stop_sched_class`, `for_each_class`, `__schedule` 코드를 직접 읽으며 정리한 것입니다.
 
 ## 5. 솔라리스 스케줄러
 

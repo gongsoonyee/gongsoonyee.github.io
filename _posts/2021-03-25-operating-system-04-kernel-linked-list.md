@@ -62,6 +62,61 @@ struct list_head {
 
 실습 TODO는 생일 데이터를 가지는 구조체를 만들고, 커널 연결 리스트로 연결해 전부 출력하는 것이었습니다(스켈레톤 코드 제공, 생일 데이터는 임의). 강의자료가 안내한 흐름은 위 4절 그대로, `kmalloc`으로 노드를 만들어 `list_add_tail`로 잇고 `list_for_each_entry`로 출력한 뒤 `list_for_each_safe`로 해제하는 것입니다.
 
-제출물은 `bdlist.c`와 보고서였는데, 소스와 보고서 내용은 이 글에 옮기지 못했습니다.
+제가 채운 `bdlist.c`의 TODO 부분은 다음과 같습니다.
+
+```c
+struct birthday {
+  int day;
+  int month;
+  int year;
+  struct list_head list;
+};
+
+static LIST_HEAD(birthday_list);
+
+struct birthday *createBirthday(int day, int month, int year) {
+  struct birthday *temp;
+  temp = kmalloc(sizeof(struct birthday), GFP_KERNEL);
+  temp->day = day;
+  temp->month = month;
+  temp->year = year;
+  INIT_LIST_HEAD(&temp->list);
+  return temp;
+}
+
+int simple_init(void) {
+  struct birthday *birthday, *temp;
+  printk("INSTALL MODULE: bdlist\n");
+  birthday = createBirthday(/* day, month, year */);
+  list_add_tail(&birthday->list, &birthday_list);
+  /* ... 생일 4개를 같은 방식으로 추가 ... */
+  list_for_each_entry(temp, &birthday_list, list) {
+    printk("Day %d.%d.%d\n", temp->day, temp->month, temp->year);
+  }
+  return 0;
+}
+
+void simple_exit(void) {
+  struct birthday *birthday;
+  struct list_head *temp, *next;
+  if (list_empty(&birthday_list)) {
+    printk("List is Empty\n");
+    return;
+  }
+  list_for_each_safe(temp, next, &birthday_list) {
+    birthday = list_entry(temp, struct birthday, list);
+    printk("Removing %d.%d.%d\n", birthday->day, birthday->month, birthday->year);
+    list_del(temp);
+    kfree(temp);
+  }
+  printk("REMOVE MODULE: bdlist\n");
+}
+```
+
+스켈레톤에는 "제거하면서 연결 리스트를 탐색하면 문제가 생길 텐데 어떻게 해결할 수 있을지" 생각해 보라는 주석이 있었습니다. `list_for_each_entry`로 돌면서 노드를 지우면 지운 노드의 `next`를 따라가야 하므로, 다음 노드를 `next`에 미리 저장해 두는 `list_for_each_safe`를 썼습니다. 리스트가 비어 있으면 `List is Empty`만 찍고 끝냅니다.
+
+모듈을 적재하면 `dmesg`에 `INSTALL MODULE: bdlist` 다음으로 넣은 순서대로 `Day 일.월.연도` 4줄이 찍히고, 제거하면 같은 순서로 `Removing 일.월.연도` 4줄과 `REMOVE MODULE: bdlist`가 찍혔습니다. 3차 때처럼 out-of-tree 모듈이라 서명이 없다는 taint 경고도 함께 나왔습니다.
+
+> `kfree(temp)`에서 `temp`는 구조체 안의 `list_head` 멤버 주소라, `kmalloc`이 돌려준 구조체 시작 주소와 다릅니다. `list_entry`로 구한 `kfree(birthday)`를 해야 맞습니다.
 
 다음 시간 주제는 UNIX 쉘과 History 기능 구현입니다.

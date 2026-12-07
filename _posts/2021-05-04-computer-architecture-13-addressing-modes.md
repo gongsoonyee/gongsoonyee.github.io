@@ -2,7 +2,7 @@
 layout: post
 title: "[컴퓨터 구조] 13차_Addressing Modes and Formats"
 date: 2021-05-04 19:00:00 +0900
-description: "컴퓨터 구조 13차. 즉치·직접·간접·레지스터·레지스터 간접·변위·스택 주소 지정 방식과 x86·ARM의 주소 지정, 명령어 길이와 비트 할당, 가변 길이 명령어(PDP-8/10/11, VAX), x86·ARM·Thumb-2 명령어 형식, 어셈블리 언어의 등장을 정리했습니다."
+description: "컴퓨터 구조 13차. 즉치·직접·간접·레지스터·레지스터 간접·변위·스택 주소 지정 방식과 x86·ARM의 주소 지정, 명령어 길이와 비트 할당, 가변 길이 명령어(PDP-8/10/11, VAX), x86·ARM·Thumb-2 명령어 형식, 어셈블리 언어의 등장을 정리하고, 과제6 Chapter 13(주소 지정 방식별 유효 주소) 풀이를 담았습니다."
 categories: [ Study ]
 tags: [ 대학교, 컴퓨터 구조 ]
 math: true
@@ -259,3 +259,45 @@ BASIC 문장 `N = I + J + K`(I, J, K는 2, 3, 4로 초기화)를 기계어로 �
 - x86은 base, index, scale, displacement를 조합한 다양한 메모리 모드를 제공하고, ARM은 load/store에서 offset·preindex·postindex를 씁니다.
 - 명령어 형식 설계는 길이와 비트 할당의 문제입니다. PDP-8은 짧은 길이의 효율, PDP-10은 프로그래밍 편의, PDP-11·VAX는 가변 길이의 유연성을 보여 줍니다.
 - x86은 prefix·ModR/M·SIB를 쓰는 복잡한 가변 길이 형식이고, ARM은 32비트 고정 형식에 코드 밀도를 위한 Thumb/Thumb-2를 둡니다.
+
+## 7. 과제6 (Chapter 13)
+
+과제6은 Chapter 13과 14를 함께 다뤘고, 여기에는 Chapter 13 부분(Problem 13.1, 13.3, 13.4, 13.7)을 정리합니다.
+
+![Q13.1 LOAD IMMEDIATE/DIRECT/INDIRECT 결과, Q13.3 주소 필드 14의 피연산자 위치, Q13.4 여덟 가지 주소 지정 방식의 EA와 피연산자를 메모리 그림과 함께 푼 손풀이]({{ '/assets/images/2021-05-04-computer-architecture-13-addressing-modes/hw6-addressing-mode-solutions.jpg' | relative_url }})
+
+### 7.1 누산기 기계의 LOAD (13.1)
+
+메모리가 20번지 = 40, 30번지 = 50, 40번지 = 60, 50번지 = 70일 때 누산기에 들어가는 값입니다. immediate는 주소 필드 값 자체, direct는 그 번지의 값, indirect는 그 번지에 적힌 주소를 한 번 더 따라간 값입니다.
+
+| 명령어 | 따라가는 경로 | AC |
+|---|---|---|
+| LOAD IMMEDIATE 20 | | 20 |
+| LOAD DIRECT 20 | 20 → 40 | 40 |
+| LOAD INDIRECT 20 | 20 → 40 → 60 | 60 |
+| LOAD IMMEDIATE 30 | | 30 |
+| LOAD DIRECT 30 | 30 → 50 | 50 |
+| LOAD INDIRECT 30 | 30 → 50 → 70 | 70 |
+
+13.3도 같은 연습으로, 주소 필드가 14일 때 피연산자는 immediate면 14 자체, direct면 메모리 14번지, indirect면 14번지에 적힌 주소의 메모리, register면 레지스터 14, register indirect면 레지스터 14에 든 주소의 메모리에 있습니다.
+
+### 7.2 여덟 가지 방식의 유효 주소 (13.4)
+
+16비트 프로세서에서 200번지에 "Load to AC + Mode", 201번지에 500, 202번지에 다음 명령어가 있습니다. R1 = 400, base 레지스터 = 100이고, 399번지에 999, 400번지에 1000처럼 x번지에는 x + 600이 들어 있습니다.
+
+| 방식 | 유효 주소(EA) | 피연산자 |
+|---|---|---|
+| Direct | 500 | 1100 |
+| Immediate | 201 | 500 |
+| Indirect | 500번지의 값 1100 | 1700 |
+| PC relative | 202 + 500 = 702 | 1302 |
+| Displacement (base) | 500 + 100 = 600 | 1200 |
+| Register | R1 | 400 |
+| Register indirect | 400 | 1000 |
+| Autoindexing (증가, R1) | 400 | 1000 |
+
+PC relative에서는 두 워드짜리 명령어를 다 가져온 뒤라 PC가 202를 가리키고 있다는 점을 놓치지 않아야 합니다. autoindexing은 EA를 쓴 뒤 R1이 증가하므로 이번 피연산자는 register indirect와 같습니다.
+
+### 7.3 indirect 명령어의 메모리 참조 횟수 (13.7)
+
+indirect 주소 지정 명령어를 가져와 실행할 때, 피연산자 하나를 쓰는 연산이면 명령어 fetch 1번, 피연산자 주소 fetch 1번, 피연산자 fetch 1번으로 **3번** 메모리를 참조합니다. 분기 명령어는 명령어 fetch 1번과 분기할 주소를 읽어 PC에 넣는 1번으로 **2번**이면 됩니다.
