@@ -5,6 +5,7 @@ date: 2019-07-13 20:00:00 +0900
 description: "GitHub Desktop에서 로컬 저장소를 추가하고, Fetch·Pull로 원격 변경사항을 가져오고, 새 브랜치를 만들어 Publish한 뒤 커밋과 Pull Request로 병합하기까지의 과정을 Git 명령어와 짝지어 정리했습니다."
 categories: [ Development, Study ]
 tags: [ GitHub, 개발 기초 ]
+image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
 2019년 7월 13일 · @gongsoonyee

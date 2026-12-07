@@ -5,6 +5,7 @@ date: 2023-07-03 12:00:00 +0900
 description: "GitLab MR 템플릿을 GitHub PR 템플릿으로 옮기는 방법을 정리했습니다. 기본 PR 템플릿, 용도별 여러 템플릿, 이슈 템플릿, 조직 공통 템플릿까지 GitLab과 비교해 다룹니다."
 categories: [ Development ]
 tags: [ GitHub, GitLab, 개발 생산성 ]
+image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
 2023년 7월 3일 · @gongsoonyee

@@ -5,6 +5,7 @@ date: 2024-01-05 12:00:00 +0900
 description: "GitHub Actions의 구성 요소, Runner, 변수와 시크릿을 정리하고, PR이 올라오면 자동으로 테스트하고 머지되면 다른 저장소로 동기화하는 워크플로우를 작성했습니다. 무한 루프와 권한 문제 같은 주의점도 함께 다룹니다."
 categories: [ Development ]
 tags: [ GitHub, GitHub Actions, 개발 생산성 ]
+image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
 2024년 1월 5일 · @gongsoonyee
