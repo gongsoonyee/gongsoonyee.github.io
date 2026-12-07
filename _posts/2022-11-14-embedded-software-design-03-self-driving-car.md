@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "[임베디드소프트웨어디자인] 3차_PBL2 Self-Driving Car"
-date: 2022-09-20 12:00:00 +0900
+date: 2022-11-14 12:00:00 +0900
 description: "임베디드소프트웨어디자인 3차. 차선 유지, 장애물 회피, 파란 블록 정지, 스쿨존 감속, 평행주차까지 7단계로 이뤄진 자율주행차 과제와, 센서 역할 분리·임계값·비례 조향·초음파 차선 변경으로 푼 과정, 차선 변경과 색 오인식 문제를 해결한 방법을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 로보틱스, Python ]
 ---
 
-2022년 9월 20일 · @gongsoonyee
+2022년 11월 14일 · @gongsoonyee
 
 | 차시 | 주제 |
 |---|---|
@@ -57,7 +57,7 @@ tags: [ 대학교, 로보틱스, Python ]
 - 모터 두 개의 속도를 따로 정하는 것보다 Pybricks의 `DriveBase`로 속도와 회전량을 지정하는 편이 다루기 쉬웠습니다.
 - 속도가 너무 빠르면 색 블록을 지나쳐 버려서 기본 속도를 낮게(30) 잡았습니다.
 
-![EV3 화면에 표시한 반사광 측정값: 검은 선 9(왼쪽), 흰 블록 75(오른쪽)]({{ '/assets/images/2022-09-20-embedded-software-design-03-self-driving-car/reflection-black-white.jpg' | relative_url }})
+![EV3 화면에 표시한 반사광 측정값: 검은 선 9(왼쪽), 흰 블록 75(오른쪽)]({{ '/assets/images/2022-11-14-embedded-software-design-03-self-driving-car/reflection-black-white.jpg' | relative_url }})
 
 ```python
 BLACK = 9
@@ -93,7 +93,7 @@ robot.drive(DRIVE_SPEED, turn_rate)
 
 검은 선의 폭은 2.5cm, 컬러 센서의 반지름은 1cm 정도입니다. 처음 차체처럼 모터 두 개를 가로로 배치하면 컬러 센서가 선을 제대로 읽지 못해서, 블록으로 차체를 고쳐 색 판별용 센서를 오른쪽에 따로 달았습니다. 코드를 바꾸는 것만큼 **센서를 어디에 어떤 높이로 다느냐**가 결과를 크게 좌우했습니다.
 
-![차체 앞쪽에 블록으로 고정한 컬러 센서 두 개]({{ '/assets/images/2022-09-20-embedded-software-design-03-self-driving-car/color-sensor-mount.jpg' | relative_url }})
+![차체 앞쪽에 블록으로 고정한 컬러 센서 두 개]({{ '/assets/images/2022-11-14-embedded-software-design-03-self-driving-car/color-sensor-mount.jpg' | relative_url }})
 
 ## 어려웠던 점과 해결
 
