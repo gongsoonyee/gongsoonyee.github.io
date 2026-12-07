@@ -134,6 +134,44 @@ fun void playNote31_48(){
 
 다만 분리하고 나니 관리할 게 늘었습니다. 따로 도는 성부들이 같은 박자에 맞춰 시작하고 끝나야 해서, 성부마다 길이 배열의 합을 맞추고 구간 함수가 기다릴 시간(`8*beat => now`)도 정확히 계산해야 했습니다. 그래도 박자를 `beat` 변수 하나로 정의해 둔 덕분에 길이 계산을 같은 기준으로 맞출 수 있었습니다.
 
+`Player` 클래스의 `play()`는 음 배열을 돌면서 한 음씩 `playNote()`를 부르는데, **바로 다음 음과 높이가 같으면 두 음의 길이를 더해 한 번만 칩니다**. 쉼표(`-1`)가 이어질 때도 마찬가지라, 악보를 8분음표 단위로 잘게 적어 두어도 같은 음이 여러 번 다시 뜯기지 않고 이어서 울립니다. `playNote()`는 음 번호가 `-1`이면 `noteOff`를 보내고 그 길이만큼 시간만 흘려보냅니다.
+
+```chuck
+fun void play(StkInstrument instrument, int notes[], dur durations[]){
+    for(0=>int i;i<notes.cap();i++){
+        if(i!=notes.cap()-1 && notes[i]==notes[i+1]){
+            playNote(instrument, notes[i], durations[i]+durations[i+1]);
+            i+1=>i;                      // 다음 음은 건너뛴다
+        }
+        else playNote(instrument, notes[i], durations[i]);
+    }
+}
+```
+
+인자 타입을 `StkInstrument`로 둔 덕분에 멜로디용 만돌린이든 베이스용 만돌린이든 같은 함수로 연주할 수 있었고, 드럼은 `SndBuf`를 받는 `playDrum()`을 따로 두었습니다.
+
+### 6. MIDI로 내보내 본 버전
+
+11차에서 배운 `MidiOut`을 붙여 본 버전(ver2)도 만들었습니다. `midiOut.ck`에 `Midicontroll` 클래스를 두고, NoteOn(144)과 NoteOff(128) 메시지를 보내는 `MIDInote()`와 한 음을 정해진 길이만큼 울리는 `playMIDI()`를 넣었습니다. `initialize.ck`는 이 파일을 `player.ck`보다 먼저 `Machine.add()`하고, `Player.play()`는 ChucK 안에서 음을 낸 뒤 같은 음을 `mid.playMIDI()`로 외부 신시사이저에도 보냅니다.
+
+```chuck
+public class Midicontroll{
+    MidiOut mout;
+    0 => int port;
+    if( !mout.open(port) ){ me.exit(); }
+    MidiMsg msg;
+    fun void MIDInote(int onoff, int note, int velocity){ ... }
+    fun void playMIDI(int note, int velocity, dur duration){
+        MIDInote(1, note, velocity);
+        duration=>now;
+        MIDInote(0, note, velocity);
+        .1::second => now;
+    }
+}
+```
+
+다만 이 구조에서는 `playNote()`가 음 길이만큼 기다린 다음 `playMIDI()`가 같은 길이에 0.1초를 더 기다리기 때문에, 성부마다 한 음이 원래보다 두 배 넘게 길어집니다. 제출한 버전은 MIDI 출력 없이 ChucK 안의 만돌린과 드럼 샘플만으로 연주합니다. ver2는 `score.ck`의 구성도 조금 달라서, 31~48마디 뒤에 17~30마디를 한 번 더 넣고 49~56마디로 끝납니다.
+
 ## 마치며
 
 코드로 곡을 만드는 건 처음이었지만, 박자를 변수로 정의하고 악기 연결과 악보를 코드로 나누다 보니 "소리가 흘러가는 순서대로 코드를 쓴다"는 감각을 얻을 수 있었습니다. 작품은 [발표회 영상 01:14:42](https://youtu.be/pdsg2kpQr-o?t=4482)에서 들을 수 있습니다.

@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "[음악프로그래밍] 6차_MIDI·OSC·시리얼로 외부와 연결하기"
+title: "[음악프로그래밍] 11차_MIDI·OSC·시리얼로 외부와 연결하기"
 date: 2020-12-03 12:00:00 +0900
-description: "음악프로그래밍 6차. ChucK을 바깥 세상과 연결하는 방법을 정리했습니다. MIDI 메시지 구조와 MidiOut으로 신시사이저 연주하기, MidiIn으로 MIDI 키보드와 드럼 패드 받기, 가상 MIDI 포트, OSC로 네트워크 너머 다른 컴퓨터와 합주하기, SerialIO로 아두이노 값 읽기까지 다룹니다."
+description: "음악프로그래밍 11차. ChucK을 바깥 세상과 연결하는 방법을 정리했습니다. MIDI 메시지 구조와 MidiOut으로 신시사이저 연주하기, MidiIn으로 MIDI 키보드와 드럼 패드 받기, 가상 MIDI 포트, OSC로 네트워크 너머 다른 컴퓨터와 합주하기, SerialIO로 아두이노 값 읽기까지 다룹니다."
 categories: [ Study ]
 tags: [ 대학교, ChucK ]
 ---
 
 2020년 12월 3일 · @gongsoonyee
 
-마지막 6차는 라이브 공연을 위한 도구입니다. 지금까지는 ChucK 안에서만 소리를 만들었다면, 이번에는 **MIDI, OSC, 시리얼 통신**으로 ChucK을 다른 장치, 다른 프로그램, 다른 컴퓨터와 연결합니다.
+마지막 11차는 라이브 공연을 위한 도구입니다. 지금까지는 ChucK 안에서만 소리를 만들었다면, 이번에는 **MIDI, OSC, 시리얼 통신**으로 ChucK을 다른 장치, 다른 프로그램, 다른 컴퓨터와 연결합니다.
 
 ## 1. MIDI 메시지
 
@@ -78,7 +78,7 @@ for (0 => int i; i < myNotes.cap(); i++)
 
 반대로 MIDI 키보드나 컨트롤러로 ChucK을 연주할 수도 있습니다. 실제 장치가 없으면 VMPK(Virtual MIDI Piano Keyboard) 같은 가상 키보드를 쓰면 됩니다.
 
-`MidiIn`도 5차에서 배운 이벤트처럼 동작합니다. `min => now`로 MIDI 메시지가 올 때까지 기다리고, 받은 값을 전역 변수에 넣은 뒤, 연주를 맡은 shred에 이벤트로 알립니다.
+`MidiIn`도 10차에서 배운 이벤트처럼 동작합니다. `min => now`로 MIDI 메시지가 올 때까지 기다리고, 받은 값을 전역 변수에 넣은 뒤, 연주를 맡은 shred에 이벤트로 알립니다.
 
 ```chuck
 MidiIn min;
@@ -213,4 +213,4 @@ while (true)
 - OSC로 네트워크 너머의 다른 프로그램, 다른 컴퓨터와 메시지를 주고받을 수 있습니다.
 - `SerialIO`로 아두이노 같은 장치와 연결할 수 있습니다.
 
-이번 학기 이론 수업은 여기까지입니다. 3차의 파일 구조와 4차의 클래스를 활용해서 작품발표회 곡 「[보리수 아래 사랑]({{ '/music-programming-chuck/' | relative_url }})」을 만들었습니다.
+이번 학기 이론 수업은 여기까지입니다. 8차의 파일 구조와 9차의 클래스를 활용해서 작품발표회 곡 「[보리수 아래 사랑]({{ '/music-programming-chuck/' | relative_url }})」을 만들었습니다.

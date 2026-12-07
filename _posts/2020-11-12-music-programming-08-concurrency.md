@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "[음악프로그래밍] 3차_동시성과 shred"
+title: "[음악프로그래밍] 8차_동시성과 shred"
 date: 2020-11-12 12:00:00 +0900
-description: "음악프로그래밍 3차. ChucK의 동시성(concurrency)을 정리했습니다. spork로 함수를 shred로 띄우는 방법, 동시에 도는 드럼 머신, 소리와 제어를 다른 shred로 나누는 패턴, Machine.add·remove·replace로 파일 단위 shred를 관리하고 initialize.ck와 score.ck로 재즈 4중주를 구성하는 방법까지 다룹니다."
+description: "음악프로그래밍 8차. ChucK의 동시성(concurrency)을 정리했습니다. spork로 함수를 shred로 띄우는 방법, 동시에 도는 드럼 머신, 소리와 제어를 다른 shred로 나누는 패턴, Machine.add·remove·replace로 파일 단위 shred를 관리하고 initialize.ck와 score.ck로 재즈 4중주를 구성하는 방법까지 다룹니다."
 categories: [ Study ]
 tags: [ 대학교, ChucK ]
 ---
 
 2020년 11월 12일 · @gongsoonyee
 
-음악은 여러 악기가 동시에 연주됩니다. 지금까지는 코드 한 줄기로 악기 하나를 연주했다면, 3차에서는 **여러 코드를 동시에 돌리는 방법**을 배웠습니다.
+음악은 여러 악기가 동시에 연주됩니다. 지금까지는 코드 한 줄기로 악기 하나를 연주했다면, 8차에서는 **여러 코드를 동시에 돌리는 방법**을 배웠습니다.
 
 **동시성(concurrency)**은 여러 일이 동시에 일어나는 것이고, 동시성 프로그램은 독립적인 코드 여러 개가 동시에 돌면서 필요할 때 서로 맞춰 움직이는 프로그램입니다. ChucK의 동시성은 시간(`now`)과 밀접하게 붙어 있다는 점이 특징입니다.
 
