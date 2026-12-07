@@ -10,7 +10,7 @@
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
-  posts: [icml-2026-review, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review]
+  posts: [icml-2026-review, lipcoding-contest, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review]
   related: [llm]
 - id: claude
   label: "Claude"
@@ -87,7 +87,7 @@
   related: [terminal]
 - id: github
   label: "GitHub"
-  posts: [git-vs-github, git-commands-git-flow, github-desktop-branch, github-pages-jekyll-blog, github-achievements, github-pages-is-a-dev-domain, lab-homepage-renewal, github-awesome-lists, git-commit-message, github-pr-template, github-actions-repo-sync, gitdiagram, github-vs-gitlab]
+  posts: [git-vs-github, git-commands-git-flow, github-desktop-branch, github-pages-jekyll-blog, github-achievements, github-pages-is-a-dev-domain, lab-homepage-renewal, github-awesome-lists, git-commit-message, github-pr-template, github-actions-repo-sync, gitdiagram, github-vs-gitlab, lipcoding-contest]
   related: [git, open_source]
 - id: github_pages
   label: "GitHub Pages"
@@ -231,7 +231,7 @@
   related: [aiot]
 - id: event_review
   label: "대회·행사 참가"
-  posts: [hepc-2019-rookie-league, claude-customer-support-agent, aiot-korea-exhibition, kaist-ccs-course-award, ossca-2024-hugging-face, bigcontest-2022-seafood-price, barrier-free-app-contest, statistics-ai-contest-2022, microsoft-ai4a-hackathon-2022, nextrise-2023-ai-soccer-education, hf-krew-hackathon-2023-aibert, music-programming-chuck, cleantopia-marketing-contest]
+  posts: [hepc-2019-rookie-league, lipcoding-contest, claude-customer-support-agent, aiot-korea-exhibition, kaist-ccs-course-award, ossca-2024-hugging-face, bigcontest-2022-seafood-price, barrier-free-app-contest, statistics-ai-contest-2022, microsoft-ai4a-hackathon-2022, nextrise-2023-ai-soccer-education, hf-krew-hackathon-2023-aibert, music-programming-chuck, cleantopia-marketing-contest]
 - id: hanyang
   label: "한양대학교 ERICA"
   posts: [hepc-2019-rookie-league, barrier-free-app-contest, zero-one-c-basics-2019-1, zero-one-c-basics-2019-2, zero-one-algorithm-2019-2, zero-one-data-structure-2020-1, cleantopia-marketing-contest]
