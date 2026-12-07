@@ -29,6 +29,10 @@ tags: [ 대학교, Excel ]
 
 4강 조건부 서식에서 `$C5`를 썼던 것도 바로 이 혼합 참조입니다. 참조 방식은 이후 모든 함수 실습의 기반이 됩니다.
 
+실습에서는 중간·기말 점수에 가중치를 곱한 환산 점수를 구했습니다. 중간환산점수는 `=PRODUCT(J2,$J$7)`처럼 점수 셀은 상대 참조, 가중치 셀(40%, 60%)은 절대 참조로 써서 아래로 채웠습니다.
+
+![가중치 셀을 절대 참조해 구한 중간·기말 환산 점수와 총점]({{ '/assets/images/2021-07-05-advanced-computer-05-excel-basic-functions/absolute-reference-weights.png' | relative_url }})
+
 ## 2. 기본 함수
 
 | 함수 | 기능 | 예시 |
@@ -41,6 +45,10 @@ tags: [ 대학교, Excel ]
 | `IF` | 조건이 참일 때와 거짓일 때 다른 값을 돌려줌 | `=IF(B2>=60,"합격","불합격")` |
 
 `COUNT`는 숫자만 셉니다. 문자를 포함해 비어 있지 않은 셀을 모두 세려면 `COUNTA`, 빈 셀을 세려면 `COUNTBLANK`를 씁니다.
+
+![급여 총액을 SUM으로 구하고 평균·개수·최대값·최소값을 낸 기초함수 실습]({{ '/assets/images/2021-07-05-advanced-computer-05-excel-basic-functions/basic-functions-salary.png' | relative_url }})
+
+급여표 실습에서는 기본급부터 차량보조금까지를 `=SUM(D2:G2)`로 더해 급여 총액을 만들고, 그 열에 `AVERAGE`, `COUNT`, `MAX`, `MIN`을 적용했습니다. 18명의 평균은 1,956,833원, 최대값은 2,601,100원, 최소값은 1,196,800원이었습니다.
 
 `IF`는 `=IF(조건, 참일 때 값, 거짓일 때 값)` 형식이고, 여러 단계로 나누려면 IF 안에 IF를 넣습니다.
 
