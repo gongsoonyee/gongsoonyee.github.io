@@ -114,4 +114,34 @@ m <- cbind(m, c(0,0,0))   # 열 추가
 1. MASS 패키지 `Cars93`의 `Price` 열을 새 벡터로 저장하고, 원소 개수·평균·총합과 15.0을 넘는 원소의 개수를 구합니다.
 2. 한 반 80명의 음주·흡연 여부를 조사한 2×2 행렬 두 개를 만들어 출력합니다. "sum" 행과 열은 `rbind`/`cbind` 같은 함수로 추가합니다.
 
-1번은 `length`, `mean`, `sum`과 조건을 만족하는 원소 개수 세기를, 2번은 행렬에 합계 행·열을 붙이는 방법을 연습하는 문제입니다. 제출한 코드와 출력 화면은 남아 있지 않아 결과 값은 확인할 수 없습니다.
+1번은 `length`, `mean`, `sum`과 조건을 만족하는 원소 개수 세기를, 2번은 행렬에 합계 행·열을 붙이는 방법을 연습하는 문제입니다. 작성한 코드와 출력은 다음과 같습니다.
+
+```r
+library(MASS)
+x <- Cars93$Price
+length(x)              # 93
+sum(x)/length(x)       # 19.50968
+sum(x)                 # 1814.4
+length(which(x>15.0))  # 60
+```
+
+`Price`는 93개, 평균은 19.50968, 총합은 1814.4이고, 15.0을 넘는 원소는 60개입니다. 평균은 `mean(x)` 대신 `sum(x)/length(x)`로 구했습니다.
+
+```r
+temp <- c(25,17,15,23)
+m <- matrix(temp, nrow=2, byrow=TRUE)
+rownames(m) <- c("smoke","non-smoke")
+colnames(m) <- c("drink","non-drink")
+m2 <- rbind(m, c(40,40))
+m2 <- cbind(m2, c(42,38,80))
+rownames(m2) <- c("smoke","non-smoke","sum")
+colnames(m2) <- c("drink","non-drink","sum")
+```
+
+|  | drink | non-drink | sum |
+|---|---|---|---|
+| smoke | 25 | 17 | 42 |
+| non-smoke | 15 | 23 | 38 |
+| sum | 40 | 40 | 80 |
+
+출력은 문제의 그림과 같지만, 합계 40·40과 42·38·80을 손으로 계산해 `rbind`/`cbind`에 넣었습니다. "함수를 이용하여 추가"하라는 조건에 맞추려면 `m2 <- rbind(m, sum=colSums(m))`, `m2 <- cbind(m2, sum=rowSums(m2))`처럼 합계도 함수로 구하는 편이 맞습니다.

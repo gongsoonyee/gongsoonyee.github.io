@@ -165,7 +165,21 @@ DBA 계정에서 일반 사용자 계정을 만들고 권한을 주는 실습입
 3. 부여된 권한과 사용자 계정 목록 확인
 4. 새 계정으로 접속을 전환한 뒤 현재 사용자 확인
 
-6절의 `grant` 문을 실제로 써 보는 실습입니다. 제출물은 SQL과 결과 캡처뿐이라 구체적인 문장은 남아 있지 않습니다.
+6절의 `grant` 문을 실제로 써 보는 실습입니다. SQL*Plus에서 실행한 명령은 다음과 같습니다(아이디와 비밀번호는 가렸습니다).
+
+```sql
+SHOW USER;                                    -- USER is "SYS"
+CREATE USER <이니셜> IDENTIFIED BY ********;  -- User created.
+GRANT connect, resource TO <이니셜>;          -- Grant succeeded.
+SELECT GRANTED_ROLE FROM DBA_ROLE_PRIVS
+WHERE GRANTEE = '<이니셜>';                   -- CONNECT, RESOURCE
+SELECT USERNAME FROM DBA_USERS;               -- 18 rows selected.
+CONN <이니셜>/********;                       -- Connected.
+SHOW USER;                                    -- USER is "<이니셜>"
+```
+
+- `DBA_ROLE_PRIVS`에서 새 계정에 CONNECT, RESOURCE 두 역할이 부여된 것을 확인했습니다.
+- `DBA_USERS`에는 새 계정과 SYS, SYSTEM, HR 등을 포함해 18개 계정이 나왔습니다.
 
 ### SQL Quiz 3: 조인·집합·서브쿼리
 

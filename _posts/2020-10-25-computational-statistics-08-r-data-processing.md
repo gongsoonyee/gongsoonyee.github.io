@@ -90,7 +90,7 @@ tapply(Results_Table$PROBLEM, Results_Table$MEDICIN, mean)
 sort(tapply(Results_Table$PROBLEM, Results_Table$MEDICIN, mean), decreasing = TRUE)
 ```
 
-출력 화면은 남아 있지 않아, 코드에 입력된 값으로 계산한 결과입니다.
+출력 결과는 다음과 같습니다.
 
 | 약물 | 평균 효과 발생률 | 평균 문제 발생률 |
 |---|---|---|
@@ -98,4 +98,4 @@ sort(tapply(Results_Table$PROBLEM, Results_Table$MEDICIN, mean), decreasing = TR
 | M2 | 0.274 | 0.286 |
 | M3 | 0.390 | 0.454 |
 
-평균 문제 발생률이 높은 순서는 M3 > M1 > M2입니다.
+`sort(..., decreasing = TRUE)`의 출력은 M3 0.454, M1 0.396, M2 0.286으로, 평균 문제 발생률이 높은 순서는 M3 > M1 > M2입니다.

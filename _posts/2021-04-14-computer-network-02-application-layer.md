@@ -358,13 +358,24 @@ dig +norecurse @<학교 네임 서버> any cse.<school>.ac.kr
 
 위임 체인은 루트(`a.root-servers.net`) → .kr TLD(`b.dns.kr`) → 학교 도메인의 책임 서버이고, 마지막 서버에서 A 레코드를 얻었습니다.
 
-유명 사이트로는 `www.google.com`을 같은 방식으로 질의했습니다. 결과 출력은 남아 있지 않고 명령만 확인할 수 있는데, 체인은 루트 → `e.gtld-servers.net`(.com TLD) → `ns1.google.com`입니다.
+유명 사이트로는 `www.google.com`을 같은 방식으로 질의했습니다. 체인은 루트 → `e.gtld-servers.net`(.com TLD) → `ns1.google.com`입니다.
 
 ```
 dig +norecurse @a.root-servers.net any www.google.com
+  ;; ANSWER: 0, AUTHORITY: 13, ADDITIONAL: 27
+  com. 172800 IN NS e.gtld-servers.net. (a ~ m.gtld-servers.net 13개)
+  e.gtld-servers.net. 172800 IN A 192.12.94.30
 dig +norecurse @e.gtld-servers.net any www.google.com
+  ;; ANSWER: 0, AUTHORITY: 4, ADDITIONAL: 9
+  google.com. 172800 IN NS ns1.google.com. (ns1 ~ ns4)
+  ns1.google.com. 172800 IN A 216.239.32.10
 dig +norecurse @ns1.google.com any www.google.com
+  ;; flags: qr aa; ANSWER: 2
+  www.google.com. 300 IN A    172.217.175.228
+  www.google.com. 300 IN AAAA 2404:6800:4004:811::2004
 ```
+
+루트 서버와 .com TLD 서버는 답(ANSWER 0) 대신 다음에 물어볼 네임 서버 목록(AUTHORITY)과 그 IP 주소(ADDITIONAL)를 돌려주고, 마지막 `ns1.google.com`만 `aa`(authoritative answer) 플래그와 함께 A·AAAA 레코드를 답했습니다. TLD 단계의 NS 레코드 TTL은 172800초(2일)인데, 최종 A 레코드는 300초(5분)로 훨씬 짧았습니다.
 
 ## 8. 프로젝트1: 웹 서버 만들기
 
@@ -377,13 +388,60 @@ BSD 소켓으로 웹 서버를 직접 만들면서 브라우저와 서버가 내
 - **Part B**: 요청을 파싱해, 요청한 파일 앞에 헤더 줄을 붙인 HTTP 응답을 보냅니다. Content-Type은 최소 html과 GIF, JPEG, MP3, PDF를 지원해야 합니다.
 - `http://<machine name>:<port number>/<html file name>`으로 접속해 테스트하고, 소스·Makefile·보고서(1–3쪽)를 제출합니다.
 
-소스 코드는 남아 있지 않아, 아래는 보고서에 쓴 내용을 정리한 것입니다.
-
 ### 8.1 서버 설계
 
 - `main`을 단순하게 하려고 보조 함수 3개를 두었습니다. `error`(메시지 출력 후 종료), `getFileSize`(`lseek`로 파일 크기 계산), `getContentType`(확장자로 Content-Type 결정)입니다.
 - 수업에서 받은 `server.c`를 바탕으로 큰 파일에 대비해 버퍼를 키웠고, `while(1)` 루프로 요청을 계속 받습니다. 연결을 기다리는 동안 "waiting connection request"를 출력하고, 연결마다 버퍼와 응답을 `bzero`로 초기화합니다.
 - `strtok`으로 요청 라인을 공백과 `/` 기준으로 나눠 파일명을 꺼냅니다. 파일명이 없으면(`localhost:<port>/`) `./index.html`을, 있으면 `./파일명`을 엽니다.
+
+요청을 처리하는 핵심 코드입니다(로그 출력 일부 생략).
+
+```c
+char *getContentType(char *path_token){
+  char *content_type;
+  char *tmp = strtok(path_token, ".");
+  tmp = strtok(NULL, " ");
+  if(strcmp(tmp,"html")==0||strcmp(tmp,"htm")==0){content_type = "text/html";}
+  else if(strcmp(tmp,"png")==0){content_type = "image/png";}
+  else if(strcmp(tmp,"gif")==0){content_type = "image/gif";}
+  else if(strcmp(tmp,"jpeg")==0||strcmp(tmp,"jpg")==0){content_type = "image/jpg";}
+  else if(strcmp(tmp,"mp3")==0){content_type = "audio/mp3";}
+  else if(strcmp(tmp,"mp4")==0){content_type = "video/mp4";}
+  else if(strcmp(tmp,"pdf")==0){content_type = "application/pdf";}
+  else if(strcmp(tmp,"ico")==0){content_type = "image/x-icon";}
+  else {printf("File is not distinguishable now\n"); content_type = "";}
+  return content_type;
+}
+
+/* main의 while(1) 루프 안 */
+char *token = strtok(buffer, " ");       // 메서드(GET)
+char *raw_path = strtok(NULL, " ");      // 요청 경로
+if (strcmp(raw_path, "/") == 0){
+  path = (char *)malloc(strlen("./index.html") + 1);
+  strcpy(path, "./index.html");
+  strcpy(raw_path, "/index.html");
+}
+else{
+  path = (char *)malloc(strlen(raw_path) + 1);
+  sprintf(path, ".%s", raw_path);
+}
+char *content_type = getContentType(raw_path);
+int file = open(path, O_RDONLY);
+if (file < 0){                           // 없는 파일은 404.html로 대신 응답
+  file = open("./404.html", O_RDONLY);
+  content_type = (char *)malloc(strlen("text/html") + 1);
+  strcpy(content_type, "text/html");
+}
+int file_size = getFileSize(file);
+sprintf(response, "HTTP/1.1 200 OK\r\nContent-Type: %s\r\nContent-Length: %d\r\nConnection: Keep-Alive\r\n\r\n",
+        content_type, file_size);
+write(clientfd, response, strlen(response));
+bzero(buffer, BUFF_SIZE);
+while ((file_size = read(file, buffer, BUFF_SIZE)) > 0){
+  write(clientfd, buffer, BUFF_SIZE);
+}
+close(file);
+```
 
 ### 8.2 어려움과 해결
 
@@ -396,6 +454,11 @@ BSD 소켓으로 웹 서버를 직접 만들면서 브라우저와 서버가 내
 
 ### 8.3 결과
 
-Part A는 크롬 개발자 도구의 Network 탭에서 요청·응답 메시지를 확인했고, PDF, JPEG, GIF, MP3, HTML(그리고 png, ico)을 브라우저에서 여는 데 성공했다고 보고했습니다. 실행 화면 스크린샷은 이미지라 옮기지 못했습니다. 정리하면, 없는 파일을 예외 처리해 서버가 계속 돌게 하는 것, 형식별로 Content-Type을 정확히 분기하는 것, 버퍼보다 큰 파일을 반복해서 `write`하는 것이 핵심이었습니다.
+Part A는 크롬 개발자 도구의 Network 탭에서 요청·응답 메시지를 확인했고, PDF, JPEG, GIF, MP3, HTML(그리고 png, ico)을 브라우저에서 여는 데 성공했습니다. 정리하면, 없는 파일을 예외 처리해 서버가 계속 돌게 하는 것, 형식별로 Content-Type을 정확히 분기하는 것, 버퍼보다 큰 파일을 반복해서 `write`하는 것이 핵심이었습니다.
 
-> 명세의 제목은 "동시(Concurrent) 웹 서버"이지만, 보고서에는 `fork`나 스레드로 여러 요청을 동시에 처리한다는 설명이 없고 `while(1)`로 요청을 하나씩 처리하는 구조만 나옵니다.
+> 명세의 제목은 "동시(Concurrent) 웹 서버"이지만, 이번 구현은 `fork`나 스레드 없이 `while(1)`로 요청을 하나씩 처리하는 구조입니다. 동시 처리는 다음 개선 과제로 남겼습니다.
+
+그 밖에 더 다듬을 점도 두 가지 있습니다.
+
+- 없는 파일에 `404.html`을 보내면서도 상태 줄은 그대로 `HTTP/1.1 200 OK`입니다. `404 Not Found`로 보내야 맞습니다.
+- 파일을 보내는 루프가 실제로 읽은 바이트 수(`file_size`) 대신 항상 `BUFF_SIZE`만큼 `write`합니다. 마지막 조각 뒤에 버퍼에 남아 있던 바이트가 더 붙어 나가므로 `write(clientfd, buffer, file_size)`가 맞습니다. `Content-Length`는 정확하게 보내므로 브라우저는 그 길이만큼만 읽어 화면에는 문제가 없었습니다.
