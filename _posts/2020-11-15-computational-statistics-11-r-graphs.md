@@ -99,4 +99,6 @@ plot(x=cats$Bwt, y=cats$Hwt,
 
 수컷(M)이 약 97마리로 암컷(F, 약 47마리)보다 많습니다. 산점도는 x축 2.0~4.0kg, y축 약 6~21g 범위에서 몸무게가 클수록 심장 무게도 커지는 양의 관계를 보입니다.
 
+![cats 자료의 성별 막대그래프와 몸무게–심장 무게 산점도]({{ '/assets/images/2020-11-15-computational-statistics-11-r-graphs/cats-gender-bar-and-bwt-hwt-scatter.png' | relative_url }})
+
 > 막대그래프에 `ylim=c(40,100)`을 주면 막대가 40부터 시작하는 것처럼 그려져 두 성별의 차이가 실제보다 크게 보입니다. 빈도 막대그래프의 축은 0부터 시작하는 것이 좋습니다.

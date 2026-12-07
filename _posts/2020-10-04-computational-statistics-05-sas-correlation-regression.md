@@ -82,6 +82,10 @@ run;
 
 Pearson 상관계수는 0.91167, Spearman 상관계수는 0.92444이고 둘 다 p < .0001입니다. 둘 다 양수이고 1에 가까우므로 예측대로 강한 양의 상관관계입니다.
 
+![PLOTS=MATRIX로 그린 nHits와 nRuns의 산점도 행렬]({{ '/assets/images/2020-10-04-computational-statistics-05-sas-correlation-regression/baseball-nhits-nruns-scatter-matrix.png' | relative_url }})
+
+`PLOTS=MATRIX`로 그린 산점도 행렬에서도 점들이 오른쪽 위로 올라가는 좁은 띠 모양으로 모여 있습니다.
+
 ### 회귀분석 결과
 
 - 분산분석: F = 1575.00, Pr > F < .0001이므로 회귀모형이 유의합니다.
@@ -91,5 +95,9 @@ Pearson 상관계수는 0.91167, Spearman 상관계수는 0.92444이고 둘 다 
 $$\widehat{nHits}=19.46383+1.60739\cdot nRuns$$
 
 회귀모형이 nHits 변동의 약 83%를 설명하므로, nRuns는 nHits를 설명하는 데 유의미한 변수입니다.
+
+![nRuns에 대한 nHits의 회귀직선과 95% 신뢰대·예측대]({{ '/assets/images/2020-10-04-computational-statistics-05-sas-correlation-regression/baseball-nhits-nruns-fit-plot.png' | relative_url }})
+
+PROC REG가 함께 그려 주는 Fit Plot입니다. 진한 띠가 회귀직선의 95% 신뢰대, 점선이 개별 관측값의 95% 예측대이고, 대부분의 점이 예측대 안에 들어옵니다. 오른쪽 표의 MSE 330.63은 Root MSE로 바꾸면 $$\sqrt{330.63}\approx18.18$$입니다.
 
 > 보고서에는 "332의 데이터"라고 적었지만 출력의 관측치 수는 322입니다. 또 예측은 "nHits가 nRuns에 영향을 준다"였는데, 실제 모형 `MODEL nHits = nRuns`는 nRuns를 독립변수, nHits를 종속변수로 두어 방향이 반대입니다. 예측을 확인하려면 `MODEL nRuns = nHits`로 적합해야 합니다.
