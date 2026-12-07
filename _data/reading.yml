@@ -1,6 +1,6 @@
 - id: ai-development
   title: 개발과 경험
-  description: AI 에이전트 활용, 개발과 기술 노트, 블로그 운영, 대회·활동 후기와 회고
+  description: AI 에이전트 활용, 개발과 기술 노트, GitHub, 블로그 운영, 대회·활동 후기와 회고
   groups:
     - id: coding-agents
       title: AI와 에이전트
@@ -19,20 +19,23 @@
       posts:
         - /knowledge-graph-indexing-methods
         - /visualization-animation-libraries
-        - /github-achievements
-        - /github-awesome-lists
         - /mac-terminal-alias
         - /csv-utf8-bom-excel
         - /numerical-analysis-fortran-syntax
         - /maigret-osint
+    - id: github
+      title: GitHub
+      posts:
         - /git-vs-github
         - /git-commands-git-flow
         - /github-desktop-branch
         - /git-commit-message
         - /github-pr-template
         - /github-actions-repo-sync
-        - /gitdiagram
         - /github-vs-gitlab
+        - /gitdiagram
+        - /github-awesome-lists
+        - /github-achievements
     - id: blogging
       title: 블로그 운영
       posts:
