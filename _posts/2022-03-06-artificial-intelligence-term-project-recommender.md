@@ -19,7 +19,11 @@ math: true
 
 ## 2. 데이터와 검증셋
 
-userId와 itemId를 입력, rating을 출력으로 두었습니다. 학습 데이터는 90,752개입니다. 템플릿에 validation 데이터가 없어서 train을 0.75 : 0.25로 나눴습니다.
+userId와 itemId를 입력, rating을 출력으로 두었습니다. 학습 데이터는 90,752개입니다.
+
+![ratings.csv 앞부분 미리보기]({{ '/assets/images/2022-03-06-artificial-intelligence-term-project-recommender/ratings-csv-preview.png' | relative_url }})
+
+ 템플릿에 validation 데이터가 없어서 train을 0.75 : 0.25로 나눴습니다.
 
 ```python
 train_set, val_set = random_split(train_data, [68064, 22688])
@@ -36,7 +40,7 @@ def forward(self, users, items):
     return torch.sum(self.U[users] * self.V[items], dim=-1)
 ```
 
-보고서에는 overfitting을 막기 위해 regularization이나 bias 항을 더할 수 있다고 적었지만, 제출한 코드는 기본 MF입니다.
+이번 구현은 기본 MF입니다. overfitting을 막기 위해 regularization이나 bias 항을 더하는 것은 다음에 보완할 점입니다.
 
 ## 4. 학습
 
@@ -49,6 +53,8 @@ def forward(self, users, items):
 | Epoch | 10 / 20 / 30 / 40 | 0.878 / 0.810 / 0.822 / 0.782 | 1.149 / 1.615 / 1.848 / 1.789 |
 | Batch (E = 30) | 16 / 32 / 64 / 128 | 0.822 / 0.703 / 0.814 / 0.677 | 1.848 / 1.472 / 1.497 / 1.209 |
 | LR (E = 30, B = 16) | 0.001 / 0.01 / 0.1 / 1 | 0.829 / 0.822 / 12.83 / 588.4 | 1.997 / 1.848 / 13.93 / 834.1 |
+
+![epoch, batch size, learning rate별 train/validation RMSE 출력]({{ '/assets/images/2022-03-06-artificial-intelligence-term-project-recommender/rmse-hyperparameter-results.png' | relative_url }})
 
 최종 설정은 Epoch 60, Batch 32, LR 0.01로, train RMSE 0.782, **validation RMSE 0.927**이었습니다.
 

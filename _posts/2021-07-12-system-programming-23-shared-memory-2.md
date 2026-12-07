@@ -67,5 +67,3 @@ int   shmctl(int shmid, int cmd, struct shmid_ds *buf);     // 공유 메모리 
 | `fork_arr` | 공유 메모리에 배열 |
 | `fork_str` | 공유 메모리에 구조체 |
 | `producer.c` / `consumer.c` | 생산자-소비자 |
-
-예제 코드는 슬라이드 그림이라 옮기지 못했습니다.

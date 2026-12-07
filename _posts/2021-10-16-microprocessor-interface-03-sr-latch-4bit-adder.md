@@ -26,6 +26,8 @@ endmodule
 - 테스트벤치에서는 `SR_latch m1(q, qbar, ~set, ~reset);`처럼 active-high 입력을 반전해 연결했습니다. 입력은 `set=0, reset=0` → `#5 reset=1` → `#5 reset=0` → `#5 set=1` 순서로 바꾸고 `$monitor`로 출력했습니다.
 - 파형에서 처음에는 q/qbar가 미정(빨간선)이었다가, reset=1이 되는 5ps에 q=0, qbar=1로 확정되었습니다. reset을 내려도 상태가 유지되었고, set=1이 되는 15ps에 q=1, qbar=0으로 바뀌었습니다. 게이트만으로 만든 회로가 상태를 기억하는 것을 확인했습니다.
 
+![S-R latch 시뮬레이션 파형. 5ps에 reset으로 q=0, 15ps에 set으로 q=1]({{ '/assets/images/2021-10-16-microprocessor-interface-03-sr-latch-4bit-adder/sr-latch-waveform.png' | relative_url }})
+
 ## 2. 4bit adder with carry (데이터플로우)
 
 연결 연산자로 캐리와 합을 한 번에 받는 한 줄짜리 데이터플로우 설계입니다.
@@ -46,6 +48,8 @@ assign {cout, sum} = a + b + cin;
 
 파형에서 sum은 `0000 → 1111 → 0000 → 0000 → 1000`, cout은 세 번째와 네 번째 구간에서 1로, 기대값과 일치했습니다.
 
+![add4_carry 시뮬레이션 파형]({{ '/assets/images/2021-10-16-microprocessor-interface-03-sr-latch-4bit-adder/add4-carry-waveform.png' | relative_url }})
+
 ## 3. full_adder_4bit (구조적 설계)
 
 1bit 전가산기를 먼저 만들고, 4개를 캐리 `c1, c2, c3`로 이어 리플 캐리 가산기를 구성했습니다.
@@ -62,6 +66,8 @@ full_adder FA3(a[3],b[3],c3,sum[3],cout);
 
 테스트벤치는 2절과 같은 입력 시퀀스를 썼고, 파형 결과도 2절과 같았습니다(마지막 구간 a=0110, b=0001, cin=1 → sum=1000, cout=0).
 
+![full_adder_4bit 시뮬레이션 파형. add4_carry와 같은 결과]({{ '/assets/images/2021-10-16-microprocessor-interface-03-sr-latch-4bit-adder/full-adder-4bit-waveform.png' | relative_url }})
+
 ## 4. 정리
 
-같은 4bit 덧셈을 데이터플로우(`assign`)와 구조적(전가산기 인스턴스) 두 방식으로 구현해 결과가 같음을 확인했고, 게이트 수준 래치에서 상태 유지(메모리) 동작을 시뮬레이션으로 확인했습니다. 코드와 파형은 보고서에 스크린샷으로 들어 있어 파형 그림은 옮기지 못했습니다.
+같은 4bit 덧셈을 데이터플로우(`assign`)와 구조적(전가산기 인스턴스) 두 방식으로 구현해 결과가 같음을 확인했고, 게이트 수준 래치에서 상태 유지(메모리) 동작을 시뮬레이션으로 확인했습니다.

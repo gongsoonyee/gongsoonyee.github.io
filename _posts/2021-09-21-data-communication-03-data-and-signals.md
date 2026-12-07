@@ -2,7 +2,7 @@
 layout: post
 title: "[데이타통신공학] 3차_Data and Signals"
 date: 2021-09-21 09:00:00 +0900
-description: "데이타통신공학 3차. 아날로그·디지털 신호, sine wave의 세 파라미터와 Fourier 분석, baseband/broadband 전송, 전송 손상, Nyquist·Shannon 데이터율 한계와 성능 지표를 정리했습니다."
+description: "데이타통신공학 3차. 아날로그·디지털 신호, sine wave의 세 파라미터와 Fourier 분석, baseband/broadband 전송, 전송 손상, Nyquist·Shannon 데이터율 한계와 성능 지표를 정리하고, Chapter 2·3 연습문제 풀이를 담았습니다."
 categories: [ Study ]
 tags: [ 대학교, 네트워크 ]
 math: true
@@ -84,7 +84,7 @@ $$\text{dB} = 10\log_{10}\frac{P_2}{P_1}$$
 - Nyquist 식에서 레벨 수를 늘리면 데이터율은 올라가지만 수신 측의 판정 신뢰성은 떨어질 수 있습니다.
 - 실제로는 두 식을 함께 씁니다. Shannon 식이 상한을 알려 주고, Nyquist 식으로 필요한 신호 레벨 수를 정합니다.
 
-> 강의자료에는 Shannon capacity가 1944년으로 되어 있지만, Shannon의 논문은 1948년에 발표되었습니다. 또 두 식은 슬라이드에서 이미지라 교재의 표준식으로 적었습니다.
+> 강의자료에는 Shannon capacity가 1944년으로 되어 있지만, Shannon의 논문은 1948년에 발표되었습니다.
 
 ## 6. 성능 지표
 
@@ -93,3 +93,36 @@ $$\text{dB} = 10\log_{10}\frac{P_2}{P_1}$$
 - **Latency** = propagation time + transmission time + queueing time + processing delay
 - **Bandwidth-delay product**는 링크를 가득 채울 수 있는 비트 수입니다.
 - **Jitter**는 패킷마다 지연이 다를 때(예: 20 ms, 45 ms, 40 ms) 생기며, 오디오·비디오 같은 실시간 응용에서 문제가 됩니다.
+
+## 7. 과제: Chapter 2, 3 연습문제
+
+Chapter 2(프로토콜 계층)와 Chapter 3(데이터와 신호)의 교재 연습문제를 손으로 풀었습니다.
+
+### 7.1 Chapter 2
+
+- **P2-4 효율**: 5계층이 각각 10바이트 헤더를 붙이면 100바이트 메시지에 대해 실제로 보내는 양은 100 + 5 × 10 = 150바이트이고, 효율은 100/150 ≈ **66.67%**입니다.
+- **P2-6, P2-7 계층 매칭**: 경로 결정은 network 계층, 최종 사용자에게 서비스를 주는 것은 application 계층, 사용자 데이터그램을 만드는 것은 transport 계층, 프레임을 다루는 것은 data link 계층, 비트를 전기 신호로 바꾸는 것은 physical 계층입니다. P2-6 b)의 "전송 매체와의 연결"은 presentation 계층이라고 적었는데, 이것은 physical 계층의 일이라 고쳐야 할 부분입니다.
+- **P2-8**: IP가 transport 계층 패킷을 꺼낼 때는 헤더의 프로토콜 필드를 보고 어느 상위 프로토콜로 넘길지 정합니다.
+- **P2-9**: data link 계층에 프로토콜이 L1, L2, L3 세 개 있으면, 송신 측에서는 IP 하나가 세 프로토콜 중 하나로 갈라지고(demultiplexing) 수신 측에서는 세 프로토콜에서 IP 하나로 모이므로(multiplexing), 이 계층에서는 다른 계층과 반대 방향이 됩니다.
+
+### 7.2 신호와 스펙트럼
+
+P3-5는 대역폭 2000Hz인 주기 복합 신호가 사인파 두 개(100Hz·20V, 그리고 5V)로 이루어진 경우입니다. 최고 주파수는 100 + 2000 = 2100Hz이므로 주파수 영역에서는 100Hz에 20V, 2100Hz에 5V인 막대 두 개가 됩니다. P3-13은 10–30kHz의 연속 주파수를 갖는 비주기 신호(양 끝 10V, 20kHz에서 30V)라 막대 대신 면적으로 그렸습니다.
+
+![대역폭 2000Hz 주기 복합 신호의 주파수 영역 그림: 100Hz에 20V, 2100Hz에 5V 막대]({{ '/assets/images/2021-09-21-data-communication-03-data-and-signals/hw-p3-5-periodic-spectrum.jpg' | relative_url }})
+
+![10–30kHz 비주기 복합 신호의 주파수 영역 그림: 양 끝 10V, 20kHz에서 30V인 연속 스펙트럼]({{ '/assets/images/2021-09-21-data-communication-03-data-and-signals/hw-p3-13-nonperiodic-spectrum.jpg' | relative_url }})
+
+### 7.3 bit rate, SNR, 채널 용량
+
+| 문제 | 조건 | 답 |
+|---|---|---|
+| P3-7 | 1비트가 0.001s / 2ms, 10비트가 20µs | 1kbps / 0.5kbps / 500kbps |
+| P3-8 | 1000bps로 10비트, 8비트 문자 1개, 문자 10만 개 | 0.01s / 8ms / 800s |
+| P3-24 | 1200 × 1000 화소, 화소당 1024색 | $$\log_2 1024 = 10$$비트 × $$1.2 \times 10^6$$ = $$1.2 \times 10^7$$비트 |
+| P3-25 | 신호 200mW, 장치 10개 각각 잡음 2µW | SNR = $$200 \times 10^{-3} / (20 \times 10^{-6}) = 10^4$$, 40dB |
+| P3-29 | 대역폭 4kHz로 100kbps | $$C \approx \frac{1}{3}B \cdot \text{SNR}_{dB}$$에서 SNR<sub>dB</sub> = 75dB, SNR = $$10^{7.5} \approx 31{,}622{,}776$$ |
+| P3-27 | (20kHz, 40dB), (200kHz, 4dB), (1MHz, 20dB) | 약 267kbps, 267kbps, 6.67Mbps |
+| P3-31 | 전파 속도 $$2 \times 10^8$$m/s에서 1, 10, 100Mbps | 비트 길이 200m, 20m, 2m |
+
+P3-27과 P3-29는 SNR이 충분히 클 때 $$\log_2(1+\text{SNR}) \approx \text{SNR}_{dB}/3$$으로 근사한 Shannon 식을 썼습니다. P3-27의 앞 두 경우는 대역폭이 10배 차이 나는데 SNR<sub>dB</sub>가 정확히 10분의 1이라 용량이 같게 나옵니다.

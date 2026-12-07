@@ -277,7 +277,7 @@ SNMP는 요청/응답 모드와, 장치가 먼저 알리는 trap 모드로 동�
 | `<lock>`, `<unlock>` | 다른 NETCONF, SNMP, CLI 명령이 끼어들지 못하게 설정 저장소 잠금/해제 |
 | `<create-subscription>`, `<notification>` | 장치 이벤트 알림 구독 |
 
-슬라이드의 RPC 예시는 Ethernet 0/0 인터페이스의 MTU를 1500으로 바꾸는 `<edit-config>` 메시지였는데, XML 본문은 그림이라 옮기지 못했습니다.
+슬라이드의 RPC 예시는 Ethernet 0/0 인터페이스의 MTU를 1500으로 바꾸는 `<edit-config>` 메시지입니다.
 
 **YANG**은 NETCONF 관리 데이터의 구조, 문법, 의미를 정하는 데이터 모델링 언어입니다. SMI처럼 내장 데이터 타입이 있고, YANG 기술에서 장치와 능력을 설명하는 XML 문서를 생성할 수 있으며, 유효한 설정이 만족해야 할 제약을 표현해 NETCONF 설정의 정확성과 일관성을 보장합니다.
 

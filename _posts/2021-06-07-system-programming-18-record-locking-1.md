@@ -2,7 +2,7 @@
 layout: post
 title: "[시스템프로그래밍] 18차_Record Locking (1)"
 date: 2021-06-07 13:00:00 +0900
-description: "시스템프로그래밍 18차. Mini Shell 과제의 조건, mkfifo로 만드는 named pipe(FIFO)와 open 블로킹, 익명 파이프 단원 요약, 그리고 record locking이 필요한 이유를 정리했습니다."
+description: "시스템프로그래밍 18차. Mini Shell 과제의 조건과 구현(strtok 파싱, cd·exit, fork·execvp·wait), mkfifo로 만드는 named pipe(FIFO)와 open 블로킹, 익명 파이프 단원 요약, 그리고 record locking이 필요한 이유를 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 리눅스, C ]
 ---
@@ -16,6 +16,32 @@ tags: [ 대학교, 리눅스, C ]
 - skeleton 코드를 수정하되, 채점을 위해 함수 인터페이스(인자, 반환형)는 바꾸지 않습니다. 함수 내부 자료구조는 자유입니다.
 - 버퍼 크기는 고정으로 가정하고 예외 상황은 고려하지 않습니다: 입력 최대 100바이트, 인자 최대 5개, 인자당 최대 20바이트
 - pipe 명령은 구현하지 않아도 됩니다(다음 과제가 될 수 있음).
+
+과제(5월 23일 마감)의 뼈대는 무한 루프 안에서 (1) 입력을 문자열로 받고 (2) 명령과 인자로 쪼갠 뒤 (3) 실행하는 구조입니다. `main()`과 `user_in()`은 주어졌고, 제가 채운 것은 (2)의 `parse_cmd()`와 (3)의 `execute_cmd()`입니다.
+
+- `user_in()`: `Command> ` 프롬프트를 띄우고 `getchar()`로 한 글자씩 `in_buf`에 모읍니다. `\n`을 만나면 `\0`으로 바꿔 끝내고 `parse_cmd()`를 부르며, Ctrl+D(EOF)면 `EOF`를 돌려줘 셸이 끝납니다.
+- `parse_cmd()`: 인자는 공백으로 구분된다고 했으므로 `strtok(in_buf, " ")`으로 잘라 `parse_args[i]`에 차례로 복사했습니다.
+- `execute_cmd()`: `exit`이면 셸을 끝내고, `cd`는 자식 프로세스에서 바꾸면 셸 자신의 디렉터리가 그대로이므로 셸 프로세스에서 `chdir()`을 직접 부릅니다. 나머지 명령은 `fork()` 후 자식에서 `execvp()`로 실행하고 부모는 `wait()`로 기다립니다.
+
+```c
+char *temp[MAX_NUM_ARGS+1];
+for(i=0;i<MAX_NUM_ARGS;i++){
+	if(strlen(parse_args[i])==0) break;
+	temp[i]=parse_args[i];
+}
+temp[i]=NULL;                 /* execvp의 인자 배열은 NULL로 끝나야 함 */
+
+pid_t pid = fork();
+if (pid<0){
+	printf("ERROR : error during fork\n"); exit(0);
+} else if(pid==0){
+	execvp(temp[0],temp);     /* PATH에서 명령을 찾아 실행 */
+	exit(1);                  /* exec가 실패했을 때만 여기에 옴 */
+}
+wait(NULL);
+```
+
+`parse_args`는 `char [5][20]` 2차원 배열이라 `execvp`에 바로 넘길 수 없어서, 각 줄을 가리키는 포인터 배열 `temp`를 따로 만들었습니다. 슬라이드의 `main()`은 `while(num_args = user_in() != EOF)`처럼 괄호가 빠져 있어 `num_args`에 비교 결과(0 또는 1)가 들어가므로, 제 코드에서는 `while((num_args = user_in()) != EOF)`로 고쳐 썼습니다. 채점은 이 셸로 서로 다른 명령 10개를 실행해 보는 방식이었습니다.
 
 ## 2. Named Pipe (FIFO)
 

@@ -19,6 +19,6 @@ image: assets/images/baekjoon/baekjoon-logo.png
 - **재오픈 예정일:** 2026년 11월 20일(금)
 - **서비스 주소:** [https://www.acmicpc.net/](https://www.acmicpc.net/)
 
-지난 4월 서비스 종료 소식을 접하고 아쉬운 마음에 글을 남겼었는데, 다시 돌아온다는 소식을 들으니 반갑다.
+지난 4월 서비스 종료 소식을 접하고 아쉬운 마음에 글을 남겼었는데, 다시 돌아온다는 소식을 들으니 반갑습니다. 2024년 2월에 solved.ac Grand Arena Party × NEXON에 참가해 Python으로 퍼즐 문제를 풀던 기억도 떠오릅니다.
 
 **BOJ is Back!**

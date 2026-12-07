@@ -32,7 +32,7 @@ RS-232C는 모뎀 동작을 제어하기 위한 25핀 인터페이스입니다. 
 | 비동기 | 키보드처럼 데이터가 불규칙하게 발생해 선로가 오래 IDLE 상태로 있음. 수신기가 문자마다 다시 동기화해야 하므로 데이터를 START/STOP 비트로 감쌈. 110, 300, 1200, 4800, 9600, 19200 bps 등 저속 |
 | 동기 | 큰 블록을 8비트 요소 사이의 지연 없이 고속으로 전송. synch, start frame, end frame 문자가 필요 |
 
-**USART**(Universal Synchronous/Asynchronous Receiver Transmitter)는 UART나 USRT로 프로그래밍할 수 있는 장치로, Intel 8251A가 예입니다. 8251A의 구조와 설계 계층, 응용 칩 예시 등은 그림 슬라이드라 옮기지 못했습니다.
+**USART**(Universal Synchronous/Asynchronous Receiver Transmitter)는 UART나 USRT로 프로그래밍할 수 있는 장치로, Intel 8251A가 예입니다.
 
 ## 2. UART 구조
 
@@ -137,9 +137,12 @@ always #1 sysclk = ~sysclk;
 ## 7. 시뮬레이션 결과
 
 - **송신기**: `TDR=11000101`을 로드한 뒤 `state`가 01 → 10으로 바뀌고, `bct`가 0001~1001로 증가하면서 TSR이 매 비트 오른쪽으로 시프트(앞쪽에 1이 채워짐)되었습니다. TxD로 스타트 비트와 데이터 비트가 순서대로 나갔고, 전송이 끝나면 다시 반복 송신했습니다.
+
+![UART 송신기 시뮬레이션 파형. bct가 증가하며 TSR이 오른쪽으로 시프트되고 TxD로 비트가 나감]({{ '/assets/images/2021-11-27-microprocessor-interface-09-uart/uart-transmitter-waveform.png' | relative_url }})
+
 - **수신기**: RSR이 `1xxxxxxx → 01xxxxxx → … → 01111001`로 채워지고, 수신 완료 시 **RDR = 01111001**이 로드되었습니다. 보낸 데이터와 일치하며, `setOE`와 `setFE`는 0이었습니다.
 
-파형은 보고서에 스크린샷으로만 있어 그림은 옮기지 못했습니다.
+![UART 수신기 시뮬레이션 파형. RSR이 한 비트씩 채워지고 수신 완료 시 RDR = 01111001]({{ '/assets/images/2021-11-27-microprocessor-interface-09-uart/uart-receiver-waveform.png' | relative_url }})
 
 ## 8. 정리
 

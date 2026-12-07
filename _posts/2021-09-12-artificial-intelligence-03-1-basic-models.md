@@ -20,8 +20,6 @@ math: true
 | Unsupervised Learning | 정답 없이 데이터의 구조를 찾음 |
 | Reinforcement Learning | 환경과 상호작용하며 보상을 최대화 |
 
-이 부분 슬라이드는 대부분 그림이라 제목 외에는 옮기지 못했습니다.
-
 ## 2. Linear Regression
 
 수치를 예측하는 고전 통계 기법(1805년부터 쓰임)입니다. 입력도 출력도 수치이고, 예로 광고비로 매출을 예측하는 문제를 들었습니다.
@@ -104,7 +102,7 @@ for e = 1 to n_epoch:
 
 ## 7. 실습: 논리 AND
 
-$$y = x_1 \text{ AND } x_2$$ 진리표(00→0, 01→0, 10→0, 11→1)로 데이터 준비 → 모델 → 학습 → 테스트 순서의 Python 코드를 따라갔습니다. 코드는 슬라이드 이미지라 옮기지 못했습니다. 과제에 필요한 numpy 사용법(리스트로 초기화, 내적, 덧셈, 스칼라 곱, $$N(0, 1)$$ 랜덤 초기화)도 함께 소개했습니다.
+$$y = x_1 \text{ AND } x_2$$ 진리표(00→0, 01→0, 10→0, 11→1)로 데이터 준비 → 모델 → 학습 → 테스트 순서의 Python 코드를 따라갔습니다. 과제에 필요한 numpy 사용법(리스트로 초기화, 내적, 덧셈, 스칼라 곱, $$N(0, 1)$$ 랜덤 초기화)도 함께 소개했습니다.
 
 ## 8. 과제1: Boolean 연산자 Logistic Regression
 
@@ -146,6 +144,8 @@ model.w[0] -= lr*dw0/m; model.w[1] -= lr*dw1/m; model.b -= lr*db/m
 | AND | learning rate가 클수록 cost가 빨리 0에 수렴. lr=10에서 (1,1) 예측 ≈ 0.9997, 나머지 ≈ 0 |
 | OR | 마찬가지로 빠르게 수렴. lr=10에서 (0,0) ≈ 0.0002, 나머지 ≈ 0.9999 |
 | XOR | lr 0.01~1은 cost가 약 0.69에서 멈추고 예측이 모두 ≈ 0.5. lr=10은 cost ≈ 1.8에서 정체 |
+
+![AND(그래프 제목은 Add로 잘못 씀), OR, XOR의 learning rate별 cost 곡선]({{ '/assets/images/2021-09-12-artificial-intelligence-03-1-basic-models/logic-gate-loss-curves.png' | relative_url }})
 
 > 예측값을 출력하는 코드에는 입력이 (0,0), (1,0), (1,0), (1,1)로 들어가 있어 (1,0)이 두 번 확인되고 (0,1)은 확인되지 않았습니다.
 

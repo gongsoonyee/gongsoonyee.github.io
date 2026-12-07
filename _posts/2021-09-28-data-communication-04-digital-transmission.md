@@ -2,7 +2,7 @@
 layout: post
 title: "[데이타통신공학] 4차_Digital Transmission"
 date: 2021-09-28 09:00:00 +0900
-description: "데이타통신공학 4차. line coding의 특성과 여러 방식(NRZ, Manchester, AMI, 2B1Q, 8B6T, MLT-3 등), 4B/5B block coding, B8ZS·HDB3 scrambling, PCM과 직렬/병렬 전송 모드를 정리했습니다."
+description: "데이타통신공학 4차. line coding의 특성과 여러 방식(NRZ, Manchester, AMI, 2B1Q, 8B6T, MLT-3 등), 4B/5B block coding, B8ZS·HDB3 scrambling, PCM과 직렬/병렬 전송 모드를 정리하고, Chapter 4 연습문제(line coding 파형, 신호 변화 수) 풀이를 담았습니다."
 categories: [ Study ]
 tags: [ 대학교, 네트워크 ]
 math: true
@@ -93,10 +93,44 @@ PCM은 아날로그 신호를 디지털 **데이터**로 바꿉니다(디지털 
 
 ### 6.2 Delta Modulation
 
-변조·복조 과정과 구성 요소가 그림으로만 제시되어 세부 내용은 옮기지 못했습니다.
+PCM이 표본마다 여러 비트를 쓰는 것과 달리, DM은 표본마다 **1비트**만 보냅니다. 변조기는 입력 아날로그 신호를 직전까지 만든 계단 모양 근사 신호와 비교해, 입력이 더 크면 1을 보내고 계단을 δ만큼 올리고, 작으면 0을 보내고 δ만큼 내립니다. 복조기는 받은 비트열로 같은 계단 신호를 다시 만들고(지연 장치와 누산), 저역 통과 필터로 매끄럽게 해 아날로그 신호를 복원합니다. δ를 신호 변화에 맞춰 바꾸는 방식이 adaptive DM입니다.
 
 ## 7. 전송 모드
 
 - **Parallel**은 클럭마다 여러 비트를, **Serial**은 클럭마다 1비트를 보냅니다. 직렬 전송은 asynchronous, synchronous, isochronous로 나뉩니다.
 - **Asynchronous**: 바이트마다 start bit(0) 1개와 stop bit(1) 1개 이상을 붙이고, 바이트 사이에 gap이 있을 수 있습니다. 바이트 수준에서만 비동기이고 비트 단위로는 동기화되어 있습니다.
 - **Synchronous**: start/stop bit나 gap 없이 비트를 연속으로 보내며, 비트를 바이트로 묶는 것은 수신기의 책임입니다.
+
+## 8. 과제: Chapter 4 연습문제
+
+### 8.1 signal rate (P4-1)
+
+데이터율 1Mbps, c = 1/2일 때 $$S = c \times N \times \frac{1}{r}$$로 r = 1, 1/2, 2, 4/3인 네 경우를 구하면 0.5Mbaud, 1Mbaud, 250kbaud, 375kbaud입니다.
+
+### 8.2 라인 코딩별 신호 변화 횟수 (P4-3, P4-6, P4-8)
+
+8비트 데이터 네 가지(0000 0000, 1111 1111, 0101 0101, 0011 0011)를 직접 파형으로 그리고, 신호 레벨이 바뀐 횟수를 세어 평균으로 대역폭을 가늠하는 문제입니다. 직전 신호는 양(+)이었다고 가정했습니다.
+
+| 방식 | 0000 0000 | 1111 1111 | 0101 0101 | 0011 0011 | 평균 | 대역폭 ∝ |
+|---|---|---|---|---|---|---|
+| NRZ-L | 0 | 0 | 8 | 4 | 3 | $$\frac{3}{8}N$$ |
+| Differential Manchester | 16 | 8 | 12 | 12 | 12 | $$\frac{3}{2}N$$ |
+| MLT-3 | 0 | 8 | 4 | 2 (0001 1000) | 3.5 | $$\frac{7}{16}N$$ |
+
+MLT-3의 네 번째는 0011 0011 대신 0001 1000으로 그려서 평균도 그 값으로 계산했는데, 다른 방식과 같은 0011 0011로 다시 그려야 하는 부분입니다. 차등 맨체스터는 비트마다 가운데 전이가 있어서 변화 횟수가 NRZ-L의 4배이고, MLT-3는 1이 와도 +V → 0 → −V → 0처럼 한 단계씩만 움직여 같은 1111 1111에서도 한 주기가 4비트로 길어집니다. 3.2절의 세 가지 전이 규칙이 대역폭을 줄이는 원리가 여기서 드러납니다.
+
+![차등 맨체스터 방식으로 0000 0000과 1111 1111을 그린 파형: 신호 변화 16번과 8번]({{ '/assets/images/2021-09-28-data-communication-04-digital-transmission/hw-p4-6-differential-manchester.jpg' | relative_url }})
+
+![MLT-3 방식으로 1111 1111, 0101 0101, 0001 1000을 그린 파형: 신호 변화 8번, 4번, 2번]({{ '/assets/images/2021-09-28-data-communication-04-digital-transmission/hw-p4-8-mlt3.jpg' | relative_url }})
+
+### 8.3 표본화와 PCM (P4-15, P4-16, P4-17, P4-19)
+
+| 문제 | 조건 | 답 |
+|---|---|---|
+| P4-15 a | 대역폭 200kHz 저역 통과 신호 | $$f_{max} = 200$$kHz → 400,000 samples/s |
+| P4-15 b | 대역폭 200kHz, 최저 주파수 100kHz인 대역 통과 신호 | $$f_{max} = 300$$kHz → 600,000 samples/s |
+| P4-16 | 200kHz 저역 통과 신호, 양자화 레벨 1024 | $$n_b = 10$$, bit rate = 400k × 10 = 4Mbps, SNR<sub>dB</sub> = 6.02 × 10 + 1.76 = 61.96dB, PCM 최소 대역폭 = 10 × 200kHz = 2MHz |
+| P4-17 | 대역폭 200kHz, 신호 레벨 4 | Nyquist: 2 × 200k × $$\log_2 4$$ = 800kbps |
+| P4-19 | 대역폭 1MHz 기저대역 채널 | NRZ-L($$B = N/2$$) 2Mbps, Manchester($$B = N$$) 1Mbps, MLT-3($$B = N/3$$) 3Mbps, 2B1Q($$B = N/4$$) 4Mbps |
+
+P4-19를 보면 같은 1MHz 채널이라도 라인 코딩에 따라 데이터율이 4배까지 차이 납니다. 맨체스터는 동기화가 쉬운 대신 대역폭을 가장 많이 쓰고, 2B1Q는 신호 하나에 2비트를 실어 가장 적게 씁니다.

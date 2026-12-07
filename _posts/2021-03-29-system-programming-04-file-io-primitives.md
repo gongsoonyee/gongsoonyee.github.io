@@ -2,7 +2,7 @@
 layout: post
 title: "[시스템프로그래밍] 4차_File I/O Primitives"
 date: 2021-03-29 13:00:00 +0900
-description: "시스템프로그래밍 4차. 파일 접근 system call인 open, creat, close, read, write의 원형과 반환값, 파일 디스크립터의 의미를 정리하고, 버퍼 없는 cat과 ls, cp를 직접 구현한 실습 3을 담았습니다."
+description: "시스템프로그래밍 4차. 파일 접근 system call인 open, creat, close, read, write의 원형과 반환값, 파일 디스크립터의 의미를 정리하고, 버퍼 없는 cat과 ls, cp를 직접 구현한 실습 3과 lseek으로 고정 길이 레코드를 다루는 과제 #1 Hotel Frontdesk 구현을 담았습니다."
 categories: [ Study ]
 tags: [ 대학교, 리눅스, C ]
 ---
@@ -79,4 +79,33 @@ ssize_t write(int fd, void *buf, size_t count);
 - **ls**: 지정한 디렉터리의 내용을 출력. 원래 ls는 인자가 없으면 현재 디렉터리를 보여 주지만, 이번 구현은 디렉터리를 지정했을 때만 동작하도록 함
 - **cp**: 파일 복사
 
-구현 코드는 슬라이드 그림으로만 남아 있어 옮기지 못했습니다.
+## 7. 과제 #1: Hotel Frontdesk
+
+이번 주에 나온 첫 과제(4월 4일 마감)는 `open`, `lseek`, `read`로 호텔 객실 명부를 관리하는 프로그램입니다. `guests` 파일의 n번째 줄이 n호실이고, 각 줄은 이름 20바이트와 `\n`을 합쳐 **21바이트로 고정**되어 있습니다(`NAME_LEN_MAX 21`, `NUM_ROOMS 10`). 줄 길이가 고정이라 i호실의 위치는 `(i - 1) * NAME_LEN_MAX`로 바로 계산되고, `lseek(fd, offset, SEEK_SET)`으로 그 자리로 옮긴 뒤 21바이트를 읽으면 됩니다. 빈 방은 공백으로 채운 줄입니다.
+
+뼈대 코드에는 `print_guests()`만 들어 있고, 세 함수를 직접 채웠습니다.
+
+| 함수 | 동작 | 반환 |
+|---|---|---|
+| `check_vacancies()` | 1–10호실을 차례로 읽어 첫 글자가 공백인 방을 셈 | 가장 작은 빈 방 번호, 빈 방이 없으면 0 |
+| `checkin_guest(name, room)` | 해당 방이 비어 있으면 이름을 20자까지 공백으로 채워 기록 | 성공 0, 이미 투숙 중이거나 없는 방이면 -1 |
+| `checkout_guest(name)` | 이름이 같은 줄을 찾아 공백 줄로 바꿈 | 비워진 방 번호, 없으면 -1 |
+
+`check_vacancies()`의 핵심은 다음과 같습니다.
+
+```c
+for(i=1;i<=NUM_ROOMS;i++){
+	offset=(i-1)*NAME_LEN_MAX;
+	if(lseek(fd,offset,SEEK_SET)==-1){
+		printf("failed to seek position\n"); exit(0);
+	}
+	if((nread=read(fd,namebuf,NAME_LEN_MAX))>0){
+		if(namebuf[0]==' '){
+			++number_of_empty_room;
+			if(result==-1) result=i;   /* 처음 만난 빈 방이 가장 작은 번호 */
+		}
+	}
+}
+```
+
+체크인과 체크아웃은 줄을 하나씩 읽으면서 바꿀 줄만 새 내용으로 바꿔 `temp.txt`에 다시 쓰고, 끝나면 `remove(FILE_NAME)`과 `rename("temp.txt", FILE_NAME)`으로 원래 파일을 교체하는 방식으로 짰습니다. 체크아웃에서는 찾는 이름도 똑같이 공백과 `\n`을 붙여 21바이트로 만든 뒤 `strcmp`로 줄 전체를 비교했습니다. 해당 줄 위치로 `lseek`한 다음 `write`로 21바이트만 덮어쓰면 임시 파일 없이도 됐을 텐데, 이번에는 임시 파일로 통째로 다시 쓰는 쪽을 택했습니다. 채점은 방 수와 내용을 바꾼 여러 목록으로 함수마다 10번씩, 모두 30번 호출해 본다고 해서 줄 길이 21바이트를 깨지 않는 데 신경을 썼습니다.

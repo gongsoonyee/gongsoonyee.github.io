@@ -70,4 +70,4 @@ Softmax 출력은 모든 원소가 0 이상이고 합이 1이므로 categorical(
 - `nn.Sequential`: 생성자에 넘긴 순서대로 모듈을 연결합니다.
 - `nn.ModuleList`: 서브모듈을 리스트로 보관합니다. 인덱싱이 되고, 안에 든 모듈이 모든 Module 메서드에 제대로 등록됩니다.
 
-이어서 MNIST에서 층 수(2, 3, 4, 5)에 따른 정확도를 그래프로 그리는 DNN 과제가 나왔습니다(힌트: `self.l_layers = ModuleList(self.l_layers)`). 이 과제의 제출물은 남아 있지 않아 따로 정리하지 않았습니다.
+이어서 MNIST에서 층 수(2, 3, 4, 5)에 따른 정확도를 그래프로 그리는 DNN 과제가 나왔습니다(힌트: `self.l_layers = ModuleList(self.l_layers)`).

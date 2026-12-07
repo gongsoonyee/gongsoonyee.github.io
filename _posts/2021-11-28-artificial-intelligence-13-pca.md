@@ -26,7 +26,7 @@ d차원 데이터를 정보 손실을 최소화하면서 r < d차원으로 요�
 - **분산**: 한 차원에서 값들이 평균으로부터 얼마나 퍼져 있는지
 - **공분산**: 두 차원이 각자의 평균에 대해 함께 어떻게 변하는지. 양수면 함께 증가·감소하고, 음수면 하나가 늘 때 다른 하나는 줄어듭니다. 자기 자신과의 공분산은 분산입니다.
 
-PCA는 이 차원 간 관계를 이용해 사영 방향을 찾습니다. 공분산 행렬로 방향을 구하는 구체적인 계산은 슬라이드에 텍스트로 남아 있지 않아 옮기지 못했습니다.
+PCA는 이 차원 간 관계를 이용해 사영 방향을 찾습니다.
 
 ## 4. PCA의 한계와 t-SNE
 
@@ -48,9 +48,32 @@ PCA는 선형 사영이라 비선형 구조를 잘 잡지 못합니다. 이럴 �
 2. **은닉층 결과 수집**: 배치마다 나온 결과를 리스트에 모은 뒤 `torch.cat`으로 하나의 Tensor로 합쳤습니다.
 3. **차원 축소와 시각화**: PCA와 t-SNE를 수행하는 함수, 그 결과를 `sns.scatterplot`으로 그리는 함수를 만들고, 입력 $$a_0$$부터 $$z_1, a_1, \dots, z_4, a_4$$까지 층마다 두 방법의 2차원 산점도를 그렸습니다.
 
-층 크기 같은 구체적인 코드는 보고서에 스크린샷으로만 들어 있어 옮기지 못했습니다.
+모델은 예시보다 은닉층을 늘린 784-512-256-128-64-10 구조로, 은닉층은 ReLU, 출력은 LogSoftmax입니다.
+
+```python
+self.fc1 = nn.Linear(28*28, 512)
+self.fc2 = nn.Linear(512, 256)
+self.fc3 = nn.Linear(256, 128)
+self.fc4 = nn.Linear(128, 64)
+self.fc5 = nn.Linear(64, 10)
+
+def forward(self, x):
+    a0 = x.view(-1, self.in_dim)
+    z1 = self.fc1(a0); a1 = self.relu(z1)
+    z2 = self.fc2(a1); a2 = self.relu(z2)
+    z3 = self.fc3(a2); a3 = self.relu(z3)
+    z4 = self.fc4(a3); a4 = self.relu(z4)
+    logit = self.fc5(a4)
+    return a0, z1, a1, z2, a2, z3, a3, z4, a4, logit
+```
+
+차원 축소는 둘 다 2차원으로 했고, PCA는 `PCA(n_components=2)`, t-SNE는 `TSNE(n_components=2, perplexity=40, n_iter=300)`을 썼습니다. 결과는 `plt.subplot`으로 층마다 PCA와 t-SNE를 한 줄에 나란히 그렸습니다.
 
 ### 결과
+
+![입력 a0와 z1, a1, z2, a2의 PCA(왼쪽)와 t-SNE(오른쪽) 산점도]({{ '/assets/images/2021-11-28-artificial-intelligence-13-pca/mlp-pca-tsne-a0-a2.jpg' | relative_url }})
+
+![z3, a3, z4, a4의 PCA(왼쪽)와 t-SNE(오른쪽) 산점도]({{ '/assets/images/2021-11-28-artificial-intelligence-13-pca/mlp-pca-tsne-z3-a4.jpg' | relative_url }})
 
 - 은닉층을 지날수록 숫자 클래스가 점점 뚜렷하게 나뉘었습니다.
 - 군집이 직관적으로 더 잘 드러난 쪽은 t-SNE였지만, 계산 시간은 PCA보다 오래 걸렸습니다.

@@ -23,6 +23,8 @@ tags: [ 대학교, 로보틱스, Python ]
 
 수강 후기를 보고 두 가지에 끌려 신청했습니다. **직접 짠 코드로 MINDSTORMS EV3가 움직이는 것**을 볼 수 있다는 점, 그리고 대면 수업이라 팀원·다른 팀과 직접 소통할 수 있다는 점입니다.
 
+![한 학기 동안 개조해 쓴 EV3 차체. 앞쪽에 초음파 센서, 아래쪽에 컬러 센서 두 개를 달았습니다]({{ '/assets/images/2022-10-04-embedded-software-design-05-retrospective/ev3-car.jpg' | relative_url }})
+
 기대한 대로 EV3로 배울 수 있었고, 라인 트레이서 → 자율주행차 → 군집 주행처럼 문제를 단계별로 나눠 차례로 풀어 가는 과정이 재미있었습니다. 수업이 끝나고 나니 이 세 가지 말고 다른 문제도 EV3로 풀어 보고 싶어졌습니다.
 
 ## 2. 가장 어려웠던 점: PBL2
@@ -36,6 +38,21 @@ tags: [ 대학교, 로보틱스, Python ]
 
 - **회전 파라미터** → 먼저 각도를 틀고, **초록색이 인식될 때까지 계속 직진**하도록 바꿨습니다. 정해진 각도·시간 대신 센서 조건으로 동작을 끝내는 방식입니다.
 - **색 인식 오류** → 팀원의 제안으로, **아주 짧은 거리를 이동한 뒤 다시 측정해서 같은 색이 나올 때만** 그 색으로 인정했습니다. 오인식이 크게 줄었습니다.
+
+```python
+# 회전 파라미터: 각도를 튼 뒤 반사광이 30 이상이 될 때까지 직진
+robot.turn(obstacle_flag * 80)
+robot.straight(110)
+while right_line_sensor.reflection() < 30:
+    robot.drive(70, 0)
+robot.turn(obstacle_flag * 60 * (-1))
+
+# 색 인식 오류: 11mm 더 간 뒤 같은 색이면 인정
+if left_line_sensor.color() == Color.BLUE:
+    robot.straight(11)
+    if left_line_sensor.color() == Color.BLUE:
+        mbox.send('BLUE')        # PBL3에서는 뒤차에도 알림
+```
 
 ## 4. 좋았던 점과 아쉬웠던 점
 

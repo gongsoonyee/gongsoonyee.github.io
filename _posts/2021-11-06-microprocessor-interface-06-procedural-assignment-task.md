@@ -9,7 +9,7 @@ tags: [ 대학교, Verilog ]
 
 2021년 11월 6일 · @gongsoonyee
 
-과제6은 교재 7.11 Exercises 1, 2, 3, 4, 6, 17(behavioral modeling)과 8.5 Exercises 1, 2, 4, 5(function, task)를 손으로 풀어 제출한 과제입니다. 문제지 원문은 남아 있지 않아 문제 내용은 답안에서 추론했습니다.
+과제6은 교재 7.11 Exercises 1, 2, 3, 4, 6, 17(behavioral modeling)과 8.5 Exercises 1, 2, 4, 5(function, task)를 손으로 풀어 제출한 과제입니다.
 
 ## 1. 클럭 신호 만들기 (7.11-Q1, Q2)
 
@@ -25,7 +25,7 @@ initial #300 $finish;
 
 종료 시각의 숫자는 손글씨에서 `#300`과 `#500` 중 어느 것인지 판독이 애매합니다.
 
-Q2는 high와 low 구간 길이가 다른 클럭입니다(high 30, low 10으로 추론). `always` 안에서 두 지연을 번갈아 씁니다.
+Q2는 high와 low 구간 길이가 다른 클럭입니다(high 30, low 10). `always` 안에서 두 지연을 번갈아 씁니다.
 
 ```verilog
 initial clock = 1'b0;
