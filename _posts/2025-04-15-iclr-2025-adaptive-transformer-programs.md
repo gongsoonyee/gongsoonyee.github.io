@@ -15,5 +15,6 @@ tags: [ 학회, 논문, 연구, 자연어 처리 ]
 |---|---|
 | 학회 | ICLR 2025 |
 | 논문 | Adaptive Transformer Programs: Bridging the Gap Between Performance and Interpretability in Transformers |
+| 저자 | QV. Lai-Dang, T. Kang, S. Son |
 | 역할 | 공동저자 (Co-author) |
 | 날짜 | 2025년 4월 |
