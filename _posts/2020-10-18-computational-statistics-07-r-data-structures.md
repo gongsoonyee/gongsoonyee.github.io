@@ -127,6 +127,8 @@ length(which(x>15.0))  # 60
 
 `Price`는 93개, 평균은 19.50968, 총합은 1814.4이고, 15.0을 넘는 원소는 60개입니다. 평균은 `mean(x)` 대신 `sum(x)/length(x)`로 구했습니다.
 
+![Cars93 Price 벡터의 개수·평균·총합과 15.0 초과 원소 수 R 출력]({{ '/assets/images/2020-10-18-computational-statistics-07-r-data-structures/cars93-price-results.png' | relative_url }})
+
 ```r
 temp <- c(25,17,15,23)
 m <- matrix(temp, nrow=2, byrow=TRUE)
@@ -143,5 +145,7 @@ colnames(m2) <- c("drink","non-drink","sum")
 | smoke | 25 | 17 | 42 |
 | non-smoke | 15 | 23 | 38 |
 | sum | 40 | 40 | 80 |
+
+![합계 행·열을 붙인 음주·흡연 행렬 R 출력]({{ '/assets/images/2020-10-18-computational-statistics-07-r-data-structures/smoke-drink-matrix-sum.png' | relative_url }})
 
 출력은 문제의 그림과 같지만, 합계 40·40과 42·38·80을 손으로 계산해 `rbind`/`cbind`에 넣었습니다. "함수를 이용하여 추가"하라는 조건에 맞추려면 `m2 <- rbind(m, sum=colSums(m))`, `m2 <- cbind(m2, sum=rowSums(m2))`처럼 합계도 함수로 구하는 편이 맞습니다.

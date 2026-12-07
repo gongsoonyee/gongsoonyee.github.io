@@ -84,6 +84,8 @@ f에는 함수 이름을 넣거나 `function(...) { }`로 직접 정의해 넣�
 
 15행 표를 `data.frame(MEDICIN=..., SUBJECT=..., EFFECT=..., PROBLEM=...)`으로 직접 입력한 뒤, `tapply`로 약물별 평균을 구하고 `sort`로 내림차순 정렬했습니다.
 
+![데이터프레임으로 입력한 Results_Table 출력]({{ '/assets/images/2020-10-25-computational-statistics-08-r-data-processing/results-table.png' | relative_url }})
+
 ```r
 tapply(Results_Table$EFFECT,  Results_Table$MEDICIN, mean)
 tapply(Results_Table$PROBLEM, Results_Table$MEDICIN, mean)
@@ -99,3 +101,5 @@ sort(tapply(Results_Table$PROBLEM, Results_Table$MEDICIN, mean), decreasing = TR
 | M3 | 0.390 | 0.454 |
 
 `sort(..., decreasing = TRUE)`의 출력은 M3 0.454, M1 0.396, M2 0.286으로, 평균 문제 발생률이 높은 순서는 M3 > M1 > M2입니다.
+
+![약물별 평균 문제 발생률 내림차순 정렬 R 출력]({{ '/assets/images/2020-10-25-computational-statistics-08-r-data-processing/sort-problem-mean.png' | relative_url }})

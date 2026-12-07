@@ -82,6 +82,10 @@ PROC SGPLOT DATA=SHOES;
 
 결과 그래프는 다음과 같이 나왔습니다.
 
+![SASHELP.HOLIDAY 월별 휴일 수 막대그래프]({{ '/assets/images/2020-09-27-computational-statistics-04-sas-graphs/holidays-by-month-bar.png' | relative_url }})
+
+![SASHELP.SHOES 제품별·지역별 누적 막대그래프]({{ '/assets/images/2020-09-27-computational-statistics-04-sas-graphs/shoes-product-region-stacked-bar.png' | relative_url }})
+
 - 휴일이 가장 많은 달은 **11월(5개)**이고, 그다음은 10월(4개)입니다. 1·5·7·12월이 3개, 2·9월이 2개, 6월이 1개였습니다. 3·4·8월은 막대가 없고, 대신 month가 0인 막대가 1개 있었습니다.
 - SHOES 막대의 전체 높이(빈도)는 Boot·Slipper 52, Sport Shoe·Women's Dress 51, Men's Dress 50, Sandal 49, Men's Casual·Women's Casual 45로, 모두 더하면 SHOES의 395행과 같습니다.
 

@@ -23,6 +23,12 @@ image: assets/images/2025-02-19-icaiic-2025-excellent-paper-award/award.jpg
 | 논문 제목 | Continuous Adversarial Text Representation Learning for Affective Recognition |
 | 저자      | Seungah Son, Andres Saurez, Dongsoo Har (KAIST)                               |
 
+제안한 방법(CARL)으로 학습한 문장 임베딩을 기존 모델들과 비교한 결과입니다. 감정별(기쁨·분노·슬픔) 군집이 더 뚜렷하게 나뉘고, alignment와 uniformity 사이에서도 균형 잡힌 위치에 놓입니다.
+
+![감정 분류 임베딩의 PCA 군집 시각화: 기존 모델과 CARL 비교]({{ '/assets/images/2025-02-19-icaiic-2025-excellent-paper-award/pca-cluster-visualization.png' | relative_url }})
+
+![모델별 alignment-uniformity 그래프 (괄호 안은 감정 분류 정확도)]({{ '/assets/images/2025-02-19-icaiic-2025-excellent-paper-award/alignment-uniformity-plot.png' | relative_url }})
+
 **2. 연구실 공동 논문**
 
 | 항목      | 내용                                                                                            |

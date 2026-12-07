@@ -53,3 +53,5 @@ if (pid == 0) {
 ```
 
 실행해 보면 빈 줄 입력이 무시되고, `ls -l`과 `pwd`는 "waiting for a child ..." → 명령 출력 → "child process complete" 순서로 끝났습니다. `ls -l &`는 "background process"가 먼저 찍힌 뒤 프롬프트가 다시 뜨고, 그 뒤에 `ls`의 출력이 섞여 나왔습니다. 부모가 자식을 기다리지 않기 때문입니다. 마지막으로 `exit`를 입력해 원래 터미널로 돌아왔습니다.
+
+![simple_shell 실행 결과: 빈 줄 입력, ls -l, ls -l &, pwd, exit]({{ '/assets/images/2021-04-01-operating-system-06-simple-shell/simple-shell-run.png' | relative_url }})

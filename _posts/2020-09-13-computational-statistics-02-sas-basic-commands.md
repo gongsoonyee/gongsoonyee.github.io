@@ -126,6 +126,8 @@ RUN;
 
 출력된 WORK.SCORES는 두 파일을 합친 600행이고, NOTE별 인원은 다음과 같습니다.
 
+![WORK.SCORES 출력 결과 앞부분: MAT, TOTAL, NOTE]({{ '/assets/images/2020-09-13-computational-statistics-02-sas-basic-commands/work-scores-output.png' | relative_url }})
+
 | NOTE | 인원 |
 |---|---|
 | GREAT (800점 이상) | 16 |
