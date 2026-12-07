@@ -46,6 +46,8 @@ $$\max_{\Theta}\sum_{(x,y)\in\mathcal{Z}}\sum_{t=1}^{\lvert y\rvert}\log P_{\Phi
 
 $$W = W_0 + \Delta W = W_0 + BA,\quad B\in\mathbb{R}^{d\times r},\ A\in\mathbb{R}^{r\times k},\ r\ll\min(d,k)$$
 
+![LoRA의 재매개변수화: 사전학습 가중치는 고정하고 A, B만 학습 (출처: Hu et al., 2021, Fig. 1)]({{ '/assets/images/2023-08-21-paper-review-lora/lora-reparametrization.png' | relative_url }})
+
 - 순전파는 $$h = W_0x + \Delta Wx = W_0x + BAx$$로, 두 출력 벡터를 좌표별로 더합니다.
 - 학습 중에는 $$W_0$$를 고정하고 $$A$$와 $$B$$만 학습합니다. $$r$$로 학습 파라미터 수를 조절합니다.
 - 초기화는 $$A$$를 랜덤 가우시안, $$B$$를 0으로 두어 학습 시작 시점에 $$BA=0$$이 되게 합니다.
@@ -79,11 +81,17 @@ Transformer에는 self-attention의 $$W_q, W_k, W_v, W_o$$와 MLP의 행렬 2개
 - **NLG**: E2E NLG(BLEU, NIST, METEOR, ROUGE-L, CIDEr)에서 GPT-2 Medium/Large, Prefix-tuning 논문의 설정 기준
 - **GPT-3 175B**: WikiSQL(자연어→SQL), MNLI-m(전제·가설 관계), SAMSum(대화 요약)
 
+![GLUE에서 RoBERTa·DeBERTa에 적용한 LoRA와 다른 적응 방법 비교 (출처: Hu et al., 2021, Table 2)]({{ '/assets/images/2023-08-21-paper-review-lora/glue-results-table.png' | relative_url }})
+
 ## 6. 분석
 
 - **어떤 행렬에 적용할까**: 학습 파라미터를 18M으로 고정했을 때, 한 행렬에 몰아주기보다 여러 행렬에 나눠 적용하는 편이 가장 좋았습니다. $$W_q, W_v$$를 함께 쓰면 작은 rank로도 충분하지만 $$W_q$$만 쓰면 더 큰 $$r$$이 필요합니다.
+
+  ![학습 파라미터 18M 고정 시 LoRA를 적용한 가중치 종류별 성능 (출처: Hu et al., 2021, Table 5)]({{ '/assets/images/2023-08-21-paper-review-lora/weight-type-comparison.png' | relative_url }})
 - **r을 키우면 좋아질까**: $$r$$을 키운다고 더 의미 있는 부분공간을 학습하지는 않습니다.
 - **부분공간 비교**: 같은 사전학습 모델에서 학습한 $$r=8$$과 $$r=64$$의 부분공간을 Grassmann distance 기반 유사도로 비교하면, 상위 singular vector 방향은 크게 겹치고(정규화 유사도 0.5 초과) 나머지 방향은 학습 중 쌓인 랜덤 노이즈에 가깝습니다.
+
+  ![r=8과 r=64로 학습한 부분공간의 정규화 유사도 (출처: Hu et al., 2021, Fig. 3)]({{ '/assets/images/2023-08-21-paper-review-lora/subspace-similarity-r8-r64.png' | relative_url }})
 
 > **Grassmann distance**: 유클리드 거리가 개별 벡터 사이의 직선 거리라면, Grassmann 거리는 두 부분공간 전체의 구조 차이를 잽니다.
 

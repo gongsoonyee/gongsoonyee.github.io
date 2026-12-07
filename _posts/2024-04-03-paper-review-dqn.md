@@ -59,6 +59,8 @@ $$\nabla_{\theta_i} L_i = \mathbb{E}\left[\left(r + \gamma \max_{a'} Q(s',a';\th
 - 매 시점 경험 $$e_t=(s_t,a_t,r_t,s_{t+1})$$를 replay memory $$\mathcal{D}$$(용량 $$N$$)에 저장하고, 무작위로 뽑은 미니배치로 Q-learning 업데이트를 합니다.
 - 타깃은 종료 상태면 $$y_j = r_j$$, 아니면 $$y_j = r_j + \gamma \max_{a'} Q(\phi_{j+1},a';\theta)$$입니다.
 
+![Deep Q-learning with Experience Replay 알고리즘 (출처: Mnih et al., 2013, Algorithm 1)]({{ '/assets/images/2024-04-03-paper-review-dqn/algorithm1-experience-replay.png' | relative_url }})
+
 Experience replay의 장점은 세 가지입니다.
 
 1. 한 경험을 여러 번 쓰므로 **데이터 효율**이 좋아집니다.
@@ -84,13 +86,19 @@ Experience replay의 장점은 세 가지입니다.
 
 **학습 안정성**: 에피소드 평균 보상은 노이즈가 크지만, 고정된 상태 집합에서의 평균 최대 예측 Q값은 매끄럽게 증가합니다. 실험 내내 발산은 없었습니다. 이론적 수렴 보장은 없지만 실제로는 안정적으로 학습된다는 것입니다. 1 epoch는 미니배치 업데이트 50,000회(약 30분)입니다.
 
+![Breakout·Seaquest의 에피소드 평균 보상과 평균 예측 Q값 (출처: Mnih et al., 2013, Fig. 2)]({{ '/assets/images/2024-04-03-paper-review-dqn/training-curves-breakout-seaquest.png' | relative_url }})
+
 **가치함수 시각화(Seaquest)**: 적이 등장하면(A) 가치가 오르고, 어뢰가 명중하기 직전(B) 최고점을 찍고, 적이 사라지면(C) 원래 수준으로 돌아옵니다.
+
+![Seaquest에서 학습된 가치함수와 A·B·C 시점 화면 (출처: Mnih et al., 2013, Fig. 3)]({{ '/assets/images/2024-04-03-paper-review-dqn/seaquest-value-function.png' | relative_url }})
 
 **주 평가**: $$\epsilon=0.05$$인 $$\epsilon$$-greedy 정책의 평균 보상으로 Random, Sarsa(사람이 설계한 특징), Contingency(Sarsa + 에이전트가 제어하는 영역 표현), 인간(약 2시간 플레이 후 중앙값), HNeat Best/Pixel과 비교했습니다.
 
 - DQN은 사전지식을 거의 쓰지 않고도 7개 게임 모두에서 다른 학습 방법을 큰 차이로 앞섰습니다.
 - HNeat와 비교하면 Space Invaders를 제외한 모든 게임에서 DQN의 최고 결과와 평균 결과가 모두 우수했습니다.
 - 인간 전문가를 넘은 게임은 Breakout, Enduro, Pong 3개입니다.
+
+![7개 Atari 게임의 평균 점수 비교 (출처: Mnih et al., 2013, Table 1)]({{ '/assets/images/2024-04-03-paper-review-dqn/atari-results-table.png' | relative_url }})
 
 ## 6. 발표에서 강조한 점
 

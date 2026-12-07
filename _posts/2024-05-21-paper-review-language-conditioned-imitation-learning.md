@@ -65,6 +65,8 @@ $$J=\sum_{i,j} f(X_{ij})\,\left(w_i^\top \tilde w_j + b_i + \tilde b_j - \log X_
 - **Policy Network (policy translation module)**: task embedding $$e$$와 현재 상태 $$r$$을 받아 로봇의 행동을 출력합니다.
 - **Imitation Learning**: 인간 시범 데이터로 학습해, 언어와 그에 맞는 행동을 함께 익힙니다.
 
+![제안 모델 구조: Semantic Model과 Control Model(Policy Translation) (출처: Stepputtis et al., 2020, 원 논문)]({{ '/assets/images/2024-05-21-paper-review-language-conditioned-imitation-learning/model-architecture.png' | relative_url }})
+
 ## 4. 실험
 
 - 시뮬레이션 환경과 실제 로봇 양쪽에서 평가했습니다.

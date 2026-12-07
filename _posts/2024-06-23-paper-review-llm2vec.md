@@ -12,6 +12,8 @@ math: true
 
 **LLM2Vec**은 decoder-only LLM을 텍스트 임베딩 모델로 바꾸는 간단한 비지도 방법입니다. ① 양방향 attention ② Masked Next Token Prediction(MNTP) ③ 비지도 대조학습(SimCSE), 이 세 단계만으로 강력한 텍스트 인코더를 얻습니다.
 
+![LLM2Vec의 세 단계: 양방향 attention, MNTP, 비지도 대조학습 (출처: BehnamGhader et al., 2024, Fig. 1)]({{ '/assets/images/2024-06-23-paper-review-llm2vec/llm2vec-three-steps.png' | relative_url }})
+
 ## 1. 문제 의식
 
 GPT 같은 대규모 decoder-only LLM은 많은 NLP 과제에서 최고 성능을 내지만, **텍스트 인코딩(임베딩)** 과제에서는 여전히 BERT 같은 encoder 기반 모델을 써야 했습니다. 다음 토큰을 예측하도록 학습된 causal attention은 각 토큰이 앞쪽 문맥만 보기 때문에, 문장 전체를 표현하는 벡터를 만들기에는 불리합니다.
@@ -60,13 +62,19 @@ $$s$$는 유사도, $$\lambda$$는 temperature, $$N$$은 질의 $$q$$에 대한 
 
 DeBERTa-v3-large를 기준선으로, Bi attention만 적용 / Bi + MNTP / Bi + MNTP + SimCSE를 비교했습니다.
 
+![단어 수준 과제(chunking, NER, POS) 정확도, 빨간 점선은 DeBERTa-v3-large (출처: 원 논문)]({{ '/assets/images/2024-06-23-paper-review-llm2vec/word-level-results.png' | relative_url }})
+
 - Bi + MNTP는 chunking에서 S-LLaMA +5%, LLaMA-2-7B +4%, Mistral-7B +4% 향상했습니다.
 - SimCSE까지 더하면 단어 수준 성능은 오히려 떨어집니다. SimCSE가 표현을 시퀀스 수준 과제에 맞게 바꾸기 때문으로 해석합니다.
 
 ### 풀링과 시퀀스 수준 과제
 
 - EOS 토큰, mean pooling, weighted mean pooling을 비교했습니다.
+
+  ![풀링 방식별 MTEB 부분집합 점수 (출처: 원 논문)]({{ '/assets/images/2024-06-23-paper-review-llm2vec/pooling-mteb-subset.png' | relative_url }})
 - Echo 임베딩은 입력을 반복해 시퀀스 길이가 두 배가 되므로 추론이 상당히 느립니다. LLM2Vec은 이런 추가 비용이 없습니다.
+
+  ![비지도 설정의 MTEB 결과: LLM2Vec과 Echo 임베딩 비교 (출처: 원 논문)]({{ '/assets/images/2024-06-23-paper-review-llm2vec/unsupervised-mteb-table.png' | relative_url }})
 - 공개 데이터셋으로 **지도 대조학습**까지 하면 성능이 더 좋아져 Gecko에 근접합니다.
 
 ## 정리
