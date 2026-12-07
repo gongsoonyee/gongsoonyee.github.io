@@ -121,6 +121,8 @@ tags: [ 자격증, 교육, SW 교육, 블록 코딩 ]
 
 달려오는 게를 스페이스 키로 점프해서 피하는 게임입니다. 생명과 게임 시간 두 변수를 씁니다.
 
+![게 피하는 고양이 준비 파일의 무대 구성: 벽돌 배경, 고양이, 게, 풍선과 게임 시간 변수 (Scratch 기본 스프라이트, CC BY-SA)]({{ '/assets/images/2023-10-16-sw-coding-instructor-lessons-03-scratch/crab-avoiding-cat-starter-stage.jpg' | relative_url }})
+
 ```text
 [고양이]
 깃발을 클릭했을 때
@@ -151,6 +153,8 @@ tags: [ 자격증, 교육, SW 교육, 블록 코딩 ]
 ## 14차시. 낙서장
 
 펜 블록으로 만드는 그림판입니다. 연필, 색깔 팔레트, 지우개, 도장 스프라이트로 구성됩니다.
+
+![낙서장 준비 파일의 무대 구성: 색깔 팔레트, 연필, 도장, 지우개 (Scratch 기본 스프라이트, CC BY-SA)]({{ '/assets/images/2023-10-16-sw-coding-instructor-lessons-03-scratch/doodle-pad-starter-stage.png' | relative_url }})
 
 - **연필**: 클릭하면 마우스를 계속 따라다니고, 마우스를 누르고 있으면 `펜 내리기`, 떼면 `펜 올리기`. 스페이스 키를 누르면 제자리로 돌아가고 그리기를 멈춤
 - **색 선택**: 연필이 팔레트의 어떤 색에 닿았는지 확인해 펜 색깔을 바꾸는 부분을 `색선택`이라는 **나만의 블록**으로 묶음
