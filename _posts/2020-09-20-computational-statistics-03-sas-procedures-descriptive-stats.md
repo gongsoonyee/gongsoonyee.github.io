@@ -105,6 +105,10 @@ PROC PLOT DATA=FISH;  PLOT WEIGHT*SPECIES="o";
 PROC MEANS DATA=FISH STDDEV;  CLASS SPECIES;  VAR WEIGHT;
 ```
 
+![SASHELP.FISH의 종별 무게를 PROC PLOT으로 그린 문자 산점도]({{ '/assets/images/2020-09-20-computational-statistics-03-sas-procedures-descriptive-stats/fish-weight-by-species-proc-plot.png' | relative_url }})
+
+PROC PLOT은 출력 창에 문자로 산점도를 그립니다. 같은 칸에 겹치는 점은 하나만 찍히기 때문에 아래쪽에 "1개의 결측값이 존재합니다. 91개의 관측값이 숨겨져 있습니다."라는 주석이 붙습니다. 그래도 Pike의 무게가 200에서 1,600 넘게까지 넓게 퍼져 있고 Smelt는 0 근처에 몰려 있는 것은 그림만으로 보입니다.
+
 | 종 | N | 무게 표준편차 |
 |---|---|---|
 | Bream | 35 | 206.60 |
