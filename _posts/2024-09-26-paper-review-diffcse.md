@@ -48,6 +48,8 @@ DiffCSE는 두 가지 변환을 다르게 다룹니다.
 
 구조를 보면 왼쪽은 표준 SimCSE 인코더, 오른쪽은 조건부 difference prediction 모델입니다. 인코더가 만든 문장 표현 $$h$$([CLS] + BatchNorm이 있는 MLP)가 discriminator에 **조건으로 들어가고**, RTD 손실이 인코더까지 역전파됩니다. 그래서 인코더는 "원래 문장과 무엇이 달라졌는지" 알아챌 수 있는 정보를 문장 표현에 담도록 학습됩니다.
 
+![DiffCSE 구조: 왼쪽은 SimCSE 대조학습, 오른쪽은 조건부 RTD (출처: Chuang et al., 2022, Fig. 1)]({{ '/assets/images/2024-09-26-paper-review-diffcse/diffcse-architecture.png' | relative_url }})
+
 대조 손실(SimCSE의 InfoNCE):
 
 $$\mathcal{L}_{\text{contrast}} = -\log\frac{e^{\mathrm{sim}(h_i,h_i^{+})/\tau}}{\sum_{j=1}^{N} e^{\mathrm{sim}(h_i,h_j^{+})/\tau}}$$
@@ -64,7 +66,9 @@ $$\mathcal{L} = \mathcal{L}_{\text{contrast}} + \lambda\,\mathcal{L}_{\text{RTD}
 
 학습 데이터는 영어 위키피디아에서 무작위로 뽑은 문장 $$10^6$$개입니다.
 
-- **STS(Semantic Textual Similarity)**: 사람이 매긴 유사도와의 상관에서 이전 SOTA인 SimCSE를 넘었습니다. Spearman 평균이 BERT-base에서 76.25% → 78.29%, RoBERTa-base에서 76.59% → 77.80%입니다.
+- **STS(Semantic Textual Similarity)**: 사람이 매긴 유사도와의 상관에서 이전 SOTA인 SimCSE를 넘었습니다. Spearman 평균이 BERT-base에서 76.25% → 78.49%, RoBERTa-base에서 76.57% → 78.21%입니다.
+
+  ![STS 과제 Spearman 상관 비교 (출처: Chuang et al., 2022, Table 1)]({{ '/assets/images/2024-09-26-paper-review-diffcse/sts-results-table.png' | relative_url }})
 - **Transfer tasks**: 여러 문장 분류 과제에서도 좋은 성능을 냈습니다.
 
 ### Ablation
@@ -72,10 +76,14 @@ $$\mathcal{L} = \mathcal{L}_{\text{contrast}} + \lambda\,\mathcal{L}_{\text{RTD}
 - 대조 손실을 빼면 바로 성능이 떨어집니다(STS-B 약 30%, 평균 약 2% 하락). 대조 손실은 필수 요소입니다. 반대로 RTD 손실을 빼면 SimCSE와 같아지므로 따로 실험하지 않았습니다.
 - discriminator에 같은 문장 대신 **다음 문장**의 표현을 조건으로 주면 equivariant 학습이 성립하지 않아 STS-B 성능이 크게 떨어집니다.
 
+![대조 손실 제거와 조건 문장 변경에 따른 ablation 결과 (출처: 원 논문)]({{ '/assets/images/2024-09-26-paper-review-diffcse/ablation-table.png' | relative_url }})
+
 ### 임베딩 분포와 정성 분석
 
 - DiffCSE는 SimCSE보다 cosine similarity 값이 전반적으로 높게 나옵니다. alignment·uniformity를 비교하면 DiffCSE는 alignment 값이, SimCSE는 uniformity 값이 더 높았는데, 논문은 SimCSE 임베딩이 압축(squeeze)되어 있기 때문이라고 설명합니다.
 - **유사 문장 검색**: SimCSE는 "you can use it, too."처럼 단어는 비슷하지만 뜻이 조금 다른 문장을 Top-1로 돌려준 반면, DiffCSE는 "yes, you can do it."처럼 단어는 달라도 뜻이 같은 문장을 Top-1로 찾았습니다.
+
+  ![STS-B 테스트셋에서 SimCSE와 DiffCSE가 찾은 Top-3 문장 (출처: Chuang et al., 2022, Table 9)]({{ '/assets/images/2024-09-26-paper-review-diffcse/retrieval-examples.png' | relative_url }})
 
 ## 정리
 

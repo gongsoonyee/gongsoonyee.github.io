@@ -53,6 +53,8 @@ $$\mathrm{Attention}(Q,K,V)=\mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\r
 - **Masked Multi-Head Attention**(Decoder): 아직 생성하지 않은 미래 단어를 보지 못하게 가립니다(triangular masking, padding masking). 예: "Jane visits Africa __ __" → "Jane visits Africa in __"
 - **Encoder-Decoder Attention**: Query는 Decoder에서, Key와 Value는 Encoder에서 받아 두 문장 사이의 관계를 파악합니다.
 
+![Scaled Dot-Product Attention과 Multi-Head Attention (출처: Vaswani et al., 2017, Fig. 2)]({{ '/assets/images/2024-06-18-llm-model-roadmap/scaled-dot-product-multi-head-attention.png' | relative_url }})
+
 ### 나머지 블록
 
 - **Feed Forward Network**: 받은 정보를 분석·계산하는 기본 신경망입니다. Mistral 계열의 Mixtral은 FFN을 여러 전문가로 두고 입력마다 골라 쓰는 MoE(Mixture of Experts)로 좋은 성능을 보였습니다.
@@ -68,6 +70,8 @@ unigram precision → 중복을 제거한 modified unigram precision → modifie
 ## 3. 언어모델 계보
 
 모델은 구조(Encoder / Encoder-Decoder / Decoder), 공개 여부(Open/Closed Source), 제공사(OpenAI, Meta, Google 등)로 나눠 볼 수 있습니다.
+
+![LLM 계보도: Encoder-only, Encoder-Decoder, Decoder-only 갈래 (출처: Yang et al., 2023, Fig. 1)]({{ '/assets/images/2024-06-18-llm-model-roadmap/llm-evolutionary-tree.png' | relative_url }})
 
 ### 단어 임베딩
 
