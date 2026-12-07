@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-04-30-statistics-ai-contest-2022/class-size-distribution.png
 layout: post
 title: "[대회·수상] 통계 데이터 인공지능 활용대회 참가: KoBERT로 산업 분류하기"
 date: 2022-04-30 12:00:00 +0900

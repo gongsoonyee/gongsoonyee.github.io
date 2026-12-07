@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-03-23-computer-architecture-04-cache-memory/hw3-four-way-set-associative-q4-5.jpg
 layout: post
 title: "[컴퓨터 구조] 4차_Cache Memory"
 date: 2021-03-23 19:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-04-20-computer-architecture-08-os-support/hw5-fifo-page-replacement-8-8.jpg
 layout: post
 title: "[컴퓨터 구조] 8차_Operating System Support"
 date: 2021-04-20 19:00:00 +0900

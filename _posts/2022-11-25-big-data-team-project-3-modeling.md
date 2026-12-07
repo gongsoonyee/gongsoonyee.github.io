@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-11-25-big-data-team-project-3-modeling/knn-cv-roc-by-k.png
 layout: post
 title: "[빅데이터분석] 팀프로젝트 3_비만 분류 모델링"
 date: 2022-11-25 15:00:00 +0900

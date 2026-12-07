@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-11-08-computational-statistics-10-r-math-simulation/repgame-output.png
 layout: post
 title: "[전산통계학] 10차_R 프로그래밍 (수학 함수와 시뮬레이션)"
 date: 2020-11-08 12:00:00 +0900

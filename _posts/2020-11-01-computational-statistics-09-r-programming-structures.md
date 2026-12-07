@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-11-01-computational-statistics-09-r-programming-structures/cardgame-code-and-output.png
 layout: post
 title: "[전산통계학] 9차_R 프로그래밍 구조"
 date: 2020-11-01 12:00:00 +0900

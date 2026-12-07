@@ -1,4 +1,5 @@
 ---
+image: assets/images/2026-11-25-google-search-console/presentation/02-url-prefix.png
 layout: post
 title: "[GitHub] GitHub Pages 블로그가 검색에 잡히도록 설정하는 4가지"
 date: 2026-11-25 12:00:00 +0900

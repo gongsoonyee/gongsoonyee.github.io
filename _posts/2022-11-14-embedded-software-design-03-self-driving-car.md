@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-11-14-embedded-software-design-03-self-driving-car/reflection-black-white.jpg
 layout: post
 title: "[임베디드소프트웨어디자인] 3차_PBL2 Self-Driving Car"
 date: 2022-11-14 12:00:00 +0900

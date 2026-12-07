@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-05-29-dl-2022-project2-text-classification/epoch-train-test-accuracy.png
 layout: post
 title: "[딥러닝] 프로젝트2_Text Classification"
 date: 2022-05-29 12:00:00 +0900

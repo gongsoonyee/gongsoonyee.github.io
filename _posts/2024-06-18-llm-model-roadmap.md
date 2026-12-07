@@ -1,4 +1,5 @@
 ---
+image: assets/images/2024-06-18-llm-model-roadmap/scaled-dot-product-multi-head-attention.png
 layout: post
 title: "[논문리뷰] LLM 모델 로드맵: Transformer 구조와 언어모델 계보"
 date: 2024-06-18 12:00:00 +0900

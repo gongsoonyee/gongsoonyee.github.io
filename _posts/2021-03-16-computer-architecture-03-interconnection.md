@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-03-16-computer-architecture-03-interconnection/hw2-io-program-steps.jpg
 layout: post
 title: "[컴퓨터 구조] 3차_Computer Function and Interconnection"
 date: 2021-03-16 19:00:00 +0900

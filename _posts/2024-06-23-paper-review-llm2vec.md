@@ -1,4 +1,5 @@
 ---
+image: assets/images/2024-06-23-paper-review-llm2vec/llm2vec-three-steps.png
 layout: post
 title: "[논문리뷰] LLM2Vec: Large Language Models Are Secretly Powerful Text Encoders"
 date: 2024-06-23 12:00:00 +0900

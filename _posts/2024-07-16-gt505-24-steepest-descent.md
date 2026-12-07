@@ -1,4 +1,5 @@
 ---
+image: assets/images/2024-07-16-gt505-24-steepest-descent/matlab-output.png
 layout: post
 title: "[GT505] 24차_최급강하법"
 date: 2024-07-16 10:00:00 +0900

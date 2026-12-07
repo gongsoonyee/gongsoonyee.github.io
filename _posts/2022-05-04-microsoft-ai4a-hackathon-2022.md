@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-05-04-microsoft-ai4a-hackathon-2022/chatty-chatty-walkthrough.jpg
 layout: post
 title: "[대회·수상] 2022 Microsoft AI4A Hackathon 본선 진출"
 date: 2022-05-04 12:00:00 +0900

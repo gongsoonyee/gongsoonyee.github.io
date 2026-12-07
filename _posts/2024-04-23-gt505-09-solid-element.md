@@ -1,4 +1,5 @@
 ---
+image: assets/images/2024-04-23-gt505-09-solid-element/stiffness-row1.png
 layout: post
 title: "[GT505] 9차_3차원 고체 요소"
 date: 2024-04-23 10:00:00 +0900

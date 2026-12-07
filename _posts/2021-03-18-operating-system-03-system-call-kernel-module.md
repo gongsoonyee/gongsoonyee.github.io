@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-03-18-operating-system-03-system-call-kernel-module/test-sys-hello-retval.png
 layout: post
 title: "[운영체제론] 3차_시스템 콜과 커널 모듈"
 date: 2021-03-18 14:00:00 +0900

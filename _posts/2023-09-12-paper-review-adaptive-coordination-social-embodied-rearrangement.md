@@ -1,4 +1,5 @@
 ---
+image: assets/images/2023-09-12-paper-review-adaptive-coordination/social-rearrangement-overview.png
 layout: post
 title: "[논문리뷰] Adaptive Coordination in Social Embodied Rearrangement"
 date: 2023-09-12 12:00:00 +0900

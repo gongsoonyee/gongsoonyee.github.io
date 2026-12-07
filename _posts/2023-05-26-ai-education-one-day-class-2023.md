@@ -1,4 +1,5 @@
 ---
+image: assets/images/2023-05-26-ai-education-one-day-class-2023/class-result-summary.png
 layout: post
 title: "[활동] 초·중등 교원 대상 AI 교육 원데이 클래스 2기 진행"
 date: 2023-05-26 12:00:00 +0900

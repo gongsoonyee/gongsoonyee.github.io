@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-09-13-computational-statistics-02-sas-basic-commands/work-scores-output.png
 layout: post
 title: "[전산통계학] 2차_SAS 기본 명령어"
 date: 2020-09-13 12:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-03-27-dl-2022-10-batch-normalization/mlp-depth-accuracy-loss.png
 layout: post
 title: "[딥러닝] 10차_Batch Normalization"
 date: 2022-03-27 12:00:00 +0900

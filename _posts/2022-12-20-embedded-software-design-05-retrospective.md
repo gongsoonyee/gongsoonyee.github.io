@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-12-20-embedded-software-design-05-retrospective/ev3-car.jpg
 layout: post
 title: "[임베디드소프트웨어디자인] 5차_최종 발표와 수업 회고"
 date: 2022-12-20 12:00:00 +0900

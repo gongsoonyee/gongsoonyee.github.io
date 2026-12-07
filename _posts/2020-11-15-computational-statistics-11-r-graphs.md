@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-11-15-computational-statistics-11-r-graphs/cats-gender-bar-and-bwt-hwt-scatter.png
 layout: post
 title: "[전산통계학] 11차_R 그래프"
 date: 2020-11-15 12:00:00 +0900

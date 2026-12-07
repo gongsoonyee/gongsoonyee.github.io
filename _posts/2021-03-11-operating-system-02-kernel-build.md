@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-03-11-operating-system-02-kernel-build/uname-linux-5.10.8.png
 layout: post
 title: "[운영체제론] 2차_커널 빌드"
 date: 2021-03-11 14:00:00 +0900

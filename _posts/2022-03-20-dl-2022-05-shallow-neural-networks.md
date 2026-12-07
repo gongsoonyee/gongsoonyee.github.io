@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-03-20-dl-2022-05-shallow-neural-networks/logistic-regression-cost-by-lr.png
 layout: post
 title: "[딥러닝] 5차_Shallow Neural Networks"
 date: 2022-03-20 12:00:00 +0900

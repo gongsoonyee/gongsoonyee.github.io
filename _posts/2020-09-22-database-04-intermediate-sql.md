@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-09-22-database-04-intermediate-sql/quiz3-q2-natural-join.png
 layout: post
 title: "[데이터베이스] 4차_중급 SQL"
 date: 2020-09-22 12:00:00 +0900

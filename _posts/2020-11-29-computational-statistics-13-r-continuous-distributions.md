@@ -1,4 +1,5 @@
 ---
+image: assets/images/2020-11-29-computational-statistics-13-r-continuous-distributions/army-height-histograms.png
 layout: post
 title: "[전산통계학] 13차_R 확률분포 2"
 date: 2020-11-29 12:00:00 +0900

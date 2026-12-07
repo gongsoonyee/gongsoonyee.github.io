@@ -1,4 +1,5 @@
 ---
+image: assets/images/2024-05-21-paper-review-language-conditioned-imitation-learning/model-architecture.png
 layout: post
 title: "[논문리뷰] Language-Conditioned Imitation Learning for Robot Manipulation Tasks"
 date: 2024-05-21 12:00:00 +0900

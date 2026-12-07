@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-02-28-kisti-paper-fulltext-data/data-building-workflow.png
 layout: post
 title: "[활동] KISTI 논문전문 텍스트 데이터 구축 사업 참여"
 date: 2021-02-28 12:00:00 +0900

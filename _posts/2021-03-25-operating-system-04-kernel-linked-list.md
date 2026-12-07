@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-03-25-operating-system-04-kernel-linked-list/bdlist-dmesg.png
 layout: post
 title: "[운영체제론] 4차_커널 연결 리스트"
 date: 2021-03-25 14:00:00 +0900

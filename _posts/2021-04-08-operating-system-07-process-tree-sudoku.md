@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-04-08-operating-system-07-process-tree-sudoku/list-tasks-dfs-dmesg.png
 layout: post
 title: "[운영체제론] 7차_프로세스 트리 순회·스도쿠 검증기"
 date: 2021-04-08 14:00:00 +0900

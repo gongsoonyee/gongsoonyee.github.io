@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-11-28-artificial-intelligence-13-pca/mlp-pca-tsne-a0-a2.jpg
 layout: post
 title: "[인공지능] 13차_Principal Component Analysis"
 date: 2021-11-28 16:00:00 +0900

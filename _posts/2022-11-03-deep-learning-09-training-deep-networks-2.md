@@ -1,4 +1,5 @@
 ---
+image: assets/images/2022-11-03-deep-learning-09-training-deep-networks-2/project2-learning-curves.png
 layout: post
 title: "[딥러닝의기초및응용] 9차_심층 신경망 훈련 (2)"
 date: 2022-11-03 12:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+image: assets/images/2021-04-22-operating-system-12-multithread-sort/mthread-sort-four-runs.png
 layout: post
 title: "[운영체제론] 12차_다중 스레드 정렬"
 date: 2021-04-22 14:00:00 +0900
