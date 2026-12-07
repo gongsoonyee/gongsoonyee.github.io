@@ -604,8 +604,8 @@
         - /re510-06-waypoint-following
         - /re510-07-carla-end-to-end-driving
     - id: embedded-software-design
-      title: "[임베디드소프트웨어디자인] EV3 자율주행 PBL"
-      short_title: EV3 자율주행 PBL
+      title: "[임베디드소프트웨어디자인] 임베디드소프트웨어디자인"
+      short_title: 임베디드소프트웨어디자인
       sequential: true
       posts:
         - /embedded-software-design-01-introduction
