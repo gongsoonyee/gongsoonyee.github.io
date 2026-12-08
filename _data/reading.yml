@@ -27,6 +27,7 @@
       posts:
         - /chrome-extension-development
         - /chrome-extension-registration
+        - /boj-workbook-progress
     - id: tips
       title: "[팁] 개발 팁과 연구 툴"
       posts:
@@ -94,7 +95,6 @@
       posts:
         - /baekjoon-service-end
         - /boj-is-back
-        - /boj-workbook-progress
     - id: tech-notes
       title: 기술 노트
       posts:

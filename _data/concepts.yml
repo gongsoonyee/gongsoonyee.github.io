@@ -63,7 +63,7 @@
   related: [frontend]
 - id: chrome_extension
   label: "크롬 확장 프로그램"
-  posts: [chrome-extension-development, chrome-extension-registration]
+  posts: [chrome-extension-development, chrome-extension-registration, boj-workbook-progress]
   related: [javascript, frontend]
 - id: canvas
   label: "Canvas"
