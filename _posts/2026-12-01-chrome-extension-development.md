@@ -5,7 +5,7 @@ date: 2026-12-01 12:00:00 +0900
 description: "크롬 확장 프로그램을 이루는 manifest.json, 서비스 워커, 콘텐츠 스크립트, 팝업의 역할과 통신 방법을 Manifest V3 기준으로 정리하고, 예제 확장 프로그램을 만들어 크롬에 로드했습니다."
 categories: [ Development ]
 tags: [ 크롬 확장 프로그램, JavaScript, 프론트엔드, 개발 기초 ]
-image: assets/images/2026-12-01-chrome-extension-development/extension-structure.jpg
+image: assets/images/2026-12-01-chrome-extension-development/chrome-logo.jpg
 ---
 
 2026년 12월 1일 · @gongsoonyee
