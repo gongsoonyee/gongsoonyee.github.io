@@ -1,20 +1,12 @@
 - id: ai-development
   title: 개발과 경험
-  description: AI 도구, 개발기와 팁, GitHub, 블로그 운영, 대회·수상과 활동 후기
+  description: 개발기와 도구, GitHub, 블로그 운영, 대회·수상과 활동 후기
   groups:
-    - id: coding-agents
-      title: "[AI·도구] AI 에이전트와 개발 도구"
+    - id: development-tools
+      title: 개발 도구
       posts:
-        - /knowledge-graph-indexing-methods
-        - /pickle-ai-agent-review
-        - /aiot-korea-exhibition
-        - /coding-agent-skills
-        - /shadcn-ui-vs-daangn-seed
-        - /orca-multi-agent-guide
         - /visualization-animation-libraries
         - /maigret-osint
-        - /andrej-karpathy-skills
-        - /ollama-vs-vllm
     - id: dev-logs
       title: "[개발기] 직접 만든 게임과 도구"
       posts:
@@ -175,8 +167,19 @@
         - /adsp-concept-summary
 - id: ai-deep-learning
   title: AI·딥러닝
-  description: 머신러닝과 딥러닝, 컴퓨터 비전 강의 정리
+  description: AI 도구와 에이전트, 머신러닝과 딥러닝 강의 정리
   groups:
+    - id: coding-agents
+      title: "[AI·도구] AI 에이전트와 도구"
+      posts:
+        - /knowledge-graph-indexing-methods
+        - /pickle-ai-agent-review
+        - /aiot-korea-exhibition
+        - /coding-agent-skills
+        - /shadcn-ui-vs-daangn-seed
+        - /orca-multi-agent-guide
+        - /andrej-karpathy-skills
+        - /ollama-vs-vllm
     - id: hf-krew-nlp-course
       title: "[스터디] 가짜연구소 Hugging Face KREW NLP Course"
       short_title: 가짜연구소 Hugging Face KREW 활동

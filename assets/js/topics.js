@@ -1,44 +1,89 @@
 (function () {
   'use strict';
-  const sections = [...document.querySelectorAll('.topics-topic')];
-  const links = [...document.querySelectorAll('.topics-nav a')];
-  function highlight(id) { links.forEach(link => { if (link.hash === '#' + id) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current'); }); }
+  const page = document.querySelector('.topics-page');
+  if (!page) return;
+  const topics = [...page.querySelectorAll('.topics-topic')];
+  const nav = page.querySelector('.topics-nav');
+  const menu = nav.querySelector('.topics-nav-menu');
+  const branches = [...nav.querySelectorAll('.topics-nav-branch')];
+  const links = [...nav.querySelectorAll('a')];
+  const selectedLabel = nav.querySelector('.topics-nav-selected');
+  const mobile = matchMedia('(max-width: 767px)');
 
-  // Group blocks: each theme shows one group's post list at a time. Without JavaScript every list stays visible.
-  function selectGroup(topic, groupId) {
-    topic.querySelectorAll('.topics-card').forEach(card => card.setAttribute('aria-current', card.dataset.group === groupId ? 'true' : 'false'));
-    topic.querySelectorAll('.topics-group').forEach(group => { group.hidden = group.id !== groupId; });
+  function firstGroup(topic) {
+    return topic.querySelector('.topics-group')?.id || null;
   }
-  sections.forEach(topic => {
-    const cards = [...topic.querySelectorAll('.topics-card')];
-    if (!cards.length) return;
-    selectGroup(topic, cards[0].dataset.group);
-    cards.forEach(card => card.addEventListener('click', event => {
+  function select(topic, groupId, allGroups) {
+    if (!topic) return;
+    topics.forEach(item => { item.hidden = item !== topic; });
+    topic.open = true;
+    topic.querySelectorAll('.topics-group').forEach(group => {
+      group.hidden = !allGroups && group.id !== groupId;
+    });
+    topic.querySelectorAll('.topics-card').forEach(card => {
+      card.setAttribute('aria-current', !allGroups && card.dataset.group === groupId ? 'true' : 'false');
+    });
+    branches.forEach(branch => { branch.open = branch.dataset.topic === topic.id; });
+    const currentId = allGroups || !groupId ? topic.id : groupId;
+    links.forEach(link => {
+      if (link.getAttribute('href') === '#' + currentId) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+    const groupHeading = groupId && !allGroups ? document.getElementById('heading-' + groupId) : null;
+    selectedLabel.textContent = (groupHeading || topic.querySelector('h2'))?.textContent.trim() || '';
+    page.classList.add('is-enhanced');
+  }
+  function saveHash(id) {
+    if (location.hash !== '#' + id) history.pushState(null, '', '#' + encodeURIComponent(id));
+  }
+  function showHash(scroll) {
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { id = ''; }
+    const target = id ? document.getElementById(id) : null;
+    const topic = target?.closest('.topics-topic');
+    if (topic) {
+      const isGroup = target.classList.contains('topics-group');
+      select(topic, isGroup ? id : null, !isGroup);
+      if (scroll) requestAnimationFrame(() => topic.scrollIntoView({ block: 'start' }));
+    } else {
+      const first = topics[0];
+      if (first) select(first, firstGroup(first), false);
+    }
+  }
+  branches.forEach(branch => {
+    branch.querySelector('summary').addEventListener('click', event => {
       event.preventDefault();
-      selectGroup(topic, card.dataset.group);
-      history.replaceState(null, '', '#' + card.dataset.group);
-      const list = document.getElementById(card.dataset.group);
-      if (list && list.getBoundingClientRect().top > innerHeight * 0.8) list.scrollIntoView({block: 'start', behavior: 'smooth'});
-    }));
+      if (branch.open) { branch.open = false; return; }
+      const topic = document.getElementById(branch.dataset.topic);
+      const groupId = topic && firstGroup(topic);
+      select(topic, groupId, false);
+      saveHash(groupId || branch.dataset.topic);
+    });
   });
-
-  function reveal() {
-    let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
+  links.forEach(link => link.addEventListener('click', event => {
+    const id = link.getAttribute('href').slice(1);
     const target = document.getElementById(id);
-    if (!target) return;
-    const section = target.closest('.topics-topic');
-    if (!section) return;
-    section.open = true; highlight(section.id);
-    if (target.classList.contains('topics-group')) selectGroup(section, target.id);
-    requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
-  }
-  // Native details remain usable without JavaScript. On mobile start with the first theme.
-  if (matchMedia('(max-width: 767px)').matches) sections.forEach((section, index) => { section.open = index === 0; });
-  links.forEach(link => link.addEventListener('click', () => { const target = document.getElementById(link.hash.slice(1)); if (target) { target.open = true; highlight(target.id); } }));
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(entries => { const visible = entries.filter(entry => entry.isIntersecting).sort((a,b) => a.boundingClientRect.top-b.boundingClientRect.top); if (visible[0]) highlight(visible[0].target.id); }, {rootMargin:'-100px 0px -50% 0px'});
-    sections.forEach(section => observer.observe(section));
-  }
-  addEventListener('hashchange', reveal);
-  highlight(sections[0]?.id); reveal();
+    const topic = target?.closest('.topics-topic');
+    if (!topic) return;
+    event.preventDefault();
+    const isGroup = target.classList.contains('topics-group');
+    select(topic, isGroup ? id : null, !isGroup);
+    saveHash(id);
+    if (mobile.matches) {
+      menu.open = false;
+      topic.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    }
+  }));
+  page.querySelectorAll('.topics-card').forEach(card => card.addEventListener('click', event => {
+    const topic = card.closest('.topics-topic');
+    if (!topic) return;
+    event.preventDefault();
+    select(topic, card.dataset.group, false);
+    saveHash(card.dataset.group);
+  }));
+  addEventListener('popstate', () => showHash(false));
+  addEventListener('hashchange', () => showHash(false));
+  if (mobile.matches) menu.open = false;
+  mobile.addEventListener('change', event => { menu.open = !event.matches; });
+  showHash(Boolean(location.hash));
 })();
