@@ -1,14 +1,20 @@
 ---
 layout: post
-title: "[boj] 백준 문제집 진행도를 되살리는 크롬 확장 프로그램 만들기"
+title: "[크롬 확장 프로그램] 3. 백준 문제집 진행도를 되살리는 BOJ Workbook Progress"
 date: 2026-12-03 12:00:00 +0900
-description: "백준 문제집 목록에서 사라진 진행도 바를 다시 그려주는 크롬 확장 프로그램 BOJ Workbook Progress를 만들고, 동작 방식과 로컬 테스트, 브라우저별 빌드, Chrome 웹 스토어 등록까지 정리했습니다."
+description: "백준 문제집 목록에서 사라진 진행도 바를 다시 그려주는 크롬 확장 프로그램 BOJ Workbook Progress를 만들고, 동작 방식과 로컬 테스트, 브라우저별 빌드를 정리했습니다."
 categories: [ Development ]
-tags: [ 백준, 알고리즘, JavaScript, 프론트엔드 ]
+tags: [ 크롬 확장 프로그램, 백준, 알고리즘, JavaScript, 프론트엔드 ]
 image: assets/images/2026-12-03-boj-workbook-progress/workbook-progress.png
 ---
 
 2026년 12월 3일 · @gongsoonyee
+
+| 글 | 내용 |
+|---|---|
+| 1 | 크롬 확장 프로그램 개발 |
+| 2 | 크롬 확장 프로그램 등록 |
+| 3 | BOJ Workbook Progress |
 
 백준에서 문제집을 풀다 보면 목록에서 `6 / 25`처럼 몇 문제를 풀었는지 바로 보고 싶을 때가 있습니다. 예전에는 진행도 바가 있었는데, 표시 기능이 중단된 뒤로는 회색 빈 바만 남아 있었습니다. 문제집을 풀 때마다 아쉬워서 제가 쓰려고 **BOJ Workbook Progress**를 만들었습니다.
 
@@ -39,6 +45,8 @@ image: assets/images/2026-12-03-boj-workbook-progress/workbook-progress.png
 | `popup.html`, `popup.js` | 아이디, 캐시 유지 기간 설정, 캐시 삭제 |
 | `icons/` | 확장 아이콘 (16, 32, 48, 128px) |
 | `scripts/build.sh` | 브라우저별 배포용 zip 생성 |
+
+`manifest.json`, 콘텐츠 스크립트, 팝업이 각각 어디에서 실행되고 어떤 API를 쓸 수 있는지는 [1편]({{ '/chrome-extension-development/' | relative_url }})에 정리했습니다.
 
 ## manifest.json 작성하기
 
@@ -193,28 +201,9 @@ Firefox(140 이상)에서 테스트할 때는 `about:debugging#/runtime/this-fir
 
 ## Chrome 웹 스토어에 올리기
 
-다른 사람도 설치할 수 있게 하려면 **Chrome 웹 스토어 개발자 계정**을 등록해야 합니다. 구글 계정으로 [개발자 대시보드](https://chrome.google.com/webstore/developer/dashboard)에 들어가 약관에 동의하고 **등록비 약 5달러**를 결제합니다. 등록비는 처음 한 번만 냅니다. ([Chrome 문서](https://developer.chrome.com/docs/webstore/register/))
+빌드 스크립트로 만든 Chromium용 zip을 Chrome 웹 스토어에 올렸습니다. 스토어에 올리는 zip은 `manifest.json`이 최상위에 있어야 합니다. 폴더째로 압축하면 `boj-workbook-progress/manifest.json`처럼 한 단계 안에 들어가는데, 빌드 스크립트로 만든 zip은 처음부터 최상위에 들어가도록 만들었습니다.
 
-등록이 끝나면 **새 항목**을 눌러 zip을 올립니다. 이때 `manifest.json`이 압축 파일의 최상위에 있어야 합니다. 폴더째로 압축하면 `boj-workbook-progress/manifest.json`처럼 한 단계 안에 들어가서 업로드가 거절되는데, 빌드 스크립트로 만든 zip은 처음부터 최상위에 들어가도록 만들었습니다.
-
-zip을 올리고 나면 대시보드에서 아래 항목들을 채웁니다.
-
-- **스토어 등록정보**: 설명, 카테고리, 언어, 아이콘(128×128), 스크린샷(1280×800 또는 640×400, 최대 5개), 작은 프로모션 타일(440×280)
-- **개인정보 보호**: 확장의 단일 목적, 권한별 사용 이유, 원격 코드 사용 여부, 데이터 수집 여부
-- **배포**: 공개 범위와 배포 지역
-
-이미지는 대시보드에서 요구하는 크기에 맞춰 미리 만들어 두면 편합니다. 저는 스토어 아이콘, 진행도 바가 그려진 목록 스크린샷 두 장, 작은 프로모션 타일을 올렸습니다. 홍보 동영상과 마키 프로모션 타일(1400×560)은 선택 사항이라 비워 두었습니다.
-
-![Chrome 웹 스토어 개발자 대시보드의 그래픽 저작물 입력 화면]({{ '/assets/images/2026-12-03-boj-workbook-progress/store-graphics.png' | relative_url }}) 권한 사용 이유는 실제 기능과 연결해서 적으면 됩니다. ([Chrome 문서](https://developer.chrome.com/docs/webstore/cws-dashboard-privacy))
-
-| 항목 | 작성 예시 |
-|---|---|
-| 단일 목적 | 백준 문제집 목록에 문제집별 진행도를 표시합니다 |
-| `storage` | 계산한 진행도를 브라우저에 저장하고, 다음에 문제집 목록을 열었을 때 다시 표시하기 위해 사용합니다 |
-| 사이트 접근 | 백준 문제집과 프로필에서 문제 번호를 읽어 진행도를 계산하기 위해 사용합니다 |
-| 데이터 수집 | 수집하지 않습니다. 모든 데이터는 사용자의 브라우저에만 저장됩니다 |
-
-권한을 `storage` 하나로 줄이고 콘텐츠 스크립트도 백준 문제집 주소에서만 실행되게 해 둔 덕분에 적을 내용이 많지 않았습니다. 항목을 모두 채운 뒤 검토를 요청하면 되고, 제 경우에는 체감상 하루 안에 승인됐습니다.
+개발자 계정 등록, 스토어 등록정보와 개인정보 보호 항목 작성, 검토 제출 과정은 [2편]({{ '/chrome-extension-registration/' | relative_url }})에 정리했습니다. 권한을 `storage` 하나로 줄이고 콘텐츠 스크립트도 백준 문제집 주소에서만 실행되게 해 둔 덕분에 적을 내용이 많지 않았고, 제 경우에는 체감상 하루 안에 승인됐습니다.
 
 ## 아쉬운 점
 
