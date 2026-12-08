@@ -24,6 +24,7 @@
     - id: chrome-extension
       title: "[크롬 확장 프로그램] 개발과 스토어 등록"
       sequential: true
+      order_label: 시리즈 순서
       posts:
         - /chrome-extension-development
         - /chrome-extension-registration
