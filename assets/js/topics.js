@@ -10,9 +10,6 @@
   const selectedLabel = nav.querySelector('.topics-nav-selected');
   const mobile = matchMedia('(max-width: 767px)');
 
-  function firstGroup(topic) {
-    return topic.querySelector('.topics-group')?.id || null;
-  }
   function select(topic, groupId, allGroups) {
     if (!topic) return;
     topics.forEach(item => { item.hidden = item !== topic; });
@@ -47,7 +44,7 @@
       if (scroll) requestAnimationFrame(() => topic.scrollIntoView({ block: 'start' }));
     } else {
       const first = topics[0];
-      if (first) select(first, firstGroup(first), false);
+      if (first) select(first, null, true);
     }
   }
   branches.forEach(branch => {
@@ -55,9 +52,8 @@
       event.preventDefault();
       if (branch.open) { branch.open = false; return; }
       const topic = document.getElementById(branch.dataset.topic);
-      const groupId = topic && firstGroup(topic);
-      select(topic, groupId, false);
-      saveHash(groupId || branch.dataset.topic);
+      select(topic, null, true);
+      saveHash(branch.dataset.topic);
     });
   });
   links.forEach(link => link.addEventListener('click', event => {
