@@ -5,7 +5,7 @@ title: "[컴퓨터 구조] 5차_Internal Memory"
 date: 2021-03-30 19:00:00 +0900
 description: "컴퓨터 구조 5차. 반도체 주기억장치(DRAM·SRAM·ROM 계열)의 셀 구조와 칩·모듈 구성, 해밍 코드 기반 오류 정정(SEC/SEC-DED), SDRAM과 DDR 세대별 프리페치, NOR/NAND 플래시와 차세대 비휘발성 메모리를 정리하고, 과제4(Chapter 5: 해밍 코드 검사 비트와 신드롬) 풀이를 담았습니다."
 categories: [ Study ]
-tags: [ 대학교, 컴퓨터 구조 ]
+tags: [컴퓨터 구조 ]
 math: true
 ---
 

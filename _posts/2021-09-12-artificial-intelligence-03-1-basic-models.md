@@ -5,7 +5,7 @@ title: "[인공지능] 3-1차_Basic Models"
 date: 2021-09-12 16:00:00 +0900
 description: "인공지능 3-1차. 학습 유형, Linear Regression과 Gradient Descent, Logistic Regression의 모델·BCE 손실·계산 그래프 기반 미분을 정리하고, AND/OR/XOR을 Logistic Regression으로 학습한 과제1을 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+tags: [머신러닝, Python ]
 math: true
 ---
 

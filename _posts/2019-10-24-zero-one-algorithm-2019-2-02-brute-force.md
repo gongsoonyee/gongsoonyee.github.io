@@ -4,7 +4,7 @@ title: "[0&1 알고리즘 2019-2] 2주차_완전탐색"
 date: 2019-10-24 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 2주차. 가능한 경우를 모두 확인하는 완전탐색의 시간 계산, 중첩 반복문과 격자 탐색 방향 배열을 정리하고 완전탐색 문제 8개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준 ]
+tags: [알고리즘, 백준 ]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 

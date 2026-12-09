@@ -4,7 +4,7 @@ title: "[음악프로그래밍] 4차_사운드 파일과 드럼 머신"
 date: 2020-10-15 12:00:00 +0900
 description: "음악프로그래밍 4차. SndBuf와 SndBuf2로 wav 파일을 불러와 재생하는 방법을 정리했습니다. .read·.pos·.rate·.loop, 거꾸로 재생, 여러 샘플 다루기, 스테레오 파일과 밸런스 조절을 다루고, 킥·스네어·하이햇 샘플로 드럼 머신을 1.0부터 4.0까지 단계별로 발전시키며 배열과 모듈로 연산을 활용합니다."
 categories: [ Study ]
-tags: [ 대학교, ChucK ]
+tags: [ChucK ]
 ---
 
 2020년 10월 15일 · @gongsoonyee

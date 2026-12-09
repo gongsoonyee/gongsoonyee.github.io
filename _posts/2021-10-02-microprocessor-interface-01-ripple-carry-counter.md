@@ -5,7 +5,7 @@ title: "[마이크로프로세서인터페이스] 과제1_Ripple Carry Counter"
 date: 2021-10-02 10:00:00 +0900
 description: "마이크로프로세서인터페이스 과제1. ModelSim 사용법(프로젝트 생성부터 파형 확인까지)을 정리하고, T 플립플롭을 D 플립플롭으로 구성해 4bit 리플 캐리 카운터를 Verilog로 설계·시뮬레이션했습니다."
 categories: [ Study ]
-tags: [ 대학교, Verilog ]
+tags: [Verilog ]
 ---
 
 2021년 10월 2일 · @gongsoonyee

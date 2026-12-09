@@ -4,7 +4,7 @@ title: "[0&1 자료구조 2020-1] 2주차_스택, 큐"
 date: 2020-05-27 20:00:00 +0900
 description: "0&1 자료구조 2020-1 2주차. 스택(LIFO)과 큐(FIFO)의 동작, 괄호 검사, 후위 표기식 계산, 단조 스택, 덱을 쓰는 시뮬레이션을 정리하고 문제 11개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C++ ]
+tags: [알고리즘, 백준, C++ ]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 

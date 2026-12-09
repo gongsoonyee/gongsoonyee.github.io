@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-2] 4주차_문자열"
 date: 2019-09-29 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 4주차. 문자열과 널 문자, 알파벳 개수를 세는 26칸 배열, 대소문자를 무시한 비교를 정리하고 문자열 문제 6개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+tags: [알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 

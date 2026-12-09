@@ -5,7 +5,7 @@ title: "[딥러닝] 5차_Shallow Neural Networks"
 date: 2022-03-20 12:00:00 +0900
 description: "딥러닝 5차. 로지스틱 회귀로는 XOR을 풀 수 없는 이유, 은닉층이 하나인 신경망의 표현과 순전파, 비선형 활성화 함수(sigmoid, tanh, ReLU, Leaky ReLU)의 필요성, 역전파 편미분과 벡터화, 같은 값으로 초기화하면 안 되는 이유를 정리하고, 로지스틱 회귀로 AND·OR·XOR을 학습한 과제 2와 shallow NN으로 XOR을 푼 과제 3-1을 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 딥러닝, Python ]
+tags: [딥러닝, Python ]
 math: true
 ---
 

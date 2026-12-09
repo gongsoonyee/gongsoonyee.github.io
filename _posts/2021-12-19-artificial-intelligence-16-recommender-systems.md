@@ -4,7 +4,7 @@ title: "[인공지능] 16차_Recommender Systems"
 date: 2021-12-19 16:00:00 +0900
 description: "인공지능 16차. 추천 시스템과 Collaborative Filtering, 평점 행렬을 사용자·아이템 latent vector로 분해하는 Matrix Factorization의 목적함수와 gradient descent 업데이트, Hybrid 추천 시스템을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+tags: [머신러닝 ]
 math: true
 ---
 

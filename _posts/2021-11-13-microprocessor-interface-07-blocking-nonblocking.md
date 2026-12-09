@@ -5,7 +5,7 @@ title: "[마이크로프로세서인터페이스] 과제7_Blocking vs Non-blocki
 date: 2021-11-13 10:00:00 +0900
 description: "마이크로프로세서인터페이스 과제7. blocking과 non-blocking 할당으로 두 레지스터를 스와핑해 결과를 비교하고, begin-end 블록에서 blocking 할당의 지연이 누적되는 것을 시뮬레이션으로 확인했습니다."
 categories: [ Study ]
-tags: [ 대학교, Verilog ]
+tags: [Verilog ]
 ---
 
 2021년 11월 13일 · @gongsoonyee

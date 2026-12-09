@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-1] 3주차_반복문 조건문 심화"
 date: 2019-05-02 20:00:00 +0900
 description: "0&1 C언어 기초 2019-1 3주차. 최댓값과 그 위치 찾기, 이중 반복문으로 별 찍기를 할 때 줄 번호로 공백과 별 개수를 세는 방법을 정리하고 문제 7개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+tags: [알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 

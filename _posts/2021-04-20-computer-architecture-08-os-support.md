@@ -5,7 +5,7 @@ title: "[컴퓨터 구조] 8차_Operating System Support"
 date: 2021-04-20 19:00:00 +0900
 description: "컴퓨터 구조 8차. 운영체제의 목적과 서비스, 배치·멀티프로그래밍·시분할 시스템의 발전, 장·중·단기 스케줄링과 프로세스 상태, 스와핑·분할·페이징·가상 메모리·TLB·세그멘테이션, Intel x86과 ARM의 메모리 관리를 정리하고, 과제5 Chapter 8(페이지 테이블 주소 변환, FIFO·LRU 페이지 교체) 풀이를 담았습니다."
 categories: [ Study ]
-tags: [ 대학교, 컴퓨터 구조 ]
+tags: [컴퓨터 구조 ]
 math: true
 ---
 

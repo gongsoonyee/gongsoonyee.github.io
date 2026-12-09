@@ -4,7 +4,7 @@ title: "[빅데이터분석] 4차_Resampling Methods"
 date: 2022-10-21 15:00:00 +0900
 description: "빅데이터분석 4차. 테스트 오차를 추정하는 교차검증(검증셋 방식, LOOCV, k-fold CV)과 k 선택의 편향-분산 트레이드오프, 분류 문제에서의 교차검증, 복원추출로 추정량의 변동성을 구하는 부트스트랩을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R ]
+tags: [데이터 분석, R ]
 math: true
 ---
 

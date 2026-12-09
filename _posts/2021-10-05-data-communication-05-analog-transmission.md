@@ -4,7 +4,7 @@ title: "[데이타통신공학] 5차_Analog Transmission"
 date: 2021-10-05 09:00:00 +0900
 description: "데이타통신공학 5차. 디지털-아날로그 변환(ASK, FSK, PSK, QPSK, QAM)과 성상도, 아날로그-아날로그 변환(AM, FM, PM)의 대역폭 공식과 예제를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 네트워크 ]
+tags: [네트워크 ]
 math: true
 ---
 

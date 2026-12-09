@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-1] 2주차_조건문과 반복문"
 date: 2019-04-29 20:00:00 +0900
 description: "0&1 C언어 기초 2019-1 2주차. if·else if 조건문과 for·while 반복문, 반복문 안에서 조건으로 거르는 패턴을 정리하고 문제 6개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+tags: [알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 

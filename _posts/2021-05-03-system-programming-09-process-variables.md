@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 9차_Process & Variables"
 date: 2021-05-03 13:00:00 +0900
 description: "시스템프로그래밍 9차. fork 후 부모와 자식이 변수는 공유하지 않지만 열린 파일과 offset은 공유한다는 점, exit으로 프로세스를 끝낼 때 일어나는 일과 wait의 종료 상태 매크로를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+tags: [리눅스, C ]
 ---
 
 2021년 5월 3일 · @gongsoonyee

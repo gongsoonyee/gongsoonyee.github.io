@@ -4,7 +4,7 @@ title: "[GT505] 4차_Review of Solid Mechanics III"
 date: 2024-03-19 10:00:00 +0900
 description: "GT505 4차. Euler-Bernoulli 가정에서 굽힘 공식과 처짐곡선 미분방정식을 유도하고, 외팔보 처짐 예제, 평면응력과 평면변형률을 정리한 뒤, 복잡한 구조를 요소와 절점으로 나눠 KU=R로 푸는 FEM의 발상을 미리 봤습니다."
 categories: [ Study ]
-tags: [ 대학원, 유한요소해석 ]
+tags: [유한요소해석 ]
 math: true
 ---
 

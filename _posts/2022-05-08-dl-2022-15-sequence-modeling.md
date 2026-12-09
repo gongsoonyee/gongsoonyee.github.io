@@ -4,7 +4,7 @@ title: "[딥러닝] 15차_Sequence Modeling"
 date: 2022-05-08 12:00:00 +0900
 description: "딥러닝 15차. 순차 데이터와 그 응용, 시퀀스 표기법과 one-hot·word embedding 단어 표현, 일반 신경망 대신 RNN을 쓰는 이유와 RNN의 순전파·손실, 입출력 길이에 따른 RNN 구조, RNN 언어모델과 샘플링, vanishing gradient와 이를 해결하는 LSTM·GRU, 양방향·심층 RNN을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 딥러닝 ]
+tags: [딥러닝 ]
 math: true
 ---
 

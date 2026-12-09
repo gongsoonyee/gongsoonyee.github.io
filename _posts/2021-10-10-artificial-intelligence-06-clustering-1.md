@@ -4,7 +4,7 @@ title: "[인공지능] 6차_Clustering 1"
 date: 2021-10-10 16:00:00 +0900
 description: "인공지능 6차. 군집 분석의 정의와 제곱 거리 합 기준, 주요 클러스터링 접근법을 정리하고, K-means 알고리즘을 7개 점 예제로 손으로 따라간 뒤 단점과 scikit-learn 실습 흐름을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+tags: [머신러닝, Python ]
 math: true
 ---
 

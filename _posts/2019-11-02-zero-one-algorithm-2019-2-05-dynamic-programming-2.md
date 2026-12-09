@@ -4,7 +4,7 @@ title: "[0&1 알고리즘 2019-2] 5주차_동적계획법2"
 date: 2019-11-02 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 5주차. 가장 긴 증가하는 부분 수열(LIS)과 변형, LCS 2차원 DP, 마지막 상태를 차원에 넣는 DP, 구간 DP를 정리하고 문제 8개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준 ]
+tags: [알고리즘, 백준 ]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 

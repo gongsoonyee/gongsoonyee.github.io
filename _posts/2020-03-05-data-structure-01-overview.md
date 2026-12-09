@@ -4,7 +4,7 @@ title: "[자료구조론] 1차_Overview"
 date: 2020-03-05 12:00:00 +0900
 description: "자료구조론 1차. 알고리즘의 정의와 5가지 조건, 의사코드 표기법, 데이터 타입과 Collection, 그리고 명세와 구현을 분리하는 ADT(추상 데이터 타입)를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, Java ]
+tags: [알고리즘, Java ]
 math: true
 ---
 

@@ -4,7 +4,7 @@ title: "[임베디드소프트웨어디자인] 4차_PBL3 Platooning Vehicle"
 date: 2022-12-20 12:00:00 +0900
 description: "임베디드소프트웨어디자인 4차. 두 대의 EV3가 군집을 이뤄 PBL2 자율주행 과제를 함께 수행하는 군집 주행 과제. 군집 주행의 개념과 장점, 차간 거리 20cm 유지 조건, 선두 차량만 정지하는 규칙과 후면 주차, 뒤차의 거리 유지 제어 방식을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 로보틱스, Python ]
+tags: [로보틱스, Python ]
 ---
 
 2022년 12월 20일 · @gongsoonyee

@@ -4,7 +4,7 @@ title: "[0&1 자료구조 2020-1] 6주차_맵, 덱, 힙"
 date: 2020-06-08 20:00:00 +0900
 description: "0&1 자료구조 2020-1 6주차. 키로 값을 찾는 map, 양쪽 끝을 쓰는 deque, 우선순위 큐와 힙의 삽입·삭제, 두 개의 힙으로 중앙값 구하기를 정리하고 문제 8개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C++ ]
+tags: [알고리즘, 백준, C++ ]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 

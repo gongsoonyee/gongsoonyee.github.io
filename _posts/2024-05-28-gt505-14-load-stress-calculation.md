@@ -5,7 +5,7 @@ title: "[GT505] 14차_Load and Stress Calculation"
 date: 2024-05-28 10:00:00 +0900
 description: "GT505 14차. 분포하중을 일 등가인 consistent 절점하중으로 바꾸는 법, Gauss 점에서 응력을 계산해 절점으로 외삽하는 이유, Q4의 기생 전단과 shear locking·요소 왜곡의 영향, 과제로 푼 경사 경계 풍압의 등가 절점력, 실습 ANSYS Mechanical 기본 정적 해석 절차를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학원, 유한요소해석, ANSYS ]
+tags: [유한요소해석, ANSYS ]
 math: true
 ---
 

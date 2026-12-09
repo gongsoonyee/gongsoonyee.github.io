@@ -4,7 +4,7 @@ title: "[프로그래밍 기초] 8장_스도쿠 프로젝트"
 date: 2019-04-30 12:00:00 +0900
 description: "중첩 루프와 아스키 아트 변형, 버블정렬과 기수정렬 실습을 거쳐 스도쿠 프로그램을 구성하는 과정을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, Python, 개발 기초, 알고리즘 ]
+tags: [Python, 개발 기초, 알고리즘 ]
 image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
 ---
 

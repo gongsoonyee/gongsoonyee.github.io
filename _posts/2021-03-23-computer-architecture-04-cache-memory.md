@@ -5,7 +5,7 @@ title: "[컴퓨터 구조] 4차_Cache Memory"
 date: 2021-03-23 19:00:00 +0900
 description: "컴퓨터 구조 4차. 메모리 시스템의 특성과 접근 방식, 메모리 계층과 참조 지역성, 캐시의 동작 원리, 그리고 캐시 설계 요소(논리·물리 캐시, 크기, 직접·연관·집합 연관 사상, 교체 알고리즘, write through·write back, 라인 크기, 다단계·분리 캐시)와 Pentium 4 캐시 구성을 정리하고, 과제3(Chapter 4: 캐시 주소 필드, 집합 연관 설계, LRU) 풀이를 담았습니다."
 categories: [ Study ]
-tags: [ 대학교, 컴퓨터 구조 ]
+tags: [컴퓨터 구조 ]
 math: true
 ---
 

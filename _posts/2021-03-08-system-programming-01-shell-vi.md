@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 1차_Shell, vi"
 date: 2021-03-08 13:00:00 +0900
 description: "시스템프로그래밍 1차. 커널·셸·유틸리티의 관계와 셸의 종류, vi 편집기의 두 가지 모드를 정리하고, VirtualBox에 Ubuntu를 설치해 실습 환경을 만든 실습 1을 함께 담았습니다."
 categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+tags: [리눅스, C ]
 ---
 
 2021년 3월 8일 · @gongsoonyee

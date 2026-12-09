@@ -4,7 +4,7 @@ title: "[대회·수상] 2020 크린토피아 대학생 마케팅 공모전 본�
 date: 2020-11-14 12:00:00 +0900
 description: "한국마케팅관리학회 2020 크린토피아 대학생 마케팅 공모전에 한양대학교 ERICA 팀으로 참가해, 따로 사는 가족이 세탁 멤버십과 결제를 함께 쓰는 '가족공유세탁서비스'를 제안하고 본선에 입상한 후기입니다."
 categories: [ Study ]
-tags: [ 대회·행사, 후기, 대학교 ]
+tags: [ 대회·행사, 후기]
 image: assets/images/2020-11-14-cleantopia-marketing-contest/award-ceremony.jpg
 ---
 

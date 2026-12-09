@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 19차_Record Locking (2)"
 date: 2021-06-14 13:00:00 +0900
 description: "시스템프로그래밍 19차. write lock과 read lock, fcntl과 struct flock으로 잠금을 걸고 푸는 방법, F_SETLKW와 F_SETLK의 차이와 예제에서 얻는 교훈을 정리하고, 고급 IPC 일정과 msgget을 소개했습니다."
 categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+tags: [리눅스, C ]
 ---
 
 2021년 6월 14일 · @gongsoonyee

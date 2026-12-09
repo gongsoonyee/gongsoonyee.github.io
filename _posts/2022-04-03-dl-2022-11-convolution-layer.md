@@ -4,7 +4,7 @@ title: "[딥러닝] 11차_Convolution Layer"
 date: 2022-04-03 12:00:00 +0900
 description: "딥러닝 11차. 완전연결층 대신 합성곱을 쓰는 이유, 수직·수평 edge detection 필터로 보는 합성곱 연산, padding과 stride에 따른 출력 크기, RGB 같은 볼륨에 대한 합성곱과 여러 필터, 층 l의 표기법과 파라미터 수를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 딥러닝 ]
+tags: [딥러닝 ]
 math: true
 ---
 

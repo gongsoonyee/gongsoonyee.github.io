@@ -4,7 +4,7 @@ title: "[0&1 자료구조 2020-1] 4주차_그래프"
 date: 2020-06-02 20:00:00 +0900
 description: "0&1 자료구조 2020-1 4주차. 그래프 용어, 인접 행렬과 인접 리스트, DFS와 BFS, 상태를 정점으로 보는 BFS를 정리하고 그래프 탐색 문제 18개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C++ ]
+tags: [알고리즘, 백준, C++ ]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 

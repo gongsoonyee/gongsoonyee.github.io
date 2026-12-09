@@ -4,7 +4,7 @@ title: "[딥러닝의기초및응용] 7차_다층 인공 신경망 (3)"
 date: 2022-10-20 12:00:00 +0900
 description: "딥러닝의기초및응용 7차. 캘리포니아 주택 가격 회귀 MLP, 함수형 API로 만드는 와이드 & 딥 신경망과 다중 입력·보조 출력, 서브클래싱 API, 모델 저장과 콜백(ModelCheckpoint, EarlyStopping), RandomizedSearchCV 하이퍼파라미터 탐색과 은닉층·뉴런 수·학습률·배치 크기 선택 가이드라인을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 딥러닝, Python ]
+tags: [딥러닝, Python ]
 math: true
 ---
 

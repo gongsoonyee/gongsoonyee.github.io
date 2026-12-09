@@ -4,7 +4,7 @@ title: "[인공지능] 17차_Regularization"
 date: 2021-12-26 16:00:00 +0900
 description: "인공지능 17차. Matrix Factorization 실험에서 관찰한 overfitting을 출발점으로 L2/L1 regularization, 신경망의 Frobenius norm 규제와 weight decay, L2와 가우시안 prior의 관계, PyTorch의 weight_decay 설정을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+tags: [머신러닝 ]
 math: true
 ---
 

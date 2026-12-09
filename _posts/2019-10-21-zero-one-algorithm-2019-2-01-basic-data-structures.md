@@ -4,7 +4,7 @@ title: "[0&1 알고리즘 2019-2] 1주차_기초자료구조"
 date: 2019-10-21 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 1주차. sort와 비교 함수로 여러 기준 정렬하기, 스택과 큐의 동작과 STL 사용법을 정리하고 정렬·스택·큐 문제 8개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준 ]
+tags: [알고리즘, 백준 ]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 

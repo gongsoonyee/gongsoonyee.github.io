@@ -5,7 +5,7 @@ title: "[운영체제론] 6차_Simple Shell"
 date: 2021-04-01 14:00:00 +0900
 description: "운영체제론 6차. fork·execvp·waitpid로 간단한 UNIX 쉘을 구현한 과제5를 기록했습니다. 포그라운드·백그라운드 실행과 실행 결과를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 운영체제, 리눅스, C ]
+tags: [운영체제, 리눅스, C ]
 ---
 
 2021년 4월 1일 · @gongsoonyee

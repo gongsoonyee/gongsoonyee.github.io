@@ -4,7 +4,7 @@ title: "[자료구조론] 9차_Priority Queues"
 date: 2020-04-16 12:00:00 +0900
 description: "자료구조론 9차. 우선순위 큐 ADT와 전순서 관계, Comparable·Comparator로 키를 비교하는 방법, 정렬되지 않은·정렬된 리스트 구현의 시간 비교, 우선순위 큐로 정렬하는 PQ-Sort와 선택·삽입 정렬, 제자리 정렬을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, Java ]
+tags: [알고리즘, Java ]
 math: true
 ---
 

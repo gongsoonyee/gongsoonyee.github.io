@@ -4,7 +4,7 @@ title: "[전산통계학] 1차_SAS 설치 및 실행"
 date: 2020-09-06 12:00:00 +0900
 description: "전산통계학 1차. 통계 프로그래밍 언어가 필요한 이유, SAS University Edition과 SAS Studio 설치·실행, 자료의 구조와 DATA·INPUT·CARDS·INFILE로 자료를 만드는 방법을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 데이터 분석, SAS ]
+tags: [데이터 분석, SAS ]
 ---
 
 2020년 9월 6일 · @gongsoonyee

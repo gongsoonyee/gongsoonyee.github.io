@@ -4,7 +4,7 @@ title: "[고급 컴퓨터활용] 3강_Excel 자동필터와 고급 필터"
 date: 2021-07-01 12:00:00 +0900
 description: "고급 컴퓨터활용 3강. Excel 자동필터와 고급 필터의 차이, 고급 필터 조건 범위에서 AND·OR를 배치하는 규칙, 수식을 조건으로 쓰는 방법을 정리하고 실습 문제를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, Excel ]
+tags: [Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 

@@ -4,7 +4,7 @@ title: "[프로그래밍 기초] 1장_식과 기본 자료형"
 date: 2019-03-12 12:00:00 +0900
 description: "파이썬의 식, 문자열, 수식, 타입 변환, 오류와 실수 계산의 특징을 예제와 함께 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, Python, 개발 기초 ]
+tags: [Python, 개발 기초 ]
 image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
 ---
 

@@ -5,7 +5,7 @@ title: "[딥러닝] 10차_Batch Normalization"
 date: 2022-03-27 12:00:00 +0900
 description: "딥러닝 10차. 은닉층 활성값을 배치 단위로 정규화하는 Batch Normalization과 학습·테스트 시의 차이, 하이퍼파라미터 튜닝(grid search와 random search), TensorBoard 사용법을 정리하고, PyTorch로 층 수가 다른 MLP를 MNIST에 학습해 비교한 과제 3-2를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 딥러닝, Python ]
+tags: [딥러닝, Python ]
 math: true
 ---
 

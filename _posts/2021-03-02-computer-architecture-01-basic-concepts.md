@@ -4,7 +4,7 @@ title: "[컴퓨터 구조] 1차_Basic Concepts and Computer Evolution"
 date: 2021-03-02 19:00:00 +0900
 description: "컴퓨터 구조 1차. 아키텍처와 조직의 구분, 컴퓨터의 4가지 기능과 구조, IAS 컴퓨터와 폰 노이만 구조, 진공관·트랜지스터·IC 세대 구분과 무어의 법칙, x86의 진화, 임베디드 시스템·IoT·ARM·클라우드 컴퓨팅을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 컴퓨터 구조 ]
+tags: [컴퓨터 구조 ]
 ---
 
 2021년 3월 2일 · @gongsoonyee

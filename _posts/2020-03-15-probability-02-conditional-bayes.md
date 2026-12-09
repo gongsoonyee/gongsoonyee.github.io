@@ -4,7 +4,7 @@ title: "[확률론] 2차_조건부확률 · 베이즈 정리"
 date: 2020-03-15 12:00:00 +0900
 description: "확률론 2차. 조건부확률과 곱셈 법칙, 점화식으로 푸는 모자 문제·Problem of Points·Gambler's Ruin, 조건부확률도 확률이라는 사실, 독립의 성질(쌍별 독립과 상호 독립), 전확률 공식과 베이즈 정리를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 확률·통계 ]
+tags: [확률·통계 ]
 math: true
 ---
 

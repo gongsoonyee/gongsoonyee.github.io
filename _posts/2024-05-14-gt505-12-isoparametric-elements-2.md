@@ -5,7 +5,7 @@ title: "[GT505] 12차_Isoparametric Elements (2)"
 date: 2024-05-14 10:00:00 +0900
 description: "GT505 12차. 등매개변수 쌍선형 사각형(Q4)의 Jacobian 행렬과 역행렬, 3단계 곱으로 만드는 [B] 행렬과 강성행렬, full·reduced integration과 spurious(hourglass) mode, 과제로 푼 Q8 [B] 유도, 실습 DesignModeler 파라미터 모델과 Line·Surface Body를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학원, 유한요소해석, ANSYS ]
+tags: [유한요소해석, ANSYS ]
 math: true
 ---
 

@@ -5,7 +5,7 @@ title: "[마이크로프로세서인터페이스] 과제4_ALU·mod-5 카운터"
 date: 2021-10-23 10:00:00 +0900
 description: "마이크로프로세서인터페이스 과제4. 32bit ALU에 시프트(<<) 기능을 추가한 기능표와 MUX 블록 다이어그램을 그리고, JK 플립플롭으로 동기식 mod-5 카운터를 설계했습니다."
 categories: [ Study ]
-tags: [ 대학교, Verilog ]
+tags: [Verilog ]
 math: true
 ---
 

@@ -4,7 +4,7 @@ title: "[0&1 알고리즘 2019-2] 6주차_이분탐색"
 date: 2019-11-05 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 6주차. 정렬된 배열에서 범위를 반씩 줄이는 이분탐색, 답을 정해 놓고 가능한지 확인하는 매개변수 탐색을 정리하고 문제 5개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준 ]
+tags: [알고리즘, 백준 ]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 

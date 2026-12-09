@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 8차_Process System Calls"
 date: 2021-04-26 13:00:00 +0900
 description: "시스템프로그래밍 8차. fork/wait 복습과 exec 계열(execl, execv, execlp, execvp)이 프로세스의 프로그램을 교체하는 방식, fork + exec 조합을 정리하고, mkdir -p 구현과 fork·execvp·waitpid를 다룬 실습 5를 담았습니다."
 categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+tags: [리눅스, C ]
 ---
 
 2021년 4월 26일 · @gongsoonyee

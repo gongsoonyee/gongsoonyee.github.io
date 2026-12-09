@@ -4,7 +4,7 @@ title: "[자료구조론] 10차_Heaps"
 date: 2020-04-23 12:00:00 +0900
 description: "자료구조론 10차. 힙 순서 속성과 완전 이진 트리 속성, 힙의 높이가 O(log n)인 이유, upheap·downheap으로 구현한 우선순위 큐, 배열 기반 힙과 제자리 힙 정렬, 두 힙의 병합과 상향식 힙 구성을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, Java ]
+tags: [알고리즘, Java ]
 math: true
 ---
 

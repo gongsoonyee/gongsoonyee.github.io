@@ -4,7 +4,7 @@ title: "[멀티미디어정보처리] 8-1차_Image Segmentation (U-Net)"
 date: 2021-05-04 11:00:00 +0900
 description: "멀티미디어정보처리 8-1차. 데이터 클리닝·랭글링, 의미론적·인스턴스·파놉틱 분할, FCN의 1×1 convolution·transposed convolution·skip connection, U-Net 구조, Recall·Precision·F1·IoU 평가 지표를 정리하고, Colab에서 U-Net을 학습한 실습을 함께 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 컴퓨터 비전, Python ]
+tags: [컴퓨터 비전, Python ]
 math: true
 ---
 
