@@ -8,7 +8,20 @@
   const branches = [...nav.querySelectorAll('.topics-nav-branch')];
   const links = [...nav.querySelectorAll('a')];
   const selectedLabel = nav.querySelector('.topics-nav-selected');
+  const viewButtons = [...page.querySelectorAll('.topics-view-button')];
   const mobile = matchMedia('(max-width: 767px)');
+  const viewStorageKey = 'gongsoonyee:topics:view';
+
+  function setView(view, persist) {
+    const nextView = view === 'card' ? 'card' : 'list';
+    page.dataset.view = nextView;
+    viewButtons.forEach(button => {
+      button.setAttribute('aria-pressed', button.dataset.view === nextView ? 'true' : 'false');
+    });
+    if (persist) {
+      try { localStorage.setItem(viewStorageKey, nextView); } catch (_) { /* Storage may be unavailable. */ }
+    }
+  }
 
   function select(topic, groupId, allGroups) {
     if (!topic) return;
@@ -40,6 +53,7 @@
     const topic = target?.closest('.topics-topic');
     if (topic) {
       const isGroup = target.classList.contains('topics-group');
+      if (isGroup) setView('list', false);
       select(topic, isGroup ? id : null, !isGroup);
       if (scroll) requestAnimationFrame(() => topic.scrollIntoView({ block: 'start' }));
     } else {
@@ -63,6 +77,7 @@
     if (!topic) return;
     event.preventDefault();
     const isGroup = target.classList.contains('topics-group');
+    if (isGroup) setView('list', true);
     select(topic, isGroup ? id : null, !isGroup);
     saveHash(id);
     if (mobile.matches) {
@@ -74,12 +89,26 @@
     const topic = card.closest('.topics-topic');
     if (!topic) return;
     event.preventDefault();
+    setView('list', true);
     select(topic, card.dataset.group, false);
     saveHash(card.dataset.group);
+  }));
+  viewButtons.forEach(button => button.addEventListener('click', () => {
+    setView(button.dataset.view, true);
+    if (button.dataset.view === 'card') {
+      const visibleTopic = topics.find(topic => !topic.hidden);
+      if (visibleTopic) {
+        select(visibleTopic, null, true);
+        history.replaceState(null, '', '#' + encodeURIComponent(visibleTopic.id));
+      }
+    }
   }));
   addEventListener('popstate', () => showHash(false));
   addEventListener('hashchange', () => showHash(false));
   if (mobile.matches) menu.open = false;
   mobile.addEventListener('change', event => { menu.open = !event.matches; });
+  let savedView = 'list';
+  try { savedView = localStorage.getItem(viewStorageKey) || 'list'; } catch (_) { /* Use the default. */ }
+  setView(savedView, false);
   showHash(Boolean(location.hash));
 })();
