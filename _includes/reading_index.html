@@ -3,8 +3,8 @@
 {% comment %}Topics, groups and posts are all listed newest first. Sort keys are "latest-post-timestamp:index" strings.{% endcomment %}
 {% capture topic_keys %}{% for topic in site.data.reading %}{% assign latest = '00000000000000' %}{% for group in topic.groups %}{% for post_id in group.posts %}{% assign slug = post_id | remove_first: '/' %}{% assign entry = site.posts | where: 'slug', slug | first %}{% if entry %}{% assign stamp = entry.date | date: '%Y%m%d%H%M%S' %}{% if stamp > latest %}{% assign latest = stamp %}{% endif %}{% endif %}{% endfor %}{% endfor %}{{ latest }}:{{ forloop.index0 }},{% endfor %}{% endcapture %}
 {% assign topic_order = topic_keys | split: ',' | sort | reverse %}
-<main class="topics-page" id="topics" lang="ko">
-  <header class="topics-heading"><p class="topics-eyebrow">READ BY TOPIC</p><h1>주제별 글 모음<span>.</span></h1><p>궁금한 주제부터, 연결해서 읽어 보세요.</p><span class="topics-total">{{ site.posts.size }}편의 기록 · {{ site.data.reading.size }}개의 주제</span></header>
+<main class="topics-page" id="topics" lang="ko" data-view="list">
+  <header class="topics-heading"><p class="topics-eyebrow">READ BY TOPIC</p><h1>주제별 글 모음<span>.</span></h1><p>궁금한 주제부터, 연결해서 읽어 보세요.</p><div class="topics-heading-meta"><span class="topics-total">{{ site.posts.size }}편의 기록 · {{ site.data.reading.size }}개의 주제</span><div class="topics-view-toggle" role="group" aria-label="글 보기 방식"><button type="button" class="topics-view-button" data-view="list" aria-pressed="true"><span aria-hidden="true">☷</span> 리스트 보기</button><button type="button" class="topics-view-button" data-view="card" aria-pressed="false"><span aria-hidden="true">▦</span> 카드 보기</button></div></div></header>
   <div class="topics-workspace">
     <nav class="topics-nav" aria-label="주제별로 읽기">
       <details class="topics-nav-menu" open>
@@ -56,7 +56,7 @@
       </details>
       {% endfor %}
       {% if unclassified_count > 0 %}
-      <details class="topics-topic" id="unclassified" open><summary><span><h2>아직 분류하지 않은 글</h2><span class="topics-description">새로 쓴 기록도 여기서 찾을 수 있어요.</span></span><span class="topics-count">{{ unclassified_count }}편</span><span class="topics-chevron" aria-hidden="true"></span></summary><div class="topics-groups"><ol class="topics-post-list">
+      <details class="topics-topic topics-topic-list-only" id="unclassified" open><summary><span><h2>아직 분류하지 않은 글</h2><span class="topics-description">새로 쓴 기록도 여기서 찾을 수 있어요.</span></span><span class="topics-count">{{ unclassified_count }}편</span><span class="topics-chevron" aria-hidden="true"></span></summary><div class="topics-groups"><ol class="topics-post-list">
       {% for entry in site.posts %}{% assign lookup = entry.slug | prepend: '|' | append: '|' %}{% unless classified contains lookup %}<li><a href="{{ entry.url | relative_url }}"><span class="topics-post-title">{{ entry.title | escape }}</span><time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%Y.%m.%d' }}</time><span aria-hidden="true">↗</span></a></li>{% endunless %}{% endfor %}
       </ol></div></details>
       {% endif %}
