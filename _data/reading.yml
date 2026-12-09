@@ -178,7 +178,8 @@
         - /nvidia-dli-anomaly-detection-02-autoencoder
         - /nvidia-dli-anomaly-detection-03-gan
     - id: adsp
-      title: "[자격증] ADsP"
+      title: "[ADsP] 데이터분석 준전문가"
+      short_title: "ADsP"
       posts:
         - /adsp-concept-summary
         - /adsp-50-pass-review

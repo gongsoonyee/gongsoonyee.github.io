@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[자격증] ADsP 시험 전 핵심 개념 정리"
+title: "[ADsP] 시험 전 핵심 개념 정리"
 date: 2026-08-05 12:00:00 +0900
 description: "ADsP 50회 시험을 사흘 앞두고 1과목 데이터 이해, 2과목 데이터 분석 기획, 3과목 데이터 분석에서 헷갈리기 쉬운 개념과 공식을 짧게 정리했습니다."
 categories: [ Study ]

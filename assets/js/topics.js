@@ -27,12 +27,18 @@
     if (!topic) return;
     topics.forEach(item => { item.hidden = item !== topic; });
     topic.open = true;
+    const selectedGroup = !allGroups && groupId ? document.getElementById(groupId) : null;
     topic.querySelectorAll('.topics-group').forEach(group => {
       group.hidden = !allGroups && group.id !== groupId;
     });
     topic.querySelectorAll('.topics-card').forEach(card => {
       card.setAttribute('aria-current', !allGroups && card.dataset.group === groupId ? 'true' : 'false');
     });
+    const count = selectedGroup
+      ? selectedGroup.querySelectorAll('.topics-post-list > li').length
+      : topic.querySelectorAll('.topics-post-list > li').length;
+    const countLabel = topic.querySelector(':scope > summary .topics-count');
+    if (countLabel) countLabel.textContent = count + '편';
     branches.forEach(branch => { branch.open = branch.dataset.topic === topic.id; });
     const currentId = allGroups || !groupId ? topic.id : groupId;
     links.forEach(link => {
