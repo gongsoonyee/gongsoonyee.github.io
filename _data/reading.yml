@@ -177,12 +177,15 @@
         - /nvidia-dli-anomaly-detection-01-xgboost
         - /nvidia-dli-anomaly-detection-02-autoencoder
         - /nvidia-dli-anomaly-detection-03-gan
+    - id: adsp
+      title: "[자격증] ADsP"
+      posts:
+        - /adsp-concept-summary
+        - /adsp-50-pass-review
     - id: certificate-reviews
       title: "[자격증] 자격증·수료 후기"
       posts:
-        - /adsp-50-pass-review
         - /palantir-foundry-basics
-        - /adsp-concept-summary
 - id: ai-deep-learning
   title: AI·딥러닝
   description: AI 도구와 에이전트, 머신러닝과 딥러닝 강의 정리
