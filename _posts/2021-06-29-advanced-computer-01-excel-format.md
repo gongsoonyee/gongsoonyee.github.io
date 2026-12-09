@@ -4,7 +4,7 @@ title: "[고급 컴퓨터활용] 1강_Excel 서식"
 date: 2021-06-29 12:00:00 +0900
 description: "고급 컴퓨터활용 1강. Excel의 기본 표시 형식과 사용자 지정 서식 기호(#, 0, @, 날짜 코드)를 정리하고, 코드·수량·날짜 서식을 직접 만들어 보는 실습을 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, Excel ]
+tags: [Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 

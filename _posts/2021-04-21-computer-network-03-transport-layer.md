@@ -4,7 +4,7 @@ title: "[컴퓨터 네트워크] 3차_Transport Layer"
 date: 2021-04-21 20:00:00 +0900
 description: "컴퓨터 네트워크 3차. 전송 계층의 다중화·역다중화, UDP와 인터넷 체크섬, rdt1.0부터 rdt3.0·Go-Back-N·Selective Repeat까지의 신뢰성 있는 전송 원리, TCP의 세그먼트 구조·RTT 추정·재전송·흐름 제어·연결 관리, 혼잡 제어의 원리와 TCP AIMD·slow start·CUBIC·ECN·공정성, QUIC을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 네트워크 ]
+tags: [네트워크 ]
 math: true
 ---
 

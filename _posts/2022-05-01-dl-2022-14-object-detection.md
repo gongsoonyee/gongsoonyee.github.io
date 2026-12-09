@@ -4,7 +4,7 @@ title: "[딥러닝] 14차_Object Detection"
 date: 2022-05-01 12:00:00 +0900
 description: "딥러닝 14차. 클래스와 bounding box를 함께 예측하는 classification with localization, sliding window와 이를 합성곱으로 한 번에 계산하는 방법, YOLO의 grid 기반 예측, IoU와 non-max suppression, 겹치는 객체를 위한 anchor box를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 딥러닝 ]
+tags: [딥러닝 ]
 math: true
 ---
 

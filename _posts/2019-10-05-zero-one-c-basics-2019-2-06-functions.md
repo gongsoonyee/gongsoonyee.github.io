@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-2] 6주차_함수"
 date: 2019-10-05 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 6주차. 앞에서 푼 문제를 함수로 다시 나누어 보고, 매개변수 전달 방식과 재귀 피보나치, 최대공약수 함수를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+tags: [알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 

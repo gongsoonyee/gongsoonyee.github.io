@@ -4,7 +4,7 @@ title: "[자료구조론] 5차_Recursion"
 date: 2020-04-02 12:00:00 +0900
 description: "자료구조론 5차. base case와 recursive call, 선형·꼬리·이진·다중 재귀, 지수 시간 피보나치를 선형 재귀로 바꾸는 방법, English ruler와 이진 탐색을 정리하고, 회문·꼬리재귀 피보나치·미로 탐색을 재귀로 푼 HW4를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, Java ]
+tags: [알고리즘, Java ]
 math: true
 ---
 

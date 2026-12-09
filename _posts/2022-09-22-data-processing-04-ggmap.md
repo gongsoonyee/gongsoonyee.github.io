@@ -5,7 +5,7 @@ title: "[데이터처리] 4차_지도 그리기 ggmap"
 date: 2022-09-22 15:00:00 +0900
 description: "데이터처리 4차. 구글 지도 API 키 발급, 도분초와 십진 도 좌표 변환, R ggmap 패키지의 get_map·get_googlemap·geocode와 maptype·zoom 옵션을 정리하고, 호텔 예약 데이터의 고객 거주지를 연령대별로 지도에 찍고 좌표를 보정한 실습을 담았습니다."
 categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R ]
+tags: [데이터 분석, R ]
 math: true
 ---
 

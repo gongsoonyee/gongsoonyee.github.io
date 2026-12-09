@@ -4,7 +4,7 @@ title: "[음악프로그래밍] 8차_동시성과 shred"
 date: 2020-11-12 12:00:00 +0900
 description: "음악프로그래밍 8차. ChucK의 동시성(concurrency)을 정리했습니다. spork로 함수를 shred로 띄우는 방법, 동시에 도는 드럼 머신, 소리와 제어를 다른 shred로 나누는 패턴, Machine.add·remove·replace로 파일 단위 shred를 관리하고 initialize.ck와 score.ck로 재즈 4중주를 구성하는 방법까지 다룹니다."
 categories: [ Study ]
-tags: [ 대학교, ChucK ]
+tags: [ChucK ]
 ---
 
 2020년 11월 12일 · @gongsoonyee

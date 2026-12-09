@@ -4,7 +4,7 @@ title: "[프로그래밍 기초] 3장_제어 구조"
 date: 2019-03-26 12:00:00 +0900
 description: "논리식과 단락 계산, 선택문, 반복문, 문자열 순회로 프로그램의 실행 흐름을 구성하는 방법을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, Python, 개발 기초 ]
+tags: [Python, 개발 기초 ]
 image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
 ---
 

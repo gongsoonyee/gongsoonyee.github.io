@@ -4,7 +4,7 @@ title: "[딥러닝의기초및응용] 6차_다층 인공 신경망 (2)"
 date: 2022-10-13 12:00:00 +0900
 description: "딥러닝의기초및응용 6차. 케라스 시퀀셜 API로 Fashion MNIST 이미지 분류기를 만들며 데이터 적재와 전처리, 모델 구성과 파라미터 수, compile·fit·evaluate·predict, 학습 곡선 해석까지 MLP 구현의 기본 흐름을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 딥러닝, Python ]
+tags: [딥러닝, Python ]
 math: true
 ---
 

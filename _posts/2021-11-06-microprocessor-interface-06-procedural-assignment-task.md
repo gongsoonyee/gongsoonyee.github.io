@@ -4,7 +4,7 @@ title: "[마이크로프로세서인터페이스] 과제6_절차적 할당·task
 date: 2021-11-06 10:00:00 +0900
 description: "마이크로프로세서인터페이스 과제6. 교재 7장·8장 연습문제로 forever/always 클럭 생성, 지연과 fork-join의 시각별 값 추적, 재귀 function/task로 factorial 계산, reduction XOR parity task를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, Verilog ]
+tags: [Verilog ]
 ---
 
 2021년 11월 6일 · @gongsoonyee

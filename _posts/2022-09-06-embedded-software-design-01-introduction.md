@@ -4,7 +4,7 @@ title: "[임베디드소프트웨어디자인] 1차_Introduction"
 date: 2022-09-06 12:00:00 +0900
 description: "임베디드소프트웨어디자인 1차. 시험 없이 PBL 모듈 세 개(라인 트레이서, 자율주행차, 군집 주행)로 진행되는 수업 방식과 평가, LEGO MINDSTORMS EV3와 VS Code + EV3 MicroPython 개발 환경 구성을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 로보틱스, Python ]
+tags: [로보틱스, Python ]
 ---
 
 2022년 9월 6일 · @gongsoonyee

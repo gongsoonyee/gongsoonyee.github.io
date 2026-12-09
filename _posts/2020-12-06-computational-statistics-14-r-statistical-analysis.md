@@ -4,7 +4,7 @@ title: "[전산통계학] 14차_R 통계분석"
 date: 2020-12-06 12:00:00 +0900
 description: "전산통계학 14차. summary와 psych::describe 같은 통계 지표 함수, 공분산과 상관계수, 가설검정의 4단계와 귀무·대립가설·유의수준·p-value, cor.test와 t.test로 하는 상관관계·모평균 검정을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R ]
+tags: [데이터 분석, R ]
 math: true
 ---
 

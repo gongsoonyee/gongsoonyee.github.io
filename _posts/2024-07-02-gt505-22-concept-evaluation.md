@@ -4,7 +4,7 @@ title: "[GT505] 22차_Concept Evaluation in Design"
 date: 2024-07-02 10:00:00 +0900
 description: "GT505 22차. 개념 평가를 절대 비교(실현가능성 판단·기술성숙도 평가·Go/No-go 스크리닝)와 상대 비교(의사결정 행렬)로 나누어 정리하고, 과제로 쇠구슬 이동 시간을 늘리는 경로 대안을 의사결정 행렬로 평가했습니다."
 categories: [ Study ]
-tags: [ 대학원, 최적설계 ]
+tags: [최적설계 ]
 math: true
 ---
 

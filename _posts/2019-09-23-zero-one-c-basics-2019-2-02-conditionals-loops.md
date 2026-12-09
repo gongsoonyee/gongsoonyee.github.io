@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-2] 2주차_조건문과 반복문"
 date: 2019-09-23 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 2주차. 조건문과 논리 연산자로 윤년 판별, 입력 끝까지 읽는 반복문, 자릿수를 나누는 / 10과 % 10을 정리하고 문제 9개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+tags: [알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 

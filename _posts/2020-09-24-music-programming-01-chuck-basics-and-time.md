@@ -4,7 +4,7 @@ title: "[음악프로그래밍] 1차_ChucK 기초와 시간"
 date: 2020-09-24 12:00:00 +0900
 description: "음악프로그래밍 1차. 수업 소개와 함께 ChucK의 기본 문법을 정리했습니다. 오실레이터를 dac에 연결하는 사운드 체인, => now로 시간을 흘려보내는 방식, int·float·dur 변수, 조건문과 반복문, 난수, 여러 오실레이터를 함께 쓰는 방법과 세 성부로 짠 첫 과제까지 다룹니다."
 categories: [ Study ]
-tags: [ 대학교, ChucK ]
+tags: [ChucK ]
 ---
 
 2020년 9월 24일 · @gongsoonyee

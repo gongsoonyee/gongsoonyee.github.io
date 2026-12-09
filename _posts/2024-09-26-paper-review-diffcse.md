@@ -5,7 +5,7 @@ title: "[논문리뷰] DiffCSE: Difference-based Contrastive Learning for Senten
 date: 2024-09-26 12:00:00 +0900
 description: "SimCSE의 dropout 대조학습에 Replaced Token Detection 목적을 더해 문장 속 미묘한 의미 차이까지 구분하는 문장 임베딩을 학습하는 DiffCSE를, 배경인 SimCSE와 Equivariant SSL과 함께 정리했습니다."
 categories: [ AI, Research ]
-tags: [ 논문, 자연어 처리, 대학원 ]
+tags: [ 논문, 자연어 처리]
 math: true
 ---
 

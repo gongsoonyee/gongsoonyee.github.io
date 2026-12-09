@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 7차_Process"
 date: 2021-04-19 13:00:00 +0900
 description: "시스템프로그래밍 7차. 프로그램과 프로세스의 차이, context switching으로 여러 프로세스가 동시에 도는 것처럼 보이는 원리, pid/ppid, fork로 자식 프로세스를 만들고 wait로 기다리는 방법을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+tags: [리눅스, C ]
 ---
 
 2021년 4월 19일 · @gongsoonyee

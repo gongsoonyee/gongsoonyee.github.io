@@ -4,7 +4,7 @@ title: "[인공지능] 15차_Review 2 MLP"
 date: 2021-12-12 16:00:00 +0900
 description: "인공지능 15차. 기말 대비 복습 2로, Logistic Regression의 한계에서 출발한 Shallow NN과 MLP, 비선형 활성화의 필요성, 활성화 함수, 출력 유형별 활성화·손실, PyTorch Module 학습 흐름을 다시 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+tags: [머신러닝, Python ]
 math: true
 ---
 

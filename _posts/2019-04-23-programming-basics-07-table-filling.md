@@ -4,7 +4,7 @@ title: "[프로그래밍 기초] 7장_표채워풀기"
 date: 2019-04-23 12:00:00 +0900
 description: "중복 계산을 표에 저장해 피보나치 수열, 조합, 최소 스텝 문제를 푸는 방법과 하노이의 탑을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, Python, 개발 기초, 알고리즘 ]
+tags: [Python, 개발 기초, 알고리즘 ]
 image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
 ---
 

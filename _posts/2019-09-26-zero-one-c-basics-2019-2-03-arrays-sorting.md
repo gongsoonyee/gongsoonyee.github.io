@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-2] 3주차_배열, 정렬"
 date: 2019-09-26 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 3주차. 배열과 개수 세기, 버블 정렬과 선택 정렬, 값의 범위가 작을 때 쓰는 계수 정렬을 정리하고 문제 6개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+tags: [알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 

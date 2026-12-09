@@ -4,7 +4,7 @@ title: "[CC511 확률 및 통계학] 4차_연속 확률분포"
 date: 2023-03-23 12:00:00 +0900
 description: "CC511 4차. 연속 확률변수와 지수·감마·Weibull·베타분포의 특징을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학원, 확률·통계 ]
+tags: [확률·통계 ]
 math: true
 ---
 

@@ -5,7 +5,7 @@ title: "[마이크로프로세서인터페이스] 과제8_Clock Divider"
 date: 2021-11-20 10:00:00 +0900
 description: "마이크로프로세서인터페이스 과제8. 시스템 클럭을 13분주, 선택 가능한 2의 거듭제곱 분주, 8분주의 3단으로 나눠 UART용 보레이트 클럭(bclkX8, bclk)을 만드는 Clock Divider를 설계하고 시뮬레이션했습니다."
 categories: [ Study ]
-tags: [ 대학교, Verilog ]
+tags: [Verilog ]
 math: true
 ---
 

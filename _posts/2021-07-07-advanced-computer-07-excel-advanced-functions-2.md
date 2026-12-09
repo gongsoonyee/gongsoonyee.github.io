@@ -4,7 +4,7 @@ title: "[고급 컴퓨터활용] 7강_Excel 고급함수 II"
 date: 2021-07-07 12:00:00 +0900
 description: "고급 컴퓨터활용 7강. 텍스트 함수(LEFT·RIGHT·MID·LEN·UPPER), 반올림 함수(ROUND·ROUNDUP·ROUNDDOWN), PRODUCT·SUMPRODUCT·CHOOSE·RANK를 정리하고, 여러 함수를 중첩하는 실습 11문제를 풀이했습니다."
 categories: [ Study ]
-tags: [ 대학교, Excel ]
+tags: [Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 

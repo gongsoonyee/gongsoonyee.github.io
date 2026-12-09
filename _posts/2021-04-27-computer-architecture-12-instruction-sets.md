@@ -4,7 +4,7 @@ title: "[컴퓨터 구조] 12차_Instruction Sets Characteristics and Functions"
 date: 2021-04-27 19:00:00 +0900
 description: "컴퓨터 구조 12차. 기계 명령어의 구성 요소와 주소 개수에 따른 명령어 형식, 피연산자 데이터 타입(수·문자·논리 데이터), 데이터 전송·산술·논리·변환·I/O·시스템 제어·제어 이동 연산, 그리고 x86과 ARM의 데이터 타입과 연산 종류를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 컴퓨터 구조 ]
+tags: [컴퓨터 구조 ]
 ---
 
 2021년 4월 27일 · @gongsoonyee

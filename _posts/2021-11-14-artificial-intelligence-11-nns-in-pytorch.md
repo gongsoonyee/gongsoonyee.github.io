@@ -4,7 +4,7 @@ title: "[인공지능] 11차_NNs in PyTorch"
 date: 2021-11-14 16:00:00 +0900
 description: "인공지능 11차. PyTorch의 Tensor 생성과 연산(슬라이싱, sum·mean·max, view·squeeze, broadcasting), autograd와 in-place 연산 주의점, nn.Module과 optimizer로 Shallow NN을 학습하는 흐름을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+tags: [머신러닝, Python ]
 math: true
 ---
 

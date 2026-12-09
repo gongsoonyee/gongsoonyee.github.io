@@ -4,7 +4,7 @@ title: "[인공지능] 9차_Classification 3"
 date: 2021-10-31 16:00:00 +0900
 description: "인공지능 9차. Decision Tree의 과적합과 reduced-error post-pruning, one-hot encoding과 export_graphviz를 쓴 scikit-learn 실습, confusion matrix 기반 평가 지표(accuracy, sensitivity, specificity, precision, recall, F1)를 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+tags: [머신러닝, Python ]
 math: true
 ---
 

@@ -4,7 +4,7 @@ title: "[멀티미디어정보처리] 7-1차_Deep Learning"
 date: 2021-04-20 11:00:00 +0900
 description: "멀티미디어정보처리 7-1차. 전통적 영상 인식과 딥러닝의 차이, 퍼셉트론, 선형회귀로 보는 단층 신경망 학습과 경사 하강법(키-몸무게 예제의 epoch별 갱신), 다층 신경망 학습의 개요를 정리하고, 선형회귀와 MNIST CNN 실습을 함께 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 컴퓨터 비전, Python ]
+tags: [컴퓨터 비전, Python ]
 math: true
 ---
 

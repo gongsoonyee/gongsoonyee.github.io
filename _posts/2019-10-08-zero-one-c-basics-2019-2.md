@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-2] 7주차_포인터"
 date: 2019-10-08 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 7주차. 주소와 포인터, 포인터로 값 바꾸기(swap), 배열과 포인터의 관계, 연결 리스트를 정리하고 포인터 문제 2개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+tags: [알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 

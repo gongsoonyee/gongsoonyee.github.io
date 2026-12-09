@@ -4,7 +4,7 @@ title: "[데이터처리] 3차_데이터 구조 전처리 (2)"
 date: 2022-09-15 15:00:00 +0900
 description: "데이터처리 3차. 마스터 테이블 결합, 조건에 따라 결합 대상을 바꾸는 추천 후보 생성, lag/shift와 rolling으로 과거 데이터를 붙이는 방법, 키 없이 모든 조합을 만드는 상호결합(cross join)을 R과 파이썬으로 정리하고 실습3을 담았습니다."
 categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R, Python ]
+tags: [데이터 분석, R, Python ]
 ---
 
 2022년 9월 15일 · @gongsoonyee

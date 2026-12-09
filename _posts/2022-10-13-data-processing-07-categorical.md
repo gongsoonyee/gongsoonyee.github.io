@@ -4,7 +4,7 @@ title: "[데이터처리] 6차_범주형 전처리"
 date: 2022-10-13 15:00:00 +0900
 description: "데이터처리 6차. 범주형과 불리언형으로의 변환(R factor, pandas category), 더미 변수화, 60세 이상처럼 범주값을 집약하는 법, 두 범주를 조합해 새 범주를 만드는 법을 정리하고, 고객 테이블로 R과 파이썬에서 실습한 실습6을 담았습니다."
 categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R, Python ]
+tags: [데이터 분석, R, Python ]
 ---
 
 2022년 10월 13일 · @gongsoonyee

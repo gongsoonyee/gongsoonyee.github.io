@@ -4,7 +4,7 @@ title: "[0&1 자료구조 2020-1] 5주차_트리"
 date: 2020-06-05 20:00:00 +0900
 description: "0&1 자료구조 2020-1 5주차. 트리 용어와 이진 트리의 배열 표현, 전위·중위·후위 순회, 트리의 지름과 트리 DP를 정리하고 트리 문제 7개를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C++ ]
+tags: [알고리즘, 백준, C++ ]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 

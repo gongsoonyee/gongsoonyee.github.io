@@ -5,7 +5,7 @@ title: "[멀티미디어정보처리] 5차_영상 분할과 특징 추출"
 date: 2021-03-30 11:00:00 +0900
 description: "멀티미디어정보처리 5차. 이진화(Otsu)와 연결 요소 레이블링으로 하는 영상 분할, 경계·영역·모멘트 기반 특징, Harris corner와 SIFT 특징점 검출, SIFT·HOG·이진 기술자, 스테레오 비전을 정리하고, 특징점 매칭 실습과 Harris vs SIFT 비교 과제를 함께 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 컴퓨터 비전, Python ]
+tags: [컴퓨터 비전, Python ]
 math: true
 ---
 

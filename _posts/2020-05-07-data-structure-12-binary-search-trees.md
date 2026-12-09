@@ -4,7 +4,7 @@ title: "[자료구조론] 12차_Binary Search Trees"
 date: 2020-05-07 12:00:00 +0900
 description: "자료구조론 12차. 순서 맵(ordered map)과 search table, 이진 탐색 트리의 정의와 탐색·삽입·삭제(자식이 하나인 경우와 둘인 경우), 높이에 따른 성능, 중위 배열의 가운데부터 다시 삽입하는 balance 연산을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, Java ]
+tags: [알고리즘, Java ]
 math: true
 ---
 

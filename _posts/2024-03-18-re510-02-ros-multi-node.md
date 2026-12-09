@@ -4,7 +4,7 @@ title: "[RE510 지능 로봇 설계 공학 실험] 2차_Introduction to ROS"
 date: 2024-03-18 12:00:00 +0900
 description: "RE510 지능 로봇 설계 공학 실험 2차. ROS의 구성과 Node·Topic·Message·Master 개념, catkin 워크스페이스와 publisher/subscriber, roslaunch를 정리하고, 노드 3개와 custom 메시지로 3-6-9 게임을 만든 과제를 풀었습니다."
 categories: [ Study ]
-tags: [ 대학원, 로보틱스, ROS, C++ ]
+tags: [로보틱스, ROS, C++ ]
 image: assets/images/2024-03-18-re510-02-ros-multi-node/ros-logo.png
 ---
 

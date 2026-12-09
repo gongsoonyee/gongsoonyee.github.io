@@ -4,7 +4,7 @@ title: "[인공지능] 19차_Review 4 Non-neural Classification"
 date: 2022-01-09 16:00:00 +0900
 description: "인공지능 19차. 기말 대비 복습 4로, k-NN의 거리 metric과 단점, Naive Bayes의 가정과 Air Traffic 예제 계산, 연속 속성을 위한 이산화·Gaussian 가정, 확률 0 문제를 푸는 additive smoothing을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+tags: [머신러닝 ]
 math: true
 ---
 

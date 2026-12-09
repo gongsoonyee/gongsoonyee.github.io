@@ -4,7 +4,7 @@ title: "[자료구조론] 4차_Analysis of Algorithms"
 date: 2020-03-26 12:00:00 +0900
 description: "자료구조론 4차. 실험적 분석의 한계와 RAM 모델 기반 이론적 분석, 원시 연산 세기, 증가율과 Big-Oh·Big-Omega·Big-Theta, prefix average의 O(n²)·O(n) 비교를 정리하고, 점근 표기 연습문제 HW3을 풀었습니다."
 categories: [ Study ]
-tags: [ 대학교, 알고리즘, Java ]
+tags: [알고리즘, Java ]
 math: true
 ---
 

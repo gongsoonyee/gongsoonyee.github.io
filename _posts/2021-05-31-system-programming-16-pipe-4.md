@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 16차_Pipe (4)"
 date: 2021-05-31 13:00:00 +0900
 description: "시스템프로그래밍 16차. 파이프 크기와 블로킹, 디스크립터가 닫혔을 때의 read/write 동작과 SIGPIPE, O_NONBLOCK으로 하는 non-blocking 입출력, select로 여러 파이프를 동시에 감시하는 방법을 정리했습니다."
 categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+tags: [리눅스, C ]
 ---
 
 2021년 5월 31일 · @gongsoonyee
