@@ -4,7 +4,7 @@ title: "[0&1 여름방학 C언어 기초문제풀이반] 1일차_C언어 기초�
 date: 2019-08-26 20:00:00 +0900
 description: "0&1 여름방학 코딩캠프 C언어 기초문제풀이반 1일차. 변수와 자료형, 증감·관계·논리 연산자, 조건문과 반복문, 문자열 입출력을 복습하고 C++ STL 헤더를 훑은 뒤 Easy·Normal·Hard 3문제를 풀었습니다."
 categories: [ Study ]
-tags: [알고리즘, 백준, C ]
+tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 

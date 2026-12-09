@@ -5,7 +5,7 @@ title: "[데이타통신공학] 4차_Digital Transmission"
 date: 2021-09-28 09:00:00 +0900
 description: "데이타통신공학 4차. line coding의 특성과 여러 방식(NRZ, Manchester, AMI, 2B1Q, 8B6T, MLT-3 등), 4B/5B block coding, B8ZS·HDB3 scrambling, PCM과 직렬/병렬 전송 모드를 정리하고, Chapter 4 연습문제(line coding 파형, 신호 변화 수) 풀이를 담았습니다."
 categories: [ Study ]
-tags: [네트워크 ]
+tags: [ 대학교, 네트워크 ]
 math: true
 ---
 

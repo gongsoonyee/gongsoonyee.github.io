@@ -4,7 +4,7 @@ title: "[0&1 자료구조 2020-1] 1주차_STL"
 date: 2020-05-24 20:00:00 +0900
 description: "0&1 자료구조 2020-1 1주차. C++ STL의 vector, string, pair와 sort·stable_sort, 비교 함수, set과 binary_search를 정리하고 정렬·문자열 문제 11개를 풀었습니다."
 categories: [ Study ]
-tags: [알고리즘, 백준, C++ ]
+tags: [ 대학교, 알고리즘, 백준, C++ ]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 

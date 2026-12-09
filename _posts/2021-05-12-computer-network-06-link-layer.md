@@ -4,7 +4,7 @@ title: "[컴퓨터 네트워크] 6차_Link Layer"
 date: 2021-05-12 20:00:00 +0900
 description: "컴퓨터 네트워크 6차. 링크 계층 서비스, 패리티·체크섬·CRC 오류 검출, 다중 접근 프로토콜(TDMA/FDMA, ALOHA, CSMA/CD, taking turns), MAC 주소와 ARP, Ethernet과 자가 학습 스위치, VLAN, MPLS, 데이터센터 네트워크, 웹 요청 하나의 전 과정을 정리했습니다."
 categories: [ Study ]
-tags: [네트워크 ]
+tags: [ 대학교, 네트워크 ]
 math: true
 ---
 

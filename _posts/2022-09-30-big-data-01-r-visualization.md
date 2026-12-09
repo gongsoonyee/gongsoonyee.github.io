@@ -4,7 +4,7 @@ title: "[빅데이터분석] 1차 참고자료_R 데이터 시각화"
 date: 2022-09-30 15:00:00 +0900
 description: "빅데이터분석 1차 참고자료. ggplot2의 기본 구조와 제목·축·범례 꾸미기, 선 그래프, 빈도 막대 그래프(geom_bar)와 평균 막대 그래프(geom_col), 파이·산점도 그래프, KoNLP와 wordcloud로 만드는 워드클라우드를 정리했습니다."
 categories: [ Study ]
-tags: [데이터 분석, R ]
+tags: [ 대학교, 데이터 분석, R ]
 ---
 
 2022년 9월 30일 · @gongsoonyee

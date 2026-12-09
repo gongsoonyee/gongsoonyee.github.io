@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-1] 7주차_함수"
 date: 2019-05-14 20:00:00 +0900
 description: "0&1 C언어 기초 2019-1 7주차. 함수의 정의와 매개변수·반환값, 유클리드 호제법과 재귀 팩토리얼을 정리하고 함수 문제 5개를 풀었습니다."
 categories: [ Study ]
-tags: [알고리즘, 백준, C ]
+tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 

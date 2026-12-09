@@ -4,7 +4,7 @@ title: "[프로그래밍 기초] 0장_강의 소개와 인터프리터 준비"
 date: 2019-03-05 12:00:00 +0900
 description: "프로그래밍과 제어 구조를 배우는 목적, 파이썬 인터프리터와 IDLE 설치, 첫 프로그램 실행 과정을 정리했습니다."
 categories: [ Study ]
-tags: [Python, 개발 기초 ]
+tags: [ 대학교, Python, 개발 기초 ]
 image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
 ---
 

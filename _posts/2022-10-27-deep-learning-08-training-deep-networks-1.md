@@ -4,7 +4,7 @@ title: "[딥러닝의기초및응용] 8차_심층 신경망 훈련 (1)"
 date: 2022-10-27 12:00:00 +0900
 description: "딥러닝의기초및응용 8차. 깊은 신경망 훈련의 문제점, 그래디언트 소실과 폭주가 생기는 이유, Glorot·He·LeCun 가중치 초기화, ReLU·LeakyReLU·ELU·SELU 등 수렴하지 않는 활성화 함수, 배치 정규화의 훈련·예측 단계 동작과 장단점, 그래디언트 클리핑을 정리했습니다."
 categories: [ Study ]
-tags: [딥러닝, Python ]
+tags: [ 대학교, 딥러닝, Python ]
 math: true
 ---
 

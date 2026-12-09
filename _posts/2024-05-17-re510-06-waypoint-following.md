@@ -4,7 +4,7 @@ title: "[RE510 지능 로봇 설계 공학 실험] 6차_경로 추종 제어기"
 date: 2024-05-17 12:00:00 +0900
 description: "RE510 지능 로봇 설계 공학 실험 6차. Kinematic bicycle model, 종방향 PID와 횡방향 Pure Pursuit·Stanley 제어, cross-track error와 look-ahead distance를 정리하고, ROS 차량 시뮬레이터에서 waypoint 추종 제어기를 구현한 과제를 풀었습니다."
 categories: [ Study ]
-tags: [로보틱스, ROS, Python ]
+tags: [ 대학원, 로보틱스, ROS, Python ]
 image: assets/images/2024-05-17-re510-06-waypoint-following/kinematic-bicycle-model.png
 math: true
 ---

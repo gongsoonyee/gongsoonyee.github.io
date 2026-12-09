@@ -5,7 +5,7 @@ title: "[캡스톤 디자인 2] Q-Learning을 통한 적정재고 산출"
 date: 2022-06-08 17:00:00 +0900
 description: "캡스톤 디자인 2 최종 보고서 정리. 실제 판매량이 없어 유가·기온·강수량·연휴로 판매량을 생성하고 Savitzky-Golay 필터로 다듬은 과정, OpenAI Gym 커스텀 환경과 Q-table 에이전트 구현, 데이터 단위와 전처리를 바꾼 다섯 버전의 비교, LSTM과의 RMSE 비교를 정리했습니다."
 categories: [ Study ]
-tags: [강화학습, Python ]
+tags: [ 대학교, 강화학습, Python ]
 math: true
 ---
 

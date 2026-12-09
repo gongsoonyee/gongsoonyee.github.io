@@ -4,7 +4,7 @@ title: "[프로그래밍 기초] 과제2_6x6 스도쿠 퍼즐게임"
 date: 2019-05-08 12:00:00 +0900
 description: "프로그래밍 기초 과제2. 콘솔에서 즐기는 6x6 스도쿠를 Python으로 만들었습니다. 규칙을 지키며 정답 보드를 섞는 방법, 난이도별 빈칸 만들기, 입력 검증과 게임 루프, 첫 판에서 고친 입력 검증 버그를 정리했습니다."
 categories: [ Study ]
-tags: [Python, 개발 기초 ]
+tags: [ 대학교, Python, 개발 기초 ]
 image: assets/images/2019-05-08-programming-basics-hw2-sudoku/sudoku-game-screen.jpg
 ---
 

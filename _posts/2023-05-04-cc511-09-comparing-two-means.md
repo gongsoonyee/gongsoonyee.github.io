@@ -4,7 +4,7 @@ title: "[CC511 확률 및 통계학] 9차_두 모평균의 비교"
 date: 2023-05-04 12:00:00 +0900
 description: "CC511 9차. 대응표본과 독립표본 평균 비교, Welch 검정과 두 분산의 F 검정을 정리했습니다."
 categories: [ Study ]
-tags: [확률·통계 ]
+tags: [ 대학원, 확률·통계 ]
 math: true
 ---
 

@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 23차_Shared Memory (2)"
 date: 2021-07-12 13:00:00 +0900
 description: "시스템프로그래밍 23차. 공유 메모리에 정수·배열·구조체 포인터를 매핑하는 예제, shmdt와 shmctl(IPC_RMID), 공유 구조체로 통신하는 producer/consumer 프로그램을 정리하고, 같은 내용을 직접 돌려 본 shared memory 실습을 담았습니다."
 categories: [ Study ]
-tags: [리눅스, C ]
+tags: [ 대학교, 리눅스, C ]
 ---
 
 2021년 7월 12일 · @gongsoonyee

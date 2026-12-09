@@ -4,7 +4,7 @@ title: "[임베디드소프트웨어디자인] 2차_PBL1 Line Tracer"
 date: 2022-09-13 12:00:00 +0900
 description: "임베디드소프트웨어디자인 2차. 첫 번째 PBL인 라인 트레이서의 요구사항과 평가 방식, 컬러 센서 반사광으로 선을 따라가는 비례 제어의 원리, 센서 각도 문제와 시간 분배를 돌아본 성찰일지를 정리했습니다."
 categories: [ Study ]
-tags: [로보틱스, Python ]
+tags: [ 대학교, 로보틱스, Python ]
 ---
 
 2022년 9월 13일 · @gongsoonyee

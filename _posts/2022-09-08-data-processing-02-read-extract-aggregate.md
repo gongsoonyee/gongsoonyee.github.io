@@ -4,7 +4,7 @@ title: "[데이터처리] 2차_데이터 구조 전처리 (1)"
 date: 2022-09-08 15:00:00 +0900
 description: "데이터처리 2차. 호텔 예약 데이터를 R data.frame과 pandas DataFrame으로 읽고, 열·행 추출과 랜덤·ID 단위 샘플링, group_by/groupby를 이용한 건수·합계·대푯값·분산·최빈값 집약을 정리하고, 같은 문제를 R과 파이썬으로 푼 실습2를 담았습니다."
 categories: [ Study ]
-tags: [데이터 분석, R, Python ]
+tags: [ 대학교, 데이터 분석, R, Python ]
 ---
 
 2022년 9월 8일 · @gongsoonyee

@@ -5,7 +5,7 @@ title: "[마이크로프로세서인터페이스] 과제9_UART 송수신기"
 date: 2021-11-27 10:00:00 +0900
 description: "마이크로프로세서인터페이스 과제9. RS-232C·비동기 통신과 UART 구조(송신기, 수신기, 보레이트 생성기, 레지스터)를 정리하고, Verilog로 UART 송수신 FSM과 최상위 모듈을 완성해 송신 시프트와 수신 데이터 복원을 시뮬레이션했습니다."
 categories: [ Study ]
-tags: [Verilog ]
+tags: [ 대학교, Verilog ]
 ---
 
 2021년 11월 27일 · @gongsoonyee

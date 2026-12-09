@@ -5,7 +5,7 @@ title: "[논문리뷰] Language-Conditioned Imitation Learning for Robot Manipul
 date: 2024-05-21 12:00:00 +0900
 description: "자연어 명령을 이해해 로봇 조작 작업을 수행하도록 모방학습한 NeurIPS 2020 논문을 정리했습니다. 언어 인코더로 쓰인 GloVe의 배경(LSA, Word2Vec)과 언어·비전·상태 임베딩을 정책으로 잇는 구조를 다룹니다."
 categories: [ AI, Research ]
-tags: [ 논문, 자연어 처리]
+tags: [ 논문, 자연어 처리, 대학원 ]
 math: true
 ---
 

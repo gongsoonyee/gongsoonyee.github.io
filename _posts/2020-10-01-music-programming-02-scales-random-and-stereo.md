@@ -4,7 +4,7 @@ title: "[음악프로그래밍] 2차_음계, 난수, 스테레오"
 date: 2020-10-01 12:00:00 +0900
 description: "음악프로그래밍 2차. MIDI 음 번호와 Std.mtof()로 음계를 다루는 방법, Math 라이브러리의 난수로 음악을 만드는 방법, dac.left·dac.right·dac.chan()과 Pan2를 이용한 스테레오·다채널 출력을 정리했습니다. 반음계를 오르내리는 과제와 랜덤 워크 2성부 음악까지 다룹니다."
 categories: [ Study ]
-tags: [ChucK ]
+tags: [ 대학교, ChucK ]
 ---
 
 2020년 10월 1일 · @gongsoonyee

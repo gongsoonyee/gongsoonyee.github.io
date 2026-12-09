@@ -4,7 +4,7 @@ title: "[GT505] 2차_Review of Solid Mechanics I"
 date: 2024-03-05 10:00:00 +0900
 description: "GT505 2차. 응력과 변형률의 정의, 응력-변형률 선도, 인장·전단·비틀림의 Hooke 법칙과 '하중 = 강성 × 변형' 구조, 포아송비가 0.5를 넘지 않는 이유, 변형에너지와 변형에너지 밀도, 응력집중과 안전계수를 복습했습니다."
 categories: [ Study ]
-tags: [유한요소해석 ]
+tags: [ 대학원, 유한요소해석 ]
 math: true
 ---
 

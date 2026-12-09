@@ -4,7 +4,7 @@ title: "[RE510 지능 로봇 설계 공학 실험] 4차_PSMNet 스테레오 매�
 date: 2024-04-12 12:00:00 +0900
 description: "RE510 지능 로봇 설계 공학 실험 4차. 스테레오 매칭과 disparity, PSMNet의 Spatial Pyramid Pooling과 stacked hourglass 3D CNN을 정리하고, Colab에서 PSMNet을 구현해 KITTI 2015로 학습한 과제를 풀었습니다."
 categories: [ Study ]
-tags: [로보틱스, Python ]
+tags: [ 대학원, 로보틱스, Python ]
 image: assets/images/2024-04-12-re510-04-psmnet-stereo-matching/psmnet-architecture.png
 math: true
 ---

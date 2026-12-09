@@ -4,7 +4,7 @@ title: "[CC511 확률 및 통계학] 6차_기술통계"
 date: 2023-04-06 12:00:00 +0900
 description: "CC511 6차. 파이썬으로 히스토그램·커널 밀도·상자그림을 그리고 평균·중앙값·절사평균과 IQR 이상치를 비교했습니다."
 categories: [ Study ]
-tags: [확률·통계, 데이터 분석, Python ]
+tags: [ 대학원, 확률·통계, 데이터 분석, Python ]
 image: assets/images/2023-04-06-cc511-06-descriptive-statistics/service-times-histogram-kde.png
 math: true
 ---

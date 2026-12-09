@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 11차_Signal (2)"
 date: 2021-05-17 13:00:00 +0900
 description: "시스템프로그래밍 11차. sigaction의 oldact로 동작을 바꿨다 되돌리는 법, 정리 작업을 하는 핸들러, sigsetjmp/siglongjmp로 특정 지점에 되돌아가는 법, sigprocmask로 signal을 블록하고 sigpending으로 확인하는 법을 정리했습니다."
 categories: [ Study ]
-tags: [리눅스, C ]
+tags: [ 대학교, 리눅스, C ]
 ---
 
 2021년 5월 17일 · @gongsoonyee

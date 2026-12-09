@@ -4,7 +4,7 @@ title: "[프로그래밍 기초] 6장_재귀와 반복: 검색"
 date: 2019-04-16 12:00:00 +0900
 description: "순차 검색과 이분 검색을 재귀와 반복으로 구현하고 성능 비교, 파일 처리와 문자열 검색을 정리했습니다."
 categories: [ Study ]
-tags: [Python, 개발 기초, 알고리즘 ]
+tags: [ 대학교, Python, 개발 기초, 알고리즘 ]
 image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
 ---
 

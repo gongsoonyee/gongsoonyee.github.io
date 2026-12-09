@@ -4,7 +4,7 @@ title: "[0&1 알고리즘 2019-2] 7주차_그리디"
 date: 2019-11-08 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 7주차. 매 순간 가장 좋아 보이는 선택을 하는 그리디 알고리즘과 그 선택이 옳은지 확인하는 방법을 정리하고 그리디 문제 6개를 풀었습니다."
 categories: [ Study ]
-tags: [알고리즘, 백준 ]
+tags: [ 대학교, 알고리즘, 백준 ]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 

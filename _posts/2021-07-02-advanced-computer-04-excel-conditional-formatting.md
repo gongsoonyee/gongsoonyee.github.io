@@ -4,7 +4,7 @@ title: "[고급 컴퓨터활용] 4강_Excel 조건부 서식"
 date: 2021-07-02 12:00:00 +0900
 description: "고급 컴퓨터활용 4강. Excel 조건부 서식의 셀 강조 규칙, 상위/하위 규칙, 데이터 막대, 색조, 아이콘 집합과 규칙 관리 방법을 정리하고, 수식으로 행 전체에 서식을 적용하는 실습을 풀었습니다."
 categories: [ Study ]
-tags: [Excel ]
+tags: [ 대학교, Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 

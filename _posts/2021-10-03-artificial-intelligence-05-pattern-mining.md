@@ -4,7 +4,7 @@ title: "[인공지능] 5차_Pattern Mining"
 date: 2021-10-03 16:00:00 +0900
 description: "인공지능 5차. 연관 규칙의 support·confidence, frequent itemset을 찾는 Apriori 알고리즘의 downward closure와 후보 생성, confidence의 anti-monotonicity를 이용한 규칙 생성을 정리했습니다."
 categories: [ Study ]
-tags: [머신러닝 ]
+tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 

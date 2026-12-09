@@ -4,7 +4,7 @@ title: "[인공지능] 23차_SVM 2"
 date: 2022-01-30 16:00:00 +0900
 description: "인공지능 23차. Hard margin SVM의 Lagrangian dual, slack 변수를 둔 soft margin SVM과 C의 역할, 고차원 매핑을 kernel로 대신하는 kernel trick과 대표 kernel, 다중 클래스 SVM, SVM과 신경망 비교를 정리했습니다."
 categories: [ Study ]
-tags: [머신러닝 ]
+tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 

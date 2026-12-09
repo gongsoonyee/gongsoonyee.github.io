@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 24차_Socket (1)"
 date: 2021-07-19 13:00:00 +0900
 description: "시스템프로그래밍 24차. IPC와 socket의 차이, 연결형(TCP)과 비연결형(UDP) socket, TCP 서버 쪽 설정 과정인 socket·bind·listen·accept와 sockaddr_in 주소 구조체를 정리했습니다."
 categories: [ Study ]
-tags: [리눅스, C ]
+tags: [ 대학교, 리눅스, C ]
 ---
 
 2021년 7월 19일 · @gongsoonyee

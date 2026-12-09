@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-2] 1주차_입출력과 연산자"
 date: 2019-09-20 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 1주차. printf·scanf와 이스케이프 시퀀스, int와 long long의 범위, 연산자 우선순위를 정리하고 입출력 문제 11개를 풀었습니다."
 categories: [ Study ]
-tags: [알고리즘, 백준, C ]
+tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 

@@ -4,7 +4,7 @@ title: "[0&1 알고리즘 2019-2] 4주차_동적계획법"
 date: 2019-10-30 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 4주차. 같은 부분 문제를 다시 풀지 않도록 저장하는 동적계획법, 점화식 세우기와 메모이제이션·바텀업을 정리하고 DP 입문 문제 8개를 풀었습니다."
 categories: [ Study ]
-tags: [알고리즘, 백준 ]
+tags: [ 대학교, 알고리즘, 백준 ]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 

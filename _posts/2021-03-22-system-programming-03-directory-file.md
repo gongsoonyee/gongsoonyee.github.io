@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 3차_Directory, File"
 date: 2021-03-22 13:00:00 +0900
 description: "시스템프로그래밍 3차. 과목의 두 축(파일, 프로세스와 IPC), Unix 디렉터리 트리와 경로, 파일 속성과 i-node, 파일 디스크립터 테이블과 open file table, 그리고 system call로 파일에 접근하는 이유를 정리했습니다."
 categories: [ Study ]
-tags: [리눅스, C ]
+tags: [ 대학교, 리눅스, C ]
 ---
 
 2021년 3월 22일 · @gongsoonyee

@@ -5,7 +5,7 @@ title: "[논문리뷰] LLM 모델 로드맵: Transformer 구조와 언어모델 
 date: 2024-06-18 12:00:00 +0900
 description: "Seq2Seq의 한계에서 출발해 Transformer의 구성요소(임베딩, 위치 인코딩, 어텐션, FFN 등)를 하나씩 설명하고, 단어 임베딩부터 BERT·T5·GPT·LLaMA·PaLM 계열까지 언어모델의 계보를 정리했습니다."
 categories: [ AI ]
-tags: [ LLM, 자연어 처리]
+tags: [ LLM, 자연어 처리, 대학원 ]
 math: true
 ---
 

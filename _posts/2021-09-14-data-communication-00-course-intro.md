@@ -4,7 +4,7 @@ title: "[데이타통신공학] 0차_Course Intro"
 date: 2021-09-14 09:00:00 +0900
 description: "데이타통신공학 0차. 과목이 다루는 범위(TCP/IP 5계층 중 물리·데이터링크 계층과 5G/Wi-Fi 사례), 주차별 계획, 이동통신 발전사와 통신 전공자의 진로를 정리했습니다."
 categories: [ Study ]
-tags: [네트워크 ]
+tags: [ 대학교, 네트워크 ]
 ---
 
 2021년 9월 14일 · @gongsoonyee

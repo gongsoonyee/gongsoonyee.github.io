@@ -5,7 +5,7 @@ title: "[빅데이터분석] 팀프로젝트 3_비만 분류 모델링"
 date: 2022-11-25 15:00:00 +0900
 description: "빅데이터분석 팀프로젝트 3편. 생활요인 12개로 비만 여부를 예측하는 분류 모델을 R로 만들었습니다. KNN의 k 선택과 교차검증, 클래스 불균형 시도, SVM, Naive Bayes, Random Forest의 결과를 정확도·민감도·특이도로 비교했습니다."
 categories: [ Study ]
-tags: [데이터 분석, R, Python ]
+tags: [ 대학교, 데이터 분석, R, Python ]
 math: true
 ---
 

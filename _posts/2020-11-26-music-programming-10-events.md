@@ -4,7 +4,7 @@ title: "[음악프로그래밍] 10차_이벤트"
 date: 2020-11-26 12:00:00 +0900
 description: "음악프로그래밍 10차. ChucK의 이벤트(Event)를 정리했습니다. 이벤트를 now로 보내 시간을 흘려보내는 방법, Hid로 컴퓨터 키보드를 오르간처럼 연주하는 방법, signal()과 broadcast()로 shred끼리 신호를 주고받는 방법, Event를 상속해 데이터를 실어 보내는 가믈란 예제까지 다룹니다."
 categories: [ Study ]
-tags: [ChucK ]
+tags: [ 대학교, ChucK ]
 ---
 
 2020년 11월 26일 · @gongsoonyee

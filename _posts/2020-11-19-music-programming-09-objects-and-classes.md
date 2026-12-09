@@ -4,7 +4,7 @@ title: "[음악프로그래밍] 9차_객체와 클래스"
 date: 2020-11-19 12:00:00 +0900
 description: "음악프로그래밍 9차. ChucK의 객체지향 프로그래밍을 정리했습니다. 클래스로 UGen과 함수를 묶어 나만의 악기를 만들고, 오버로딩으로 음높이를 여러 방식으로 지정하며, public 클래스와 static 변수로 곡 전체의 템포를 맞추는 BPM 지휘자를 만들고, 상속과 다형성으로 MandoPlayer를 만드는 과정까지 다룹니다."
 categories: [ Study ]
-tags: [ChucK ]
+tags: [ 대학교, ChucK ]
 ---
 
 2020년 11월 19일 · @gongsoonyee

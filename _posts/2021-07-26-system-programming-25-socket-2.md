@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 25차_Socket (2)"
 date: 2021-07-26 13:00:00 +0900
 description: "시스템프로그래밍 25차. TCP 클라이언트 쪽 설정인 connect, 연결 후 데이터를 주고받는 send/recv를 정리하고, 서버가 받은 문자를 대문자로 바꿔 돌려주는 TCP 통신 예제를 살펴봤습니다."
 categories: [ Study ]
-tags: [리눅스, C ]
+tags: [ 대학교, 리눅스, C ]
 ---
 
 2021년 7월 26일 · @gongsoonyee

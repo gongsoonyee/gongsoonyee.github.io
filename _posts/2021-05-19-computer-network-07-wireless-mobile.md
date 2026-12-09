@@ -4,7 +4,7 @@ title: "[컴퓨터 네트워크] 7차_Wireless and Mobile Networks"
 date: 2021-05-19 20:00:00 +0900
 description: "컴퓨터 네트워크 7차. 무선 링크의 특성(SNR과 BER, hidden terminal)과 CDMA, 802.11 WiFi의 구조와 CSMA/CA·RTS/CTS·프레임 주소, Bluetooth, 4G LTE와 5G 구조, 홈/방문 네트워크와 간접·직접 라우팅, 4G 이동성 관리와 핸드오버, Mobile IP를 정리했습니다."
 categories: [ Study ]
-tags: [네트워크 ]
+tags: [ 대학교, 네트워크 ]
 math: true
 ---
 

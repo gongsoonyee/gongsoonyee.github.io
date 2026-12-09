@@ -4,7 +4,7 @@ title: "[멀티미디어정보처리] 8-2차_Image Classification"
 date: 2021-05-11 11:00:00 +0900
 description: "멀티미디어정보처리 8-2차. CNN 구조를 복습하고 LeNet으로 MNIST를 분류하는 과정과 3×3 convolution만 쌓는 VGGNet의 특징을 정리한 뒤, VGG 구현 과제와 Shape·Natural 데이터로 LeNet 구조를 바꿔 보는 실습을 정리했습니다."
 categories: [ Study ]
-tags: [컴퓨터 비전, Python ]
+tags: [ 대학교, 컴퓨터 비전, Python ]
 ---
 
 2021년 5월 11일 · @gongsoonyee

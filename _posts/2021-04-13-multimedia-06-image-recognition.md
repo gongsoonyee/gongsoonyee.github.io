@@ -4,7 +4,7 @@ title: "[멀티미디어정보처리] 6차_영상 인식"
 date: 2021-04-13 11:00:00 +0900
 description: "멀티미디어정보처리 6차. 영상 인식이 어려운 이유와 패턴 분류·장면 이해의 구분, 학습과 분류 과정을 정리하고, Minimum distance classifier와 K-NN classifier의 원리와 장단점을 정리했습니다."
 categories: [ Study ]
-tags: [컴퓨터 비전 ]
+tags: [ 대학교, 컴퓨터 비전 ]
 math: true
 ---
 

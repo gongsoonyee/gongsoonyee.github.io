@@ -4,7 +4,7 @@ title: "[딥러닝] 2차_Linear Algebra & Probability"
 date: 2022-03-13 12:00:00 +0900
 description: "딥러닝 2차. 딥러닝에 필요한 만큼의 선형대수(스칼라·벡터·행렬·텐서, 행렬곱의 shape, Lp norm)와 확률론(PMF·PDF, chain rule, 기댓값·분산, Bernoulli·Categorical·Gaussian 분포, Bayes' rule)을 복습하고, L2 거리 최소화가 가우시안 가정의 최대우도와 같은 이유를 정리했습니다."
 categories: [ Study ]
-tags: [딥러닝 ]
+tags: [ 대학교, 딥러닝 ]
 math: true
 ---
 

@@ -5,7 +5,7 @@ title: "[인공지능] 7차_Clustering 2"
 date: 2021-10-17 16:00:00 +0900
 description: "인공지능 7차. 계층적 클러스터링과 군집 간 거리 정의, single-link 예제, 밀도 기반 클러스터링 DBSCAN의 core·border·outlier 개념과 알고리즘을 정리하고, 같은 데이터에 K-means와 DBSCAN을 비교한 과제2를 풀었습니다."
 categories: [ Study ]
-tags: [머신러닝, Python ]
+tags: [ 대학교, 머신러닝, Python ]
 math: true
 ---
 

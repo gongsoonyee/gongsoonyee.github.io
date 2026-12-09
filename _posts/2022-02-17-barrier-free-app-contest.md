@@ -4,7 +4,7 @@ title: "[대회·수상] 2021 배리어프리 앱 개발 콘테스트 최우수�
 date: 2022-02-17 16:00:00 +0900
 description: "현대오토에버가 지원한 2021 배리어프리 앱 개발 콘테스트에서 팀 미리내로 청각장애인을 위한 구화 교육 앱 '구구절절'을 개발해 최우수상을 받은 기록."
 categories: [ Development ]
-tags: [ 대회·행사, 후기, Dart, Flutter, Android ]
+tags: [ 대회·행사, 후기, 대학교, Dart, Flutter, Android ]
 image: assets/images/2022-02-17-barrier-free-app-contest/app-title.png
 ---
 

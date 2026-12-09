@@ -4,7 +4,7 @@ title: "[ICAIIC 2025] 우수논문상 수상"
 date: 2025-02-19 23:59:00 +0900
 description: "일본 후쿠오카에서 열린 IEEE ICAIIC 2025에서 논문 'Continuous Adversarial Text Representation Learning for Affective Recognition'으로 Excellent Paper Award(우수논문상)를 받고, 연구실 공동 논문 'Goal-Conditioned Reinforcement Learning Approach for Autonomous Parking in Complex Environments'도 함께 제출한 기록."
 categories: [ Research ]
-tags: [ 학회, 논문, 연구, 후기 ]
+tags: [ 학회, 논문, 연구, 대학원, 후기 ]
 image: assets/images/2025-02-19-icaiic-2025-excellent-paper-award/award.jpg
 ---
 2025년 2월 19일 · @gongsoonyee

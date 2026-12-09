@@ -5,7 +5,7 @@ title: "[인공지능] 10차_Shallow Neural Networks"
 date: 2021-11-07 16:00:00 +0900
 description: "인공지능 10차. 은닉층 하나짜리 신경망의 벡터화된 순전파, 비선형 활성화가 필요한 이유, sigmoid·tanh·ReLU·Leaky ReLU와 vanishing gradient, tanh 은닉층의 역전파 유도와 대칭 초기화 문제를 정리하고, XOR 신경망의 학습 코드에서 for loop를 걷어낸 과제3을 풀었습니다."
 categories: [ Study ]
-tags: [머신러닝, Python ]
+tags: [ 대학교, 머신러닝, Python ]
 math: true
 ---
 
