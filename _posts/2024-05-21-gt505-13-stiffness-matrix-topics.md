@@ -4,7 +4,7 @@ title: "[GT505] 13차_Topics on Stiffness Matrices"
 date: 2024-05-21 10:00:00 +0900
 description: "GT505 13차. 전체 강성행렬의 세 가지 성질(대각항 양수·대칭·희소)과 skyline 저장, 지지가 부족할 때의 특이성, 분할법과 대칭 유지법으로 경계조건을 주는 방법, 대칭·반대칭·순환대칭을 이용한 모델 축소를 정리했습니다."
 categories: [ Study ]
-tags: [유한요소해석 ]
+tags: [ 대학원, 유한요소해석 ]
 math: true
 ---
 

@@ -4,7 +4,7 @@ title: "[컴퓨터 네트워크] 5차_Network Layer Control Plane"
 date: 2021-05-05 20:00:00 +0900
 description: "컴퓨터 네트워크 5차. Dijkstra 링크 상태 알고리즘과 Bellman-Ford 기반 거리 벡터 알고리즘(count-to-infinity, poisoned reverse), AS 내부 라우팅 OSPF와 AS 간 라우팅 BGP, SDN 컨트롤러와 OpenFlow, ICMP와 traceroute, SNMP·NETCONF/YANG 네트워크 관리를 정리했습니다."
 categories: [ Study ]
-tags: [네트워크 ]
+tags: [ 대학교, 네트워크 ]
 math: true
 ---
 

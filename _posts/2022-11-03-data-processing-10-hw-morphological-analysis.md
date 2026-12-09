@@ -5,7 +5,7 @@ title: "[데이터처리] HW_문자열 형태소 분석"
 date: 2022-11-03 15:00:00 +0900
 description: "데이터처리 과제. 잡플래닛 기업 리뷰를 파이썬 requests·BeautifulSoup으로 수집하고, R KoNLP로 장점·단점 텍스트의 명사를 추출해 빈도 막대그래프와 워드클라우드를 그린 뒤, 장단점의 특징어를 해석한 형태소 분석 과제를 정리했습니다."
 categories: [ Study ]
-tags: [데이터 분석, R, Python ]
+tags: [ 대학교, 데이터 분석, R, Python ]
 ---
 
 2022년 11월 3일 · @gongsoonyee

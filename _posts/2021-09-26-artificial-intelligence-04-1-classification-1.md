@@ -4,7 +4,7 @@ title: "[인공지능] 4-1차_Classification 1"
 date: 2021-09-26 16:00:00 +0900
 description: "인공지능 4-1차. 날씨 데이터 예제로 ZeroR·OneR 베이스라인을 살펴보고, 조건부확률·Bayes 정리를 복습한 뒤 Naive Bayes 분류기의 가정과 장점을 정리했습니다."
 categories: [ Study ]
-tags: [머신러닝 ]
+tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 

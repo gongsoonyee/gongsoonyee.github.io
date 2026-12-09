@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 20차_Message Queue (1)"
 date: 2021-06-21 13:00:00 +0900
 description: "시스템프로그래밍 20차. 고급 IPC 개요와 message queue의 개념, msgget·msgsnd·msgrcv의 원형과 플래그, 메시지 구조체와 msgtyp 규칙, send/recv 예제를 정리했습니다."
 categories: [ Study ]
-tags: [리눅스, C ]
+tags: [ 대학교, 리눅스, C ]
 math: true
 ---
 

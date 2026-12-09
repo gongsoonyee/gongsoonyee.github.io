@@ -4,7 +4,7 @@ title: "[GT505] 10차_Gauss Quadrature"
 date: 2024-04-30 10:00:00 +0900
 description: "GT505 10차. 형상함수 선택 원칙(강체운동·일정 변형률, 기하학적 등방성)을 정리하고, n점이면 2n−1차 다항식까지 정확한 Gauss 구적법으로 요소 강성행렬을 수치적분하는 방법을 배운 뒤, Design Modeler로 Skin/Loft·Revolve·Pattern·Mid-Surface를 실습했습니다."
 categories: [ Study ]
-tags: [유한요소해석, ANSYS ]
+tags: [ 대학원, 유한요소해석, ANSYS ]
 math: true
 ---
 

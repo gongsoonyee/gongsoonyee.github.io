@@ -5,7 +5,7 @@ title: "[운영체제론] 11차_ptrace"
 date: 2021-04-15 14:00:00 +0900
 description: "운영체제론 11차. ptrace의 주요 request와 다른 프로세스에 attach해 메모리를 읽고 쓰는 흐름을 정리하고, PTRACE_SYSCALL로 간단한 strace를 만든 과제8과, 실행 중인 프로세스의 명령어 즉시값을 POKEDATA로 바꾼 프로세스 해킹 과제9를 담았습니다."
 categories: [ Study ]
-tags: [운영체제, 리눅스, C ]
+tags: [ 대학교, 운영체제, 리눅스, C ]
 ---
 
 2021년 4월 15일 · @gongsoonyee

@@ -4,7 +4,7 @@ title: "[GT505] 11차_Isoparametric Elements (1)"
 date: 2024-05-07 10:00:00 +0900
 description: "GT505 11차. 좌표변환에서 Jacobian 행렬식이 넓이 보정 인자로 붙는 이유, 곡선·비직사각형 요소를 다루기 위한 등매개변수 요소의 개념, 3절점 봉 요소의 형상함수·Jacobian·[B] 행렬·강성행렬 유도와 Gauss 구적이 일반적으로 정확하지 않은 이유를 정리했습니다."
 categories: [ Study ]
-tags: [유한요소해석 ]
+tags: [ 대학원, 유한요소해석 ]
 math: true
 ---
 

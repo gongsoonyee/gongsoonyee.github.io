@@ -4,7 +4,7 @@ title: "[멀티미디어정보처리] 7-2차_다층 신경망 학습과 CNN"
 date: 2021-04-27 11:00:00 +0900
 description: "멀티미디어정보처리 7-2차. 다층 신경망 학습이 왜 최적화 문제인지와 오류 역전파·chain rule, 심층 신경망의 등장 배경과 vanishing gradient·ReLU, 지역 연결·가중치 공유로 설계된 CNN의 구조와 pooling, CNN 학습 시 고려사항을 정리했습니다."
 categories: [ Study ]
-tags: [컴퓨터 비전 ]
+tags: [ 대학교, 컴퓨터 비전 ]
 math: true
 ---
 

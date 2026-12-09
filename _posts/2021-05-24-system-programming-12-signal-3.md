@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 12차_Signal (3)"
 date: 2021-05-24 13:00:00 +0900
 description: "시스템프로그래밍 12차. signal을 보내는 kill, raise, alarm과 alarm이 sleep과 다른 점을 정리하고, 중간고사 형식·범위와 예제 문제 풀이, 전반부 단원 요약을 담았습니다."
 categories: [ Study ]
-tags: [리눅스, C ]
+tags: [ 대학교, 리눅스, C ]
 math: true
 ---
 

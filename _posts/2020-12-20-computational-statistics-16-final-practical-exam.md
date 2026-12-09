@@ -4,7 +4,7 @@ title: "[전산통계학] 기말_실습시험"
 date: 2020-12-20 12:00:00 +0900
 description: "전산통계학 기말 실습시험. SAS 출력과 프로시저, 그래프 개념, R 확률분포 계산, painters 자료 처리, 생일 문제를 수식과 시뮬레이션으로 푸는 9문항을 정리했습니다."
 categories: [ Study ]
-tags: [데이터 분석, SAS, R ]
+tags: [ 대학교, 데이터 분석, SAS, R ]
 math: true
 ---
 

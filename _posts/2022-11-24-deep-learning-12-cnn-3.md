@@ -4,7 +4,7 @@ title: "[딥러닝의기초및응용] 12차_합성곱 신경망 (3)"
 date: 2022-11-24 12:00:00 +0900
 description: "딥러닝의기초및응용 12차. 케라스로 잔차 유닛과 ResNet-34 구현, 사전훈련된 ResNet-50으로 이미지 분류, 바운딩 박스 회귀와 IoU를 이용한 분류·위치 추정, 비최대 억제와 YOLO를 이용한 객체 탐지, 시맨틱·인스턴스 분할과 FCN·전치 합성곱·U-Net을 정리했습니다."
 categories: [ Study ]
-tags: [딥러닝, Python ]
+tags: [ 대학교, 딥러닝, Python ]
 math: true
 ---
 

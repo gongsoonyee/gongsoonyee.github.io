@@ -5,7 +5,7 @@ title: "[운영체제론] 12차_다중 스레드 정렬"
 date: 2021-04-22 14:00:00 +0900
 description: "운영체제론 12차. 정렬과 분할 정복, 합병 정렬의 3단계, pthread_create·pthread_exit·pthread_join 사용법과 멀티스레딩 설계 고려사항을 정리하고, 두 스레드가 반씩 정렬하고 세 번째 스레드가 병합하는 다중 스레드 정렬 과제10을 소개했습니다."
 categories: [ Study ]
-tags: [운영체제, 리눅스, C ]
+tags: [ 대학교, 운영체제, 리눅스, C ]
 ---
 
 2021년 4월 22일 · @gongsoonyee

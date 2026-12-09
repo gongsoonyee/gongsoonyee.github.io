@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 18차_Record Locking (1)"
 date: 2021-06-07 13:00:00 +0900
 description: "시스템프로그래밍 18차. Mini Shell 과제의 조건과 구현(strtok 파싱, cd·exit, fork·execvp·wait), mkfifo로 만드는 named pipe(FIFO)와 open 블로킹, 익명 파이프 단원 요약, 그리고 record locking이 필요한 이유를 정리했습니다."
 categories: [ Study ]
-tags: [리눅스, C ]
+tags: [ 대학교, 리눅스, C ]
 ---
 
 2021년 6월 7일 · @gongsoonyee

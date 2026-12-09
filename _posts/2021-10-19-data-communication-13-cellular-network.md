@@ -4,7 +4,7 @@ title: "[데이타통신공학] 13차_Cellular Network"
 date: 2021-10-19 09:00:00 +0900
 description: "데이타통신공학 13차. 셀룰러 네트워크의 셀 개념, 주파수 재사용, hard/soft 핸드오버, 1G부터 5G까지의 세대별 특징과 6G 사용 사례를 정리했습니다."
 categories: [ Study ]
-tags: [네트워크 ]
+tags: [ 대학교, 네트워크 ]
 math: true
 ---
 

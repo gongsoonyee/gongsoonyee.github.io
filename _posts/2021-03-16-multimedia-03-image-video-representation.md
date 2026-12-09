@@ -4,7 +4,7 @@ title: "[멀티미디어정보처리] 3차_영상/비디오 데이터의 표현"
 date: 2021-03-16 11:00:00 +0900
 description: "멀티미디어정보처리 3차. 표본화·양자화로 만드는 디지털 영상과 저장 용량, RGB·CMY·HSV·YCrCb 등 컬러 모델, 영상·비디오 파일 형식과 비디오 용량 계산을 정리하고, OpenCV 환경 설치와 영상 채널·산술 연산 실습을 함께 정리했습니다."
 categories: [ Study ]
-tags: [컴퓨터 비전, Python ]
+tags: [ 대학교, 컴퓨터 비전, Python ]
 math: true
 ---
 

@@ -5,7 +5,7 @@ title: "[전산통계학] 2차_SAS 기본 명령어"
 date: 2020-09-13 12:00:00 +0900
 description: "전산통계학 2차. SAS 라이브러리, INPUT으로 자료를 읽는 다섯 가지 형태, SET·MERGE·KEEP·DROP, IF-THEN-ELSE 조건문과 연산자·내장 함수, 성적 자료로 가중 총점과 등급을 매기는 실습을 정리했습니다."
 categories: [ Study ]
-tags: [데이터 분석, SAS ]
+tags: [ 대학교, 데이터 분석, SAS ]
 ---
 
 2020년 9월 13일 · @gongsoonyee

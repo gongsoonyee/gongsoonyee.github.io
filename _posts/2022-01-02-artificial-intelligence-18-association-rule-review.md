@@ -4,7 +4,7 @@ title: "[인공지능] 18차_Review 3 Association Rule"
 date: 2022-01-02 16:00:00 +0900
 description: "인공지능 18차. 기말 대비 복습 3으로, 연관 규칙의 support·confidence 정의, frequent itemset과 규칙 생성의 두 단계, naive counting의 한계와 Apriori pruning 예제를 다시 정리했습니다."
 categories: [ Study ]
-tags: [머신러닝 ]
+tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 

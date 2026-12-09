@@ -4,7 +4,7 @@ title: "[인공지능] 24차_SVM 3"
 date: 2022-02-06 16:00:00 +0900
 description: "인공지능 24차. SVM 정식화를 original·Lagrangian primal·dual 세 단계로 정리하고, soft margin과 kernel trick, polynomial kernel 전개로 본 암묵적 특징 매핑, scikit-learn SVC로 Iris를 분류하는 실습을 정리했습니다."
 categories: [ Study ]
-tags: [머신러닝, Python ]
+tags: [ 대학교, 머신러닝, Python ]
 math: true
 ---
 

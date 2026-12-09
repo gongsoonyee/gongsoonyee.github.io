@@ -5,7 +5,7 @@ title: "[컴퓨터 네트워크] 2차_Application Layer"
 date: 2021-04-14 20:00:00 +0900
 description: "컴퓨터 네트워크 2차. 응용 구조와 전송 서비스 요구 사항, HTTP(연결 방식·메시지·쿠키·웹 캐시·HTTP/2), 이메일(SMTP·IMAP), DNS, P2P와 BitTorrent, 비디오 스트리밍과 CDN을 정리하고, HTTP·DNS 과제1과 C로 웹 서버를 만든 프로젝트1을 풀었습니다."
 categories: [ Study ]
-tags: [네트워크 ]
+tags: [ 대학교, 네트워크 ]
 math: true
 ---
 

@@ -4,7 +4,7 @@ title: "[논문리뷰] g2o: A General Framework for (Hyper) Graph Optimization"
 date: 2024-04-23 12:00:00 +0900
 description: "SLAM과 Bundle Adjustment의 백엔드로 널리 쓰이는 그래프 최적화 프레임워크 g2o를 정리했습니다. 하이퍼그래프로 표현한 최소제곱 문제, Gauss-Newton과 Levenberg-Marquardt, 희소 H 행렬, manifold 위의 증분 업데이트, Huber 커널, 라이브러리 구조와 2D SLAM 예제를 다룹니다."
 categories: [ Research ]
-tags: [ 논문, 로보틱스]
+tags: [ 논문, 로보틱스, 대학원 ]
 math: true
 ---
 

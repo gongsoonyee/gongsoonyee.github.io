@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-2] 5주차_이중배열"
 date: 2019-10-02 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 5주차. 2차원 배열의 행·열 순회와 방향 바꾸기, 행·열·대각선 합 검사, 두 격자를 칸마다 비교하는 방법을 정리하고 문제 5개를 풀었습니다."
 categories: [ Study ]
-tags: [알고리즘, 백준, C ]
+tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 

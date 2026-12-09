@@ -4,7 +4,7 @@ title: "[프로그래밍 기초] 과제1_함수·재귀·루프"
 date: 2019-04-25 12:00:00 +0900
 description: "프로그래밍 기초 과제1. 근의 공식, 24시간제 시각 검증과 12시간제 변환, 소요시간 계산, 같은 로직을 재귀·꼬리재귀·while·for로 바꿔 쓰는 연습, 아나그램 판별을 Python으로 풀고, 풀면서 나온 경계 조건 실수를 정리했습니다."
 categories: [ Study ]
-tags: [Python, 개발 기초 ]
+tags: [ 대학교, Python, 개발 기초 ]
 image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
 math: true
 ---

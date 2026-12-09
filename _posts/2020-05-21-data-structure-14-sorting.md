@@ -4,7 +4,7 @@ title: "[자료구조론] 14차_Sorting Algorithms"
 date: 2020-05-21 12:00:00 +0900
 description: "자료구조론 14차. 선택·삽입·버블 정렬, max heap을 이용한 힙 정렬, 분할 정복 기반의 합병 정렬과 퀵 정렬(제자리 구현, 최악·기대 시간 분석)을 정리하고, 정렬 알고리즘의 시간과 특징을 한 표로 비교했습니다."
 categories: [ Study ]
-tags: [알고리즘, Java ]
+tags: [ 대학교, 알고리즘, Java ]
 math: true
 ---
 

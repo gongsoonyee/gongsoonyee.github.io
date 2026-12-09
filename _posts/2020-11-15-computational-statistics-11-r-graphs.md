@@ -5,7 +5,7 @@ title: "[전산통계학] 11차_R 그래프"
 date: 2020-11-15 12:00:00 +0900
 description: "전산통계학 11차. 그래프의 종류, plot()의 옵션과 색 지정, grid·abline·points·lines·legend 같은 산점도 보조 함수, stem·boxplot·hist·barplot·pie와 ggplot2·rgl 패키지, cats 자료로 막대그래프와 산점도를 그린 실습을 정리했습니다."
 categories: [ Study ]
-tags: [데이터 분석, R ]
+tags: [ 대학교, 데이터 분석, R ]
 math: true
 ---
 

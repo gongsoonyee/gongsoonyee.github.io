@@ -5,7 +5,7 @@ title: "[GT505] 19차_Modal Analysis"
 date: 2024-06-18 10:00:00 +0900
 description: "GT505 19차. 1자유도 자유진동과 감쇠 복습, 다자유도 자유진동의 일반화 고유값 문제, consistent와 lumped 질량행렬로 구한 고유진동수 비교, Rayleigh quotient·직교성·대칭 조건의 주의점, 과제로 수행한 모터 커버의 ANSYS 모달 해석을 정리했습니다."
 categories: [ Study ]
-tags: [유한요소해석, ANSYS ]
+tags: [ 대학원, 유한요소해석, ANSYS ]
 math: true
 ---
 

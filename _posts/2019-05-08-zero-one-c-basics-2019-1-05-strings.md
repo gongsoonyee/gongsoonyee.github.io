@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-1] 5주차_문자열"
 date: 2019-05-08 20:00:00 +0900
 description: "0&1 C언어 기초 2019-1 5주차. 아스키 코드와 대소문자 변환, 널 문자로 끝나는 문자열, strlen()을 정리하고 문자열 문제 7개를 풀었습니다."
 categories: [ Study ]
-tags: [알고리즘, 백준, C ]
+tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 

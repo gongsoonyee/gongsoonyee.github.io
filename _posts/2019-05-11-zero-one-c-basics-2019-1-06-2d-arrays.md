@@ -4,7 +4,7 @@ title: "[0&1 C언어 기초 2019-1] 6주차_이중배열"
 date: 2019-05-11 20:00:00 +0900
 description: "0&1 C언어 기초 2019-1 6주차. 2차원 배열의 선언과 행·열 순회, 격자를 배열로 칠해서 넓이를 세는 방법을 정리하고 문제 4개를 풀었습니다."
 categories: [ Study ]
-tags: [알고리즘, 백준, C ]
+tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 

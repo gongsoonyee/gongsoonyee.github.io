@@ -5,7 +5,7 @@ title: "[컴퓨터 구조] 13차_Addressing Modes and Formats"
 date: 2021-05-04 19:00:00 +0900
 description: "컴퓨터 구조 13차. 즉치·직접·간접·레지스터·레지스터 간접·변위·스택 주소 지정 방식과 x86·ARM의 주소 지정, 명령어 길이와 비트 할당, 가변 길이 명령어(PDP-8/10/11, VAX), x86·ARM·Thumb-2 명령어 형식, 어셈블리 언어의 등장을 정리하고, 과제6 Chapter 13(주소 지정 방식별 유효 주소) 풀이를 담았습니다."
 categories: [ Study ]
-tags: [컴퓨터 구조 ]
+tags: [ 대학교, 컴퓨터 구조 ]
 math: true
 ---
 

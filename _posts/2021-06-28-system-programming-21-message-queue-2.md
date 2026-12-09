@@ -4,7 +4,7 @@ title: "[시스템프로그래밍] 21차_Message Queue (2)"
 date: 2021-06-28 13:00:00 +0900
 description: "시스템프로그래밍 21차. msgtyp이 양수·0·음수일 때 수신 결과를 실험으로 비교하고, msgctl의 IPC_STAT으로 큐 상태를 조회하고 IPC_RMID로 큐를 삭제하는 방법을 정리했습니다."
 categories: [ Study ]
-tags: [리눅스, C ]
+tags: [ 대학교, 리눅스, C ]
 math: true
 ---
 

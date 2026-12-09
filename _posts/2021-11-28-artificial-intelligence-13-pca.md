@@ -5,7 +5,7 @@ title: "[인공지능] 13차_Principal Component Analysis"
 date: 2021-11-28 16:00:00 +0900
 description: "인공지능 13차. 차원 축소의 목적, projection error를 최소화하는 PCA의 문제 정의, 분산과 공분산, PCA의 한계와 t-SNE를 정리하고, MNIST MLP의 입력과 은닉층 출력을 PCA·t-SNE로 시각화한 중간 텀프로젝트를 정리했습니다."
 categories: [ Study ]
-tags: [머신러닝, Python ]
+tags: [ 대학교, 머신러닝, Python ]
 math: true
 ---
 

@@ -4,7 +4,7 @@ title: "[인공지능] 12차_Deep Neural Networks"
 date: 2021-11-21 16:00:00 +0900
 description: "인공지능 12차. Shallow NN gradient의 벡터화 해설, 여러 은닉층을 쌓은 DNN의 순전파와 출력 유형별 활성화·손실(sigmoid/BCE, softmax/CE), parameter와 hyperparameter, SGD·mini-batch·batch GD 비교, PyTorch로 MNIST DNN을 만드는 흐름을 정리했습니다."
 categories: [ Study ]
-tags: [머신러닝, Python ]
+tags: [ 대학교, 머신러닝, Python ]
 math: true
 ---
 

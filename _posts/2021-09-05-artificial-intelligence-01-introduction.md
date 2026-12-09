@@ -4,7 +4,7 @@ title: "[인공지능] 1차_Introduction"
 date: 2021-09-05 16:00:00 +0900
 description: "인공지능 1차. 선수 지식과 평가 구성, 실습 환경(Anaconda, PyTorch, Jupyter) 설치 순서와 conda 가상환경 명령어를 정리했습니다."
 categories: [ Study ]
-tags: [머신러닝, Python ]
+tags: [ 대학교, 머신러닝, Python ]
 ---
 
 2021년 9월 5일 · @gongsoonyee

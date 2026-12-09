@@ -4,7 +4,7 @@ title: "[딥러닝] 16차_Word Representation"
 date: 2022-05-15 12:00:00 +0900
 description: "딥러닝 16차. one-hot 표현의 한계와 특징 기반 word embedding, 임베딩이 담는 유추 관계와 t-SNE 시각화, Word2Vec(skip-gram, hierarchical softmax, negative sampling)과 GloVe의 학습 방법, 감성 분류 응용과 padding·masking·임베딩 fine-tuning 같은 실무 이슈를 정리했습니다."
 categories: [ Study ]
-tags: [딥러닝 ]
+tags: [ 대학교, 딥러닝 ]
 math: true
 ---
 

@@ -4,7 +4,7 @@ title: "[CC511 확률 및 통계학] 8차_모평균에 대한 추론"
 date: 2023-04-27 12:00:00 +0900
 description: "CC511 8차. 모평균의 t 신뢰구간, 필요한 표본 크기, 가설검정과 p-value를 정리했습니다."
 categories: [ Study ]
-tags: [확률·통계 ]
+tags: [ 대학원, 확률·통계 ]
 math: true
 ---
 

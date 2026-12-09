@@ -4,7 +4,7 @@ title: "[자료구조론] 13차_AVL Trees"
 date: 2020-05-14 12:00:00 +0900
 description: "자료구조론 13차. 높이 균형 속성을 만족하는 AVL 트리, 최소 노드 수 점화식으로 보이는 높이 O(log n), 삽입·삭제 후 불균형 노드 z·y·x를 고르고 trinode restructuring(단일·이중 회전)으로 균형을 되살리는 방법과 성능을 정리했습니다."
 categories: [ Study ]
-tags: [알고리즘, Java ]
+tags: [ 대학교, 알고리즘, Java ]
 math: true
 ---
 

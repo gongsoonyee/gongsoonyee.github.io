@@ -5,7 +5,7 @@ title: "[GT505] 8차_쌍선형 사각형 요소"
 date: 2024-04-16 10:00:00 +0900
 description: "GT505 8차. 2-D 4절점 쌍선형 사각형(Q4) 요소의 형상함수, 변형률-변위 행렬, 평면응력·평면변형률 재료행렬과 8×8 강성행렬을 유도해 MATLAB 기호연산으로 적분한 과제와, Design Modeler로 새 형상을 처음부터 만들며 스케치 구속을 다룬 실습을 정리했습니다."
 categories: [ Study ]
-tags: [유한요소해석, ANSYS ]
+tags: [ 대학원, 유한요소해석, ANSYS ]
 math: true
 ---
 

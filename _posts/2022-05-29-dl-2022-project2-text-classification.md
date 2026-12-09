@@ -5,7 +5,7 @@ title: "[딥러닝] 프로젝트2_Text Classification"
 date: 2022-05-29 12:00:00 +0900
 description: "딥러닝 텀 프로젝트 2. 영어 문장을 ICT, economy, education, mechanics 네 분야로 분류하는 RNN 모델을 만들면서, dropout 추가, epoch·학습률·배치 크기 실험, NLTK 토큰화와 불용어 제거, 어휘 크기 조정을 거쳐 테스트 정확도 0.84에 도달한 과정을 정리했습니다."
 categories: [ Study ]
-tags: [딥러닝, Python ]
+tags: [ 대학교, 딥러닝, Python ]
 ---
 
 2022년 5월 29일 · @gongsoonyee
