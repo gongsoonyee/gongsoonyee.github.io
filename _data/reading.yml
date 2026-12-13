@@ -177,6 +177,26 @@
         - /nvidia-dli-anomaly-detection-01-xgboost
         - /nvidia-dli-anomaly-detection-02-autoencoder
         - /nvidia-dli-anomaly-detection-03-gan
+    - id: aws-cloud-practitioner-essentials
+      title: "[AWS] Cloud Practitioner Essentials"
+      short_title: "AWS CPE"
+      sequential: true
+      order_label: 시리즈 순서
+      posts:
+        - /aws-cloud-practitioner-essentials
+        - /aws-cpe-01-cloud-intro
+        - /aws-cpe-02-ec2
+        - /aws-cpe-03-serverless-containers
+        - /aws-cpe-04-global-infrastructure
+        - /aws-cpe-05-networking
+        - /aws-cpe-06-storage
+        - /aws-cpe-07-database
+        - /aws-cpe-08-ai-ml-analytics
+        - /aws-cpe-09-security
+        - /aws-cpe-10-monitoring-governance
+        - /aws-cpe-11-pricing-support
+        - /aws-cpe-12-migration
+        - /aws-cpe-13-well-architected
     - id: adsp
       title: "[ADsP] 데이터분석 준전문가"
       short_title: "ADsP"
