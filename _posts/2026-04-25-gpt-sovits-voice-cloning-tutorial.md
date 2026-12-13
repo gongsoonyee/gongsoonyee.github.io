@@ -16,8 +16,6 @@ image: assets/images/2026-04-25-gpt-sovits-voice-cloning/08-inference.jpg
 
 마침 평소 즐겨 보는 코딩애플 채널에서 [「이 말투로 TTS를 만들면 어떻게 될까」](https://www.youtube.com/watch?v=bYxwtLvFNRI) 영상을 봤습니다. 영상에서 쓴 도구가 [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS)여서 그대로 따라 해 봤습니다. 통합 패키지를 바탕화면에 풀고 성우 샘플 음성 3개(약 3분)로 데이터셋을 만들어 미세 조정(fine-tuning)한 다음 새 문장을 읽혀 봤습니다.
 
-아래는 그때 남은 파일과 로그를 다시 열어 보며 WebUI 단계를 순서대로 정리한 기록입니다.
-
 ## GPT-SoVITS 구조
 
 GPT-SoVITS는 모델 두 개를 이어 붙인 구조입니다.
