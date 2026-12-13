@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "[AWS] Cloud Practitioner Essentials 학습을 시작하며"
-date: 2027-01-04 12:00:00 +0900
+date: 2026-01-04 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials를 따라가며 클라우드의 기본 개념부터 컴퓨팅, 네트워킹, 보안, 비용 최적화까지 정리하는 학습 기록입니다."
 categories: [ Development ]
 tags: [ AWS, 클라우드, Cloud Practitioner, 자격증, 학습 기록 ]
 ---
 
-2027년 1월 4일 · @gongsoonyee
+2026년 1월 4일 · @gongsoonyee
 
 AWS를 제대로 이해하려면 특정 서비스의 사용법만 외우기보다, 클라우드가 어떤 문제를 해결하고 각 서비스가 어떤 역할을 맡는지부터 연결해서 보는 것이 중요하다고 느꼈습니다. 그래서 AWS Skill Builder의 **AWS Cloud Practitioner Essentials** 과정을 기준으로 기초부터 다시 정리해 보기로 했습니다.
 
