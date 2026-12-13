@@ -137,3 +137,10 @@
   .is-sequential .topics-post-text{flex-basis:calc(100% - 40px)}
 }
 .topics-nav .topics-nav-all{font-weight:650;color:#303a33}
+.topics-post-list.is-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px}
+.topics-post-list.is-rows li+li{border-top:0}
+.topics-post-list.is-rows a.home-row{display:flex;align-items:center;gap:12px;padding:0;font-size:inherit;line-height:1.5;color:inherit}
+.topics-post-list.is-rows a.home-row:hover .home-row-title{color:#216546}
+.topics-post-list.is-rows.is-sequential a.home-row:before{content:none}
+.topics-post-list.is-rows.is-sequential .home-row-title:before{content:counter(reading,decimal-leading-zero);margin-right:6px;font-size:11px;font-weight:400;color:#98a198;font-variant-numeric:tabular-nums}
+@media(max-width:767px){.topics-post-list.is-rows{grid-template-columns:minmax(0,1fr)}}

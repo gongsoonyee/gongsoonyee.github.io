@@ -1,0 +1,26 @@
+{% comment %}썸네일 + 제목 + 본문 첫 부분 한 줄. include.entry에 글을 넘긴다.{% endcomment %}
+{% assign pr = include.entry %}
+{% assign pr_dateline = pr.date | date: "%Y년 %-m월 %-d일" | append: " · @gongsoonyee" %}
+{% assign pr_parts = pr.content | split: "<p>" %}
+{% assign pr_excerpt = "" %}
+{% for pr_part in pr_parts offset:1 limit:8 %}
+  {% assign pr_text = pr_part | split: "</p>" | first | strip_html | normalize_whitespace | strip %}
+  {% unless pr_text == "" or pr_text == pr_dateline %}{% assign pr_excerpt = pr_excerpt | append: pr_text | append: " " %}{% endunless %}
+  {% if pr_excerpt.size > 160 %}{% break %}{% endif %}
+{% endfor %}
+{% assign pr_excerpt = pr_excerpt | strip %}
+{% if pr_excerpt == "" %}{% assign pr_excerpt = pr.description | default: "" %}{% endif %}
+{% assign pr_excerpt = pr_excerpt | truncate: 160 %}
+<a class="home-row" href="{{ site.baseurl }}{{ pr.url }}">
+    <span class="home-row-thumb">
+        {% if pr.image %}
+        <img loading="lazy" src="{% if pr.image contains "://" %}{{ pr.image }}{% else %}{{ site.baseurl }}/{{ pr.image }}{% endif %}" alt="">
+        {% else %}
+        {% include text_cover.html item=pr %}
+        {% endif %}
+    </span>
+    <span class="home-row-text">
+        <span class="home-row-title">{{ pr.title }}</span>
+        <span class="home-row-excerpt">{{ pr_excerpt }}</span>
+    </span>
+</a>
