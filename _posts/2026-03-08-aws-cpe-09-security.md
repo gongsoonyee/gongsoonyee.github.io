@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 9_보안]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 9편은 보안입니다. 1편의 공동 책임 모델에서 **고객 책임**이었던 부분을 실제로 어떤 서비스로 지키는지 살펴봅니다.
 
 ## 1. 무단 액세스 차단: IAM

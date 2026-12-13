@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | AWS 클라우드로 마이그레이션 |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 12_AWS 클라우드로 마이그레이션]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 12편은 이미 온프레미스에서 돌아가는 시스템을 AWS로 옮기는 방법입니다. 기술보다 **어떤 전략으로, 어떤 순서로** 옮길지가 중심입니다.
 
 ## 1. AWS Cloud Adoption Framework(AWS CAF)

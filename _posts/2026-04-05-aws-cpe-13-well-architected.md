@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | Well-Architected 솔루션 |
 
-![[AWS] Cloud Practitioner Essentials 13_Well-Architected 솔루션]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 마지막 13편은 지금까지 본 서비스들을 **어떻게 잘 조합해 설계할 것인가**를 다룹니다. 그 기준이 AWS Well-Architected Framework입니다.
 
 ## 1. AWS 전문 서비스

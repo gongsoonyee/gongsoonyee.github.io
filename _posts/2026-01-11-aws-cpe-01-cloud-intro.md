@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 1_클라우드 소개]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 첫 모듈은 "클라우드가 무엇이고 왜 쓰는가"를 다룹니다. 서비스 이야기는 거의 없고, 이후 모듈 전체에서 반복되는 기본 개념을 잡는 데 집중합니다.
 
 ## 1. 클라이언트-서버 모델

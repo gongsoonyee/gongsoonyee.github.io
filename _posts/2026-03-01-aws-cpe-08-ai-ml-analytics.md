@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 8_AI/ML과 데이터 분석]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 8편은 AI/ML과 데이터 분석입니다. 서비스 이름이 가장 많이 나오는 모듈이라, **누가 쓰는가(개발자/데이터 과학자/업무 사용자)**와 **파이프라인의 어느 단계인가**로 나눠 정리했습니다.
 
 ## 1. AWS의 AI/ML 서비스 계층

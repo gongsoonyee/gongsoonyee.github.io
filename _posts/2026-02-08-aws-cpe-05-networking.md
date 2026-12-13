@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 5_네트워킹]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 5편은 AWS 리소스를 어떤 네트워크 안에 두고, 누가 어디서 접근할 수 있게 할지를 다룹니다. 시험에서 보안 그룹과 네트워크 ACL 비교가 특히 자주 나옵니다.
 
 ## 1. Amazon VPC

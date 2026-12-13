@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 0_과정 개요]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 AWS를 쓰다 보면 서비스 이름은 많이 들어 봤는데, 각 서비스가 어떤 문제를 풀려고 만들어졌는지, 서로 어떻게 연결되는지는 흐릿할 때가 많았습니다. 그래서 AWS Skill Builder의 **AWS Cloud Practitioner Essentials(한국어)** 과정을 처음부터 다시 듣고, 모듈마다 한 편씩 정리하기로 했습니다.
 
 ## 과정 정보

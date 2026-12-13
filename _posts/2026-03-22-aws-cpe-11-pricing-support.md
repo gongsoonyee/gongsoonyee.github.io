@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 11_요금과 지원]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 11편은 돈 이야기입니다. 얼마가 나올지 예측하고, 쓰는 동안 추적하고, 줄이는 방법과 도움을 받을 곳을 다룹니다.
 
 ## 1. AWS 요금의 기본 원칙

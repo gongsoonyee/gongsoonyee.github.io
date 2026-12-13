@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 3_서버리스와 컨테이너]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 2편의 EC2는 서버를 직접 관리합니다. 3편은 그 관리 부담을 얼마나 AWS에 넘길 수 있는지에 따라 **서버리스**와 **컨테이너**를 살펴봅니다.
 
 ## 1. 관리 범위로 본 컴퓨팅 선택지

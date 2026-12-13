@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 10_모니터링·규정 준수·거버넌스]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 10편은 "잘 돌아가고 있는지, 규칙을 지키고 있는지, 누가 무엇을 했는지"를 확인하는 서비스들입니다. 비슷해 보이는 서비스가 많아 **질문별로** 정리했습니다.
 
 ## 1. 질문으로 구분하기

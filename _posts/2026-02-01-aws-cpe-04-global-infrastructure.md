@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 4_글로벌 인프라]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 4편은 AWS 인프라가 전 세계에 어떻게 퍼져 있고, 그 구조를 이용해 서비스를 얼마나 안정적이고 빠르게 만들 수 있는지를 다룹니다.
 
 ## 1. 구성 요소

@@ -27,8 +27,6 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 6_스토리지]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
-
 6편은 데이터를 어디에 어떻게 저장할지 다룹니다. 서비스가 많아 헷갈리기 쉬운데, **블록 / 객체 / 파일** 세 갈래로 나누면 정리가 쉬워집니다.
 
 ## 1. 블록 스토리지
