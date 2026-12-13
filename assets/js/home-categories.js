@@ -2,7 +2,7 @@
   var buttons = Array.from(document.querySelectorAll('[data-topic]'));
   var cards = Array.from(document.querySelectorAll('[data-home-topics]'));
   var currentTopic = 'all';
-  var PER_PAGE = 30;
+  var PER_PAGE = 16;
   var pagination = document.getElementById('home-pagination');
   function select(topic, update, requestedPage) {
     if (!buttons.some(function (b) { return b.dataset.topic === topic; })) topic = 'all';

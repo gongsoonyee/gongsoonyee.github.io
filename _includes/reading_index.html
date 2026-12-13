@@ -10,6 +10,7 @@
       <details class="topics-nav-menu" open>
         <summary>주제별로 읽기 <span class="topics-nav-selected" aria-live="polite"></span></summary>
         <div class="topics-nav-tree">
+        <a class="topics-nav-all" href="#all">전체 보기</a>
         {% for key in topic_order %}{% assign topic_index = key | split: ':' | last | plus: 0 %}{% assign topic = site.data.reading[topic_index] %}
         {% capture nav_group_keys %}{% for group in topic.groups %}{% assign latest = '00000000000000' %}{% for post_id in group.posts %}{% assign slug = post_id | remove_first: '/' %}{% assign entry = site.posts | where: 'slug', slug | first %}{% if entry %}{% assign stamp = entry.date | date: '%Y%m%d%H%M%S' %}{% if stamp > latest %}{% assign latest = stamp %}{% endif %}{% endif %}{% endfor %}{{ latest }}:{{ forloop.index0 }},{% endfor %}{% endcapture %}
         {% assign nav_group_order = nav_group_keys | split: ',' | sort | reverse %}

@@ -136,3 +136,4 @@
   .topics-post-text{flex-basis:calc(100% - 30px)}
   .is-sequential .topics-post-text{flex-basis:calc(100% - 40px)}
 }
+.topics-nav .topics-nav-all{font-weight:650;color:#303a33}
