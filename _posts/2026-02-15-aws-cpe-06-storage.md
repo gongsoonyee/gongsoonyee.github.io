@@ -5,7 +5,7 @@ date: 2026-02-15 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 6편. 블록·객체·파일 스토리지의 차이와 인스턴스 스토어·EBS, S3 스토리지 클래스와 수명 주기, EFS·FSx, Storage Gateway와 Elastic Disaster Recovery를 비교했습니다."
 categories: [ Study ]
 tags: [ AWS, 클라우드, 자격증 ]
-image: assets/images/aws-cloud-practitioner-essentials/cover-06.png
+image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 2월 15일 · @gongsoonyee
@@ -27,7 +27,7 @@ image: assets/images/aws-cloud-practitioner-essentials/cover-06.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 6_스토리지]({{ '/assets/images/aws-cloud-practitioner-essentials/cover-06.png' | relative_url }})
+![[AWS] Cloud Practitioner Essentials 6_스토리지]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
 
 6편은 데이터를 어디에 어떻게 저장할지 다룹니다. 서비스가 많아 헷갈리기 쉬운데, **블록 / 객체 / 파일** 세 갈래로 나누면 정리가 쉬워집니다.
 

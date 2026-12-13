@@ -5,7 +5,7 @@ date: 2026-02-08 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 5편. Amazon VPC와 퍼블릭·프라이빗 서브넷, 인터넷 게이트웨이와 VPN·Direct Connect, 보안 그룹과 네트워크 ACL의 차이, Route 53과 CloudFront를 이용한 글로벌 네트워킹을 정리했습니다."
 categories: [ Study ]
 tags: [ AWS, 클라우드, 자격증, 네트워크 ]
-image: assets/images/aws-cloud-practitioner-essentials/cover-05.png
+image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 2월 8일 · @gongsoonyee
@@ -27,7 +27,7 @@ image: assets/images/aws-cloud-practitioner-essentials/cover-05.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 5_네트워킹]({{ '/assets/images/aws-cloud-practitioner-essentials/cover-05.png' | relative_url }})
+![[AWS] Cloud Practitioner Essentials 5_네트워킹]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
 
 5편은 AWS 리소스를 어떤 네트워크 안에 두고, 누가 어디서 접근할 수 있게 할지를 다룹니다. 시험에서 보안 그룹과 네트워크 ACL 비교가 특히 자주 나옵니다.
 

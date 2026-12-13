@@ -5,7 +5,7 @@ date: 2026-02-22 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 7편. 관계형 데이터베이스 Amazon RDS와 Aurora, NoSQL Amazon DynamoDB, 인메모리 캐시 ElastiCache, DocumentDB·Neptune 같은 목적별 데이터베이스와 마이그레이션 도구를 정리했습니다."
 categories: [ Study ]
 tags: [ AWS, 클라우드, 자격증, 데이터베이스 ]
-image: assets/images/aws-cloud-practitioner-essentials/cover-07.png
+image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 2월 22일 · @gongsoonyee
@@ -27,7 +27,7 @@ image: assets/images/aws-cloud-practitioner-essentials/cover-07.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 7_데이터베이스]({{ '/assets/images/aws-cloud-practitioner-essentials/cover-07.png' | relative_url }})
+![[AWS] Cloud Practitioner Essentials 7_데이터베이스]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
 
 7편은 데이터베이스입니다. 강의의 메시지는 하나로 요약됩니다. **하나의 데이터베이스로 모든 걸 하지 말고, 데이터 모델과 접근 패턴에 맞는 목적별 데이터베이스를 고르자.**
 

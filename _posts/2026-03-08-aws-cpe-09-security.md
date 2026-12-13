@@ -5,7 +5,7 @@ date: 2026-03-08 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 9편. IAM 사용자·그룹·역할·정책과 최소 권한 원칙, Shield·WAF를 이용한 네트워크·애플리케이션 보호, KMS를 이용한 데이터 보호, GuardDuty·Inspector·Security Hub로 하는 위협 탐지와 대응을 정리했습니다."
 categories: [ Study ]
 tags: [ AWS, 클라우드, 자격증, 보안 ]
-image: assets/images/aws-cloud-practitioner-essentials/cover-09.png
+image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 3월 8일 · @gongsoonyee
@@ -27,7 +27,7 @@ image: assets/images/aws-cloud-practitioner-essentials/cover-09.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 9_보안]({{ '/assets/images/aws-cloud-practitioner-essentials/cover-09.png' | relative_url }})
+![[AWS] Cloud Practitioner Essentials 9_보안]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
 
 9편은 보안입니다. 1편의 공동 책임 모델에서 **고객 책임**이었던 부분을 실제로 어떤 서비스로 지키는지 살펴봅니다.
 

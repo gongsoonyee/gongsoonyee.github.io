@@ -5,7 +5,7 @@ date: 2026-01-04 12:00:00 +0900
 description: "AWS Skill Builder의 AWS Cloud Practitioner Essentials 과정을 13편에 나눠 정리하는 시리즈의 시작입니다. 과정 구성과 학습 목표, 시리즈 순서를 정리했습니다."
 categories: [ Study ]
 tags: [ AWS, 클라우드, 자격증 ]
-image: assets/images/aws-cloud-practitioner-essentials/cover-00.png
+image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 1월 4일 · @gongsoonyee
@@ -27,7 +27,7 @@ image: assets/images/aws-cloud-practitioner-essentials/cover-00.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 0_과정 개요]({{ '/assets/images/aws-cloud-practitioner-essentials/cover-00.png' | relative_url }})
+![[AWS] Cloud Practitioner Essentials 0_과정 개요]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
 
 AWS를 쓰다 보면 서비스 이름은 많이 들어 봤는데, 각 서비스가 어떤 문제를 풀려고 만들어졌는지, 서로 어떻게 연결되는지는 흐릿할 때가 많았습니다. 그래서 AWS Skill Builder의 **AWS Cloud Practitioner Essentials(한국어)** 과정을 처음부터 다시 듣고, 모듈마다 한 편씩 정리하기로 했습니다.
 

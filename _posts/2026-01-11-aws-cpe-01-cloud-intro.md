@@ -5,7 +5,7 @@ date: 2026-01-11 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 1편. 클라이언트-서버 모델로 본 클라우드 컴퓨팅의 정의, 배포 모델, AWS 클라우드의 6가지 이점, 글로벌 인프라와 공동 책임 모델을 정리했습니다."
 categories: [ Study ]
 tags: [ AWS, 클라우드, 자격증 ]
-image: assets/images/aws-cloud-practitioner-essentials/cover-01.png
+image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 1월 11일 · @gongsoonyee
@@ -27,7 +27,7 @@ image: assets/images/aws-cloud-practitioner-essentials/cover-01.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 1_클라우드 소개]({{ '/assets/images/aws-cloud-practitioner-essentials/cover-01.png' | relative_url }})
+![[AWS] Cloud Practitioner Essentials 1_클라우드 소개]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
 
 첫 모듈은 "클라우드가 무엇이고 왜 쓰는가"를 다룹니다. 서비스 이야기는 거의 없고, 이후 모듈 전체에서 반복되는 기본 개념을 잡는 데 집중합니다.
 

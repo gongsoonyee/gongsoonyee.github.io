@@ -5,7 +5,7 @@ date: 2026-03-22 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 11편. AWS 요금의 기본 원칙, 프리 티어, Pricing Calculator·Budgets·Cost Explorer 같은 비용 관리 도구, AWS Support 플랜, AWS Marketplace와 파트너 네트워크, 비용 최적화 사례를 정리했습니다."
 categories: [ Study ]
 tags: [ AWS, 클라우드, 자격증 ]
-image: assets/images/aws-cloud-practitioner-essentials/cover-11.png
+image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 3월 22일 · @gongsoonyee
@@ -27,7 +27,7 @@ image: assets/images/aws-cloud-practitioner-essentials/cover-11.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 11_요금과 지원]({{ '/assets/images/aws-cloud-practitioner-essentials/cover-11.png' | relative_url }})
+![[AWS] Cloud Practitioner Essentials 11_요금과 지원]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
 
 11편은 돈 이야기입니다. 얼마가 나올지 예측하고, 쓰는 동안 추적하고, 줄이는 방법과 도움을 받을 곳을 다룹니다.
 

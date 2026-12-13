@@ -5,7 +5,7 @@ date: 2026-03-15 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 10편. CloudWatch와 CloudTrail로 하는 모니터링과 감사, AWS Config·Audit Manager·Artifact를 이용한 규정 준수, Organizations·Health·Trusted Advisor를 이용한 거버넌스를 정리했습니다."
 categories: [ Study ]
 tags: [ AWS, 클라우드, 자격증 ]
-image: assets/images/aws-cloud-practitioner-essentials/cover-10.png
+image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 3월 15일 · @gongsoonyee
@@ -27,7 +27,7 @@ image: assets/images/aws-cloud-practitioner-essentials/cover-10.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 10_모니터링·규정 준수·거버넌스]({{ '/assets/images/aws-cloud-practitioner-essentials/cover-10.png' | relative_url }})
+![[AWS] Cloud Practitioner Essentials 10_모니터링·규정 준수·거버넌스]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
 
 10편은 "잘 돌아가고 있는지, 규칙을 지키고 있는지, 누가 무엇을 했는지"를 확인하는 서비스들입니다. 비슷해 보이는 서비스가 많아 **질문별로** 정리했습니다.
 

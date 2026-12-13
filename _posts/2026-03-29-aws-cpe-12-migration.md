@@ -5,7 +5,7 @@ date: 2026-03-29 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 12편. AWS Cloud Adoption Framework의 6가지 관점, 7가지 마이그레이션 전략(7R), Application Migration Service·DMS 같은 마이그레이션 도구, 온라인·오프라인 데이터 전송 방법을 정리했습니다."
 categories: [ Study ]
 tags: [ AWS, 클라우드, 자격증 ]
-image: assets/images/aws-cloud-practitioner-essentials/cover-12.png
+image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 3월 29일 · @gongsoonyee
@@ -27,7 +27,7 @@ image: assets/images/aws-cloud-practitioner-essentials/cover-12.png
 | 12 | AWS 클라우드로 마이그레이션 |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 12_AWS 클라우드로 마이그레이션]({{ '/assets/images/aws-cloud-practitioner-essentials/cover-12.png' | relative_url }})
+![[AWS] Cloud Practitioner Essentials 12_AWS 클라우드로 마이그레이션]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
 
 12편은 이미 온프레미스에서 돌아가는 시스템을 AWS로 옮기는 방법입니다. 기술보다 **어떤 전략으로, 어떤 순서로** 옮길지가 중심입니다.
 

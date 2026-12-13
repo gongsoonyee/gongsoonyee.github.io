@@ -5,7 +5,7 @@ date: 2026-01-25 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 3편. 서버리스 컴퓨팅과 AWS Lambda, Amazon ECS·EKS·Fargate를 이용한 컨테이너 오케스트레이션, Elastic Beanstalk·Lightsail·Batch 같은 추가 컴퓨팅 서비스를 비교했습니다."
 categories: [ Study ]
 tags: [ AWS, 클라우드, 자격증 ]
-image: assets/images/aws-cloud-practitioner-essentials/cover-03.png
+image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 1월 25일 · @gongsoonyee
@@ -27,7 +27,7 @@ image: assets/images/aws-cloud-practitioner-essentials/cover-03.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 3_서버리스와 컨테이너]({{ '/assets/images/aws-cloud-practitioner-essentials/cover-03.png' | relative_url }})
+![[AWS] Cloud Practitioner Essentials 3_서버리스와 컨테이너]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
 
 2편의 EC2는 서버를 직접 관리합니다. 3편은 그 관리 부담을 얼마나 AWS에 넘길 수 있는지에 따라 **서버리스**와 **컨테이너**를 살펴봅니다.
 

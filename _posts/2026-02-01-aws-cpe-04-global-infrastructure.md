@@ -5,7 +5,7 @@ date: 2026-02-01 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 4편. 리전 선택 기준 4가지, 가용 영역과 고가용성, 엣지 로케이션과 Amazon CloudFront, Outposts·Local Zones, CloudFormation을 이용한 인프라 자동화를 정리했습니다."
 categories: [ Study ]
 tags: [ AWS, 클라우드, 자격증 ]
-image: assets/images/aws-cloud-practitioner-essentials/cover-04.png
+image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 2월 1일 · @gongsoonyee
@@ -27,7 +27,7 @@ image: assets/images/aws-cloud-practitioner-essentials/cover-04.png
 | 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
 | 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
 
-![[AWS] Cloud Practitioner Essentials 4_글로벌 인프라]({{ '/assets/images/aws-cloud-practitioner-essentials/cover-04.png' | relative_url }})
+![[AWS] Cloud Practitioner Essentials 4_글로벌 인프라]({{ '/assets/images/aws-cloud-practitioner-essentials/aws-logo.png' | relative_url }})
 
 4편은 AWS 인프라가 전 세계에 어떻게 퍼져 있고, 그 구조를 이용해 서비스를 얼마나 안정적이고 빠르게 만들 수 있는지를 다룹니다.
 
