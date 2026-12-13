@@ -49,6 +49,8 @@
         - /github-actions-repo-sync
         - /github-vs-gitlab
         - /gitdiagram
+        - /hits-counter-badge
+        - /github-profile-readme
         - /github-awesome-lists
         - /github-achievements
         - /baekjoonhub-github-integration

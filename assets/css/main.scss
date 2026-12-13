@@ -328,7 +328,7 @@
 .home-row:hover, .home-row:focus { text-decoration: none; }
 .home-row:hover .home-row-title { text-decoration: underline; }
 .home-row:focus-visible { outline: 3px solid #235b9b; outline-offset: 3px; }
-.home-row-thumb { flex: 0 0 96px; height: 64px; overflow: hidden; border-radius: 4px; background: #f3f3f3; }
+.home-row-thumb { flex: 0 0 96px; height: 64px; overflow: hidden; box-sizing: border-box; border: 1px solid #e3e3e3; border-radius: 4px; background: #f3f3f3; }
 .home-row-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .home-row-thumb img[src$=".svg"] { object-fit: contain; background: #000; }
 .home-row-thumb .text-cover { min-height: 0; height: 100%; padding: 4px 6px; font-size: 0.55rem; line-height: 1.25; letter-spacing: -0.02em; }
