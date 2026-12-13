@@ -2,15 +2,16 @@
   var buttons = Array.from(document.querySelectorAll('[data-topic]'));
   var cards = Array.from(document.querySelectorAll('[data-home-topics]'));
   var currentTopic = 'all';
+  var PER_PAGE = 30;
   var pagination = document.getElementById('home-pagination');
   function select(topic, update, requestedPage) {
     if (!buttons.some(function (b) { return b.dataset.topic === topic; })) topic = 'all';
     currentTopic = topic;
     var matched = cards.filter(function (card) { return topic === 'all' || JSON.parse(card.dataset.homeTopics).includes(topic); });
-    var pages = Math.max(1, Math.ceil(matched.length / 6));
+    var pages = Math.max(1, Math.ceil(matched.length / PER_PAGE));
     var page = Math.min(pages, Math.max(1, parseInt(requestedPage, 10) || 1));
     cards.forEach(function (card) { card.hidden = true; });
-    matched.slice((page - 1) * 6, page * 6).forEach(function (card) { card.hidden = false; });
+    matched.slice((page - 1) * PER_PAGE, page * PER_PAGE).forEach(function (card) { card.hidden = false; });
     pagination.replaceChildren();
     pagination.hidden = pages <= 1;
     function pageButton(label, target, disabled, active) {

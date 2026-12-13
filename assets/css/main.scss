@@ -320,3 +320,19 @@
 	line-clamp: 2;
 	overflow: hidden;
 }
+
+/* 메인 All Stories: 썸네일 + 제목 + 본문 첫 부분을 한 줄씩 보여주는 2열 목록 */
+#home-stories .home-row-col, #home-featured .home-row-col { margin-bottom: 14px; }
+#home-featured { margin-bottom: 36px; }
+.home-row { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.home-row:hover, .home-row:focus { text-decoration: none; }
+.home-row:hover .home-row-title { text-decoration: underline; }
+.home-row:focus-visible { outline: 3px solid #235b9b; outline-offset: 3px; }
+.home-row-thumb { flex: 0 0 96px; height: 64px; overflow: hidden; border-radius: 4px; background: #f3f3f3; }
+.home-row-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.home-row-thumb img[src$=".svg"] { object-fit: contain; background: #000; }
+.home-row-thumb .text-cover { min-height: 0; height: 100%; padding: 4px 6px; font-size: 0.55rem; line-height: 1.25; letter-spacing: -0.02em; }
+.home-row-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.home-row-title, .home-row-excerpt { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.home-row-title { font-size: 1rem; font-weight: 600; color: #222; }
+.home-row-excerpt { font-size: 0.85rem; color: #8a8a8a; }

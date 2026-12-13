@@ -1,0 +1,28 @@
+<!-- begin home post row -->
+{% assign row_dateline = post.date | date: "%Y년 %-m월 %-d일" | append: " · @gongsoonyee" %}
+{% assign row_parts = post.content | split: "<p>" %}
+{% assign row_excerpt = "" %}
+{% for row_part in row_parts offset:1 limit:8 %}
+  {% assign row_text = row_part | split: "</p>" | first | strip_html | normalize_whitespace | strip %}
+  {% unless row_text == "" or row_text == row_dateline %}{% assign row_excerpt = row_excerpt | append: row_text | append: " " %}{% endunless %}
+  {% if row_excerpt.size > 160 %}{% break %}{% endif %}
+{% endfor %}
+{% assign row_excerpt = row_excerpt | strip %}
+{% if row_excerpt == "" %}{% assign row_excerpt = post.description | default: "" %}{% endif %}
+{% assign row_excerpt = row_excerpt | truncate: 160 %}
+<div class="col-lg-6 home-row-col" data-home-topics="{{ post.tags | jsonify | escape }}">
+    <a class="home-row" href="{{ site.baseurl }}{{ post.url }}">
+        <span class="home-row-thumb">
+            {% if post.image %}
+            <img loading="lazy" src="{% if post.image contains "://" %}{{ post.image }}{% else %}{{ site.baseurl }}/{{ post.image }}{% endif %}" alt="">
+            {% else %}
+            {% include text_cover.html item=post %}
+            {% endif %}
+        </span>
+        <span class="home-row-text">
+            <span class="home-row-title">{{ post.title }}</span>
+            <span class="home-row-excerpt">{{ row_excerpt }}</span>
+        </span>
+    </a>
+</div>
+<!-- end home post row -->

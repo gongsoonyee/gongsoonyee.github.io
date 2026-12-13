@@ -26,18 +26,18 @@ title: Home
   <div class="home-main">
 <section class="featured-posts" id="home-featured">
   <div class="section-title"><h2><span>Featured</span></h2></div>
-  <div class="row featured-notion-links">
-    {% for post in site.posts %}{% if post.featured %}{% include featuredbox.html %}{% endif %}{% endfor %}
-    {% for link in site.data.featured_links %}{% unless link.title == 'Portfolio_KR' %}{% include featuredbox.html item=link %}{% endunless %}{% endfor %}
+  <div class="row featured-notion-links home-rows">
+    {% for post in site.posts %}{% if post.featured %}{% include home_featuredrow.html %}{% endif %}{% endfor %}
+    {% for link in site.data.featured_links %}{% unless link.title == 'Portfolio_KR' %}{% include home_featuredrow.html item=link %}{% endunless %}{% endfor %}
   </div>
 </section>
 <section class="recent-posts" id="home-stories">
   <div class="section-title"><h2><span id="home-list-title">All Stories</span></h2></div>
   <p id="home-count" role="status" aria-live="polite"></p>
-  <div class="row listrecent">
+  <div class="row listrecent home-rows">
   {% for post in site.posts %}
     {% unless post.featured %}
-      {% include postbox.html home_tags=post.tags %}
+      {% include home_postrow.html %}
     {% endunless %}
   {% endfor %}
   </div>
@@ -45,4 +45,4 @@ title: Home
 </section>
   </div>
 </div>
-<script src="{{ '/assets/js/home-categories.js' | relative_url }}?v=5"></script>
+<script src="{{ '/assets/js/home-categories.js' | relative_url }}?v=6"></script>
