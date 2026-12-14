@@ -5,7 +5,7 @@ date: 2021-04-10 12:00:00 +0900
 description: "로컬 저장소에 버튼 상태를 저장하고 다시 읽는 과정을 정리했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
-image: assets/images/2021-02-01-flutter-study/series-roadmap.svg
+image: assets/images/2021-02-01-flutter-study/flutter-logo.svg
 ---
 
 2021년 3월 29일 · @gongsoonyee

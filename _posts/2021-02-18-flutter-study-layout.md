@@ -5,7 +5,7 @@ date: 2021-02-18 12:00:00 +0900
 description: "Flutter의 기본 레이아웃 위젯으로 화면을 구성하고 화면 크기에 따른 차이를 확인했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
-image: assets/images/2021-02-01-flutter-study/series-roadmap.svg
+image: assets/images/2021-02-01-flutter-study/flutter-logo.svg
 ---
 
 2021년 2월 15일 · @gongsoonyee
