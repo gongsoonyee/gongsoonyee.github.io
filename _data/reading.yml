@@ -693,3 +693,21 @@
         - /embedded-software-design-03-self-driving-car
         - /embedded-software-design-04-platooning
         - /embedded-software-design-05-retrospective
+
+    - id: flutter-study
+      title: "[Flutter] Flutter 기초 공부"
+      posts:
+        - /flutter-study-why-and-start
+        - /flutter-study-widget
+        - /flutter-study-layout
+        - /flutter-study-navigation
+        - /flutter-study-file-structure
+        - /flutter-study-plugins
+        - /flutter-study-async-stream
+        - /flutter-study-lifecycle-errors
+        - /flutter-study-local-storage
+        - /flutter-study-state
+        - /flutter-study-debugging
+        - /flutter-study-retrospective
+      sequential: true
+      order_label: "Flutter 공부 시리즈"
