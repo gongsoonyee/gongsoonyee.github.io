@@ -5,7 +5,7 @@ date: 2021-04-18 12:00:00 +0900
 description: "여러 버튼과 화면 상태를 관리하고 완료 결과를 다음 화면에 전달했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
-image: assets/images/2021-02-01-flutter-study/flutter-logo.svg
+image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
 2021년 4월 5일 · @gongsoonyee

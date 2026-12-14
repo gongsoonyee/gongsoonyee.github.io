@@ -5,7 +5,7 @@ date: 2021-03-07 12:00:00 +0900
 description: "화면과 기능을 파일별로 나누면서 Flutter 프로젝트 구조를 정리했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
-image: assets/images/2021-02-01-flutter-study/flutter-logo.svg
+image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
 2021년 3월 1일 · @gongsoonyee

@@ -5,7 +5,7 @@ date: 2021-02-09 12:00:00 +0900
 description: "StatelessWidget, StatefulWidget, build, setState를 사용하며 Flutter 화면 구조를 공부했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
-image: assets/images/2021-02-01-flutter-study/flutter-logo.svg
+image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
 2021년 2월 8일 · @gongsoonyee

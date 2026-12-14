@@ -5,7 +5,7 @@ date: 2021-04-25 12:00:00 +0900
 description: "커밋 기록에 남은 권한, null, setState, 스트림 관련 수정 내용을 Flutter 학습 내용으로 정리했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
-image: assets/images/2021-02-01-flutter-study/flutter-logo.svg
+image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
 2021년 4월 12일 · @gongsoonyee

@@ -5,7 +5,7 @@ date: 2021-03-25 12:00:00 +0900
 description: "async, await, 오디오 스트림을 사용하며 비동기 작업의 실행 순서를 공부했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
-image: assets/images/2021-02-01-flutter-study/flutter-logo.svg
+image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
 2021년 3월 15일 · @gongsoonyee

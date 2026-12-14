@@ -5,7 +5,7 @@ date: 2021-04-30 12:00:00 +0900
 description: "세 달 동안 Flutter 프로젝트를 따라가며 익힌 위젯, 라우팅, 플러그인, 상태 관리와 오류 수정 과정을 정리했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
-image: assets/images/2021-02-01-flutter-study/flutter-logo.svg
+image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
 2021년 4월 19일 · @gongsoonyee
