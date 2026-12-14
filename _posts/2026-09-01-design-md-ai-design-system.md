@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[Design] DESIGN.md로 AI 에이전트에 디자인 시스템 전달하기"
+title: "[AI·도구] DESIGN.md로 AI 에이전트에 디자인 시스템 전달하기"
 date: 2026-09-01 12:00:00 +0900
 description: "DESIGN.md에 디자인 토큰과 사용 이유를 함께 기록하고 Stitch와 코딩 에이전트에 일관된 디자인 기준을 전달하는 방법을 정리했습니다."
 categories: [ AI, Development ]

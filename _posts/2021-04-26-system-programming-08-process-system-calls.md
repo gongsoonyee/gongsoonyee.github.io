@@ -1,4 +1,5 @@
 ---
+cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
 title: "[시스템프로그래밍] 8차_Process System Calls"
 date: 2021-04-26 13:00:00 +0900

@@ -1,5 +1,5 @@
 ---
-image: assets/images/2021-03-30-multimedia-05-segmentation-feature-extraction/hairclip-original-harris-sift.jpg
+cover: "[멀티미디어정보처리] 영상 처리"
 layout: post
 title: "[멀티미디어정보처리] 5차_영상 분할과 특징 추출"
 date: 2021-03-30 11:00:00 +0900

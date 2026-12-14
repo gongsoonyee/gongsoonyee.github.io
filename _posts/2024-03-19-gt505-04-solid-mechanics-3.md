@@ -1,4 +1,5 @@
 ---
+cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 4차_Review of Solid Mechanics III"
 date: 2024-03-19 10:00:00 +0900

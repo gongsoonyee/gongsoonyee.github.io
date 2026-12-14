@@ -1,4 +1,5 @@
 ---
+cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 3-2차_Linear Regression"
 date: 2021-09-19 16:00:00 +0900

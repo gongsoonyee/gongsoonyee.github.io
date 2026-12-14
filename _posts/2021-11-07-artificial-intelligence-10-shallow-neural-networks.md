@@ -1,5 +1,5 @@
 ---
-image: assets/images/2021-11-07-artificial-intelligence-10-shallow-neural-networks/xor-data-and-predictions.jpg
+cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 10차_Shallow Neural Networks"
 date: 2021-11-07 16:00:00 +0900

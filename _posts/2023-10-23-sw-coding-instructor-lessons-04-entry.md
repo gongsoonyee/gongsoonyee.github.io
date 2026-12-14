@@ -1,5 +1,5 @@
 ---
-image: assets/images/2023-10-23-sw-coding-instructor-lessons-04-entry/sun-altitude-starter-stage.png
+cover: "[SW코딩지도사] SW 교육과 블록 코딩"
 layout: post
 title: "[SW코딩지도사] 15~20차시_엔트리 프로젝트"
 date: 2023-10-23 12:00:00 +0900

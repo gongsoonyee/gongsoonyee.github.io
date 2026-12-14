@@ -5,10 +5,12 @@ date: 2026-12-02 12:00:00 +0900
 description: "BOJ Workbook Progress를 Chrome 웹 스토어에 올리면서 거친 개발자 계정 등록, zip 업로드, 스토어 등록정보와 개인정보 보호 항목 작성, 검토 제출 과정을 정리했습니다."
 categories: [ Development ]
 tags: [ 크롬 확장 프로그램, 프론트엔드 ]
-image: assets/images/2026-12-02-chrome-extension-registration/store-page.jpg
+image: assets/images/2026-12-01-chrome-extension-development/chrome-logo.jpg
 ---
 
 2026년 12월 2일 · @gongsoonyee
+
+![2. 크롬 확장 프로그램 등록]({{ '/assets/images/2026-12-02-chrome-extension-registration/store-page.jpg' | relative_url }})
 
 | 글 | 내용 |
 |---|---|

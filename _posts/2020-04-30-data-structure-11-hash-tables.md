@@ -1,4 +1,5 @@
 ---
+cover: "[자료구조론] 자료구조"
 layout: post
 title: "[자료구조론] 11차_Maps · Hash Tables"
 date: 2020-04-30 12:00:00 +0900

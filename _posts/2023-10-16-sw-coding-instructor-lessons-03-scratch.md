@@ -1,5 +1,5 @@
 ---
-image: assets/images/2023-10-16-sw-coding-instructor-lessons-03-scratch/crab-avoiding-cat-starter-stage.jpg
+cover: "[SW코딩지도사] SW 교육과 블록 코딩"
 layout: post
 title: "[SW코딩지도사] 6~14차시_스크래치 블록과 프로젝트"
 date: 2023-10-16 12:00:00 +0900

@@ -1,5 +1,5 @@
 ---
-image: assets/images/2021-10-12-data-communication-06-hw-multiplexing-switching/hw-p6-12-tdm-frames.jpg
+cover: "[데이타통신공학] 데이터 통신"
 layout: post
 title: "[데이타통신공학] 과제_Ch6·Ch8 다중화와 교환"
 date: 2021-10-12 09:00:00 +0900

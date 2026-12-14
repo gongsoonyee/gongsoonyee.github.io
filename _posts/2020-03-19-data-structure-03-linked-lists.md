@@ -1,4 +1,5 @@
 ---
+cover: "[자료구조론] 자료구조"
 layout: post
 title: "[자료구조론] 3차_Linked Lists"
 date: 2020-03-19 12:00:00 +0900

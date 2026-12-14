@@ -8,7 +8,13 @@
   const branches = [...nav.querySelectorAll('.topics-nav-branch')];
   const links = [...nav.querySelectorAll('a')];
   const selectedLabel = nav.querySelector('.topics-nav-selected');
-  const viewButtons = [...page.querySelectorAll('.topics-view-button')];
+  const viewButtons = [...page.querySelectorAll('.topics-view-button[data-view]')];
+  const orderButtons = [...page.querySelectorAll('.topics-order-button')];
+  const orderStorageKey = 'gongsoonyee:topics:order';
+  const timeline = page.querySelector('.topics-timeline');
+  const timelineList = timeline.querySelector('.topics-timeline-list');
+  const timelineTitle = timeline.querySelector('.topics-timeline-title');
+  const timelineCount = timeline.querySelector('.topics-timeline-count');
   const mobile = matchMedia('(max-width: 767px)');
   const viewStorageKey = 'gongsoonyee:topics:view';
   const allLink = nav.querySelector('.topics-nav-all');
@@ -34,6 +40,7 @@
     });
     selectedLabel.textContent = '전체 보기';
     page.classList.add('is-enhanced');
+    renderTimeline();
   }
 
   function setView(view, persist) {
@@ -45,6 +52,76 @@
     if (persist) {
       try { localStorage.setItem(viewStorageKey, nextView); } catch (_) { /* Storage may be unavailable. */ }
     }
+  }
+
+  function timelineSource() {
+    if (page.dataset.scope !== 'topic') {
+      return [...page.querySelectorAll('.topics-group .topics-post-list > li, #unclassified .topics-post-list > li')];
+    }
+    const topic = topics.find(item => !item.hidden);
+    return topic ? [...topic.querySelectorAll('.topics-group:not([hidden]) .topics-post-list > li')] : [];
+  }
+
+  function timelineRow(item) {
+    const group = item.closest('.topics-group');
+    let row = item.querySelector('a.home-row');
+    if (row) {
+      row = row.cloneNode(true);
+    } else {
+      const link = item.querySelector('a');
+      const title = (link.querySelector('.topics-post-title') || link).textContent.trim();
+      row = document.createElement('a');
+      row.className = 'home-row';
+      row.href = link.getAttribute('href');
+      row.innerHTML = '<span class="home-row-thumb"><span class="text-cover"><span></span></span></span><span class="home-row-text"><span class="home-row-title"></span></span>';
+      row.querySelector('.text-cover span').textContent = title;
+      row.querySelector('.home-row-title').textContent = title;
+    }
+    const meta = document.createElement('span');
+    meta.className = 'topics-row-meta';
+    const tag = document.createElement('span');
+    tag.className = 'topics-row-tag';
+    tag.textContent = group ? group.dataset.label : '미분류';
+    const time = document.createElement('time');
+    time.textContent = item.dataset.dateLabel || '';
+    meta.append(tag, time);
+    row.querySelector('.home-row-text').prepend(meta);
+    const li = document.createElement('li');
+    li.appendChild(row);
+    return li;
+  }
+
+  function renderTimeline() {
+    if (page.dataset.order !== 'time') return;
+    const seen = new Set();
+    const items = timelineSource().filter(item => {
+      const link = item.querySelector('a');
+      const href = link && link.getAttribute('href');
+      if (!href || seen.has(href)) return false;
+      seen.add(href);
+      return true;
+    });
+    items.sort((a, b) => (b.dataset.date || '').localeCompare(a.dataset.date || ''));
+    const fragment = document.createDocumentFragment();
+    items.forEach(item => fragment.appendChild(timelineRow(item)));
+    timelineList.replaceChildren(fragment);
+    timelineTitle.textContent = page.dataset.scope === 'topic' ? selectedLabel.textContent : '전체 보기';
+    timelineCount.textContent = items.length + '편';
+  }
+
+  function setOrder(order, persist) {
+    const nextOrder = order === 'time' ? 'time' : 'group';
+    page.dataset.order = nextOrder;
+    timeline.hidden = nextOrder !== 'time';
+    orderButtons.forEach(button => {
+      button.setAttribute('aria-pressed', button.dataset.order === nextOrder ? 'true' : 'false');
+    });
+    if (nextOrder === 'time' && page.dataset.view === 'card') setView('list', persist);
+    if (persist) {
+      try { localStorage.setItem(orderStorageKey, nextOrder); } catch (_) { /* Storage may be unavailable. */ }
+    }
+    if (nextOrder === 'time') renderTimeline();
+    else timelineList.replaceChildren();
   }
 
   function select(topic, groupId, allGroups) {
@@ -73,6 +150,7 @@
     const groupHeading = groupId && !allGroups ? document.getElementById('heading-' + groupId) : null;
     selectedLabel.textContent = (groupHeading || topic.querySelector('h2'))?.textContent.trim() || '';
     page.classList.add('is-enhanced');
+    renderTimeline();
   }
   function saveHash(id) {
     if (location.hash !== '#' + id) history.pushState(null, '', '#' + encodeURIComponent(id));
@@ -134,6 +212,7 @@
   }));
   viewButtons.forEach(button => button.addEventListener('click', () => {
     setView(button.dataset.view, true);
+    if (button.dataset.view === 'card' && page.dataset.order === 'time') setOrder('group', true);
     if (button.dataset.view === 'card' && page.dataset.scope === 'all') {
       selectAll();
     } else if (button.dataset.view === 'card') {
@@ -144,6 +223,10 @@
       }
     }
   }));
+  orderButtons.forEach(button => button.addEventListener('click', () => {
+    setOrder(button.dataset.order, true);
+    page.querySelector('.topics-content').scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }));
   addEventListener('popstate', () => showHash(false));
   addEventListener('hashchange', () => showHash(false));
   if (mobile.matches) menu.open = false;
@@ -151,5 +234,9 @@
   let savedView = 'list';
   try { savedView = localStorage.getItem(viewStorageKey) || 'list'; } catch (_) { /* Use the default. */ }
   setView(savedView, false);
+  let savedOrder = 'group';
+  try { savedOrder = localStorage.getItem(orderStorageKey) || 'group'; } catch (_) { /* Use the default. */ }
+  page.dataset.order = 'group';
   showHash(Boolean(location.hash));
+  setOrder(savedOrder, false);
 })();

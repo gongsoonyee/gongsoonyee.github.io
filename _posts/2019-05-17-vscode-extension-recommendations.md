@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[개발 도구] VS Code 확장 프로그램 추천"
+title: "[팁·노트] VS Code 확장 프로그램 추천"
 date: 2019-05-17 12:00:00 +0900
 description: "2019년 VS Code에서 언어 지원, 코드 검사, 서식 정리와 Git 작업에 사용할 확장 프로그램을 용도별로 정리했습니다."
 categories: [ Development ]

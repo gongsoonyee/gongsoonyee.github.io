@@ -1,5 +1,5 @@
 ---
-image: assets/images/2022-03-06-artificial-intelligence-term-project-recommender/ratings-csv-preview.png
+cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 텀프로젝트_추천 시스템"
 date: 2022-03-06 16:00:00 +0900

@@ -1,5 +1,5 @@
 ---
-image: assets/images/2022-11-17-data-processing-12-project-modeling-presentation/offender-age-all-vs-two-wheeler.png
+cover: "[데이터처리] 데이터 전처리"
 layout: post
 title: "[데이터처리] 기말 프로젝트 2_시각화·모델링·발표"
 date: 2022-11-17 15:00:00 +0900

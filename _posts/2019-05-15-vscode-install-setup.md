@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[개발 도구] VS Code 설치와 기본 사용법"
+title: "[팁·노트] VS Code 설치와 기본 사용법"
 date: 2019-05-15 12:00:00 +0900
 description: "Windows와 macOS에 Visual Studio Code를 설치하고 폴더, 터미널, 명령 팔레트와 설정 화면을 사용하는 방법을 정리했습니다."
 categories: [ Development ]

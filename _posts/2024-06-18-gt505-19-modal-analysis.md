@@ -1,5 +1,5 @@
 ---
-image: assets/images/2024-06-18-gt505-19-modal-analysis/mode1-240hz.png
+cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 19차_Modal Analysis"
 date: 2024-06-18 10:00:00 +0900

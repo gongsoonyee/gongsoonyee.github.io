@@ -1,4 +1,5 @@
 ---
+cover: "[자료구조론] 자료구조"
 layout: post
 title: "[자료구조론] 13차_AVL Trees"
 date: 2020-05-14 12:00:00 +0900

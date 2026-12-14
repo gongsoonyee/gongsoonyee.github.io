@@ -1,4 +1,5 @@
 ---
+cover: "[임베디드소프트웨어디자인] 임베디드소프트웨어디자인"
 layout: post
 title: "[임베디드소프트웨어디자인] 4차_PBL3 Platooning Vehicle"
 date: 2022-12-20 12:00:00 +0900

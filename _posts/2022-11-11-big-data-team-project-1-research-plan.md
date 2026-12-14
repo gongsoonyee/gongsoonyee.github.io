@@ -1,5 +1,5 @@
 ---
-image: assets/images/2022-11-11-big-data-team-project-1-research-plan/walking-logistic-bmi-waist.png
+cover: "[빅데이터분석] 빅데이터 분석"
 layout: post
 title: "[빅데이터분석] 팀프로젝트 1_연구계획"
 date: 2022-11-11 15:00:00 +0900

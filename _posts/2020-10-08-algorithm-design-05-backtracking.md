@@ -1,4 +1,5 @@
 ---
+cover: "[알고리즘 설계와 분석] 알고리즘"
 layout: post
 title: "[알고리즘 설계와 분석] 5차_Backtracking"
 date: 2020-10-08 12:00:00 +0900

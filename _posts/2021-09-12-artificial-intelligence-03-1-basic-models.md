@@ -1,5 +1,5 @@
 ---
-image: assets/images/2021-09-12-artificial-intelligence-03-1-basic-models/logic-gate-loss-curves.png
+cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 3-1차_Basic Models"
 date: 2021-09-12 16:00:00 +0900

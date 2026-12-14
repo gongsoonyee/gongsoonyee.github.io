@@ -1,5 +1,5 @@
 ---
-image: assets/images/2021-04-15-operating-system-11-ptrace/my-ptrace-syscall-trace.png
+cover: "[운영체제론] 운영체제"
 layout: post
 title: "[운영체제론] 11차_ptrace"
 date: 2021-04-15 14:00:00 +0900

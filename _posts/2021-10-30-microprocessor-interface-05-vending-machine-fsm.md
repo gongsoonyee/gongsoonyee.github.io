@@ -1,5 +1,5 @@
 ---
-image: assets/images/2021-10-30-microprocessor-interface-05-vending-machine-fsm/srff-waveform.png
+cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
 title: "[마이크로프로세서인터페이스] 과제5_Vending Machine FSM"
 date: 2021-10-30 10:00:00 +0900

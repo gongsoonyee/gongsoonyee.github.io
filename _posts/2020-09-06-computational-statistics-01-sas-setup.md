@@ -1,4 +1,5 @@
 ---
+cover: "[전산통계학] SAS · R"
 layout: post
 title: "[전산통계학] 1차_SAS 설치 및 실행"
 date: 2020-09-06 12:00:00 +0900

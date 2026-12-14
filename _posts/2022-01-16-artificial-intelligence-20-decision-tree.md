@@ -1,4 +1,5 @@
 ---
+cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 20차_Decision Tree"
 date: 2022-01-16 16:00:00 +0900

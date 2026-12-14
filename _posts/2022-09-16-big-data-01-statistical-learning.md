@@ -1,4 +1,5 @@
 ---
+cover: "[빅데이터분석] 빅데이터 분석"
 layout: post
 title: "[빅데이터분석] 1차_Statistical Learning"
 date: 2022-09-16 15:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+cover: "[데이타통신공학] 데이터 통신"
 layout: post
 title: "[데이타통신공학] 5차_Analog Transmission"
 date: 2021-10-05 09:00:00 +0900

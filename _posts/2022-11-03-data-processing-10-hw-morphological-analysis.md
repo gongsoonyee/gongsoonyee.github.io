@@ -1,5 +1,5 @@
 ---
-image: assets/images/2022-11-03-data-processing-10-hw-morphological-analysis/noun-frequency-bar.png
+cover: "[데이터처리] 데이터 전처리"
 layout: post
 title: "[데이터처리] HW_문자열 형태소 분석"
 date: 2022-11-03 15:00:00 +0900

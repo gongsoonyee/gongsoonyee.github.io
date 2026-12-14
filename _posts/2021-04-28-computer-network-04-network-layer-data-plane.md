@@ -1,4 +1,5 @@
 ---
+cover: "[컴퓨터 네트워크] 컴퓨터 네트워크"
 layout: post
 title: "[컴퓨터 네트워크] 4차_Network Layer Data Plane"
 date: 2021-04-28 20:00:00 +0900

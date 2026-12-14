@@ -1,4 +1,5 @@
 ---
+cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 15차_Review 2 MLP"
 date: 2021-12-12 16:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+cover: "[빅데이터분석] 빅데이터 분석"
 layout: post
 title: "[빅데이터분석] 3차_Classification"
 date: 2022-10-14 15:00:00 +0900

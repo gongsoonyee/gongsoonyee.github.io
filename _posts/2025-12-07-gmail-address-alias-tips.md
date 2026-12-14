@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[업무 팁] 하나의 Gmail 주소를 여러 개처럼 쓰기"
+title: "[팁·노트] 하나의 Gmail 주소를 여러 개처럼 쓰기"
 date: 2025-12-07 12:00:00 +0900
 description: "Gmail 주소의 플러스(+)와 마침표(.) 기능을 이용해 하나의 메일 주소를 용도별로 구분하고, 필터로 자동 분류하는 방법을 정리했습니다."
 categories: [Tools]

@@ -1,15 +1,17 @@
 ---
+cover: "확률 및 통계학"
 layout: post
 title: "[CC511 확률 및 통계학] 0차_과목 소개"
 date: 2023-03-02 12:00:00 +0900
 description: "KAIST CC511 확률 및 통계학(2023 봄) 과목 소개. 확률·분포에서 추정·검정·분산분석·단순선형회귀까지 이어지는 16주 구성과 12번의 과제를 정리하고, 장별 정리 글 목록을 모았습니다."
 categories: [ Study ]
 tags: [ 대학원, 확률·통계 ]
-image: assets/images/2023-05-25-cc511-12-simple-linear-regression/truck-regression-residuals.png
 math: true
 ---
 
 2023년 3월 2일 · @gongsoonyee
+
+![0차_과목 소개]({{ '/assets/images/2023-05-25-cc511-12-simple-linear-regression/truck-regression-residuals.png' | relative_url }})
 
 대학원 첫 학기에 **CC511 확률 및 통계학**을 들었습니다. 학부 때 들은 확률론이 확률과 분포에서 끝났다면, 이 과목은 그 위에 **통계적 추론**을 쌓아 올려 추정, 가설검정, 분산분석, 회귀분석까지 갑니다. 교재 장마다 강의 내용과 과제를 한 편씩 정리합니다.
 

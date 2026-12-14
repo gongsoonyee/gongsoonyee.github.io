@@ -1,4 +1,5 @@
 ---
+cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
 title: "[마이크로프로세서인터페이스] 과제2_Verilog 기본 문법"
 date: 2021-10-09 10:00:00 +0900

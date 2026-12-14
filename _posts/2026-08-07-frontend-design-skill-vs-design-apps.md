@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[Design] frontend-design 스킬 vs Claude Design·Open Design: AI로 화면 디자인하는 두 가지 방법"
+title: "[AI·도구] frontend-design 스킬 vs Claude Design·Open Design: AI로 화면 디자인하는 두 가지 방법"
 date: 2026-08-07 12:00:00 +0900
 description: "AI로 화면을 만들 때 쓰던 코딩 에이전트에 Anthropic의 frontend-design 스킬을 얹는 방법과, Claude Design·Open Design처럼 디자인용 하네스가 갖춰진 앱을 쓰는 방법을 비교했습니다."
 categories: [ Design, AI ]

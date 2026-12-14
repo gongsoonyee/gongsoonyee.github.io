@@ -1,19 +1,26 @@
 - id: ai-development
   title: 개발과 경험
-  description: 개발기와 도구, GitHub, 블로그 운영, 대회·수상과 활동 후기
+  description: AI·개발 도구, 개발기, GitHub·블로그 운영, 대회·수상과 활동 후기
   groups:
-    - id: development-tools
-      title: 개발 도구
+    - id: coding-agents
+      title: "[AI·도구] AI·개발 도구"
       posts:
-        - /frontend-design-skill-vs-design-apps
-        - /visualization-animation-libraries
-        - /maigret-osint
-        - /vscode-install-setup
-        - /vscode-extension-recommendations
-        - /jupyter-notebook-install-guide
-        - /google-stitch-ui-design
-        - /design-md-ai-design-system
+        - /knowledge-graph-indexing-methods
+        - /aiot-korea-exhibition
+        - /pickle-ai-agent-review
+        - /coding-agent-skills
+        - /claude-md-folder-structure
         - /shadcn-ui-vs-daangn-seed
+        - /design-md-ai-design-system
+        - /google-stitch-ui-design
+        - /orca-multi-agent-guide
+        - /visualization-animation-libraries
+        - /frontend-design-skill-vs-design-apps
+        - /maigret-osint
+        - /gpt-sovits-voice-cloning-tutorial
+        - /andrej-karpathy-skills
+        - /ollama-vs-vllm
+
     - id: dev-logs
       title: "[개발기] 직접 만든 게임과 도구"
       posts:
@@ -32,8 +39,13 @@
         - /chrome-extension-registration
         - /boj-workbook-progress
     - id: tips
-      title: "[팁] 개발 팁과 연구 툴"
+      title: "[팁·노트] 기술 노트·개발 도구·팁"
       posts:
+        - /software-testing-types
+        - /numerical-analysis-fortran-syntax
+        - /jupyter-notebook-install-guide
+        - /vscode-extension-recommendations
+        - /vscode-install-setup
         - /gmail-address-alias-tips
         - /csv-utf8-bom-excel
         - /research-tools-for-masters
@@ -58,9 +70,6 @@
         - /github-actions-queued-status
         - /github-actions-failure-diagnosis
         - /git-command-graphs
-    - id: blogging
-      title: 블로그 운영
-      posts:
         - /intro
         - /github-pages-jekyll-blog
         - /lab-homepage-renewal
@@ -90,13 +99,6 @@
         - /abacus-smart-contract-demand-forecast
         - /etri-winter-research-intern
         - /kisti-paper-fulltext-data
-    - id: capstone
-      title: 캡스톤 디자인
-      posts:
-        - /capstone-design-1-internship
-        - /capstone-design-1-inventory-report
-        - /capstone-design-1-final-presentation
-        - /capstone-design-2-q-learning-inventory
     - id: study-essays
       title: BOJ 시리즈
       posts:
@@ -104,11 +106,6 @@
         - /baekjoon-service-end
         - /boj-is-back
         - /boj-workbook-progress
-    - id: tech-notes
-      title: 기술 노트
-      posts:
-        - /software-testing-types
-        - /numerical-analysis-fortran-syntax
 - id: research
   title: 연구와 대학원
   description: 논문 리뷰, 학회 발표와 대학원 생활
@@ -214,20 +211,8 @@
         - /palantir-foundry-basics
 - id: ai-deep-learning
   title: AI·딥러닝
-  description: AI 도구와 에이전트, 머신러닝과 딥러닝 강의 정리
+  description: 머신러닝과 딥러닝 강의와 스터디 정리
   groups:
-    - id: coding-agents
-      title: "[AI·도구] AI 에이전트와 도구"
-      posts:
-        - /knowledge-graph-indexing-methods
-        - /pickle-ai-agent-review
-        - /aiot-korea-exhibition
-        - /coding-agent-skills
-        - /claude-md-folder-structure
-        - /orca-multi-agent-guide
-        - /gpt-sovits-voice-cloning-tutorial
-        - /andrej-karpathy-skills
-        - /ollama-vs-vllm
     - id: hf-krew-nlp-course
       title: "[스터디] 가짜연구소 Hugging Face KREW NLP Course"
       short_title: 가짜연구소 Hugging Face KREW 활동
@@ -329,7 +314,7 @@
         - /multimedia-08-2-image-classification
 - id: data-statistics
   title: 데이터·통계
-  description: 데이터 분석과 전처리, 통계와 데이터베이스 강의 정리
+  description: 데이터 분석과 전처리, 통계와 데이터베이스 강의, 캡스톤 디자인 정리
   groups:
     - id: big-data-analysis
       title: "[빅데이터분석] 빅데이터 분석"
@@ -442,6 +427,13 @@
         - /advanced-computer-09-excel-consolidate-macro
         - /advanced-computer-10-excel-external-data-pivot-table
         - /advanced-computer-11-excel-final-practical-exam
+    - id: capstone
+      title: 캡스톤 디자인
+      posts:
+        - /capstone-design-1-internship
+        - /capstone-design-1-inventory-report
+        - /capstone-design-1-final-presentation
+        - /capstone-design-2-q-learning-inventory
 - id: cs-fundamentals
   title: 컴퓨터공학 기초
   description: 컴퓨터 구조와 운영체제, 네트워크, 자료구조와 알고리즘 강의 정리

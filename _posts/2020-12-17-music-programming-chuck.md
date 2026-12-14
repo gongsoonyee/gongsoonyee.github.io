@@ -1,14 +1,16 @@
 ---
+cover: "[음악프로그래밍] ChucK"
 layout: post
 title: "[음악프로그래밍] ChucK으로 음악 만들기: 음악프로그래밍 작품발표회"
 date: 2020-12-17 12:00:00 +0900
 description: "음악프로그래밍 수업에서 ChucK 언어로 'Dragostea Din Tei'를 편곡한 작품 '보리수 아래 사랑'을 발표했습니다. 박자를 변수로 정의하고 악기와 악보를 코드로 나눠 짠 과정과, 곡을 MIDI로 내보내 본 버전을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 대회·행사, 후기, ChucK ]
-image: assets/images/2020-12-17-music-programming-chuck/chuck-code.png
 ---
 
 2020년 12월 17일 · @gongsoonyee
+
+![ChucK으로 음악 만들기: 음악프로그래밍 작품발표회]({{ '/assets/images/2020-12-17-music-programming-chuck/chuck-code.png' | relative_url }})
 
 **음악프로그래밍(CSE2020 Music Programming)** 수업의 작품발표회에서 「보리수 아래 사랑」을 발표했습니다.
 

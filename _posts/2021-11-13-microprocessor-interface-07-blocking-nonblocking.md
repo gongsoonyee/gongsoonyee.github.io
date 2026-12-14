@@ -1,5 +1,5 @@
 ---
-image: assets/images/2021-11-13-microprocessor-interface-07-blocking-nonblocking/blocking-waveform.png
+cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
 title: "[마이크로프로세서인터페이스] 과제7_Blocking vs Non-blocking"
 date: 2021-11-13 10:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+cover: "[멀티미디어정보처리] 영상 처리"
 layout: post
 title: "[멀티미디어정보처리] 8-1차_Image Segmentation (U-Net)"
 date: 2021-05-04 11:00:00 +0900

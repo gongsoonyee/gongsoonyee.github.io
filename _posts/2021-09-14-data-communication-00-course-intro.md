@@ -1,4 +1,5 @@
 ---
+cover: "[데이타통신공학] 데이터 통신"
 layout: post
 title: "[데이타통신공학] 0차_Course Intro"
 date: 2021-09-14 09:00:00 +0900

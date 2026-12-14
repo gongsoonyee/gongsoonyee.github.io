@@ -1,4 +1,5 @@
 ---
+cover: "[멀티미디어정보처리] 영상 처리"
 layout: post
 title: "[멀티미디어정보처리] 7-1차_Deep Learning"
 date: 2021-04-20 11:00:00 +0900

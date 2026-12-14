@@ -1,5 +1,5 @@
 ---
-image: assets/images/2021-03-23-multimedia-04-image-enhancement/lena-histogram-make-hist.png
+cover: "[멀티미디어정보처리] 영상 처리"
 layout: post
 title: "[멀티미디어정보처리] 4차_영상 개선"
 date: 2021-03-23 11:00:00 +0900

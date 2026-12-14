@@ -1,6 +1,6 @@
 ---
+cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-image: assets/images/2024-07-09-gt505-23-optimization-basics/shelf-optimization-formulation.png
 title: "[GT505] 23차_Basics of Optimization"
 date: 2024-07-09 10:00:00 +0900
 description: "GT505 23차. 설계 최적화의 세 요소(목적함수·제약조건·설계변수)와 표준형, 같은 선반을 여러 방식으로 정식화하는 예, 비제약·제약 최적화 비교, 도식적 해법 네 가지 연습(유일해·경계해·비유계·가능영역 없음)을 정리하고, 과제로 의자 설계를 두 가지 경우로 정식화했습니다."
