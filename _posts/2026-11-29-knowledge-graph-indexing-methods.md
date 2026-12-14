@@ -335,18 +335,6 @@ HippoRAG 2라면 결과가 문단 순위로 나온다.
 
 그래프를 그릴 때도 이 순서가 좋을 것 같다. 노드 색으로 도구·사건·개념·문단을 구분하고, 엣지를 누르면 관계의 의미와 연결된 근거를 보여주는 방식이다. 그러면 태그 그래프에서 출발해, 본문에 숨어 있던 사실과 여러 글을 잇는 경로가 어디서 새로 생겼는지 직접 따라가 볼 수 있다.
 
-
-## 코드 그래프로 확장해 보기
-
-텍스트에서 지식 그래프를 만드는 방식과 별개로, 소스 코드 자체를 그래프로 인덱싱하는 [CodeGraph](https://github.com/colbymchenry/codegraph)도 비슷한 방향을 사용합니다. CodeGraph는 tree-sitter 기반 AST parsing으로 코드 구조를 읽고, 에이전트가 필요한 맥락을 그래프에서 바로 찾도록 돕습니다.
-
-- symbol, call graph, import 관계를 그래프로 저장합니다.
-- SQLite 기반 local-first 구조로 동작합니다.
-- MCP server를 제공해 Claude Code, Cursor, Codex, Gemini CLI 등과 연결할 수 있습니다.
-- impact analysis와 caller/callee tracing을 지원합니다.
-
-README 벤치마크에서 소개한 측정 기준으로는 tool calls가 약 70%, token usage가 약 57% 감소했습니다. 저장소 규모와 질문, 모델에 따라 수치는 달라질 수 있지만, 파일을 하나씩 읽어 구조를 다시 만드는 대신 미리 만든 코드 그래프에서 필요한 관계와 코드를 가져온다는 점은 앞에서 살펴본 그래프 기반 검색과 닮았습니다.
-
 ## 참고한 자료
 
 - KGGen: [KGGen: Extracting Knowledge Graphs from Plain Text with Language Models](https://arxiv.org/abs/2502.09956)
