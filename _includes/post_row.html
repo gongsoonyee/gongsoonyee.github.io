@@ -11,16 +11,30 @@
 {% assign pr_excerpt = pr_excerpt | strip %}
 {% if pr_excerpt == "" %}{% assign pr_excerpt = pr.description | default: "" %}{% endif %}
 {% assign pr_excerpt = pr_excerpt | truncate: 160 %}
+{% comment %}표지 사진(image)이 없으면 본문 첫 이미지를 썸네일로 쓴다. 본문에도 사진이 없으면 텍스트 표지.{% endcomment %}
+{% assign pr_thumb = pr.image %}
+{% unless pr_thumb %}
+  {% assign pr_img_parts = pr.content | split: "<img " %}
+  {% if pr_img_parts.size > 1 %}
+    {% assign pr_img_src = pr_img_parts[1] | split: ">" | first | split: 'src="' %}
+    {% if pr_img_src.size > 1 %}
+      {% assign pr_thumb = pr_img_src[1] | split: '"' | first %}
+      {% assign pr_thumb_head = pr_thumb | slice: 0, 5 %}
+      {% if pr_thumb_head == "data:" %}{% assign pr_thumb = nil %}{% endif %}
+    {% endif %}
+  {% endif %}
+{% endunless %}
 <a class="home-row" href="{{ site.baseurl }}{{ pr.url }}">
     <span class="home-row-thumb">
-        {% if pr.image %}
-        <img loading="lazy" src="{% if pr.image contains "://" %}{{ pr.image }}{% else %}{{ site.baseurl }}/{{ pr.image }}{% endif %}" alt="">
+        {% if pr_thumb %}
+        {% assign pr_thumb_first = pr_thumb | slice: 0 %}
+        <img loading="lazy" src="{% if pr_thumb contains "://" or pr_thumb_first == "/" %}{{ pr_thumb }}{% else %}{{ site.baseurl }}/{{ pr_thumb }}{% endif %}" alt="">
         {% else %}
         {% include text_cover.html item=pr %}
         {% endif %}
     </span>
     <span class="home-row-text">
         <span class="home-row-title">{{ pr.title }}</span>
-        <span class="home-row-excerpt">{{ pr_excerpt }}</span>
+        <span class="home-row-excerpt"><time class="home-row-date" datetime="{{ pr.date | date: '%Y-%m-%d' }}">{{ pr.date | date: '%Y.%m.%d' }}</time>{{ pr_excerpt }}</span>
     </span>
 </a>

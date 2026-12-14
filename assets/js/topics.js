@@ -67,6 +67,8 @@
     let row = item.querySelector('a.home-row');
     if (row) {
       row = row.cloneNode(true);
+      const ownDate = row.querySelector('.home-row-date');
+      if (ownDate) ownDate.remove();
     } else {
       const link = item.querySelector('a');
       const title = (link.querySelector('.topics-post-title') || link).textContent.trim();
