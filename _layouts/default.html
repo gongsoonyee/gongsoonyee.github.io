@@ -16,8 +16,8 @@
     
 <link href="{{ site.baseurl }}/assets/css/screen.css" rel="stylesheet">
 
-<link href="{{ site.baseurl }}/assets/css/main.css?v=20" rel="stylesheet">
-<link href="{{ '/assets/css/topics.css' | relative_url }}?v=17" rel="stylesheet">
+<link href="{{ site.baseurl }}/assets/css/main.css?v=24" rel="stylesheet">
+<link href="{{ '/assets/css/topics.css' | relative_url }}?v=20" rel="stylesheet">
 
 <script src="{{ site.baseurl }}/assets/js/jquery.min.js"></script>
 
@@ -80,10 +80,6 @@ ga('send', 'pageview');
                     <a class="dropdown-item{% if page.topics_page %} active{% endif %}" href="{{ '/topics/' | relative_url }}"{% if page.topics_page %} aria-current="page"{% endif %}>Topics</a>
                     <a class="dropdown-item{% if page.tags_page %} active{% endif %}" href="{{ '/tags/' | relative_url }}"{% if page.tags_page %} aria-current="page"{% endif %}>Tags</a>
                 </div>
-                </li>
-
-                <li class="nav-item{% if page.search_page %} active{% endif %}">
-                <a class="nav-link" href="{{ site.baseurl }}/search/">Search</a>
                 </li>
 
                 <li class="nav-item dropdown{% if page.game_page %} active{% endif %}">

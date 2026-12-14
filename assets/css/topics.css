@@ -159,3 +159,49 @@
 
 /* Post date at the start of the excerpt line (home + topics) */
 .home-row-date{margin-right:8px;color:#5f6b62;font-variant-numeric:tabular-nums}
+.home-row .home-row-excerpt .home-row-date{margin:0 8px 0 0}
+/* Heading text removed: only the toggles remain */
+.topics-heading{padding-bottom:16px}
+.topics-heading-meta{justify-content:flex-end}
+
+/* Topics sidebar styled like the home "주제별로 읽기" list */
+.topics-nav-count{margin-left:auto;font-size:11px;font-weight:400;color:#657268;white-space:nowrap}
+@media(min-width:768px){
+.topics-page .topics-nav-menu{padding-bottom:16px;border-bottom:1px solid #dfe4df}
+.topics-page .topics-nav-menu>summary{display:flex;align-items:center;margin:0 0 10px;padding:0;font-size:16px;font-weight:650;letter-spacing:0;color:#292f2c}
+.topics-page .topics-nav .topics-nav-tree>a,.topics-page .topics-nav-branch>summary{display:flex;align-items:center;gap:8px;min-height:0;margin:0;padding:11px 0;border:0;border-top:1px solid #edf0ec;background:transparent;font-size:13px;font-weight:400;color:#303a33}
+.topics-page .topics-nav .topics-nav-tree>a:first-child{border-top:0;padding-top:8px}
+.topics-page .topics-nav-branch>summary::after{margin-left:6px;font-size:13px;color:#9aa59c}
+.topics-page .topics-nav .topics-nav-tree>a:hover,.topics-page .topics-nav-branch>summary:hover,.topics-page .topics-nav .topics-nav-children a:hover{background:transparent;color:#216546}
+.topics-page .topics-nav-branch[open]>summary{color:#216546;font-weight:600}
+.topics-page .topics-nav-children{padding:0 0 8px 12px}
+.topics-page .topics-nav .topics-nav-children a{min-height:0;margin:0;padding:7px 0;border:0;font-size:12px;font-weight:400;color:#637067}
+.topics-page .topics-nav .topics-nav-children .topics-nav-overview{font-weight:500}
+.topics-page .topics-nav .topics-nav-tree>a[aria-current]{background:transparent;border-left:0;border-color:#edf0ec;color:#216546;font-weight:700}
+.topics-page .topics-nav .topics-nav-children a[aria-current]{background:transparent;border:0;color:#216546;font-weight:700}
+}
+
+/* Inline search box at the top of home, Topics and Tags */
+.site-search{margin:0 0 28px}
+.site-search .search-bar{height:54px;padding:0 7px 0 18px;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.04)}
+.site-search .search-bar-icon{width:20px;height:20px}
+.site-search .search-bar input{font-size:15px}
+.site-search .search-bar button{width:40px;height:40px;border-radius:10px}
+.topics-heading .site-search{margin-bottom:20px}
+@media(max-width:767px){.site-search{margin-bottom:20px}.site-search .search-bar{height:48px;padding-left:14px}}
+
+/* Tags heading text removed: only the graph toggle remains */
+.topics-page .all-tags-heading{margin:0 0 20px;padding:0 0 16px}
+.topics-page .all-tags-heading-row{flex-direction:row;justify-content:flex-end;align-items:center;margin:0}
+
+/* In-place search results */
+.site-search-hide{display:none!important}
+.site-search-results{margin:0 0 32px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.site-search-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px;padding-bottom:12px;border-bottom:1px solid #dfe4df}
+.site-search-count{margin:0;font-size:14px;color:#4f5b53}
+.site-search-clear{padding:5px 10px;border:1px solid #dfe4df;border-radius:8px;background:#fff;font-size:12px;color:#4f5b53;cursor:pointer}
+.site-search-clear:hover{border-color:#216546;color:#216546}
+.site-search-list .home-row-col{margin-bottom:14px}
+
+/* No divider under the search/toggle area on Topics and Tags */
+.topics-page .topics-heading,.topics-page .all-tags-heading{border-bottom:0}

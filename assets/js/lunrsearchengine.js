@@ -10,6 +10,8 @@ var documents = [{% for page in site.posts %}{
     "tags": {{ page.tags | jsonify }},
     "categories": {{ page.categories | jsonify }},
     "date": {{ page.date | date: "%Y년 %-m월 %-d일" | jsonify }},
+    {% assign s_thumb = page.image %}{% unless s_thumb %}{% assign s_parts = page.content | split: '<img ' %}{% if s_parts.size > 1 %}{% assign s_src = s_parts[1] | split: '>' | first | split: 'src="' %}{% if s_src.size > 1 %}{% assign s_thumb = s_src[1] | split: '"' | first %}{% endif %}{% endif %}{% endunless %}
+    "image": {{ s_thumb | default: "" | jsonify }},
     "body": {{ page.content | markdownify | newline_to_br | replace: '<br />', ' ' | replace: '</p>', ' ' | replace: '</h2>', ' ' | replace: '</h3>', ' ' | replace: '</h4>', ' ' | replace: '</li>', ' ' | strip_html | strip_newlines | jsonify }}
 }{% unless forloop.last %}, {% endunless %}{% endfor %}];
 
