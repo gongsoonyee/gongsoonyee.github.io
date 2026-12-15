@@ -126,7 +126,7 @@
         - /flutter-study-debugging
         - /flutter-study-retrospective
       sequential: true
-      order_label: "Flutter 공부 시리즈"
+      order_label: ""
 - id: research
   title: 연구와 대학원
   description: 논문 리뷰, 학회 발표와 대학원 생활
@@ -579,57 +579,12 @@
         - /algorithm-design-05-backtracking
         - /algorithm-design-06-branch-and-bound
         - /algorithm-design-07-sorting-lower-bound
-    - id: programming-basics
-      title: "Python 시리즈"
-      sequential: true
-      order_label: ""
-      posts:
-        - /programming-basics-00-introduction
-        - /programming-basics-01-expressions-data-types
-        - /programming-basics-02-variables-functions
-        - /programming-basics-03-control-flow
-        - /programming-basics-04-recursion-natural-numbers
-        - /programming-basics-05-sorting
-        - /programming-basics-06-search
-        - /programming-basics-07-table-filling
-        - /programming-basics-08-sudoku-project
-        - /programming-basics-09-blackjack-project
-        - /programming-basics-10-exception-handling
-        - /python
-        - /programming-basics-hw1-functions-recursion-loops
-        - /programming-basics-hw2-sudoku
-        - /programming-basics-hw3-blackjack
-    - id: c-language
-      title: "C 시리즈"
-      sequential: true
-      order_label: ""
-      posts:
-        - /zero-one-c-basics-2019-1-01-io-operators
-        - /zero-one-c-basics-2019-1-02-conditionals-loops
-        - /zero-one-c-basics-2019-1-03-nested-loops
-        - /zero-one-c-basics-2019-1-04-arrays
-        - /zero-one-c-basics-2019-1-05-strings
-        - /zero-one-c-basics-2019-1-06-2d-arrays
-        - /zero-one-c-basics-2019-1
-        - /zero-one-c-basics-2019-2-01-io-operators
-        - /zero-one-c-basics-2019-2-02-conditionals-loops
-        - /zero-one-c-basics-2019-2-03-arrays-sorting
-        - /zero-one-c-basics-2019-2-04-strings
-        - /zero-one-c-basics-2019-2-05-2d-arrays
-        - /zero-one-c-basics-2019-2-06-functions
-        - /zero-one-c-basics-2019-2
     - id: zero-one-c-coding-camp-2019-summer
       title: "[0&1 여름방학 C언어 기초문제풀이반] 코딩캠프"
       sequential: true
       posts:
         - /zero-one-c-coding-camp-2019-summer-01-c-basics
         - /zero-one-c-coding-camp-2019-summer-02-stl-vector
-    - id: fortran
-      title: "Fortran 시리즈"
-      sequential: true
-      order_label: ""
-      posts:
-        - /numerical-analysis-fortran-syntax
     - id: zero-one-algorithm-2019-2
       title: "[0&1 알고리즘 2019-2] 알고리즘"
       sequential: true
@@ -667,6 +622,55 @@
         - /music-programming-10-events
         - /music-programming-11-midi-osc-serial
         - /music-programming-chuck
+- id: languages
+  title: 언어 공부
+  description: C, Python, Fortran처럼 언어를 익히며 남긴 글
+  groups:
+    - id: c-language
+      title: C
+      sequential: true
+      order_label: ""
+      posts:
+        - /zero-one-c-basics-2019-1-01-io-operators
+        - /zero-one-c-basics-2019-1-02-conditionals-loops
+        - /zero-one-c-basics-2019-1-03-nested-loops
+        - /zero-one-c-basics-2019-1-04-arrays
+        - /zero-one-c-basics-2019-1-05-strings
+        - /zero-one-c-basics-2019-1-06-2d-arrays
+        - /zero-one-c-basics-2019-1
+        - /zero-one-c-basics-2019-2-01-io-operators
+        - /zero-one-c-basics-2019-2-02-conditionals-loops
+        - /zero-one-c-basics-2019-2-03-arrays-sorting
+        - /zero-one-c-basics-2019-2-04-strings
+        - /zero-one-c-basics-2019-2-05-2d-arrays
+        - /zero-one-c-basics-2019-2-06-functions
+        - /zero-one-c-basics-2019-2
+    - id: programming-basics
+      title: Python
+      sequential: true
+      order_label: ""
+      posts:
+        - /programming-basics-00-introduction
+        - /programming-basics-01-expressions-data-types
+        - /programming-basics-02-variables-functions
+        - /programming-basics-03-control-flow
+        - /programming-basics-04-recursion-natural-numbers
+        - /programming-basics-05-sorting
+        - /programming-basics-06-search
+        - /programming-basics-07-table-filling
+        - /programming-basics-08-sudoku-project
+        - /programming-basics-09-blackjack-project
+        - /programming-basics-10-exception-handling
+        - /python
+        - /programming-basics-hw1-functions-recursion-loops
+        - /programming-basics-hw2-sudoku
+        - /programming-basics-hw3-blackjack
+    - id: fortran
+      title: Fortran
+      sequential: true
+      order_label: ""
+      posts:
+        - /numerical-analysis-fortran-syntax
 - id: robotics
   title: 로보틱스
   description: 유한요소해석과 최적설계, 지능 로봇 실험 정리
