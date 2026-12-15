@@ -1,7 +1,7 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[취미] Audio2ChucK - 코드로 음악 만들기"
+title: "[개발기] Audio2ChucK - 코드로 음악 만들기"
 date: 2026-12-16 04:20:00 +0900
 description: "음악을 잘 모르는 개발자가 코드로 음악을 만들어봤습니다. 음원을 MIDI로 변환하고, 직접 개발한 Audio2ChucK Studio를 통해 ChucK 코드로 연주해 본 과정에 대한 기록입니다."
 categories: [Development]
