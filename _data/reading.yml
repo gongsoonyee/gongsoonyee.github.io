@@ -45,7 +45,6 @@
       title: "[팁·노트] 기술 노트·개발 도구·팁"
       posts:
         - /software-testing-types
-        - /numerical-analysis-fortran-syntax
         - /jupyter-notebook-install-guide
         - /vscode-extension-recommendations
         - /vscode-install-setup
@@ -111,6 +110,23 @@
         - /baekjoon-service-end
         - /boj-is-back
         - /boj-workbook-progress
+    - id: flutter-study
+      title: "[Flutter] Flutter 기초 공부"
+      posts:
+        - /flutter-study-why-and-start
+        - /flutter-study-widget
+        - /flutter-study-layout
+        - /flutter-study-navigation
+        - /flutter-study-file-structure
+        - /flutter-study-plugins
+        - /flutter-study-async-stream
+        - /flutter-study-lifecycle-errors
+        - /flutter-study-local-storage
+        - /flutter-study-state
+        - /flutter-study-debugging
+        - /flutter-study-retrospective
+      sequential: true
+      order_label: "Flutter 공부 시리즈"
 - id: research
   title: 연구와 대학원
   description: 논문 리뷰, 학회 발표와 대학원 생활
@@ -564,8 +580,9 @@
         - /algorithm-design-06-branch-and-bound
         - /algorithm-design-07-sorting-lower-bound
     - id: programming-basics
-      title: "[프로그래밍 기초] 파이썬"
+      title: "Python 시리즈"
       sequential: true
+      order_label: ""
       posts:
         - /programming-basics-00-introduction
         - /programming-basics-01-expressions-data-types
@@ -582,9 +599,10 @@
         - /programming-basics-hw1-functions-recursion-loops
         - /programming-basics-hw2-sudoku
         - /programming-basics-hw3-blackjack
-    - id: zero-one-c-basics-2019-1
-      title: "[0&1 C언어 기초 2019-1] C언어 기초"
+    - id: c-language
+      title: "C 시리즈"
       sequential: true
+      order_label: ""
       posts:
         - /zero-one-c-basics-2019-1-01-io-operators
         - /zero-one-c-basics-2019-1-02-conditionals-loops
@@ -593,16 +611,6 @@
         - /zero-one-c-basics-2019-1-05-strings
         - /zero-one-c-basics-2019-1-06-2d-arrays
         - /zero-one-c-basics-2019-1
-    - id: zero-one-c-coding-camp-2019-summer
-      title: "[0&1 여름방학 C언어 기초문제풀이반] 코딩캠프"
-      sequential: true
-      posts:
-        - /zero-one-c-coding-camp-2019-summer-01-c-basics
-        - /zero-one-c-coding-camp-2019-summer-02-stl-vector
-    - id: zero-one-c-basics-2019-2
-      title: "[0&1 C언어 기초 2019-2] C언어 기초"
-      sequential: true
-      posts:
         - /zero-one-c-basics-2019-2-01-io-operators
         - /zero-one-c-basics-2019-2-02-conditionals-loops
         - /zero-one-c-basics-2019-2-03-arrays-sorting
@@ -610,6 +618,18 @@
         - /zero-one-c-basics-2019-2-05-2d-arrays
         - /zero-one-c-basics-2019-2-06-functions
         - /zero-one-c-basics-2019-2
+    - id: zero-one-c-coding-camp-2019-summer
+      title: "[0&1 여름방학 C언어 기초문제풀이반] 코딩캠프"
+      sequential: true
+      posts:
+        - /zero-one-c-coding-camp-2019-summer-01-c-basics
+        - /zero-one-c-coding-camp-2019-summer-02-stl-vector
+    - id: fortran
+      title: "Fortran 시리즈"
+      sequential: true
+      order_label: ""
+      posts:
+        - /numerical-analysis-fortran-syntax
     - id: zero-one-algorithm-2019-2
       title: "[0&1 알고리즘 2019-2] 알고리즘"
       sequential: true
@@ -699,21 +719,3 @@
         - /embedded-software-design-03-self-driving-car
         - /embedded-software-design-04-platooning
         - /embedded-software-design-05-retrospective
-
-    - id: flutter-study
-      title: "[Flutter] Flutter 기초 공부"
-      posts:
-        - /flutter-study-why-and-start
-        - /flutter-study-widget
-        - /flutter-study-layout
-        - /flutter-study-navigation
-        - /flutter-study-file-structure
-        - /flutter-study-plugins
-        - /flutter-study-async-stream
-        - /flutter-study-lifecycle-errors
-        - /flutter-study-local-storage
-        - /flutter-study-state
-        - /flutter-study-debugging
-        - /flutter-study-retrospective
-      sequential: true
-      order_label: "Flutter 공부 시리즈"
