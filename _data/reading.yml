@@ -110,23 +110,6 @@
         - /baekjoon-service-end
         - /boj-is-back
         - /boj-workbook-progress
-    - id: flutter-study
-      title: "[Flutter] Flutter 기초 공부"
-      posts:
-        - /flutter-study-why-and-start
-        - /flutter-study-widget
-        - /flutter-study-layout
-        - /flutter-study-navigation
-        - /flutter-study-file-structure
-        - /flutter-study-plugins
-        - /flutter-study-async-stream
-        - /flutter-study-lifecycle-errors
-        - /flutter-study-local-storage
-        - /flutter-study-state
-        - /flutter-study-debugging
-        - /flutter-study-retrospective
-      sequential: true
-      order_label: ""
 - id: research
   title: 연구와 대학원
   description: 논문 리뷰, 학회 발표와 대학원 생활
@@ -623,7 +606,7 @@
         - /music-programming-chuck
 - id: languages
   title: 언어 공부
-  description: C, Python, Fortran처럼 언어를 익히며 남긴 글
+  description: C, Python, Fortran, Flutter처럼 언어를 익히며 남긴 글
   groups:
     - id: c-language
       title: C
@@ -672,6 +655,23 @@
       order_label: ""
       posts:
         - /numerical-analysis-fortran-syntax
+    - id: flutter-study
+      title: Flutter
+      posts:
+        - /flutter-study-why-and-start
+        - /flutter-study-widget
+        - /flutter-study-layout
+        - /flutter-study-navigation
+        - /flutter-study-file-structure
+        - /flutter-study-plugins
+        - /flutter-study-async-stream
+        - /flutter-study-lifecycle-errors
+        - /flutter-study-local-storage
+        - /flutter-study-state
+        - /flutter-study-debugging
+        - /flutter-study-retrospective
+      sequential: true
+      order_label: ""
 - id: robotics
   title: 로보틱스
   description: 유한요소해석과 최적설계, 지능 로봇 실험 정리
