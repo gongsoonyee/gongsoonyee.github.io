@@ -221,6 +221,7 @@
     - id: hf-krew-nlp-course
       title: "[스터디] 가짜연구소 Hugging Face KREW NLP Course"
       short_title: 가짜연구소 HF KREW NLP Course
+      order_label: ""
       sequential: true
       posts:
         - /hf-krew-nlp-course-01-transformer-models
