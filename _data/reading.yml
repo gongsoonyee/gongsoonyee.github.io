@@ -844,11 +844,3 @@
         - /mo506-lecture-7-motors
         - /mo506-lecture-8-motor-drives
 
-- id: graduate-course-index
-  title: 대학원 자료 색인
-  description: 과목 원본 자료의 Markdown 색인
-  groups:
-    - id: course-index
-      title: 수업 자료 색인
-      posts:
-        - /readme
