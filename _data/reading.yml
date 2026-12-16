@@ -486,7 +486,7 @@
         - /database-08-relational-design
         - /database-final-exam
     - id: advanced-computer-excel
-      title: "[고급 컴퓨터활용] Excel"
+      title: "엑셀"
       sequential: true
       posts:
         - /advanced-computer-01-excel-format
