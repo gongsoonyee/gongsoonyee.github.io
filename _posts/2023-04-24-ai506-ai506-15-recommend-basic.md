@@ -6,7 +6,6 @@ categories: [ Study ]
 tags: [ 대학원 ]
 ---
 
-강의일 추정: 2023-04-24
 
 - 원본: [AI506_15_recommend_basic.pdf](<../../original/AI506/pdfs/AI506_15_recommend_basic.pdf>)
 - 페이지 수: 46

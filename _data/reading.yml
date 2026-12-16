@@ -325,6 +325,65 @@
         - /multimedia-07-2-backprop-cnn
         - /multimedia-08-1-unet-segmentation
         - /multimedia-08-2-image-classification
+    - id: ai504
+      title: 인공지능을 위한 프로그래밍
+      short_title: 인공지능을 위한 프로그래밍
+      sequential: true
+      order_label: 강의 순서
+      posts:
+        - /ai504-01-numpy
+        - /ai504-readme
+        - /ai504-02-basic-ml
+        - /ai504-03-neural-net
+        - /ai504-04-autoencoders
+        - /ai504-05-vae
+        - /ai504-06-gan
+        - /ai504-07-cnn
+        - /ai504-project-1
+        - /ai504-08-word2vec
+        - /ai504-09-rnn-seq2seq
+        - /ai504-10-transformer
+        - /ai504-11-bert-gpt
+        - /ai504-12-gpt-bert
+        - /ai504-project-2
+        - /ai504-run-in-colab
+        - /ai504-13-diffusion
+        - /ai504-14-image-text
+        - /ai504-project-3
+    - id: ai506
+      title: 데이터 마이닝 및 검색
+      short_title: 데이터 마이닝 및 검색
+      sequential: true
+      order_label: 강의 순서
+      posts:
+        - /ai506-ai506-1-intro
+        - /ai506-ai506-2-basic-ds
+        - /ai506-ai506-3-btree
+        - /ai506-ai506-4-hash
+        - /ai506-s23-ai506-project
+        - /ai506-ai506-5-lsh
+        - /ai506-ai506-6-rtree
+        - /ai506-ai506-7-mapreduce
+        - /ai506-s23-ai506-hw1
+        - /ai506-ai506-8-graph-intro
+        - /ai506-ai506-9-pagerank
+        - /ai506-ai506-10-community-detection
+        - /ai506-ai506-11-node-embedding
+        - /ai506-ai506-12-gnns
+        - /ai506-s23-ai506-hw2
+        - /ai506-ai506-13-1-tools
+        - /ai506-ai506-13-2-tools
+        - /ai506-ai506-14-frequent
+        - /ai506-s23-ai506-midterm
+        - /ai506-ai506-15-recommend-basic
+        - /ai506-ai506-16-recommend-adv
+        - /ai506-ai506-18-svd
+        - /ai506-ai506-19-tensors
+        - /ai506-ai506-20-stream-mining
+        - /ai506-ai506-21-stream-mining-adv
+        - /ai506-ai506-22-course-wrapup
+        - /ai506-s23-ai506-hw3
+        - /ai506-s23-ai506-final
 - id: data-statistics
   title: 데이터·통계
   description: 데이터 분석과 전처리, 통계와 데이터베이스 강의, 캡스톤 디자인 정리
@@ -732,74 +791,28 @@
         - /embedded-software-design-03-self-driving-car
         - /embedded-software-design-04-platooning
         - /embedded-software-design-05-retrospective
-- id: ai-courses
-  title: AI
-  description: 대학원 AI 과목 강의와 과제
-  groups:
-    - id: ai
-      title: AI
-      sequential: true
-      order_label: 강의 순서
-      posts:
-        - /ai506-ai506-1-intro
-        - /ai506-ai506-2-basic-ds
-        - /ai506-ai506-3-btree
-        - /ai506-ai506-4-hash
-        - /ai506-s23-ai506-project
-        - /ai506-ai506-5-lsh
-        - /ai506-ai506-6-rtree
-        - /ai506-ai506-7-mapreduce
-        - /ai506-s23-ai506-hw1
-        - /ai506-ai506-8-graph-intro
-        - /ai506-ai506-9-pagerank
-        - /ai506-ai506-10-community-detection
-        - /ai506-ai506-11-node-embedding
-        - /ai506-ai506-12-gnns
-        - /ai506-s23-ai506-hw2
-        - /ai506-ai506-13-1-tools
-        - /ai506-ai506-13-2-tools
-        - /ai506-ai506-14-frequent
-        - /ai506-s23-ai506-midterm
-        - /ai506-ai506-15-recommend-basic
-        - /ai506-ai506-16-recommend-adv
-        - /ai506-ai506-18-svd
-        - /ai506-ai506-19-tensors
-        - /ai506-ai506-20-stream-mining
-        - /ai506-ai506-21-stream-mining-adv
-        - /ai506-ai506-22-course-wrapup
-        - /ai506-s23-ai506-hw3
-        - /ai506-s23-ai506-final
-        - /ai504-readme
-        - /ai504-01-numpy
-        - /ai504-02-basic-ml
-        - /ai504-03-neural-net
-        - /ai504-04-autoencoders
-        - /ai504-05-vae
-        - /ai504-06-gan
-        - /ai504-07-cnn
-        - /ai504-project-1
-        - /ai504-08-word2vec
-        - /ai504-09-rnn-seq2seq
-        - /ai504-10-transformer
-        - /ai504-11-bert-gpt
-        - /ai504-12-gpt-bert
-        - /ai504-project-2
-        - /ai504-run-in-colab
-        - /ai504-13-diffusion
-        - /ai504-14-image-text
-        - /ai504-project-3
 
-- id: mobility-courses
-  title: 모빌리티
-  description: 대학원 모빌리티 과목 강의와 자료
-  groups:
-    - id: mobility
-      title: 모빌리티
+    - id: mo506
+      title: 자동차 전기시스템의 기초
+      short_title: 자동차 전기시스템의 기초
       sequential: true
       order_label: 강의 순서
       posts:
-        - /mo507-readme
+        - /mo506-lecture-2-fundamentals
+        - /mo506-lecture-3-responses
+        - /mo506-lecture-4-semiconductor
+        - /mo506-lecture-5-logic-design
+        - /mo506-lecture-6-magnetics
+        - /mo506-lecture-7-motors
+        - /mo506-lecture-8-motor-drives
+    - id: mo507
+      title: 교통사회기반 시설시스템
+      short_title: 교통사회기반 시설시스템
+      sequential: true
+      order_label: 강의 순서
+      posts:
         - /mo507-01-transportation-systems-overview
+        - /mo507-readme
         - /mo507-02-intelligent-transportation-systems
         - /mo507-03-computer-vision-image-processing
         - /mo507-04-its-sensing-infrastructure
@@ -830,17 +843,15 @@
         - /mo507-29-mac-protocols
         - /mo507-30-macro-micro-propagation
         - /mo507-31-indoor-propagation
-        - /mo506-lecture-2-fundamentals
-        - /mo643-readme
-        - /mo506-lecture-3-responses
+    - id: mo643
+      title: 무선채널의 해석
+      short_title: 무선채널의 해석
+      sequential: true
+      order_label: 강의 순서
+      posts:
         - /mo643-01-introduction-to-rail-transportation
+        - /mo643-readme
         - /mo643-02-basic-elements-of-rail-transportation
-        - /mo506-lecture-4-semiconductor
         - /mo643-03-train-energy-power-traffic-control
-        - /mo506-lecture-5-logic-design
         - /mo643-04-railway-signalling-system
-        - /mo506-lecture-6-magnetics
         - /mo643-05-intelligent-railway-transportation
-        - /mo506-lecture-7-motors
-        - /mo506-lecture-8-motor-drives
-

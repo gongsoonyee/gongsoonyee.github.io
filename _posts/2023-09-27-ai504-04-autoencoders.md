@@ -7,7 +7,6 @@ tags: [ 대학원 ]
 image: assets/images/course-ai504/04_autoencoders_p003.png
 ---
 
-강의일 추정: 2023-09-27
 
 - 원본: [04_autoencoders.pdf](<../../original/AI504/pdf/04_autoencoders.pdf>)
 - 페이지 수: 60

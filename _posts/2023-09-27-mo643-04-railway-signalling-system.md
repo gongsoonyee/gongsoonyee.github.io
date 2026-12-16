@@ -6,7 +6,6 @@ categories: [ Study ]
 tags: [ 대학원 ]
 ---
 
-수업일 추정: 2023-09-27
 
 - 원본: [MO643.pdf](<../../original/MO643.pdf>)
 

@@ -7,7 +7,6 @@ tags: [ 대학원 ]
 image: assets/images/course-mo507/MO507_chapter_16_page_308.png
 ---
 
-수업일 추정: 2023-04-26
 
 - 원본 페이지: 308–308
 

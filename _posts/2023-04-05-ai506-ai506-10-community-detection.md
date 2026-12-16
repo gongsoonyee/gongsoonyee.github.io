@@ -6,7 +6,6 @@ categories: [ Study ]
 tags: [ 대학원 ]
 ---
 
-강의일 추정: 2023-04-05
 
 - 원본: [AI506_10_community_detection.pdf](<../../original/AI506/pdfs/AI506_10_community_detection.pdf>)
 - 페이지 수: 53

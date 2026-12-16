@@ -6,7 +6,6 @@ categories: [ Study ]
 tags: [ 대학원 ]
 ---
 
-강의일 추정: 2023-04-10
 
 - 원본: [AI506_11_node_embedding (1).pdf](<../../original/AI506/pdfs/AI506_11_node_embedding (1).pdf>)
 - 페이지 수: 34
