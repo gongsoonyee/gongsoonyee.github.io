@@ -741,7 +741,7 @@
       sequential: true
       order_label: ""
 - id: robotics
-  title: 로보틱스
+  title: 모빌리티
   description: 유한요소해석과 최적설계, 지능 로봇 실험 정리
   groups:
     - id: gt505
