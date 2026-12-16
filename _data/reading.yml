@@ -5,193 +5,111 @@
     - id: coding-agents
       title: "[AI·도구] AI·개발 도구"
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /knowledge-graph-indexing-methods
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aiot-korea-exhibition
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /pickle-ai-agent-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /coding-agent-skills
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /browser-use-agent-aside
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /claude-md-folder-structure
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /shadcn-ui-vs-daangn-seed
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /design-md-ai-design-system
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /google-stitch-ui-design
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /orca-multi-agent-guide
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /visualization-animation-libraries
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /frontend-design-skill-vs-design-apps
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /maigret-osint
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gpt-sovits-voice-cloning-tutorial
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /andrej-karpathy-skills
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /knowledge-graph-vs-embeddings
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ollama-vs-vllm
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /graphify-code-knowledge-graph
 
     - id: dev-logs
       title: "[개발기] 직접 만든 게임과 도구"
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /assci-art
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mini-games-daily-puzzles
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /webots-soccer-robot-lecture-simulator
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /vcard-qr-maker
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /webots-simulator-tutorial
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /planet-merge-game
     - id: chrome-extension
       title: "[크롬 확장 프로그램] 개발과 스토어 등록"
       sequential: true
       order_label: 시리즈 순서
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /chrome-extension-development
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /chrome-extension-registration
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /boj-workbook-progress
     - id: tips
       title: "[팁·노트] 기술 노트·개발 도구·팁"
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /software-testing-types
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /jupyter-notebook-install-guide
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /vscode-extension-recommendations
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /vscode-install-setup
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gmail-address-alias-tips
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /csv-utf8-bom-excel
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /research-tools-for-masters
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mac-terminal-alias
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /jpg-jpeg-png
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /windows-mac-key-remap
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /obsidian-install-sync
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ppt-sites
     - id: github
       title: GitHub
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /git-vs-github
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /git-commands-git-flow
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /github-desktop-branch
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /git-commit-message
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /github-pr-template
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /github-actions-repo-sync
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /github-vs-gitlab
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gitdiagram
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /hits-counter-badge
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /github-profile-readme
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /github-awesome-lists
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /github-achievements
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /baekjoonhub-github-integration
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /github-actions-queued-status
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /github-actions-failure-diagnosis
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /git-command-graphs
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /intro
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /github-pages-jekyll-blog
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /lab-homepage-renewal
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /github-pages-is-a-dev-domain
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /google-search-console-github-pages
     - id: experiences
       title: "[대회·수상] 대회·공모전·해커톤"
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /claude-customer-support-agent
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /lipcoding-contest
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /kaist-ccs-course-award
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /hf-krew-hackathon-2023-aibert
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /nextrise-2023-ai-soccer-education
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /bigcontest-2022-seafood-price
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /microsoft-ai4a-hackathon-2022
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /statistics-ai-contest-2022
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /barrier-free-app-contest
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cleantopia-marketing-contest
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /hepc-2019-rookie-league
     - id: activities
       title: "[활동] 연구 연수와 교육·대외 활동"
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /kaist-ccs-pr-team-ta
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ossca-2024-hugging-face
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai-education-one-day-class-2023
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /etri-summer-research-intern
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /abacus-smart-contract-demand-forecast
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /etri-winter-research-intern
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /kisti-paper-fulltext-data
     - id: study-essays
       title: BOJ 시리즈
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /baekjoonhub-github-integration
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /baekjoon-service-end
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /boj-is-back
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /boj-workbook-progress
 - id: research
   title: 연구와 대학원
@@ -200,84 +118,46 @@ clr-2026-review/a        - /iclr-2027-submission-cap
     - id: paper-reviews
       title: 논문 리뷰
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /llm-model-roadmap
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /icml-2023-rlhf-tutorial-materials
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-style-vectors
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-lora
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-geo-structural-features
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-kerag
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /rag-anything
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-dat-hybrid-retrieval
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-llm-kg-search-engines
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-diffcse
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-llm2vec
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-q-learning
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-dqn
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-sac
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-her
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cvpr-2025-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /acl-2025-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /kdd-2025-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /iccv-2025-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /iclr-2026-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cvpr-2026-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-adaptive-coordination-social-embodied-rearrangement
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-language-conditioned-imitation-learning
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-g2o
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-adversarial-evasion-llm
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-scim
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-moco
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-simclr
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-byol
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /paper-review-simsiam
     - id: papers
       title: 대학원 생활
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /iclr-2027-submission-cap
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /icml-2026-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /icaiic-2025-excellent-paper-award
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /iclr-2025-adaptive-transformer-programs
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /llms-in-robotics-trend
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ijcai-2024-multi-uav-nlu
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aaai-24-student-program-ocr-bert
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /practical-ai-conference-2022-poster
 - id: certificates
   title: 자격증
@@ -287,43 +167,28 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       title: "[SW코딩지도사] SW 교육과 블록 코딩"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /sw-coding-instructor-certificate
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /sw-coding-instructor-lessons-01-ct-algorithm
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /sw-coding-instructor-lessons-02-unplugged
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /sw-coding-instructor-lessons-03-scratch
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /sw-coding-instructor-lessons-04-entry
     - id: after-school-instructor
       title: "[방과후학교지도사] 생활지도·스크래치·독서·미술 지도"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /after-school-instructor-certificate
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /after-school-instructor-01-guidance-counseling
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /after-school-instructor-02-scratch
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /after-school-instructor-03-reading-guidance-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /after-school-instructor-04-reading-guidance-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /after-school-instructor-05-children-art
     - id: nvidia-dli-anomaly-detection
       title: "[NVIDIA] DLI Applications of AI for Anomaly Detection"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /nvidia-dli-anomaly-detection
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /nvidia-dli-anomaly-detection-01-xgboost
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /nvidia-dli-anomaly-detection-02-autoencoder
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /nvidia-dli-anomaly-detection-03-gan
     - id: aws-cloud-practitioner-essentials
       title: "[AWS] Cloud Practitioner Essentials"
@@ -331,46 +196,29 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       sequential: true
       order_label: 시리즈 순서
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cloud-practitioner-essentials
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-01-cloud-intro
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-02-ec2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-03-serverless-containers
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-04-global-infrastructure
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-05-networking
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-06-storage
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-07-database
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-08-ai-ml-analytics
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-09-security
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-10-monitoring-governance
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-11-pricing-support
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-12-migration
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /aws-cpe-13-well-architected
     - id: adsp
       title: "[ADsP] 데이터분석 준전문가"
       short_title: "ADsP"
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /adsp-concept-summary
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /adsp-50-pass-review
     - id: certificate-reviews
       title: "[자격증] 자격증·수료 후기"
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /palantir-foundry-basics
 - id: ai-deep-learning
   title: AI·딥러닝
@@ -382,179 +230,100 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       order_label: ""
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /hf-krew-nlp-course-01-transformer-models
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /hf-krew-nlp-course-02-using-transformers
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /hf-krew-nlp-course-03-fine-tuning
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /hf-krew-nlp-course-04-sharing-models
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /hf-krew-nlp-course-05-datasets
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /hf-krew-nlp-course-06-tokenizers
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /hf-krew-nlp-course-question-answering
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /pseudo-lab-hf-krew-translation-kickoff
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /pseudocon-8th-hf-krew-supernova-rag
     - id: ai-2021
       title: "[인공지능] 머신러닝"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-01-introduction
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-03-1-basic-models
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-03-2-linear-regression
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-04-1-classification-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-05-pattern-mining
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-06-clustering-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-07-clustering-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-08-classification-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-09-classification-3
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-10-shallow-neural-networks
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-11-nns-in-pytorch
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-12-deep-neural-networks
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-13-pca
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-14-regression-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-15-mlp-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-16-recommender-systems
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-17-regularization
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-18-association-rule-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-19-non-neural-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-20-decision-tree
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-21-ml-basics-svm-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-23-svm-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-24-svm-3
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-25-reinforcement-learning-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-26-reinforcement-learning-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-27-final-review
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /artificial-intelligence-term-project-recommender
     - id: deep-learning-basics
       title: "[딥러닝의기초및응용] 딥러닝"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-01-ai-ml-overview
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-02-machine-learning-overview
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-03-supervised-learning
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-04-unsupervised-learning
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-05-mlp-basics
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-06-keras-mlp
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-07-functional-api-tuning
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-08-training-deep-networks-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-09-training-deep-networks-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-10-cnn-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-11-cnn-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-12-cnn-3
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-13-rnn-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-15-autoencoder-gan-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-16-autoencoder-gan-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /deep-learning-final-project-luna16
     - id: deep-learning-2022
       title: "[딥러닝] 딥러닝"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-01-introduction
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-02-linear-algebra-probability
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-05-shallow-neural-networks
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-10-batch-normalization
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-11-convolution-layer
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-12-cnn
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-13-resnet
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-project1-mnist
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-14-object-detection
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-15-sequence-modeling
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-16-word-representation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-17-pytorch-rnn
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-project2-text-classification
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-19-seq2seq
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-20-transformers
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /dl-2022-21-bert-vit
     - id: multimedia
       title: "[멀티미디어정보처리] 영상 처리"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /multimedia-01-overview
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /multimedia-02-visual-intelligence
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /multimedia-03-image-video-representation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /multimedia-04-image-enhancement
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /multimedia-05-segmentation-feature-extraction
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /multimedia-05-midterm-panorama
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /multimedia-06-image-recognition
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /multimedia-07-1-deep-learning
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /multimedia-07-2-backprop-cnn
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /multimedia-08-1-unet-segmentation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /multimedia-08-2-image-classification
     - id: ai504
       title: 인공지능을 위한 프로그래밍
@@ -562,43 +331,24 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       sequential: true
       order_label: 강의 순서
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-01-numpy
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-readme
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-02-basic-ml
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-03-neural-net
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-04-autoencoders
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-05-vae
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-06-gan
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-07-cnn
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-project-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-08-word2vec
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-09-rnn-seq2seq
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-10-transformer
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-11-bert-gpt
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-12-gpt-bert
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-project-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-run-in-colab
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-13-diffusion
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-14-image-text
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai504-project-3
     - id: ai506
       title: 데이터 마이닝 및 검색
@@ -606,61 +356,33 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       sequential: true
       order_label: 강의 순서
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-1-intro
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-2-basic-ds
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-3-btree
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-4-hash
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-s23-ai506-project
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-5-lsh
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-6-rtree
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-7-mapreduce
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-s23-ai506-hw1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-8-graph-intro
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-9-pagerank
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-10-community-detection
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-11-node-embedding
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-12-gnns
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-s23-ai506-hw2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-13-1-tools
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-13-2-tools
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-14-frequent
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-s23-ai506-midterm
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-15-recommend-basic
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-16-recommend-adv
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-18-svd
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-19-tensors
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-20-stream-mining
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-21-stream-mining-adv
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-ai506-22-course-wrapup
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-s23-ai506-hw3
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /ai506-s23-ai506-final
 - id: data-statistics
   title: 데이터·통계
@@ -670,216 +392,124 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       title: "[빅데이터분석] 빅데이터 분석"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-01-statistical-learning
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-01-r-data-cleaning
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-01-r-visualization
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-02-linear-regression
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-03-classification
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-04-resampling-methods
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-05-knhanes-chi-square-test
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-07-tree-based-methods
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-team-project-1-research-plan
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-team-project-2-preprocessing
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-team-project-3-modeling
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /big-data-team-project-4-final-results
     - id: data-processing
       title: "[데이터처리] 데이터 전처리"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-01-preprocessing-overview
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-02-read-extract-aggregate
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-03-join
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-04-ggmap
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-05-split-generate-spread
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-06-numeric
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-07-categorical
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-08-datetime
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-09-univariate-eda
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-10-hw-morphological-analysis
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-11-project-plan-preprocessing
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-processing-12-project-modeling-presentation
     - id: computational-statistics
       title: "[전산통계학] SAS · R"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-01-sas-setup
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-02-sas-basic-commands
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-03-sas-procedures-descriptive-stats
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-04-sas-graphs
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-05-sas-correlation-regression
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-06-r-setup
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-07-r-data-structures
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-08-r-data-processing
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-09-r-programming-structures
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-10-r-math-simulation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-11-r-graphs
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-12-r-discrete-distributions
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-13-r-continuous-distributions
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-14-r-statistical-analysis
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-15-theory-notes
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computational-statistics-16-final-practical-exam
     - id: probability
       title: "[확률론] 확률론"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /probability-01-axioms
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /probability-02-conditional-bayes
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /probability-03-discrete-random-variables
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /probability-04-geometric-binomial
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /probability-05-negative-binomial-hypergeometric-poisson
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /probability-06-continuous-distributions
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /probability-07-exponential-chi-squared-normal
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /probability-08-normal-approximation-weibull
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /probability-09-joint-distributions
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /probability-10-conditional-density-transformation
     - id: cc511-probability-statistics
       title: "확률 및 통계학"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-probability-and-statistics
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-01-probability-theory
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-02-random-variables
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-03-discrete-distributions
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-04-continuous-distributions
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-05-normal-distribution
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-06-descriptive-statistics
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-07-estimation-sampling-distributions
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-08-inference-population-mean
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-09-comparing-two-means
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-10-discrete-data-analysis
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-11-anova
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /cc511-12-simple-linear-regression
     - id: database
       title: "[데이터베이스] 데이터베이스"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /database-01-introduction
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /database-02-relational-model
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /database-03-sql-introduction
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /database-04-intermediate-sql
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /database-05-java-jdbc
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /database-06-formal-query-languages
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /database-07-er-model
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /database-08-relational-design
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /database-final-exam
     - id: advanced-computer-excel
       title: "[고급 컴퓨터활용] Excel"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /advanced-computer-01-excel-format
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /advanced-computer-02-excel-chart
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /advanced-computer-03-excel-filter
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /advanced-computer-04-excel-conditional-formatting
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /advanced-computer-05-excel-basic-functions
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /advanced-computer-06-excel-advanced-functions-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /advanced-computer-07-excel-advanced-functions-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /advanced-computer-08-excel-what-if-analysis
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /advanced-computer-09-excel-consolidate-macro
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /advanced-computer-10-excel-external-data-pivot-table
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /advanced-computer-11-excel-final-practical-exam
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /excel-basics-data-preparation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /excel-pivot-table
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /excel-data-visualization
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /excel-vba-automation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /excel-ai-vba
     - id: capstone
       title: 캡스톤 디자인
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /capstone-design-1-internship
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /capstone-design-1-inventory-report
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /capstone-design-1-final-presentation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /capstone-design-2-q-learning-inventory
 - id: cs-fundamentals
   title: 컴퓨터공학 기초
@@ -889,269 +519,157 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       title: "[컴퓨터 구조] 컴퓨터 구조"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-architecture-01-basic-concepts
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-architecture-02-performance
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-architecture-03-interconnection
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-architecture-04-cache-memory
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-architecture-05-internal-memory
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-architecture-06-external-memory
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-architecture-07-input-output
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-architecture-08-os-support
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-architecture-12-instruction-sets
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-architecture-13-addressing-modes
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-architecture-14-processor-structure
     - id: operating-system
       title: "[운영체제론] 운영체제"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /operating-system-01-orientation-environment
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /operating-system-02-kernel-build
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /operating-system-03-system-call-kernel-module
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /operating-system-04-kernel-linked-list
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /operating-system-06-simple-shell
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /operating-system-07-process-tree-sudoku
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /operating-system-11-ptrace
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /operating-system-12-multithread-sort
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /operating-system-final-scheduler
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /operating-system-talk-embedded-linux
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /operating-system-report-linux-solaris-scheduler
     - id: system-programming
       title: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-01-shell-vi
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-02-gcc-makefile
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-03-directory-file
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-04-file-io-primitives
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-05-other-io-primitives
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-06-permission-link-stat
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-07-process
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-08-process-system-calls
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-09-process-variables
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-10-signal-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-11-signal-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-12-signal-3
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-16-pipe-4
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-18-record-locking-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-19-record-locking-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-20-message-queue-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-21-message-queue-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-22-shared-memory-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-23-shared-memory-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-24-socket-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-25-socket-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /system-programming-26-socket-3
     - id: microprocessor-interface
       title: "[마이크로프로세서인터페이스] Verilog"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /microprocessor-interface-01-ripple-carry-counter
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /microprocessor-interface-02-verilog-basics
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /microprocessor-interface-03-sr-latch-4bit-adder
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /microprocessor-interface-04-alu-mod5-counter
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /microprocessor-interface-05-vending-machine-fsm
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /microprocessor-interface-06-procedural-assignment-task
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /microprocessor-interface-07-blocking-nonblocking
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /microprocessor-interface-08-clock-divider
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /microprocessor-interface-09-uart
     - id: computer-network
       title: "[컴퓨터 네트워크] 컴퓨터 네트워크"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-network-01-introduction
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-network-02-application-layer
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-network-03-transport-layer
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-network-04-network-layer-data-plane
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-network-05-network-layer-control-plane
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-network-06-link-layer
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /computer-network-07-wireless-mobile
     - id: data-communication
       title: "[데이타통신공학] 데이터 통신"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-communication-00-course-intro
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-communication-03-data-and-signals
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-communication-04-digital-transmission
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-communication-05-analog-transmission
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-communication-06-hw-multiplexing-switching
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-communication-13-cellular-network
     - id: data-structure
       title: "[자료구조론] 자료구조"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-01-overview
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-02-arrays
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-03-linked-lists
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-04-algorithm-analysis
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-05-recursion
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-08-trees
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-09-priority-queues
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-10-heaps
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-11-hash-tables
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-12-binary-search-trees
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-13-avl-trees
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /data-structure-14-sorting
     - id: algorithm-design
       title: "[알고리즘 설계와 분석] 알고리즘"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /algorithm-design-01-1-efficiency-analysis
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /algorithm-design-01-2-asymptotic-notation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /algorithm-design-02-divide-and-conquer
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /algorithm-design-03-dynamic-programming
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /algorithm-design-04-greedy-approach
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /algorithm-design-05-backtracking
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /algorithm-design-06-branch-and-bound
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /algorithm-design-07-sorting-lower-bound
     - id: zero-one-algorithm-2019-2
       title: "[0&1 알고리즘 2019-2] 알고리즘"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-algorithm-2019-2-01-basic-data-structures
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-algorithm-2019-2-02-brute-force
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-algorithm-2019-2-03-recursion-divide-conquer
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-algorithm-2019-2-04-dynamic-programming
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-algorithm-2019-2-05-dynamic-programming-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-algorithm-2019-2-06-binary-search
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-algorithm-2019-2
     - id: zero-one-data-structure-2020-1
       title: "[0&1 자료구조 2020-1] 자료구조"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-data-structure-2020-1-01-stl
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-data-structure-2020-1-02-stack-queue
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-data-structure-2020-1-03-flood-fill
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-data-structure-2020-1-04-graph
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-data-structure-2020-1-05-tree
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-data-structure-2020-1
     - id: music-programming
       title: "[음악프로그래밍] ChucK"
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-01-chuck-basics-and-time
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-02-scales-random-and-stereo
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-03-arrays-and-melody
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-04-sound-buffers-and-drum-machine
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-05-functions-and-recursion
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-06-unit-generators
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-07-stk-instruments
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-08-concurrency
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-09-objects-and-classes
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-10-events
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-11-midi-osc-serial
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /music-programming-chuck
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /audio2chuck-studio
 - id: languages
   title: 언어 공부
@@ -1162,106 +680,62 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       sequential: true
       order_label: ""
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-1-01-io-operators
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-1-02-conditionals-loops
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-1-03-nested-loops
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-1-04-arrays
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-1-05-strings
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-1-06-2d-arrays
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-coding-camp-2019-summer-01-c-basics
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-coding-camp-2019-summer-02-stl-vector
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-2-01-io-operators
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-2-02-conditionals-loops
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-2-03-arrays-sorting
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-2-04-strings
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-2-05-2d-arrays
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-2-06-functions
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /zero-one-c-basics-2019-2
     - id: programming-basics
       title: Python
       sequential: true
       order_label: ""
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-00-introduction
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-01-expressions-data-types
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-02-variables-functions
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-03-control-flow
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-04-recursion-natural-numbers
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-05-sorting
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-06-search
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-07-table-filling
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-08-sudoku-project
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-09-blackjack-project
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-10-exception-handling
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /python
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-hw1-functions-recursion-loops
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-hw2-sudoku
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /programming-basics-hw3-blackjack
     - id: fortran
       title: Fortran
       sequential: true
       order_label: ""
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /numerical-analysis-fortran-syntax
     - id: flutter-study
       title: Flutter
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-why-and-start
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-widget
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-layout
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-navigation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-file-structure
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-plugins
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-async-stream
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-lifecycle-errors
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-local-storage
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-state
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-debugging
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /flutter-study-retrospective
       sequential: true
       order_label: ""
@@ -1274,81 +748,48 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       short_title: 유한요소해석과 최적설계
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-01-introduction
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-02-solid-mechanics-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-03-solid-mechanics-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-04-solid-mechanics-3
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-05-truss-element
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-06-beam-element
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-07-beam-fea-by-hand
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-08-bilinear-quadrilateral
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-09-solid-element
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-10-gauss-quadrature
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-11-isoparametric-elements-1
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-12-isoparametric-elements-2
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-13-stiffness-matrix-topics
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-14-load-stress-calculation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-term-project-parking-system
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-18-q4-mass-matrix
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-19-modal-analysis
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-21-concept-generation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-22-concept-evaluation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-23-optimization-basics
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /gt505-24-steepest-descent
     - id: re510-intelligent-robot-lab
       title: "[RE510] 지능 로봇 설계 공학 실험"
       short_title: 지능 로봇 설계 공학 실험
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /re510-01-manipulator-teleoperation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /re510-02-ros-multi-node
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /re510-03-gazebo-mobile-robot
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /re510-04-psmnet-stereo-matching
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /re510-05-graph-slam
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /re510-06-waypoint-following
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /re510-07-carla-end-to-end-driving
     - id: embedded-software-design
       title: "[임베디드소프트웨어디자인] 임베디드소프트웨어디자인"
       short_title: 임베디드소프트웨어디자인
       sequential: true
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /embedded-software-design-01-introduction
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /embedded-software-design-02-line-tracer
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /embedded-software-design-03-self-driving-car
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /embedded-software-design-04-platooning
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /embedded-software-design-05-retrospective
 
     - id: mo506
@@ -1357,19 +798,12 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       sequential: true
       order_label: 강의 순서
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo506-lecture-2-fundamentals
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo506-lecture-3-responses
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo506-lecture-4-semiconductor
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo506-lecture-5-logic-design
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo506-lecture-6-magnetics
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo506-lecture-7-motors
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo506-lecture-8-motor-drives
     - id: mo507
       title: 교통사회기반 시설시스템
@@ -1377,69 +811,37 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       sequential: true
       order_label: 강의 순서
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-01-transportation-systems-overview
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-readme
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-02-intelligent-transportation-systems
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-03-computer-vision-image-processing
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-04-its-sensing-infrastructure
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-05-vehicular-ad-hoc-network
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-06-dsrc-wave-vehicular-networks
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-07-rail-classification
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-08-rail-laws-budget
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-09-urban-rail-operations
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-10-metropolitan-rail-construction-process
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-11-metropolitan-rail-construction-status
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-12-urban-rail-construction-process
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-13-urban-railway-act-revision
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-14-urban-rail-construction-status
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-15-urban-rail-statistics
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-16-urban-rail-expansion
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-17-수도권-광역급행철도
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-18-light-rail
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-19-light-rail-private-investment-guidelines
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-20-railway-system-general
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-21-track-general
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-22-new-track-structures
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-23-railway-ict-ideas
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-24-closing
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-25-spherical-waves-radiation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-26-wireless-channel
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-27-diversity
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-28-dsp-wireless-topics
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-29-mac-protocols
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-30-macro-micro-propagation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo507-31-indoor-propagation
     - id: mo643
       title: 무선채널의 해석
@@ -1447,15 +849,9 @@ clr-2026-review/a        - /iclr-2027-submission-cap
       sequential: true
       order_label: 강의 순서
       posts:
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo643-01-introduction-to-rail-transportation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo643-readme
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo643-02-basic-elements-of-rail-transportation
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo643-03-train-energy-power-traffic-control
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo643-04-railway-signalling-system
-clr-2026-review/a        - /iclr-2027-submission-cap
         - /mo643-05-intelligent-railway-transportation
