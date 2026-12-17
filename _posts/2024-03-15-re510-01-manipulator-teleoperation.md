@@ -1,4 +1,5 @@
 ---
+cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
 title: "[RE510 지능 로봇 설계 공학 실험] 1차_Manipulator Teleoperation"
 date: 2024-03-15 12:00:00 +0900
@@ -10,6 +11,8 @@ math: true
 ---
 
 2024년 3월 15일 · @gongsoonyee
+
+![1차_Manipulator Teleoperation]({{ '/assets/images/2024-03-15-re510-01-manipulator-teleoperation/rviz-teleoperation.png' | relative_url }})
 
 2024년 봄학기 대학원 수업 **RE510 지능 로봇 설계 공학 실험** 정리를 시작합니다. 매 실험마다 강의 내용을 정리하고, 이어서 직접 푼 과제를 함께 적습니다.
 

@@ -5,6 +5,7 @@ date: 2023-01-17 12:00:00 +0900
 description: "대조학습을 '사전 찾기(dictionary look-up)' 문제로 보고, 큐(queue)와 모멘텀 인코더로 크고 일관된 negative 사전을 만든 MoCo를 정리했습니다. end-to-end·memory bank 방식과의 비교, InfoNCE 손실, Shuffling BN, ImageNet 선형 평가와 검출 전이 결과까지 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 딥러닝, 컴퓨터 비전 ]
+image: assets/images/2023-01-17-paper-review-moco/moco-overview.png
 math: true
 ---
 
@@ -25,6 +26,8 @@ math: true
 - **쿼리(query) $$q$$**: 한 이미지를 augmentation한 view를 쿼리 인코더 $$f_q$$에 넣은 표현
 - **키(key) $$\{k_0, k_1, \dots\}$$**: 사전에 들어 있는 표현들. 이 중 같은 이미지의 다른 view에서 나온 키 하나가 positive $$k_+$$이고 나머지는 negative입니다.
 
+![MoCo 개요. 쿼리 q를 큐에 쌓인 키 사전과 대조 손실로 비교하고, 키는 모멘텀 인코더로 만든다 (출처: He et al., 2019, Fig. 1)]({{ '/assets/images/2023-01-17-paper-review-moco/moco-overview.png' | relative_url }})
+
 학습 목표는 쿼리가 사전에서 자기 짝 $$k_+$$를 찾게 하는 것입니다. 손실은 InfoNCE로, $$K$$개의 negative와 1개의 positive 중 positive를 맞히는 $$(K+1)$$-way softmax 분류와 같습니다.
 
 $$\mathcal{L}_q = -\log \frac{\exp(q\cdot k_+/\tau)}{\sum_{i=0}^{K}\exp(q\cdot k_i/\tau)}$$
@@ -44,6 +47,8 @@ $$\tau$$는 temperature이고 논문은 0.07을 씁니다. 저자들의 가설�
 
 - **End-to-end**는 키 인코더도 역전파로 함께 업데이트합니다. 키가 모두 현재 인코더에서 나오니 일관되지만, 사전이 곧 미니배치라 크기를 키우려면 배치를 키워야 합니다.
 - **Memory bank**는 데이터셋 전체 표현을 저장해 두고 negative를 샘플링합니다. 사전은 크지만, 각 표현이 마지막으로 계산된 시점이 제각각이라 일관성이 떨어집니다.
+
+![세 가지 대조 손실 방식의 개념 비교. (a) end-to-end, (b) memory bank, (c) MoCo (출처: He et al., 2019, Fig. 2)]({{ '/assets/images/2023-01-17-paper-review-moco/contrastive-mechanisms.png' | relative_url }})
 
 ## 3. MoCo의 두 장치
 

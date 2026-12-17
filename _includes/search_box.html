@@ -1,0 +1,10 @@
+{% comment %}메인·Topics·Tags 위쪽 검색창. 입력하면 include.hide 영역을 숨기고 그 자리에 결과를 보여 준다(JS가 없으면 /search/?q= 로 이동).{% endcomment %}
+<form class="site-search" action="{{ '/search/' | relative_url }}" method="get" role="search" data-hide="{{ include.hide | escape }}" data-engine="{{ '/assets/js/lunrsearchengine.js' | relative_url }}?v=8">
+    <div class="search-bar">
+        <svg class="search-bar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input name="q" aria-label="제목·본문·태그 검색" type="search" placeholder="제목·본문·태그로 검색해 보세요" autocomplete="off" enterkeyhint="search">
+        <button type="submit" aria-label="검색"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+</form>
+<div class="site-search-results" aria-live="polite" hidden></div>
+<script src="{{ '/assets/js/site-search.js' | relative_url }}?v=2" defer></script>

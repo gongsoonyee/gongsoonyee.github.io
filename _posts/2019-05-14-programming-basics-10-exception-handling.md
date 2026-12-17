@@ -5,7 +5,7 @@ date: 2019-05-14 12:10:00 +0900
 description: "파이썬의 내장 예외, try와 except 제어 구조, assert 문, 사용자 정의 예외를 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, Python, 개발 기초 ]
-image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
+image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.png
 ---
 
 2019년 5월 14일 · @gongsoonyee

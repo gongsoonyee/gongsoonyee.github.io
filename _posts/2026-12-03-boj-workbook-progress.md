@@ -5,7 +5,7 @@ date: 2026-12-03 12:00:00 +0900
 description: "백준 문제집 목록에서 사라진 진행도 바를 다시 그려주는 크롬 확장 프로그램 BOJ Workbook Progress를 만들고, 동작 방식과 로컬 테스트, 브라우저별 빌드를 정리했습니다."
 categories: [ Development ]
 tags: [ 크롬 확장 프로그램, 백준, 알고리즘, JavaScript, 프론트엔드 ]
-image: assets/images/2026-12-03-boj-workbook-progress/workbook-progress.png
+image: assets/images/2026-12-01-chrome-extension-development/chrome-logo.jpg
 ---
 
 2026년 12월 3일 · @gongsoonyee

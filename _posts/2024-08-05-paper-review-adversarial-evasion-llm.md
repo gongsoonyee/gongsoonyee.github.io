@@ -5,6 +5,7 @@ date: 2024-08-05 12:00:00 +0900
 description: "영화 리뷰 감정 분류에 미세 조정된 BERT, RoBERTa, DistilBERT, ALBERT, XLNet을 BERTAttack, ChecklistAttack, TypoAttack으로 공격해 효과(오분류율), 변경 단어 수, 필요한 질의 수를 비교한 논문을 정리했습니다. 단어 수준 공격은 효과적이지만 티가 나고, 문자 수준 공격은 눈에 덜 띄지만 질의가 많이 필요하다는 결과입니다."
 categories: [ AI, Research ]
 tags: [ 논문, 자연어 처리, 보안 ]
+image: assets/images/2024-08-05-paper-review-adversarial-evasion-llm/word-level-perturbation.png
 ---
 
 2024년 8월 5일 · @gongsoonyee
@@ -100,12 +101,16 @@ BERT, DistilBERT, XLNet에서 100%, ALBERT 90%, RoBERTa 80%로 가장 높은 오
 - 원문: the story gives ample **opportunity** for large-scale action and **suspense**, which director shekhar kapur supplies with **tremendous** skill.
 - 공격: the story gives ample **need** for large-scale action and **screenplay**, which director shekhar kapur supplies with **most** skill.
 
+![단어 세 개를 바꿔 긍정에서 부정으로 오분류된 예 (출처: Vitorino et al., 2024, Fig. 1)]({{ '/assets/images/2024-08-05-paper-review-adversarial-evasion-llm/word-level-perturbation.png' | relative_url }})
+
 ### TypoAttack: 눈에 잘 안 띄지만 질의가 많다
 
 한두 단어에서 글자 몇 개만 바꿨는데도 XLNet 90%, ALBERT 80%, BERT와 RoBERTa 50%의 오분류율을 보였습니다. 아래 예시에서는 without의 i를 l로 바꾼 것만으로 긍정(83%)이 부정(74%)으로 뒤집힙니다.
 
 - 원문: stuart little 2 manages sweetness largely **without** stickiness.
 - 공격: stuart little 2 manages sweetness largely **wlthout** stickiness.
+
+![글자 하나를 바꿔 긍정에서 부정으로 오분류된 예 (출처: Vitorino et al., 2024, Fig. 2)]({{ '/assets/images/2024-08-05-paper-review-adversarial-evasion-llm/character-level-perturbation.png' | relative_url }})
 
 사람이 읽으면 단순한 오타로 넘기기 쉬운 수준입니다. 저자들은 검증되지 않은 학습 데이터에 이런 섭동이 섞여 있으면 숨은 백도어가 될 수 있다고 경고합니다. 다만 성공하기까지 평균 339~381회의 질의가 필요해, 세 공격 중 가장 비용이 컸습니다.
 

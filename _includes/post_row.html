@@ -1,0 +1,40 @@
+{% comment %}썸네일 + 제목 + 본문 첫 부분 한 줄. include.entry에 글을 넘긴다.{% endcomment %}
+{% assign pr = include.entry %}
+{% assign pr_dateline = pr.date | date: "%Y년 %-m월 %-d일" | append: " · @gongsoonyee" %}
+{% assign pr_parts = pr.content | split: "<p>" %}
+{% assign pr_excerpt = "" %}
+{% for pr_part in pr_parts offset:1 limit:8 %}
+  {% assign pr_text = pr_part | split: "</p>" | first | strip_html | normalize_whitespace | strip %}
+  {% unless pr_text == "" or pr_text == pr_dateline %}{% assign pr_excerpt = pr_excerpt | append: pr_text | append: " " %}{% endunless %}
+  {% if pr_excerpt.size > 160 %}{% break %}{% endif %}
+{% endfor %}
+{% assign pr_excerpt = pr_excerpt | strip %}
+{% if pr_excerpt == "" %}{% assign pr_excerpt = pr.description | default: "" %}{% endif %}
+{% assign pr_excerpt = pr_excerpt | truncate: 160 %}
+{% comment %}표지 사진(image)이 없으면 본문 첫 이미지를 썸네일로 쓴다. 본문에도 사진이 없으면 텍스트 표지.{% endcomment %}
+{% assign pr_thumb = pr.image %}
+{% unless pr_thumb %}
+  {% assign pr_img_parts = pr.content | split: "<img " %}
+  {% if pr_img_parts.size > 1 %}
+    {% assign pr_img_src = pr_img_parts[1] | split: ">" | first | split: 'src="' %}
+    {% if pr_img_src.size > 1 %}
+      {% assign pr_thumb = pr_img_src[1] | split: '"' | first %}
+      {% assign pr_thumb_head = pr_thumb | slice: 0, 5 %}
+      {% if pr_thumb_head == "data:" %}{% assign pr_thumb = nil %}{% endif %}
+    {% endif %}
+  {% endif %}
+{% endunless %}
+<a class="home-row" href="{{ site.baseurl }}{{ pr.url }}">
+    <span class="home-row-thumb">
+        {% if pr_thumb %}
+        {% assign pr_thumb_first = pr_thumb | slice: 0 %}
+        <img loading="lazy" src="{% if pr_thumb contains "://" or pr_thumb_first == "/" %}{{ pr_thumb }}{% else %}{{ site.baseurl }}/{{ pr_thumb }}{% endif %}" alt="">
+        {% else %}
+        {% include text_cover.html item=pr %}
+        {% endif %}
+    </span>
+    <span class="home-row-text">
+        <span class="home-row-title">{{ pr.title }}</span>
+        <span class="home-row-excerpt"><time class="home-row-date" datetime="{{ pr.date | date: '%Y-%m-%d' }}">{{ pr.date | date: '%Y.%m.%d' }}</time>{{ pr_excerpt }}</span>
+    </span>
+</a>

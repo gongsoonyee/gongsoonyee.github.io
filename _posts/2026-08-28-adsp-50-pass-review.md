@@ -3,10 +3,12 @@ layout: post
 title: "[ADsP] 50회 합격 후기"
 categories: [ Study ]
 tags: [ 자격증, 데이터 분석, 후기 ]
-image: assets/images/2026-08-28-adsp-50-pass-review/adsp-result.jpg
+image: assets/images/2026-08-05-adsp-concept-summary/adsp-logo.png
 ---
 
 2026년 8월 28일 · @gongsoonyee
+
+![50회 합격 후기]({{ '/assets/images/2026-08-28-adsp-50-pass-review/adsp-result.jpg' | relative_url }})
 
 **ADsP를 본 이유**
 

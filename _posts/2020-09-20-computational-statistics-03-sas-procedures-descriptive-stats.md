@@ -1,11 +1,12 @@
 ---
-image: assets/images/2020-09-20-computational-statistics-03-sas-procedures-descriptive-stats/fish-weight-by-species-proc-plot.png
+cover: "[전산통계학] SAS · R"
 layout: post
 title: "[전산통계학] 3차_SAS 프로시저 · 기술통계량"
 date: 2020-09-20 12:00:00 +0900
 description: "전산통계학 3차. SAS 프로시저 PRINT·SORT·PLOT, 기술통계학과 추측통계학의 기본 용어, UNIVARIATE·MEANS·SUMMARY로 기술통계량을 구하는 방법과 FISH·CLASS 자료 실습을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 데이터 분석, SAS ]
+image: assets/images/2020-09-20-computational-statistics-03-sas-procedures-descriptive-stats/fish-weight-by-species-proc-plot.png
 ---
 
 2020년 9월 20일 · @gongsoonyee

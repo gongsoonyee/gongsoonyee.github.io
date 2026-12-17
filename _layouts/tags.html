@@ -7,10 +7,10 @@ permalink: "/tags.html"
 {% capture ranked_tags %}{% for tag in site.tags %}{% assign latest = tag[1] | sort: 'date' | last %}{{ tag[1].size | plus: 100000 }}|{{ latest.date | date: '%Y%m%d%H%M%S' }}|{{ tag[0] }}<br />{% endfor %}{% endcapture %}
 {% assign tag_rows = ranked_tags | split: '<br />' | sort | reverse %}
 <main class="topics-page all-tags-page" id="tags" lang="ko">
+  {% include search_box.html hide=".all-tags-heading, #tags-list-view, #tags-graph-view" %}
   <header class="topics-heading all-tags-heading">
-    <p class="topics-eyebrow">EXPLORE BY KEYWORD</p>
+    <h1 class="sr-only">키워드별 글 모음</h1>
     <div class="all-tags-heading-row">
-      <h1>키워드별 글 모음<span>.</span></h1>
       <label class="tags-graph-toggle" for="tags-graph-toggle">
         <input id="tags-graph-toggle" type="checkbox" aria-controls="tags-graph-view">
         <span>그래프 보기</span>
@@ -23,8 +23,6 @@ permalink: "/tags.html"
         }
       </script>
     </div>
-    <p>궁금한 키워드부터, 연결해서 읽어 보세요.</p>
-    <span class="topics-total">{{ site.tags.size }}개의 키워드 · {{ site.posts.size }}편의 기록</span>
   </header>
   <div class="topics-workspace all-tags-workspace" id="tags-list-view">
     {% comment %}Tags are listed under the two-level groups in _data/tag_groups.yml; tags not in any group go under "기타".{% endcomment %}

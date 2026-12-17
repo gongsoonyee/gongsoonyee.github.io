@@ -1,4 +1,5 @@
 ---
+cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 12차_Deep Neural Networks"
 date: 2021-11-21 16:00:00 +0900

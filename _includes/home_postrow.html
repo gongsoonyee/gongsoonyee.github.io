@@ -1,0 +1,5 @@
+<!-- begin home post row -->
+<div class="col-lg-6 home-row-col" data-home-topics="{{ post.tags | jsonify | escape }}">
+    {% include post_row.html entry=post %}
+</div>
+<!-- end home post row -->

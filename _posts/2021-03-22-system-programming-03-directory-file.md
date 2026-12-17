@@ -1,4 +1,5 @@
 ---
+cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
 title: "[시스템프로그래밍] 3차_Directory, File"
 date: 2021-03-22 13:00:00 +0900

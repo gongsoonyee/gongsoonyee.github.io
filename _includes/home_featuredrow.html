@@ -1,0 +1,22 @@
+<!-- begin home featured row -->
+{% assign featured_item = include.item | default: post %}
+{% assign featured_url = featured_item.url | relative_url %}
+{% if featured_item.external %}{% assign featured_url = featured_item.url %}{% endif %}
+{% capture featured_byline %}{{ featured_item.date | date: "%Y년 %-m월 %-d일" }} · @gongsoonyee{% endcapture %}
+{% assign featured_excerpt = featured_item.excerpt | strip_html | normalize_whitespace | remove_first: featured_byline | strip %}
+<div class="col-lg-6 home-row-col">
+    <a class="home-row" href="{{ featured_url | escape }}"{% if featured_item.external %} target="_blank" rel="noopener noreferrer" aria-label="{{ featured_item.title | escape }} — 새 탭에서 열기"{% endif %}>
+        <span class="home-row-thumb">
+            {% if featured_item.image %}
+            <img src="{% if featured_item.image contains "://" %}{{ featured_item.image }}{% else %}{{ site.baseurl }}/{{ featured_item.image }}{% endif %}" alt="">
+            {% else %}
+            {% include text_cover.html item=featured_item %}
+            {% endif %}
+        </span>
+        <span class="home-row-text">
+            <span class="home-row-title">{{ featured_item.title }}</span>
+            <span class="home-row-excerpt">{{ featured_item.description | default: featured_excerpt | strip_html | truncate: 160 }}</span>
+        </span>
+    </a>
+</div>
+<!-- end home featured row -->

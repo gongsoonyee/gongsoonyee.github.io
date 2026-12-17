@@ -1,4 +1,5 @@
 ---
+cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 22차_Concept Evaluation in Design"
 date: 2024-07-02 10:00:00 +0900

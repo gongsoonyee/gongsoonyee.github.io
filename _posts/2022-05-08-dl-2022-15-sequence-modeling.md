@@ -1,4 +1,5 @@
 ---
+cover: "[딥러닝] 딥러닝"
 layout: post
 title: "[딥러닝] 15차_Sequence Modeling"
 date: 2022-05-08 12:00:00 +0900

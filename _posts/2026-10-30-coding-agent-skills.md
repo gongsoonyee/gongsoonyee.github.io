@@ -4,6 +4,7 @@ title: "[AI·도구] 요즘 잘 쓰고 있는 코딩 에이전트 스킬 2가지
 categories: [ AI, Development ]
 tags: [ AI 에이전트, 에이전트 스킬, 코드 품질, 보안 ]
 cover: "Cloudflare security-audit & Ponytail"
+image: assets/images/2026-10-30-coding-agent-skills/ponytail-before-after.png
 ---
 
 2026년 10월 30일 · @gongsoonyee
@@ -109,6 +110,10 @@ Ponytail은 에이전트가 "방에서 가장 게으른 시니어 개발자"처�
 
 "프론트엔드에 날짜 선택기 추가해줘"라는 요청에 스킬 없는 에이전트는 라이브러리를 깔거나 달력을 직접 만들어 335줄을 썼습니다. Ponytail은 저장소의 기존 Input 컴포넌트에 `type="date"`를 붙여 브라우저 기본 달력을 쓰게 했고, 결과는 10줄이었습니다.
 
+![날짜 선택기 요청에 스킬 없는 에이전트는 335줄, Ponytail 5는 10줄을 쓴 비교]({{ '/assets/images/2026-10-30-coding-agent-skills/ponytail-before-after.png' | relative_url }})
+
+*출처: DietrichGebert/ponytail 저장소, MIT License*
+
 ### 숫자로 본 효과 (Ponytail 5)
 
 Claude Code에서 같은 에이전트를 스킬 유무로 비교한 벤치마크입니다(실제 FastAPI + React 저장소 포함 39개 작업, Opus 5.5, 작업당 5회).
@@ -120,6 +125,10 @@ Claude Code에서 같은 에이전트를 스킬 유무로 비교한 벤치마크
 | 비용 | -26% |
 | 출력 토큰 | -45% |
 | 위험 로직에 테스트가 붙은 비율 | 98% (스킬 없음 68%) |
+
+![Ponytail 5 벤치마크. 스킬 없음 대비 코드량 47%, 출력 토큰 55%, 비용 74%, 시간 59%]({{ '/assets/images/2026-10-30-coding-agent-skills/ponytail-benchmark.png' | relative_url }})
+
+*출처: DietrichGebert/ponytail 저장소, MIT License*
 
 코드를 줄였는데도 보안 과제 6종(SQL 인젝션, 경로 탐색, 위조 토큰 등) 30회 실행을 모두 통과했습니다. 목표는 "최소 토큰"이 아니라 "필요한 것만"이고, 비용 절감은 부수 효과라는 게 제작자의 설명입니다. ([벤치마크 상세](https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md))
 

@@ -5,10 +5,12 @@ date: 2024-01-02 12:00:00 +0900
 description: "외부 업체가 운영하던 연구실 홈페이지를 Jekyll과 GitHub Pages로 옮겼습니다. 플랫폼 선택 이유, 멤버·논문·갤러리 페이지 구성, 학교 도메인 연결, 관리용 코드 구조를 정리했습니다."
 categories: [ Development ]
 tags: [ GitHub Pages, Jekyll, GitHub, 대학원 ]
-image: assets/images/2024-01-02-lab-homepage-renewal/homepage.png
+image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
 2024년 1월 2일 · @gongsoonyee
+
+![연구실 홈페이지 리뉴얼하기]({{ '/assets/images/2024-01-02-lab-homepage-renewal/homepage.png' | relative_url }})
 
 약 5년 정도 사용해 온 연구실 웹페이지를 리뉴얼하게 되었습니다. 기존 웹페이지는 외부 업체에 맡겨 운영하던 사이트였는데, 연구 분야나 멤버를 보여 주는 방식 등 아쉬운 점이 많았고 내용을 조금 바꾸려 해도 연구실에서 바로 고치기 어려웠습니다. 그래서 GitHub Pages로 옮기면서 디자인을 손보는 것과 함께, 쉽게 편집할 수 있는 구조로 바꾸는 데 초점을 맞췄습니다.
 

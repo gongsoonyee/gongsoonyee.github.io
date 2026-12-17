@@ -1,11 +1,12 @@
 ---
-image: assets/images/2021-04-06-multimedia-05-midterm-panorama/stitcher-panorama.jpg
+cover: "[멀티미디어정보처리] 영상 처리"
 layout: post
 title: "[멀티미디어정보처리] 5차_중간고사대체과제_영상 파노라마 생성"
 date: 2021-04-06 11:00:00 +0900
 description: "멀티미디어정보처리 중간고사 대체과제. 특징점 매칭과 RANSAC으로 파노라마를 만드는 방법을 정리하고, 영상 4장으로 OpenCV Stitcher를 쓴 결과와 쓰지 않은 결과를 비교해 문제점과 해결방안을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 컴퓨터 비전, Python ]
+image: assets/images/2021-04-06-multimedia-05-midterm-panorama/stitcher-panorama.jpg
 ---
 
 2021년 4월 6일 · @gongsoonyee

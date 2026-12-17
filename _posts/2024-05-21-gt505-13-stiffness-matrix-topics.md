@@ -1,4 +1,5 @@
 ---
+cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 13차_Topics on Stiffness Matrices"
 date: 2024-05-21 10:00:00 +0900

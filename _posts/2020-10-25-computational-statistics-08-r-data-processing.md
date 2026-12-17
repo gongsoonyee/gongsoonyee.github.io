@@ -1,11 +1,12 @@
 ---
-image: assets/images/2020-10-25-computational-statistics-08-r-data-processing/results-table.png
+cover: "[전산통계학] SAS · R"
 layout: post
 title: "[전산통계학] 8차_R 데이터처리"
 date: 2020-10-25 12:00:00 +0900
 description: "전산통계학 8차. R 리스트의 생성과 [ ]·[[ ]]·$의 차이, 데이터프레임의 접근·함수·merge, apply 계열과 split·subset·sort·order·table 같은 데이터 처리 함수, tapply로 약물별 평균을 구한 실습을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, 데이터 분석, R ]
+image: assets/images/2020-10-25-computational-statistics-08-r-data-processing/results-table.png
 ---
 
 2020년 10월 25일 · @gongsoonyee

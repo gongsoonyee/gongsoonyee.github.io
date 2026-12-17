@@ -1,4 +1,5 @@
 ---
+cover: "[딥러닝] 딥러닝"
 layout: post
 title: "[딥러닝] 16차_Word Representation"
 date: 2022-05-15 12:00:00 +0900

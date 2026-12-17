@@ -1,4 +1,5 @@
 ---
+cover: "[운영체제론] 운영체제"
 layout: post
 title: "[운영체제론] 조별보고서_Linux·Solaris 스케줄러"
 date: 2021-05-13 14:00:00 +0900

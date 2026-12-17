@@ -5,6 +5,7 @@ date: 2023-03-02 12:00:00 +0900
 description: "오픈소스 로봇 시뮬레이터 Webots를 설치하고, 월드와 노드 개념을 익힌 뒤 e-puck 로봇에 Python 컨트롤러를 붙여 전진과 거리 센서 기반 장애물 회피까지 만들어 봅니다. 프로젝트 폴더 구조와 ROS 2 연동 방법도 간단히 정리했습니다."
 categories: [ Development ]
 tags: [ 로보틱스, ROS, Python ]
+image: assets/images/2023-03-02-webots-simulator-tutorial/e-puck-arena.png
 ---
 
 2023년 3월 2일 · @gongsoonyee
@@ -54,6 +55,10 @@ Webots 화면은 네 부분으로 나뉩니다.
 | Text Editor | 오른쪽 | 컨트롤러 코드 편집 |
 | Console | 아래 | 컨트롤러 출력과 오류 메시지 |
 
+![Webots 메인 창. 왼쪽에 Scene Tree, 가운데에 3D 창, 오른쪽에 Text Editor, 아래에 Console이 있습니다]({{ '/assets/images/2023-03-02-webots-simulator-tutorial/main-window.png' | relative_url }})
+
+*출처: Webots User Guide, cyberbotics/webots 저장소, Apache License 2.0*
+
 3D 창에서는 **왼쪽 드래그로 회전, 오른쪽 드래그로 이동, 휠로 확대·축소**합니다. 툴바의 버튼으로 시뮬레이션을 일시정지, 한 스텝 실행, 실시간 실행, 빠른 실행할 수 있고, 리셋 버튼으로 처음 상태로 되돌립니다.
 
 알아 둘 용어는 세 가지입니다.
@@ -99,6 +104,10 @@ e-puck은 바퀴 두 개로 움직이는 작은 교육용 로봇입니다. 적�
 3. 저장한 뒤 실시간 실행 버튼을 누릅니다.
 
 로봇이 LED를 깜빡이며 상자를 피해 돌아다닙니다. e-puck에 기본 컨트롤러가 붙어 있기 때문입니다. 실행 중에 `Alt + 왼쪽 드래그`(Linux는 `Ctrl + Alt + 왼쪽 드래그`)로 로봇에 힘을 가해 밀어 볼 수도 있습니다. 상자는 기본적으로 질량이 없어 바닥에 붙어 있는 것으로 취급되는데, `mass` 필드에 0.2 정도를 넣으면 상자도 밀립니다.
+
+![상자 세 개와 e-puck을 놓은 아레나]({{ '/assets/images/2023-03-02-webots-simulator-tutorial/e-puck-arena.png' | relative_url }})
+
+*출처: Webots User Guide, cyberbotics/webots 저장소, Apache License 2.0*
 
 > **월드를 고칠 때는 항상 "일시정지 → 리셋 → 수정 → 저장" 순서를 지킵니다.** 시뮬레이션이 진행된 상태에서 저장하면 그 순간의 위치가 초기 상태로 저장되어, 저장할 때마다 물체 위치에 오차가 쌓입니다.
 
@@ -179,6 +188,10 @@ while robot.step(timestep) != -1:
 ### e-puck의 거리 센서
 
 e-puck 몸통 둘레에는 적외선 거리 센서 8개가 `ps0`부터 `ps7`까지 붙어 있습니다. `ps0`~`ps2`는 오른쪽 앞, `ps5`~`ps7`은 왼쪽 앞을 향합니다. 센서 값은 0~4096 범위로, **값이 클수록 장애물이 가깝다**는 뜻입니다.
+
+![위에서 본 e-puck. 초록 화살표가 로봇의 앞쪽이고, 빨간 선이 거리 센서 ps0~ps7의 방향입니다]({{ '/assets/images/2023-03-02-webots-simulator-tutorial/e-puck-sensors.png' | relative_url }})
+
+*출처: Webots User Guide, cyberbotics/webots 저장소, Apache License 2.0*
 
 센서는 기본으로 꺼져 있어서 `enable(timestep)`으로 켜야 값을 읽을 수 있습니다. 인자는 측정 주기(ms)입니다.
 

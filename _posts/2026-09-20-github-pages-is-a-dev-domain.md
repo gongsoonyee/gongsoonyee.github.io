@@ -1,4 +1,5 @@
 ---
+image: assets/images/2019-05-10-git-vs-github/github-logo.png
 layout: post
 title: "[GitHub] GitHub Pages에 무료 도메인 달기: is-a.dev 등록 후기"
 date: 2026-09-20 12:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 18차_Review 3 Association Rule"
 date: 2022-01-02 16:00:00 +0900

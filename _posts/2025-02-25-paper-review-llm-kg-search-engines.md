@@ -5,6 +5,7 @@ date: 2025-02-25 12:00:00 +0900
 description: "검색엔진, 지식 그래프, LLM을 사용자 정보 요구의 관점에서 비교하고, 질문 유형 분류와 세 기술을 결합하는 연구 로드맵을 제안한 position paper를 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, LLM, 자연어 처리 ]
+image: assets/images/2025-02-25-paper-review-llm-kg-search-engines/se-kg-llm-venn.png
 ---
 
 2025년 2월 25일 · @gongsoonyee
@@ -83,6 +84,8 @@ tags: [ 논문, LLM, 자연어 처리 ]
 ## 4. 연구 방향: 세 기술을 어떻게 결합할까
 
 논문은 Venn 다이어그램(Figure 3)으로 두 기술씩의 결합 여섯 가지와 세 기술의 결합을 제시합니다.
+
+![검색엔진, 지식 그래프, LLM을 결합하는 방식을 나타낸 Venn 다이어그램 (출처: Hogan et al., 2025, Fig. 3)]({{ '/assets/images/2025-02-25-paper-review-llm-kg-search-engines/se-kg-llm-venn.png' | relative_url }})
 
 ### 4.1 LLM 보강
 

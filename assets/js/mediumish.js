@@ -104,7 +104,8 @@ jQuery(document).ready(function($){
         lastScrollTop = st;
     }
         
-    $('.site-content').css('margin-top', $('header').outerHeight() + 'px');  
+    var $siteHeader = $('body > header');
+    if ($siteHeader.length) $('.site-content').css('margin-top', $siteHeader.outerHeight() + 'px');  
     
     // spoilers
      $(document).on('click', '.spoiler', function() {

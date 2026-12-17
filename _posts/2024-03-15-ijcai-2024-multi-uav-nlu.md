@@ -1,7 +1,7 @@
 ---
 image: assets/images/2024-03-15-ijcai-2024-multi-uav-nlu/bert-loss-curve.png
 layout: post
-title: "[IJCAI 2024] 논문 제출: 자연어로 여러 대의 무인항공기 지휘하기"
+title: "[대학원 생활] IJCAI 2024 논문 제출: 자연어로 여러 대의 무인항공기 지휘하기"
 date: 2024-03-15 12:00:00 +0900
 description: "IJCAI에 Enhanced Multi-UAV Command Interpretation through Advanced Natural Language Understanding 논문을 제출하며 다중 UAV 시뮬레이션과 NLU 모델을 구현한 기록."
 categories: [ Research ]

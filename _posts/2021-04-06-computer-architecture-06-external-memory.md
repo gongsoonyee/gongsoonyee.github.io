@@ -1,4 +1,5 @@
 ---
+cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
 title: "[컴퓨터 구조] 6차_External Memory"
 date: 2021-04-06 19:00:00 +0900

@@ -5,7 +5,7 @@ date: 2019-04-09 12:00:00 +0900
 description: "시퀀스와 for 루프를 살펴보고 선택정렬, 삽입정렬, 합병정렬, 퀵정렬의 실행 흐름을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, Python, 개발 기초, 알고리즘 ]
-image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
+image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.png
 ---
 
 2019년 4월 9일 · @gongsoonyee

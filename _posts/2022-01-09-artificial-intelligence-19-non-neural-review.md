@@ -1,4 +1,5 @@
 ---
+cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 19차_Review 4 Non-neural Classification"
 date: 2022-01-09 16:00:00 +0900

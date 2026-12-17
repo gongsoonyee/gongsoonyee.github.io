@@ -1,4 +1,5 @@
 ---
+cover: "[자료구조론] 자료구조"
 layout: post
 title: "[자료구조론] 12차_Binary Search Trees"
 date: 2020-05-07 12:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+cover: "[컴퓨터 네트워크] 컴퓨터 네트워크"
 layout: post
 title: "[컴퓨터 네트워크] 7차_Wireless and Mobile Networks"
 date: 2021-05-19 20:00:00 +0900

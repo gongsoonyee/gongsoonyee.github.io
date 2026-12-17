@@ -1,11 +1,12 @@
 ---
+cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-image: assets/images/2024-04-09-gt505-07-beam-fea-by-hand/beam-fea-problem.png
 title: "[GT505] 7차_보 요소 손계산 FEA"
 date: 2024-04-09 10:00:00 +0900
 description: "GT505 7차. 4지점 3경간 연속보를 대칭으로 절반만 모델링하고, 길이가 다른 보 요소 두 개의 강성행렬 조립부터 경계조건, 절점 변위, 변위장과 굽힘응력까지 FEA 전 과정을 손으로 계산했습니다."
 categories: [ Study ]
 tags: [ 대학원, 유한요소해석 ]
+image: assets/images/2024-04-09-gt505-07-beam-fea-by-hand/beam-fea-problem.png
 math: true
 ---
 

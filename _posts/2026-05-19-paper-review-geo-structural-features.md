@@ -5,6 +5,7 @@ date: 2026-05-19 12:00:00 +0900
 description: "문서 구조를 macro·meso·micro 세 층위로 나눠 정량화하고, 의미는 유지한 채 구조만 바꿔 생성형 검색 엔진의 인용률을 높이는 GEO-SFE 프레임워크와 6개 엔진 실험 결과를 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, LLM, 자연어 처리 ]
+image: assets/images/2026-05-19-paper-review-geo-structural-features/geo-sfe-framework.png
 math: true
 ---
 
@@ -23,6 +24,8 @@ $$\mathcal{T}^{*}=\arg\max_{\mathcal{T}}\sum_{c\in\mathcal{C}}\sum_{q\in\mathcal
 ## 2. 구조적 특징: 세 층위로 나누기
 
 GEO-SFE는 문서 구조를 세 층위로 나누고, 층위마다 수치화할 수 있는 지표를 정의합니다.
+
+![GEO-SFE 프레임워크 구조. Macro, Meso, Micro 세 층위의 구조적 특징과 네 단계 처리 파이프라인 (출처: Yu et al., 2026, Fig. 2)]({{ '/assets/images/2026-05-19-paper-review-geo-structural-features/geo-sfe-framework.png' | relative_url }})
 
 ### Macro-structure (문서 구조)
 
@@ -74,6 +77,8 @@ GEO-SFE는 문서 구조를 세 층위로 나누고, 층위마다 수치화할 �
 - **객관 지표**: 인용률(CR, 전체 질의 중 해당 콘텐츠를 인용한 질의 비율)과 가시성 점수(VS)가 주 지표이고, 인용당 추출된 사실 수(Citation Depth)와 첫 인용 위치(First Position)가 보조 지표입니다.
 
 $$\mathrm{VS} = 0.4\cdot\text{Coverage} + 0.3\cdot\text{Position} + 0.3\cdot\text{Influence}$$
+
+![콘텐츠가 생성형 엔진 응답에 인용된 정도를 Coverage, Position, Influence로 평가하는 흐름 (출처: Yu et al., 2026, Fig. 1)]({{ '/assets/images/2026-05-19-paper-review-geo-structural-features/citation-assessment-workflow.png' | relative_url }})
 
 - **주관 평가**: Gemini 2.5 Pro로 G-Eval을 돌려 Relevance, Influence, Uniqueness, Subjective Position, Subjective Count, Click Probability, Diversity의 7개 차원을 매겼습니다. temperature 0.3으로 5번 샘플링해 중앙값을 씁니다.
 

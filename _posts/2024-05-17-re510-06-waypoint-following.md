@@ -1,4 +1,5 @@
 ---
+cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
 title: "[RE510 지능 로봇 설계 공학 실험] 6차_경로 추종 제어기"
 date: 2024-05-17 12:00:00 +0900
@@ -10,6 +11,8 @@ math: true
 ---
 
 2024년 5월 17일 · @gongsoonyee
+
+![6차_경로 추종 제어기]({{ '/assets/images/2024-05-17-re510-06-waypoint-following/kinematic-bicycle-model.png' | relative_url }})
 
 RE510 지능 로봇 설계 공학 실험 6차는 **자율주행 차량의 경로 추종 제어기**입니다. 차량 운동학 모델과 속도·조향 제어기를 배우고, ROS 기반 단순 차량 시뮬레이터에서 waypoint를 따라 트랙을 도는 제어기를 구현했습니다.
 

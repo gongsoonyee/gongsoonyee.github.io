@@ -5,7 +5,7 @@ date: 2019-03-19 12:00:00 +0900
 description: "변수의 지정과 바인딩, 동적 바인딩과 정적 바인딩, 람다식과 함수 정의 방법을 정리했습니다."
 categories: [ Study ]
 tags: [ 대학교, Python, 개발 기초 ]
-image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.jpg
+image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.png
 ---
 
 2019년 3월 19일 · @gongsoonyee

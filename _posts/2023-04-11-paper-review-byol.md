@@ -5,6 +5,7 @@ date: 2023-04-11 12:00:00 +0900
 description: "negative 쌍 없이 online 네트워크가 EMA target 네트워크의 표현을 예측하도록 학습하는 BYOL을 정리했습니다. predictor와 모멘텀 target이 붕괴를 막는 방식, 손실 함수, 배치 크기·augmentation에 대한 강건성, ImageNet 선형 평가 결과까지 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 딥러닝, 컴퓨터 비전 ]
+image: assets/images/2023-04-11-paper-review-byol/byol-architecture.png
 math: true
 ---
 
@@ -37,6 +38,8 @@ math: true
 4. 예측값이 target projection과 같아지도록 학습합니다.
 
 predictor는 online 쪽에만 있어서 두 네트워크가 **비대칭**입니다. 학습이 끝나면 online encoder $$f_\theta$$만 남겨 사용합니다.
+
+![BYOL 구조. online 네트워크의 예측값이 target 네트워크의 projection을 맞히도록 학습하고, target 쪽은 stop-gradient(sg)로 경사를 끊는다 (출처: Grill et al., 2020, Fig. 2)]({{ '/assets/images/2023-04-11-paper-review-byol/byol-architecture.png' | relative_url }})
 
 ## 3. 손실 함수와 target 업데이트
 

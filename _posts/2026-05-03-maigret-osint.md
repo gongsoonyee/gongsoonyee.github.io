@@ -3,6 +3,7 @@ layout: post
 title: "[AI·도구] 닉네임 하나로 수천 개 사이트를 뒤지는 OSINT 도구, Maigret 사용기"
 categories: [ Development ]
 tags: [ 보안, 개인정보, 오픈소스 ]
+image: assets/images/2026-05-03-maigret-osint/maigret-logo.png
 ---
 
 2026년 5월 3일 · @gongsoonyee
@@ -124,6 +125,10 @@ maigret user1 user2 user3
 - `--permute`: 두 개 이상의 입력으로 그럴듯한 닉네임 변형을 만들어 함께 검색한다(예: john doe → johndoe, j.doe 등).
 - `--timeout`, `--max-connections`: 네트워크 환경에 맞게 속도와 안정성을 조절합니다.
 - `--web 5000`: 브라우저에서 결과를 그래프로 보고 리포트를 내려받을 수 있는 웹 UI를 띄운다.
+
+![Maigret 웹 UI의 검색 시작 화면]({{ '/assets/images/2026-05-03-maigret-osint/web-interface.png' | relative_url }})
+
+*출처: soxoj/maigret 저장소, MIT License*
 
 전체 옵션은 `maigret --help` 또는 [공식 문서](https://maigret.readthedocs.io/)에서 확인할 수 있습니다.
 

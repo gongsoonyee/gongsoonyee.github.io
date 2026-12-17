@@ -1,4 +1,5 @@
 ---
+cover: "[딥러닝] 딥러닝"
 layout: post
 title: "[딥러닝] 2차_Linear Algebra & Probability"
 date: 2022-03-13 12:00:00 +0900

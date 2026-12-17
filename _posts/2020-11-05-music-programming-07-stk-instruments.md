@@ -1,4 +1,5 @@
 ---
+cover: "[음악프로그래밍] ChucK"
 layout: post
 title: "[음악프로그래밍] 7차_STK 악기"
 date: 2020-11-05 12:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+cover: "[빅데이터분석] 빅데이터 분석"
 layout: post
 title: "[빅데이터분석] 4차_Resampling Methods"
 date: 2022-10-21 15:00:00 +0900

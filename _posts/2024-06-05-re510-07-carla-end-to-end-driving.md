@@ -1,4 +1,5 @@
 ---
+cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
 title: "[RE510 지능 로봇 설계 공학 실험] 7차_CARLA 자율주행"
 date: 2024-06-05 12:00:00 +0900
@@ -9,6 +10,8 @@ image: assets/images/2024-06-05-re510-07-carla-end-to-end-driving/carla-town.png
 ---
 
 2024년 6월 5일 · @gongsoonyee
+
+![7차_CARLA 자율주행]({{ '/assets/images/2024-06-05-re510-07-carla-end-to-end-driving/carla-town.png' | relative_url }})
 
 RE510 지능 로봇 설계 공학 실험의 마지막 7차는 **CARLA 시뮬레이터 자율주행 프로젝트**입니다. 직접 운전해서 모은 데이터로 **모방학습(Imitation Learning)** 기반 end-to-end 모델을 학습하고, 장애물이 있는 고속도로를 한 바퀴 스스로 돌게 하는 것이 목표였습니다.
 

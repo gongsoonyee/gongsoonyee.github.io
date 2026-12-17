@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[Design] Google Stitch로 UI 디자인하기"
+title: "[AI·도구] Google Stitch로 UI 디자인하기"
 date: 2026-08-27 12:00:00 +0900
 description: "Google Stitch에서 자연어와 이미지로 UI를 만들고 디자인을 반복해 프로토타입과 프런트엔드 작업으로 연결하는 방법을 정리했습니다."
 categories: [ AI, Development ]

@@ -1,4 +1,5 @@
 ---
+cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 16차_Recommender Systems"
 date: 2021-12-19 16:00:00 +0900

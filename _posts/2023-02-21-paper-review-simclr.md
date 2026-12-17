@@ -5,6 +5,7 @@ date: 2023-02-21 12:00:00 +0900
 description: "메모리 뱅크나 특수 구조 없이 augmentation 조합, 비선형 projection head, NT-Xent 손실, 큰 배치만으로 대조학습 성능을 끌어올린 SimCLR를 정리했습니다. 각 구성 요소의 ablation과 ImageNet 선형 평가·준지도 결과까지 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 딥러닝, 컴퓨터 비전 ]
+image: assets/images/2023-02-21-paper-review-simclr/simclr-framework.png
 math: true
 ---
 
@@ -29,6 +30,8 @@ SimCLR는 네 부분으로 이루어집니다.
 
 학습이 끝나면 projection head는 버리고 인코더 출력 $$h$$를 다운스트림 과제에 씁니다.
 
+![SimCLR 프레임워크. 한 이미지에서 만든 두 view를 f와 g에 통과시켜 z의 일치도를 높인다 (출처: Chen et al., 2020, Fig. 2)]({{ '/assets/images/2023-02-21-paper-review-simclr/simclr-framework.png' | relative_url }})
+
 ## 2. NT-Xent 손실
 
 배치 크기가 $$N$$이면 augmentation 후 $$2N$$개의 view가 생깁니다. 한 positive 쌍 $$(i, j)$$에 대해 나머지 $$2(N-1)$$개 view가 모두 negative입니다. 유사도는 코사인 유사도 $$\mathrm{sim}(u,v) = u^\top v / \lVert u\rVert\lVert v\rVert$$를 씁니다.
@@ -42,6 +45,8 @@ $$\ell_{i,j} = -\log \frac{\exp(\mathrm{sim}(z_i, z_j)/\tau)}{\sum_{k=1}^{2N}\ma
 ### Augmentation 조합
 
 crop, resize, flip, color distortion, rotation, cutout, Gaussian noise, Gaussian blur, Sobel filter 등을 두 개씩 조합해 실험했습니다.
+
+![augmentation을 하나만 쓰거나 두 개를 조합했을 때의 linear evaluation top-1 정확도. 대각선이 단일 augmentation이고 마지막 열은 행 평균이다 (출처: Chen et al., 2020, Fig. 5)]({{ '/assets/images/2023-02-21-paper-review-simclr/augmentation-composition-heatmap.png' | relative_url }})
 
 - 단일 augmentation만으로는 좋은 표현을 배우지 못합니다. 과제를 어렵게 만드는 **조합**이 필요합니다.
 - 특히 **random crop + color distortion** 조합이 가장 효과적이었습니다. crop만 쓰면 같은 이미지의 패치들이 색 분포가 비슷해서, 모델이 색 히스토그램만 보고 positive를 맞히는 지름길을 찾기 때문입니다.

@@ -1,11 +1,12 @@
 ---
-image: assets/images/2022-12-02-big-data-team-project-4-final-results/knn-test-auc-by-k.png
+cover: "[빅데이터분석] 빅데이터 분석"
 layout: post
 title: "[빅데이터분석] 팀프로젝트 4_주간 회의와 최종 결과"
 date: 2022-12-02 15:00:00 +0900
 description: "빅데이터분석 팀프로젝트 4편. 11~15주차 주간 회의 발표에서 받은 피드백(검정 방법 선택, 결측 처리, AUC 용어, k 선택 방식)을 어떻게 반영했는지, 로지스틱 회귀·KNN·조건부 추론 나무의 최종 비교와 프로젝트를 마치며 정리한 점을 담았습니다."
 categories: [ Study ]
 tags: [ 대학교, 데이터 분석, R ]
+image: assets/images/2022-12-02-big-data-team-project-4-final-results/knn-test-auc-by-k.png
 ---
 
 2022년 12월 2일 · @gongsoonyee
