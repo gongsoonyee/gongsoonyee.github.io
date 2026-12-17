@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[엑셀] 피벗 테이블로 매출 데이터 탐색하기"
+title: "[연수] 피벗 테이블로 매출 데이터 탐색하기"
 date: 2026-01-11 12:00:00 +0900
 description: "지역, 카테고리, 월을 기준으로 매출을 묶어 피벗 테이블에서 살펴보는 방법을 정리했습니다."
-categories: [ Study ]
-tags: [ Excel, 엑셀, 데이터 분석 ]
+categories: [Study]
+tags: [Excel, 엑셀, 데이터 분석]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
@@ -20,12 +20,12 @@ image: assets/images/advanced-computer-excel/excel-series-header.png
 
 이번 표는 2021년 매출을 지역과 카테고리별로 나누고, 월별 Sales 합계를 비교합니다. 피벗 테이블의 필드는 다음처럼 배치합니다.
 
-| 피벗 영역 | 필드 |
-|---|---|
-| 필터 | Year |
-| 행 | Region, Category |
-| 열 | Month |
-| 값 | Sales의 합계 |
+| 피벗 영역 | 필드             |
+| --------- | ---------------- |
+| 필터      | Year             |
+| 행        | Region, Category |
+| 열        | Month            |
+| 값        | Sales의 합계     |
 
 연도를 필터에 두면 연도별 결과를 바꿔 볼 수 있습니다. Region 아래 Category를 배치하면 각 지역 안에서 카테고리별 매출을 비교합니다. Month를 열에 두면 1월부터 12월까지 월별 합계가 가로로 펼쳐집니다.
 

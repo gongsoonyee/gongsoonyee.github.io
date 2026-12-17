@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "[MO643] 01. 철도 운송 소개"
-date: 2023-09-06 12:40:00 +0900
+date: 2023-09-07 12:40:00 +0900
 categories: [ Study ]
 tags: [ 대학원 ]
 ---

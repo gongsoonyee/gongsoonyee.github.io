@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "[MO506] Lecture 3 — Signal and Responses"
-date: 2023-09-06 12:30:00 +0900
+date: 2023-09-05 12:30:00 +0900
 categories: [ Study ]
 tags: [ 대학원 ]
 image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png

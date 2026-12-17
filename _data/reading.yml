@@ -37,7 +37,6 @@
     - id: chrome-extension
       title: "[크롬 확장 프로그램] 개발과 스토어 등록"
       sequential: true
-      order_label: 시리즈 순서
       posts:
         - /chrome-extension-development
         - /chrome-extension-registration
@@ -112,55 +111,6 @@
         - /baekjoon-service-end
         - /boj-is-back
         - /boj-workbook-progress
-- id: research
-  title: 연구와 대학원
-  description: 논문 리뷰, 학회 발표와 대학원 생활
-  groups:
-    - id: paper-reviews
-      title: 논문 리뷰
-      posts:
-        - /llm-model-roadmap
-        - /icml-2023-rlhf-tutorial-materials
-        - /paper-review-style-vectors
-        - /paper-review-lora
-        - /paper-review-geo-structural-features
-        - /paper-review-kerag
-        - /rag-anything
-        - /paper-review-dat-hybrid-retrieval
-        - /paper-review-llm-kg-search-engines
-        - /paper-review-diffcse
-        - /paper-review-llm2vec
-        - /paper-review-q-learning
-        - /paper-review-dqn
-        - /paper-review-sac
-        - /paper-review-her
-        - /cvpr-2025-review
-        - /acl-2025-review
-        - /kdd-2025-review
-        - /iccv-2025-review
-        - /iclr-2026-review
-        - /iclr-2027-submission-cap
-        - /cvpr-2026-review
-        - /paper-review-adaptive-coordination-social-embodied-rearrangement
-        - /paper-review-language-conditioned-imitation-learning
-        - /paper-review-g2o
-        - /paper-review-adversarial-evasion-llm
-        - /paper-review-scim
-        - /paper-review-moco
-        - /paper-review-simclr
-        - /paper-review-byol
-        - /paper-review-simsiam
-    - id: papers
-      title: 대학원 생활
-      posts:
-        - /iclr-2027-submission-cap
-        - /icml-2026-review
-        - /icaiic-2025-excellent-paper-award
-        - /iclr-2025-adaptive-transformer-programs
-        - /llms-in-robotics-trend
-        - /ijcai-2024-multi-uav-nlu
-        - /aaai-24-student-program-ocr-bert
-        - /practical-ai-conference-2022-poster
 - id: certificates
   title: 자격증
   description: 자격증 취득과 수료 후기, 지도사 교재 정리
@@ -196,7 +146,6 @@
       title: "[AWS] Cloud Practitioner Essentials"
       short_title: "AWS CPE"
       sequential: true
-      order_label: 시리즈 순서
       posts:
         - /aws-cloud-practitioner-essentials
         - /aws-cpe-01-cloud-intro
@@ -226,10 +175,49 @@
   title: AI·딥러닝
   description: 머신러닝과 딥러닝 강의와 스터디 정리
   groups:
+    - id: paper-reviews
+      title: 논문 리뷰
+      posts:
+        - /llm-model-roadmap
+        - /icml-2023-rlhf-tutorial-materials
+        - /paper-review-style-vectors
+        - /paper-review-lora
+        - /paper-review-geo-structural-features
+        - /paper-review-kerag
+        - /rag-anything
+        - /paper-review-dat-hybrid-retrieval
+        - /paper-review-llm-kg-search-engines
+        - /paper-review-diffcse
+        - /paper-review-llm2vec
+        - /paper-review-q-learning
+        - /paper-review-dqn
+        - /paper-review-sac
+        - /paper-review-her
+        - /cvpr-2025-review
+        - /acl-2025-review
+        - /kdd-2025-review
+        - /iccv-2025-review
+        - /iclr-2026-review
+        - /iclr-2027-submission-cap
+        - /cvpr-2026-review
+        - /paper-review-adaptive-coordination-social-embodied-rearrangement
+        - /paper-review-language-conditioned-imitation-learning
+        - /paper-review-g2o
+        - /paper-review-adversarial-evasion-llm
+        - /paper-review-scim
+        - /paper-review-moco
+        - /paper-review-simclr
+        - /paper-review-byol
+        - /paper-review-simsiam
+        - /icaiic-2025-excellent-paper-award
+        - /iclr-2025-adaptive-transformer-programs
+        - /llms-in-robotics-trend
+        - /ijcai-2024-multi-uav-nlu
+        - /aaai-24-student-program-ocr-bert
+        - /practical-ai-conference-2022-poster
     - id: hf-krew-nlp-course
       title: "[스터디] 가짜연구소 Hugging Face KREW NLP Course"
       short_title: 가짜연구소 HF KREW NLP Course
-      order_label: ""
       sequential: true
       posts:
         - /hf-krew-nlp-course-01-transformer-models
@@ -331,7 +319,6 @@
       title: 인공지능을 위한 프로그래밍
       short_title: 인공지능을 위한 프로그래밍
       sequential: true
-      order_label: 강의 순서
       posts:
         - /ai504-01-numpy
         - /ai504-readme
@@ -356,7 +343,6 @@
       title: 데이터 마이닝 및 검색
       short_title: 데이터 마이닝 및 검색
       sequential: true
-      order_label: 강의 순서
       posts:
         - /ai506-ai506-1-intro
         - /ai506-ai506-2-basic-ds
@@ -610,6 +596,9 @@
     - id: data-structure
       title: "[자료구조론] 자료구조"
       sequential: true
+      subheadings:
+        - before: /zero-one-data-structure-2020-1-01-stl
+          title: "0&1 자료구조 2020-1"
       posts:
         - /data-structure-01-overview
         - /data-structure-02-arrays
@@ -623,6 +612,12 @@
         - /data-structure-12-binary-search-trees
         - /data-structure-13-avl-trees
         - /data-structure-14-sorting
+        - /zero-one-data-structure-2020-1-01-stl
+        - /zero-one-data-structure-2020-1-02-stack-queue
+        - /zero-one-data-structure-2020-1-03-flood-fill
+        - /zero-one-data-structure-2020-1-04-graph
+        - /zero-one-data-structure-2020-1-05-tree
+        - /zero-one-data-structure-2020-1
     - id: algorithm-design
       title: "[알고리즘 설계와 분석] 알고리즘"
       sequential: true
@@ -646,16 +641,6 @@
         - /zero-one-algorithm-2019-2-05-dynamic-programming-2
         - /zero-one-algorithm-2019-2-06-binary-search
         - /zero-one-algorithm-2019-2
-    - id: zero-one-data-structure-2020-1
-      title: "[0&1 자료구조 2020-1] 자료구조"
-      sequential: true
-      posts:
-        - /zero-one-data-structure-2020-1-01-stl
-        - /zero-one-data-structure-2020-1-02-stack-queue
-        - /zero-one-data-structure-2020-1-03-flood-fill
-        - /zero-one-data-structure-2020-1-04-graph
-        - /zero-one-data-structure-2020-1-05-tree
-        - /zero-one-data-structure-2020-1
     - id: music-programming
       title: "[음악프로그래밍] ChucK"
       sequential: true
@@ -680,7 +665,6 @@
     - id: c-language
       title: C
       sequential: true
-      order_label: ""
       posts:
         - /zero-one-c-basics-2019-1-01-io-operators
         - /zero-one-c-basics-2019-1-02-conditionals-loops
@@ -701,7 +685,6 @@
     - id: programming-basics
       title: Python
       sequential: true
-      order_label: ""
       posts:
         - /programming-basics-00-introduction
         - /programming-basics-01-expressions-data-types
@@ -721,7 +704,6 @@
     - id: fortran
       title: Fortran
       sequential: true
-      order_label: ""
       posts:
         - /numerical-analysis-fortran-syntax
     - id: flutter-study
@@ -740,7 +722,6 @@
         - /flutter-study-debugging
         - /flutter-study-retrospective
       sequential: true
-      order_label: ""
 - id: robotics
   title: 모빌리티
   description: 유한요소해석과 최적설계, 지능 로봇 실험 정리
@@ -798,7 +779,6 @@
       title: 자동차 전기시스템의 기초
       short_title: 자동차 전기시스템의 기초
       sequential: true
-      order_label: 강의 순서
       posts:
         - /mo506-lecture-2-fundamentals
         - /mo506-lecture-3-responses
@@ -811,7 +791,6 @@
       title: 교통사회기반 시설시스템
       short_title: 교통사회기반 시설시스템
       sequential: true
-      order_label: 강의 순서
       posts:
         - /mo507-01-transportation-systems-overview
         - /mo507-readme
@@ -849,7 +828,6 @@
       title: 무선채널의 해석
       short_title: 무선채널의 해석
       sequential: true
-      order_label: 강의 순서
       posts:
         - /mo643-01-introduction-to-rail-transportation
         - /mo643-readme
