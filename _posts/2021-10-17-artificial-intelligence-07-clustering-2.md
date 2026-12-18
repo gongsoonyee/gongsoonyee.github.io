@@ -10,7 +10,7 @@ image: assets/images/2021-10-17-artificial-intelligence-07-clustering-2/kmeans-r
 math: true
 ---
 
-2021년 10월 17일 · @gongsoonyee
+2021년 10월 17일
 
 7차는 K-means 이외의 두 가지 클러스터링, **계층적 클러스터링**과 **밀도 기반 클러스터링(DBSCAN)**입니다. 6차와 같은 7개 점 예제로 두 알고리즘을 따라가고, 과제2에서 K-means와 DBSCAN을 직접 비교했습니다.
 

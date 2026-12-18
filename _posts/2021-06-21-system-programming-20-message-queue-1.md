@@ -9,7 +9,7 @@ tags: [ 대학교, 리눅스, C ]
 math: true
 ---
 
-2021년 6월 21일 · @gongsoonyee
+2021년 6월 21일
 
 20차부터 고급 IPC입니다. 첫 주제는 type으로 메시지를 골라 받을 수 있는 **message queue**입니다.
 

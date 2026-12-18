@@ -8,7 +8,7 @@ tags: [ Flutter, Dart, 개발 기초 ]
 image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
-2021년 3월 8일 · @gongsoonyee
+2021년 3월 8일
 
 {% raw %}
 # 6. 외부 플러그인 연결하기

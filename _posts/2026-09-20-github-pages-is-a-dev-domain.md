@@ -7,7 +7,7 @@ categories: [ Development ]
 tags: [ GitHub Pages, 블로그, GitHub, 오픈소스 ]
 ---
 
-2026년 9월 20일 · @gongsoonyee
+2026년 9월 20일
 
 GitHub Pages 기본 주소(username.github.io)도 나쁘진 않지만, 좀 더 개발자다운 주소가 갖고 싶었습니다. 찾아보니 **is-a.dev**라는 곳에서 이름.is-a.dev 형태의 서브도메인을 무료로 받을 수 있었습니다. 9월 20일에 신청해서 실제로 적용까지 해봤는데, 생각보다 간단해서 정리해둔다.
 

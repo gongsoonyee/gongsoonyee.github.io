@@ -7,7 +7,7 @@ cover: "Cloudflare security-audit & Ponytail"
 image: assets/images/2026-10-30-coding-agent-skills/ponytail-before-after.png
 ---
 
-2026년 10월 30일 · @gongsoonyee
+2026년 10월 30일
 
 ## 들어가며
 

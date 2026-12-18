@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
-2019년 4월 29일 · @gongsoonyee
+2019년 4월 29일
 
 2주차는 조건문과 반복문입니다. 프로그램이 상황에 따라 다르게 움직이고, 같은 일을 여러 번 하게 만드는 두 도구입니다.
 

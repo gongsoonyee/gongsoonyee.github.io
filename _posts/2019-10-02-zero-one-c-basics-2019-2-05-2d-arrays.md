@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
-2019년 10월 2일 · @gongsoonyee
+2019년 10월 2일
 
 5주차는 이중배열입니다. 행과 열을 어떤 순서로 도느냐에 따라 같은 배열을 가로로도, 세로로도, 대각선으로도 읽을 수 있습니다.
 

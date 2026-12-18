@@ -8,7 +8,7 @@ tags: [ Hugging Face, 자연어 처리, Python ]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
-2024년 4월 25일 · @gongsoonyee
+2024년 4월 25일
 
 5주차는 코스 2부의 시작인 **Datasets** 장입니다. 3장에서 `load_dataset("glue", "mrpc")` 한 줄로 끝냈던 데이터 준비를, Hub에 없는 데이터를 불러오고, 다듬고, 수십 GB짜리 데이터를 다루고, 직접 만들어 공유하는 데까지 넓힙니다.
 

@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
-2019년 4월 26일 · @gongsoonyee
+2019년 4월 26일
 
 | 주차 | 주제 | 문제 수 |
 |---|---|---|

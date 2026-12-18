@@ -8,7 +8,7 @@ tags: [ Flutter, Dart, 개발 기초 ]
 image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
-2021년 2월 8일 · @gongsoonyee
+2021년 2월 8일
 
 {% raw %}
 # 2. 위젯과 화면 구조 이해하기

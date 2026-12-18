@@ -8,7 +8,7 @@ tags: [ GitHub, 개발 기초 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2019년 7월 13일 · @gongsoonyee
+2019년 7월 13일
 
 ## 1. 로컬 저장소 추가하기
 

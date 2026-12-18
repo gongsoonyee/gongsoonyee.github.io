@@ -8,7 +8,7 @@ tags: [ 프론트엔드, UI 디자인, AI 에이전트 ]
 image: assets/images/2026-08-07-frontend-design-skill-vs-design-apps/ai-slop-purple-gradients.jpg
 ---
 
-2026년 8월 7일 · @gongsoonyee
+2026년 8월 7일
 
 ## 들어가며
 

@@ -7,7 +7,7 @@ tags: [ 연구, 논문, 개발 생산성, 대학원 ]
 image: assets/images/2025-02-27-research-tools-for-masters/connected-papers.png
 ---
 
-2025년 2월 27일 · @gongsoonyee
+2025년 2월 27일
 
 석사 과정 동안 논문을 찾고, 읽고, 쓰고, 정리하는 일을 반복하면서 꽤나 도움이 되었던 툴들이 있습니다.
 

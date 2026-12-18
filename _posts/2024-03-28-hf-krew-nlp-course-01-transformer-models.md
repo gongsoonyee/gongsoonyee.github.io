@@ -8,7 +8,7 @@ tags: [ Hugging Face, 자연어 처리, Python ]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
-2024년 3월 28일 · @gongsoonyee
+2024년 3월 28일
 
 | 주차 | 범위 | 주제 |
 |---|---|---|

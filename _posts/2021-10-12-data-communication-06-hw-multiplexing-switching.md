@@ -10,7 +10,7 @@ image: assets/images/2021-10-12-data-communication-06-hw-multiplexing-switching/
 math: true
 ---
 
-2021년 10월 12일 · @gongsoonyee
+2021년 10월 12일
 
 6장(다중화, TDM)과 8장(교환) 교재 연습문제를 손으로 풀어 제출한 과제입니다. 풀이한 문제는 P6-4, P6-6, P6-7, P6-12와 P8-2, P8-3, P8-7, P8-8, P8-9입니다. 아래 표의 조건은 문제를 제 말로 줄여 적은 것입니다.
 

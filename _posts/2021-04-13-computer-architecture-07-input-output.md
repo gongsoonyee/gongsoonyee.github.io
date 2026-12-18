@@ -9,7 +9,7 @@ tags: [ 대학교, 컴퓨터 구조 ]
 math: true
 ---
 
-2021년 4월 13일 · @gongsoonyee
+2021년 4월 13일
 
 7차는 Stallings 교재 Chapter 7 **Input/Output**입니다. 프로세서와 메모리에 이어 컴퓨터 시스템의 세 번째 핵심 요소인 I/O 모듈을 다룹니다. 외부 장치와 I/O 모듈의 구조를 보고, 프로세서·메모리와 협력해 I/O를 수행하는 세 방식(Programmed I/O, Interrupt-driven I/O, DMA), 고속 네트워크를 위한 Direct Cache Access, I/O 채널, 그리고 외부 인터페이스 표준 순으로 정리합니다.
 

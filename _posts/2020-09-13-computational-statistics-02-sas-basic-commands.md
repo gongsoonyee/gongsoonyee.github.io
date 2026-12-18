@@ -9,7 +9,7 @@ tags: [ 대학교, 데이터 분석, SAS ]
 image: assets/images/2020-09-13-computational-statistics-02-sas-basic-commands/work-scores-output.png
 ---
 
-2020년 9월 13일 · @gongsoonyee
+2020년 9월 13일
 
 2차는 SAS의 **DATA step**에서 쓰는 기본 명령어를 다룹니다. 자료를 읽고, 합치고, 필요한 변수만 남기고, 조건에 따라 새 변수를 만드는 방법입니다.
 

@@ -10,7 +10,7 @@ image: assets/images/2024-05-14-gt505-12-isoparametric-elements-2/isoparametric-
 math: true
 ---
 
-2024년 5월 14일 · @gongsoonyee
+2024년 5월 14일
 
 11차에서는 1D 3절점 봉으로 $$[N]\to J\to[B]\to[k_E]$$ 흐름을 봤습니다. 이번에는 같은 흐름을 2D 4절점 사각형(Q4)으로 확장합니다. Jacobian이 스칼라가 아니라 $$2\times2$$ **행렬**이 되는 것이 핵심이고, 후반부는 "적분을 몇 점으로 할 것인가"를 다룹니다.
 

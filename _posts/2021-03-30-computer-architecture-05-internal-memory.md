@@ -10,7 +10,7 @@ image: assets/images/2021-03-30-computer-architecture-05-internal-memory/hw4-ham
 math: true
 ---
 
-2021년 3월 30일 · @gongsoonyee
+2021년 3월 30일
 
 5차는 Stallings 교재 Chapter 5 **Internal Memory**입니다. 반도체 주기억장치의 종류와 셀 동작, 칩과 모듈을 어떻게 구성하는지, 메모리 오류를 어떻게 검출·정정하는지, 그리고 SDRAM·DDR·플래시 같은 발전된 메모리 구조를 다룹니다.
 

@@ -8,7 +8,7 @@ tags: [ VS Code, 개발 도구, 개발 기초 ]
 image: assets/images/2019-05-15-vscode-install-setup/vscode-logo.png
 ---
 
-2019년 5월 17일 · @gongsoonyee
+2019년 5월 17일
 
 ## 들어가며
 

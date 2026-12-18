@@ -8,7 +8,7 @@ tags: [ 자격증, 데이터 분석, 후기 ]
 image: assets/images/2022-07-04-nvidia-dli-anomaly-detection-01-xgboost/nvidia-logo.png
 ---
 
-2022년 7월 4일 · @gongsoonyee
+2022년 7월 4일
 
 NVIDIA Deep Learning Institute(DLI)의 **Applications of AI for Anomaly Detection** 과정을 수료하고 Certificate of Competency를 받았습니다.
 

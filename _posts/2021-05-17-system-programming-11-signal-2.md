@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 리눅스, C ]
 ---
 
-2021년 5월 17일 · @gongsoonyee
+2021년 5월 17일
 
 11차는 `sigaction`을 실제로 쓸모 있게 활용하는 예제들과, signal을 버리지 않고 잠시 미뤄 두는 **블록**을 다룹니다.
 

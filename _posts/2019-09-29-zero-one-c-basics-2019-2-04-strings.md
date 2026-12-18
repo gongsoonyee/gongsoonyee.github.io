@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
-2019년 9월 29일 · @gongsoonyee
+2019년 9월 29일
 
 4주차는 문자열입니다. 문자는 아스키 코드 숫자라서 `c - 'a'`로 알파벳을 0~25번 칸에 대응시킬 수 있다는 점이 이번 주차의 핵심입니다.
 

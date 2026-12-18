@@ -9,7 +9,7 @@ tags: [ 대학교, 딥러닝, Python ]
 image: assets/images/2022-05-29-dl-2022-project2-text-classification/epoch-train-test-accuracy.png
 ---
 
-2022년 5월 29일 · @gongsoonyee
+2022년 5월 29일
 
 두 번째 텀 프로젝트는 **텍스트 분류**입니다. 17차 실습에서 배운 RNN 텍스트 분류를 실제 데이터에 적용하고, 성능을 끌어올리는 과정을 보고서로 정리했습니다.
 

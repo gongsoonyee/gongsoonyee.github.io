@@ -8,7 +8,7 @@ tags: [ 로보틱스, 교육, Python ]
 image: assets/images/2023-08-02-webots-soccer-robot-lecture-simulator/field-information.png
 ---
 
-2023년 8월 2일 · @gongsoonyee
+2023년 8월 2일
 
 [Webots 튜토리얼]({{ '/webots-simulator-tutorial' | relative_url }})에서 e-puck 하나를 움직여 봤다면, 이번에는 그 위에 **축구 로봇 시뮬레이터**를 올려 강의용 샘플을 만든 이야기입니다. [NextRise 2023에 출품한 AI 축구 로봇 교육 프로그램]({{ '/nextrise-2023-ai-soccer-education' | relative_url }})과 같은 축구 로봇 시뮬레이션을, 수업에서 단계별 미션으로 풀 수 있게 정리한 것입니다.
 

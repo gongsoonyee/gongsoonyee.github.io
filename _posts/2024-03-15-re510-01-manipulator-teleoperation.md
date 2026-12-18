@@ -10,7 +10,7 @@ image: assets/images/2024-03-15-re510-01-manipulator-teleoperation/rviz-teleoper
 math: true
 ---
 
-2024년 3월 15일 · @gongsoonyee
+2024년 3월 15일
 
 ![1차_Manipulator Teleoperation]({{ '/assets/images/2024-03-15-re510-01-manipulator-teleoperation/rviz-teleoperation.png' | relative_url }})
 

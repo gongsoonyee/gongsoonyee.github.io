@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 머신러닝, Python ]
 ---
 
-2021년 9월 5일 · @gongsoonyee
+2021년 9월 5일
 
 | 차시 | 주제 | 과제/실습 |
 |---|---|---|

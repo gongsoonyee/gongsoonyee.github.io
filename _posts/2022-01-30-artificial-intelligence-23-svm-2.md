@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 
-2022년 1월 30일 · @gongsoonyee
+2022년 1월 30일
 
 23차는 SVM의 두 번째 시간입니다. 지난 시간의 hard margin 문제를 dual로 바꿔 보고, 선형 분리가 안 되는 데이터를 다루는 두 가지 방법인 **soft margin**과 **kernel trick**을 배웁니다.
 

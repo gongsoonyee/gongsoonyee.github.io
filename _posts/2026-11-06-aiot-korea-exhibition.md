@@ -6,7 +6,7 @@ tags: [ 대회·행사, 후기 ]
 image: assets/images/2026-11-06-aiot-korea-exhibition/aiot-korea-2026.jpg
 ---
 
-2026년 11월 6일 · @gongsoonyee
+2026년 11월 6일
 
 ## 들어가며
 

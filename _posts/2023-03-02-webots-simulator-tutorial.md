@@ -8,7 +8,7 @@ tags: [ 로보틱스, ROS, Python ]
 image: assets/images/2023-03-02-webots-simulator-tutorial/e-puck-arena.png
 ---
 
-2023년 3월 2일 · @gongsoonyee
+2023년 3월 2일
 
 **Webots**는 Cyberbotics가 만든 오픈소스 로봇 시뮬레이터입니다. 2018년 말부터 Apache 2.0 라이선스로 공개되어 무료로 쓸 수 있고, Windows, Linux, macOS에서 모두 돌아갑니다. e-puck, TurtleBot3, UR 로봇팔, 드론 같은 로봇 모델이 기본으로 들어 있어서, 로봇을 직접 만들지 않아도 바로 컨트롤러를 짜 볼 수 있습니다.
 

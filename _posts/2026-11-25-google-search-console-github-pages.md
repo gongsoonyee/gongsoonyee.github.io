@@ -8,7 +8,7 @@ categories: [ Development ]
 tags: [ GitHub Pages, 블로그 ]
 ---
 
-2026년 11월 25일 · @gongsoonyee
+2026년 11월 25일
 
 GitHub Pages 블로그를 배포하고 나면 사이트가 열리는 것과 Google 검색에서 발견되는 것은 별개의 일입니다. `seungah.is-a.dev`를 예로, 검색엔진에 사이트를 알리고 방문자에게 유용한 글을 제공하기 위해 할 일을 세 가지로 정리했습니다.
 

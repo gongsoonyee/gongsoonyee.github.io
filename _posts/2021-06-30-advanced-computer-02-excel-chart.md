@@ -8,7 +8,7 @@ tags: [ 대학교, Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2021년 6월 30일 · @gongsoonyee
+2021년 6월 30일
 
 **고급 컴퓨터활용** 2강에서는 워크시트 데이터를 차트로 만들고, 만든 차트를 원하는 모양으로 편집하는 방법을 배웠습니다.
 

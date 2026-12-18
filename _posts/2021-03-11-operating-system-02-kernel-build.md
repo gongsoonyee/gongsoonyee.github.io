@@ -9,7 +9,7 @@ tags: [ 대학교, 운영체제, 리눅스, C ]
 image: assets/images/2021-03-11-operating-system-02-kernel-build/uname-linux-5.10.8.png
 ---
 
-2021년 3월 11일 · @gongsoonyee
+2021년 3월 11일
 
 2차 강의는 시스템 콜과 커널 모듈을 다뤘고, 이 내용은 실습과 함께 [3차 글]({{ '/operating-system-03-system-call-kernel-module/' | relative_url }})에 정리했습니다. 2차 과제는 1차에서 안내한 커널 빌드를 실제로 마치고 결과를 확인하는 것이었습니다. 빌드 명령은 1차 글에 정리해 두었습니다.
 

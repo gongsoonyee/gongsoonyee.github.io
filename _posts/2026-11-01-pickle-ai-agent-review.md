@@ -6,7 +6,7 @@ tags: [ AI 에이전트, 개인정보, 후기 ]
 image: assets/images/2026-11-01-pickle-ai-agent-review/pickle-logo.png
 ---
 
-2026년 11월 1일 · @gongsoonyee
+2026년 11월 1일
 
 ## 피클은 무엇인가
 

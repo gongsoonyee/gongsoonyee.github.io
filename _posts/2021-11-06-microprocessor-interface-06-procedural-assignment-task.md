@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, Verilog ]
 ---
 
-2021년 11월 6일 · @gongsoonyee
+2021년 11월 6일
 
 과제6은 교재 7.11 Exercises 1, 2, 3, 4, 6, 17(behavioral modeling)과 8.5 Exercises 1, 2, 4, 5(function, task)를 손으로 풀어 제출한 과제입니다.
 

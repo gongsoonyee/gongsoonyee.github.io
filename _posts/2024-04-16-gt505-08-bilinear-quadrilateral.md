@@ -10,7 +10,7 @@ image: assets/images/2024-04-16-gt505-08-bilinear-quadrilateral/q4-displacement-
 math: true
 ---
 
-2024년 4월 16일 · @gongsoonyee
+2024년 4월 16일
 
 트러스·보는 1-D 요소였고, 이번부터 2-D 연속체로 넘어갑니다. 레시피(형상함수 → $$[B]$$ → $$[E]$$ → $$[k^E]$$)는 그대로이고, 장이 x 하나가 아니라 (x, y) 두 변수의 함수가 된다는 점만 다릅니다.
 

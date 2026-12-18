@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 컴퓨터 비전, Python ]
 ---
 
-2021년 5월 11일 · @gongsoonyee
+2021년 5월 11일
 
 8-2차는 딥러닝 기반 **영상 분류**입니다. 7-2차의 CNN 구조를 복습하고 LeNet과 VGGNet을 다룬 뒤, VGG 구현 과제와 LeNet 구조 변형 실습을 정리합니다.
 

@@ -6,7 +6,7 @@ tags: [ AI 에이전트, 대회·행사, 후기 ]
 image: assets/images/2026-10-01-claude-customer-support-agent/ai-top100-2026-banner.png
 ---
 
-2026년 10월 1일 · @gongsoonyee
+2026년 10월 1일
 
 <div class="ai-top100" markdown="0">
 <style>

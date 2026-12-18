@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, ChucK ]
 ---
 
-2020년 11월 5일 · @gongsoonyee
+2020년 11월 5일
 
 6차에서는 오실레이터와 딜레이로 악기를 직접 조립했다면, 7차는 이미 잘 만들어진 악기를 가져다 쓰는 시간입니다. ChucK에는 **Synthesis ToolKit(STK)**의 물리 모델링 악기가 UGen으로 들어 있습니다.
 

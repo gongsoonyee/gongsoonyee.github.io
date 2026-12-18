@@ -10,7 +10,7 @@ image: assets/images/2021-03-23-computer-architecture-04-cache-memory/hw3-four-w
 math: true
 ---
 
-2021년 3월 23일 · @gongsoonyee
+2021년 3월 23일
 
 4차는 교재 Chapter 4 **캐시 메모리**입니다. 먼저 메모리 시스템을 분류하는 기준과 메모리 계층을 보고, 캐시가 어떻게 동작하는지, 캐시를 설계할 때 무엇을 정해야 하는지(특히 사상 함수)를 정리합니다.
 

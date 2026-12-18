@@ -9,7 +9,7 @@ tags: [ 자격증, 교육, 알고리즘, SW 교육, 블록 코딩 ]
 image: assets/images/2023-10-23-sw-coding-instructor-lessons-04-entry/sun-altitude-starter-stage.png
 ---
 
-2023년 10월 23일 · @gongsoonyee
+2023년 10월 23일
 
 | 글 | 차시 | 내용 |
 |---|---|---|

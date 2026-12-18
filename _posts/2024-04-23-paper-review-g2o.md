@@ -8,7 +8,7 @@ tags: [ 논문, 로보틱스, 대학원 ]
 math: true
 ---
 
-2024년 4월 23일 · @gongsoonyee
+2024년 4월 23일
 
 [RE510 지능 로봇 설계 공학 실험 5차 Graph-Based SLAM](/re510-05-graph-slam/) 실습의 참고자료로 읽은 **g2o** 문서를 정리했습니다. 실습에서는 Python 바인딩(g2opy)으로 vertex와 edge를 넣고 `optimize()`만 호출했는데, 이 문서는 그 한 줄 안에서 어떤 일이 일어나는지를 설명합니다.
 

@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
-2019년 5월 2일 · @gongsoonyee
+2019년 5월 2일
 
 3주차는 반복문과 조건문을 겹쳐 쓰는 연습입니다. 핵심은 별 찍기로, 줄 번호와 공백·별 개수 사이의 관계식을 세우는 것입니다.
 

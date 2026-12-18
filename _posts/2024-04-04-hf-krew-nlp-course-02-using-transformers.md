@@ -8,7 +8,7 @@ tags: [ Hugging Face, 자연어 처리, Python ]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
-2024년 4월 4일 · @gongsoonyee
+2024년 4월 4일
 
 2주차는 1장에서 한 줄로 끝냈던 `pipeline()`을 열어 보는 장입니다. 감정 분석 파이프라인을 **토크나이저 → 모델 → 후처리** 세 단계로 직접 재현하고, 여러 문장을 한 번에 넣을 때 생기는 문제를 해결합니다.
 

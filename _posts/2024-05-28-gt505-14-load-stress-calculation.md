@@ -10,7 +10,7 @@ image: assets/images/2024-05-28-gt505-14-load-stress-calculation/equivalent-noda
 math: true
 ---
 
-2024년 5월 28일 · @gongsoonyee
+2024년 5월 28일
 
 13차까지 $$[K]\{D\}=\{F\}$$의 좌변($$[K]$$와 경계조건)을 다뤘다면, 14차는 우변 $$\{F\}$$를 어떻게 만드는지(분포하중 → 절점하중), 그리고 풀고 난 뒤 응력을 **어디서** 뽑아야 정확한지를 다룹니다. 마지막으로 요소 모양이 정확도에 미치는 영향(shear locking, 왜곡)을 봅니다.
 

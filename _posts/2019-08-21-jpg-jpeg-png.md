@@ -8,7 +8,7 @@ tags: [ 개발 기초 ]
 image: assets/images/2019-08-21-jpg-jpeg-png/jpeg-quality-gradient.png
 ---
 
-2019년 8월 21일 · @gongsoonyee
+2019년 8월 21일
 
 이미지를 저장하거나 웹 페이지에 올릴 때 **JPG**, **JPEG**, **PNG** 같은 여러 이미지 파일 형식을 만나게 됩니다. 형식마다 압축 방식, 파일 크기, 이미지 품질, 투명도 지원 여부가 다릅니다.
 

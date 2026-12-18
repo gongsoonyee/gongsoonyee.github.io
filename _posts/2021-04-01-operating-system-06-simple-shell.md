@@ -9,7 +9,7 @@ tags: [ 대학교, 운영체제, 리눅스, C ]
 image: assets/images/2021-04-01-operating-system-06-simple-shell/simple-shell-run.png
 ---
 
-2021년 4월 1일 · @gongsoonyee
+2021년 4월 1일
 
 6차 실습 주제는 4차 끝에 예고된 **UNIX 쉘과 History 기능 구현**입니다. 이번 글은 과제 구현을 중심으로 정리합니다.
 

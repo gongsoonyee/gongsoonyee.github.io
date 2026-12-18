@@ -10,7 +10,7 @@ image: assets/images/2023-04-06-cc511-06-descriptive-statistics/service-times-hi
 math: true
 ---
 
-2023년 4월 6일 · @gongsoonyee
+2023년 4월 6일
 
 6차는 데이터를 그래프와 요약값으로 먼저 읽는 **기술통계**입니다. HW5의 6장 문제는 그래프를 붙여야 해서 파이썬(pandas, seaborn, scipy)으로 풀고 결과를 Word로 정리했습니다.
 

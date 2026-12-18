@@ -8,7 +8,7 @@ tags: [ 대학교, Python, 개발 기초 ]
 image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.png
 ---
 
-2019년 5월 8일 · @gongsoonyee
+2019년 5월 8일
 
 ![과제2_6x6 스도쿠 퍼즐게임]({{ '/assets/images/2019-05-08-programming-basics-hw2-sudoku/sudoku-game-screen.jpg' | relative_url }})
 

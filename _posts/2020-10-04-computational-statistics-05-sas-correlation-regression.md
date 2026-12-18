@@ -10,7 +10,7 @@ image: assets/images/2020-10-04-computational-statistics-05-sas-correlation-regr
 math: true
 ---
 
-2020년 10월 4일 · @gongsoonyee
+2020년 10월 4일
 
 5차는 SAS 파트의 마지막으로 **상관분석과 회귀분석**을 다룹니다. 4차와 마찬가지로 1차 SAS 실습자료의 통계분석 단원을 바탕으로 정리했습니다.
 

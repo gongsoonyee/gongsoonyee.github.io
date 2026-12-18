@@ -8,7 +8,7 @@ tags: [Excel, VBA, 자동화]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2026년 1월 13일 · @gongsoonyee
+2026년 1월 13일
 
 ## 들어가며
 

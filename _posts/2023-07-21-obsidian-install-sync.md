@@ -8,7 +8,7 @@ tags: [ 개발 생산성, 개발 도구 ]
 image: assets/images/2023-07-21-obsidian-install-sync/obsidian-logo.png
 ---
 
-2023년 7월 21일 · @gongsoonyee
+2023년 7월 21일
 
 Obsidian은 노트를 마크다운 파일로 내 컴퓨터에 저장하는 노트 앱입니다. 업무 내역이나 공부한 내용을 기록해 두기에 좋습니다. 여러 기기에서 같은 노트를 보려면 유료인 Obsidian Sync를 결제하는 방법도 있지만, Git이나 클라우드 드라이브로도 연결할 수 있습니다. 설치와 설정 과정은 맥(macOS) 기준으로 적었습니다.
 

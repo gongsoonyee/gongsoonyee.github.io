@@ -8,7 +8,7 @@ tags: [ JavaScript, 프론트엔드, GitHub Pages, 알고리즘 ]
 image: assets/images/2026-11-12-mini-games-daily-puzzles/tango-board.png
 ---
 
-2026년 11월 12일 · @gongsoonyee
+2026년 11월 12일
 
 LinkedIn에는 매일 하나씩 새로 열리는 짧은 퍼즐 게임이 있습니다. 출근길에 하루 한 판씩 푸는 게 소소한 루틴이 됐는데, 이 게임을 블로그 상단에 넣으면 좀 더 자주 들어오지 않을까 하는 생각에 만들어보기 시작했습니다.
 

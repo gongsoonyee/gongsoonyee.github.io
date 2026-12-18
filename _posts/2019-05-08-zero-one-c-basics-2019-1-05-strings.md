@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
-2019년 5월 8일 · @gongsoonyee
+2019년 5월 8일
 
 5주차는 문자열입니다. C에서 문자는 숫자(아스키 코드)이고, 문자열은 널 문자로 끝나는 문자 배열이라는 두 가지만 기억하면 됩니다.
 

@@ -8,7 +8,7 @@ tags: [ GitHub, 오픈소스, 개발 생산성 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2025년 3월 10일 · @gongsoonyee
+2025년 3월 10일
 
 ## 들어가며
 

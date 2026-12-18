@@ -9,7 +9,7 @@ tags: [ 대학교, 로보틱스, Python ]
 image: assets/images/2022-11-14-embedded-software-design-03-self-driving-car/reflection-black-white.jpg
 ---
 
-2022년 11월 14일 · @gongsoonyee
+2022년 11월 14일
 
 | 차시 | 주제 |
 |---|---|

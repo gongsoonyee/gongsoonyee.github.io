@@ -8,7 +8,7 @@ tags: [ 대학교, Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2021년 7월 10일 · @gongsoonyee
+2021년 7월 10일
 
 **고급 컴퓨터활용** Excel 파트의 마지막 10강은 **외부 데이터 가져오기**, **피벗 테이블·피벗 차트**, **슬라이서**입니다. 데이터를 들여오고, 요약하고, 골라 보는 흐름이 한 강의에 담겨 있습니다.
 

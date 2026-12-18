@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝, Python ]
 math: true
 ---
 
-2021년 10월 31일 · @gongsoonyee
+2021년 10월 31일
 
 9차는 Decision Tree를 마무리하고, 분류 모델을 평가하는 지표를 정리합니다. 시작은 지난 시간 내용(Building과 Pruning 두 단계, buys_computer 예제의 Gain(age) = 0.246)의 복습이었습니다.
 

@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C++ ]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
-2020년 6월 5일 · @gongsoonyee
+2020년 6월 5일
 
 5주차는 트리입니다. 트리는 사이클이 없는 연결 그래프라서 지난 주차의 DFS를 그대로 쓰되, 부모와 자식이라는 방향이 생긴다는 점이 다릅니다.
 

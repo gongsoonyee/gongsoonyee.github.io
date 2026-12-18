@@ -9,7 +9,7 @@ image: assets/images/2024-04-17-paper-review-her/fetch-tasks.png
 math: true
 ---
 
-2024년 4월 17일 · @gongsoonyee
+2024년 4월 17일
 
 DQN과 SAC는 보상이 자주 주어지는 환경에서 잘 동작합니다. 하지만 로봇이 물체를 집어 목표 위치에 놓는 과제처럼 **성공했을 때만 보상이 있는** 환경에서는, 우연히 성공할 때까지 학습할 신호가 거의 없습니다. 이 글은 이 문제를 아주 단순한 발상으로 푼 **Hindsight Experience Replay(HER)**를 정리합니다.
 

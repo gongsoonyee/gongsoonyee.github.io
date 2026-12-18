@@ -8,7 +8,7 @@ tags: [ AI 에이전트, 개발 도구, 개발 생산성 ]
 image: assets/images/2026-10-12-browser-use-agent-aside/agent-tabs.png
 ---
 
-2026년 10월 12일 · @gongsoonyee
+2026년 10월 12일
 
 브라우저 유즈 에이전트 Aside 사용 후기를 정리해보았습니다.
 

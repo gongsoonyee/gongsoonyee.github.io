@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
-2019년 5월 5일 · @gongsoonyee
+2019년 5월 5일
 
 4주차는 배열입니다. 같은 자료형의 값 여러 개를 한 이름으로 묶어 두고 번호로 꺼내 씁니다.
 

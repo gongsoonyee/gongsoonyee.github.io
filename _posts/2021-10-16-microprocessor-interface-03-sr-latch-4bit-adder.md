@@ -9,7 +9,7 @@ tags: [ 대학교, Verilog ]
 image: assets/images/2021-10-16-microprocessor-interface-03-sr-latch-4bit-adder/sr-latch-waveform.png
 ---
 
-2021년 10월 16일 · @gongsoonyee
+2021년 10월 16일
 
 과제3은 S-R latch, 4 bit adder with carry, full_adder_4bit 세 설계의 Verilog 코드와 시뮬레이션 결과를 제출하는 과제였습니다. 같은 기능을 게이트 수준, 데이터플로우, 구조적 모델링으로 각각 표현해 보는 것이 핵심입니다.
 

@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C++ ]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
-2020년 6월 2일 · @gongsoonyee
+2020년 6월 2일
 
 4주차는 그래프입니다. 문제집이 18문제로 가장 길었는데, 대부분 "무엇을 정점으로, 무엇을 간선으로 볼 것인가"만 정하면 지난 주차 BFS를 그대로 쓸 수 있습니다.
 

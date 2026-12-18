@@ -8,7 +8,7 @@ tags: [ GitHub Pages, Jekyll, GitHub, 대학원 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2024년 1월 2일 · @gongsoonyee
+2024년 1월 2일
 
 ![연구실 홈페이지 리뉴얼하기]({{ '/assets/images/2024-01-02-lab-homepage-renewal/homepage.png' | relative_url }})
 

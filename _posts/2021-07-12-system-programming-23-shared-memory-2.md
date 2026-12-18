@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 리눅스, C ]
 ---
 
-2021년 7월 12일 · @gongsoonyee
+2021년 7월 12일
 
 23차는 shared memory의 두 번째 시간으로, 세그먼트에 다양한 자료구조를 올리는 예제와 정리용 system call, 그리고 **producer/consumer** 예제를 다룹니다.
 

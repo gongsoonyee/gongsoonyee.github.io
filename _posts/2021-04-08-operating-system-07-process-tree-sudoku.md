@@ -9,7 +9,7 @@ tags: [ 대학교, 운영체제, 리눅스, C ]
 image: assets/images/2021-04-08-operating-system-07-process-tree-sudoku/list-tasks-dfs-dmesg.png
 ---
 
-2021년 4월 8일 · @gongsoonyee
+2021년 4월 8일
 
 7차는 강의자료 없이 과제 두 개로 이루어져 있습니다. 하나는 커널 안에서 **프로세스 트리**를 순회하는 모듈이고, 다른 하나는 사용자 공간에서 **pthread**로 작업을 병렬화하는 프로그램입니다.
 

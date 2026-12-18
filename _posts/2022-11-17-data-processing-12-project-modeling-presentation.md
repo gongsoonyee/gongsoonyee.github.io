@@ -9,7 +9,7 @@ tags: [ 대학교, 데이터 분석, R, Python ]
 image: assets/images/2022-11-17-data-processing-12-project-modeling-presentation/offender-age-all-vs-two-wheeler.png
 ---
 
-2022년 11월 17일 · @gongsoonyee
+2022년 11월 17일
 
 지난 글에서 만든 동별 분석 테이블로 시각화와 위험지역 예측 모델링을 하고, 최종 발표로 마무리했습니다. 그래프는 Python(matplotlib, seaborn, folium), 모델은 scikit-learn과 XGBoost로 만들었습니다.
 

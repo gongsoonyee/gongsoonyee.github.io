@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준 ]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 
-2019년 10월 27일 · @gongsoonyee
+2019년 10월 27일
 
 3주차는 재귀와 분할정복입니다. 큰 문제를 같은 모양의 작은 문제로 나누고, 더 나눌 수 없을 때(기저 조건) 바로 답하는 구조를 연습합니다.
 

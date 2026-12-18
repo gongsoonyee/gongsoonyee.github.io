@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 
-2022년 1월 2일 · @gongsoonyee
+2022년 1월 2일
 
 복습 세 번째는 **연관 규칙 마이닝**입니다. [5차 Pattern Mining](/artificial-intelligence-05-pattern-mining/)의 핵심만 다시 짚었습니다.
 

@@ -8,7 +8,7 @@ tags: [ Hugging Face, 자연어 처리, 대회·행사, Python ]
 image: assets/images/2023-11-10-hf-krew-hackathon-2023-aibert/certificate.jpg
 ---
 
-2023년 11월 10일 · @gongsoonyee
+2023년 11월 10일
 
 **Hugging Face KREW 해커톤 2023 : Everyday AI**에 참가해 웹 애플리케이션 **AIBERT** 프로젝트를 완성했습니다. AI 관련 키워드를 입력하면 그 정의를 돌려주는 서비스입니다.
 

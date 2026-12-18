@@ -10,7 +10,7 @@ image: assets/images/2023-05-25-cc511-12-simple-linear-regression/truck-regressi
 math: true
 ---
 
-2023년 5월 25일 · @gongsoonyee
+2023년 5월 25일
 
 12차는 HW11과 HW12의 단순선형회귀입니다. 최소제곱 추정과 기울기 추론에서 출발해 분산분석표, 잔차 진단, 변수변환과 상관분석까지 이어집니다.
 

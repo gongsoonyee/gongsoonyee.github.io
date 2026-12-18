@@ -10,7 +10,7 @@ image: assets/images/2020-11-08-computational-statistics-10-r-math-simulation/re
 math: true
 ---
 
-2020년 11월 8일 · @gongsoonyee
+2020년 11월 8일
 
 10차는 R의 **수학 함수**와 이를 이용한 예제, 그리고 **시뮬레이션**을 다룹니다.
 

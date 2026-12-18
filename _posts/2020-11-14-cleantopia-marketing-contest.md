@@ -8,7 +8,7 @@ tags: [ 대회·행사, 후기, 대학교 ]
 image: assets/images/2020-11-14-cleantopia-marketing-contest/award-ceremony.jpg
 ---
 
-2020년 11월 14일 · @gongsoonyee
+2020년 11월 14일
 
 한국마케팅관리학회가 주최한 **2020 크린토피아 대학생 마케팅 공모전**에서 **본선 입상**했습니다.
 

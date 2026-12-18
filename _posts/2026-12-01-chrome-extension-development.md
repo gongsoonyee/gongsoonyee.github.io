@@ -8,7 +8,7 @@ tags: [ 크롬 확장 프로그램, JavaScript, 프론트엔드, 개발 기초 ]
 image: assets/images/2026-12-01-chrome-extension-development/chrome-logo.jpg
 ---
 
-2026년 12월 1일 · @gongsoonyee
+2026년 12월 1일
 
 | 글 | 내용 |
 |---|---|

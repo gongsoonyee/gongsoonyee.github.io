@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C++ ]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
-2020년 5월 30일 · @gongsoonyee
+2020년 5월 30일
 
 3주차는 flood fill입니다. 2차원 격자에서 이어진 칸을 모두 찾아 칠하는 방법으로, 다음 주차에 다룰 그래프 탐색을 격자 위에서 먼저 익힙니다.
 

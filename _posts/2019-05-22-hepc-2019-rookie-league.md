@@ -8,7 +8,7 @@ tags: [ 알고리즘, 백준, 대회·행사, 후기, 대학교, Python ]
 image: assets/images/2019-05-22-hepc-2019-rookie-league/award-ceremony.png
 ---
 
-2019년 5월 22일 · @gongsoonyee
+2019년 5월 22일
 
 한양대학교 ERICA 캠퍼스의 프로그래밍 경진대회인 **2019 HEPC**에 참가해 **Rookie League 우수상**을 받았습니다.
 

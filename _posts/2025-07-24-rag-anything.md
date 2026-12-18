@@ -8,7 +8,7 @@ tags: [ LLM, 자연어 처리, 논문, 연구, 오픈소스 ]
 image: assets/images/2025-07-24-rag-anything/screen.png
 ---
 
-2025년 7월 24일 · @gongsoonyee
+2025년 7월 24일
 
 ![RAG-Anything GitHub 저장소의 소개 배너]({{ '/assets/images/2025-07-24-rag-anything/screen.png' | relative_url }})
 

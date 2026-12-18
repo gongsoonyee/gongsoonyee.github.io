@@ -10,7 +10,7 @@ image: assets/images/2022-11-25-big-data-team-project-3-modeling/knn-cv-roc-by-k
 math: true
 ---
 
-2022년 11월 25일 · @gongsoonyee
+2022년 11월 25일
 
 | 글 | 내용 |
 |---|---|

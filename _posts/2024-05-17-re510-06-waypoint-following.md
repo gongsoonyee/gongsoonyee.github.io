@@ -10,7 +10,7 @@ image: assets/images/2024-05-17-re510-06-waypoint-following/kinematic-bicycle-mo
 math: true
 ---
 
-2024년 5월 17일 · @gongsoonyee
+2024년 5월 17일
 
 ![6차_경로 추종 제어기]({{ '/assets/images/2024-05-17-re510-06-waypoint-following/kinematic-bicycle-model.png' | relative_url }})
 

@@ -7,7 +7,7 @@ tags: [ AI 에이전트, Claude Code, 에이전트 스킬, LLM, 코드 품질, �
 image: assets/images/2026-03-05-andrej-karpathy-skills/github-card.png
 ---
 
-2026년 3월 5일 · @gongsoonyee
+2026년 3월 5일
 
 ## 들어가며
 

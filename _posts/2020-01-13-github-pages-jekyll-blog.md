@@ -8,7 +8,7 @@ tags: [ GitHub Pages, 블로그, GitHub, Jekyll ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2020년 1월 13일 · @gongsoonyee
+2020년 1월 13일
 
 **GitHub Pages**는 GitHub 저장소에 올린 파일을 그대로 웹사이트로 공개해 주는 무료 정적 웹 호스팅 서비스다. 서버를 따로 운영하지 않아도 저장소에 푸시만 하면 사이트가 배포되기 때문에 개인 블로그, 포트폴리오, 프로젝트 문서를 올리기 좋다.
 

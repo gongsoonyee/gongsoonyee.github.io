@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C++ ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
-2019년 8월 29일 · @gongsoonyee
+2019년 8월 29일
 
 | 일차 | 주제 | 문제 수 |
 |---|---|---|

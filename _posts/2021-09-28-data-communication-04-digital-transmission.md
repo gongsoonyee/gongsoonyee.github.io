@@ -10,7 +10,7 @@ image: assets/images/2021-09-28-data-communication-04-digital-transmission/hw-p4
 math: true
 ---
 
-2021년 9월 28일 · @gongsoonyee
+2021년 9월 28일
 
 4차는 **디지털 전송**입니다. 디지털 데이터를 디지털 신호로 바꾸는 방법(line coding은 필수, block coding과 scrambling은 선택), 아날로그 신호를 디지털 데이터로 바꾸는 방법(PCM, Delta Modulation), 그리고 비트를 링크에 싣는 전송 모드를 정리합니다.
 

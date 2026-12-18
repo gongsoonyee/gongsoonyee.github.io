@@ -8,7 +8,7 @@ tags: [ Flutter, Dart, 개발 기초 ]
 image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
-2021년 3월 22일 · @gongsoonyee
+2021년 3월 22일
 
 {% raw %}
 # 8. `mounted`와 `dispose`로 오류 줄이기

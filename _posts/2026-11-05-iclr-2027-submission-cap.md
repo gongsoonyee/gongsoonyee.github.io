@@ -6,7 +6,7 @@ tags: [ 학회, 논문, 연구 ]
 image: assets/images/2026-11-05-iclr-2027-submission-cap/iclr-submission-trend.jpg
 ---
 
-2026년 11월 5일 · @gongsoonyee
+2026년 11월 5일
 
 ## 심사가 제출을 따라가지 못한다면
 

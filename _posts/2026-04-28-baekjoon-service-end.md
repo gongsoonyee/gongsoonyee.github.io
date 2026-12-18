@@ -6,7 +6,7 @@ tags: [ 백준, 알고리즘, 회고 ]
 image: assets/images/baekjoon/baekjoon-logo.png
 ---
 
-2026년 4월 28일 · @gongsoonyee
+2026년 4월 28일
 
 2019년 대학교에 들어가서 처음 만났던 백준 사이트가 문을 닫는다고 합니다.
 2010년부터 이어져온 사이트이니 16년 만에 문을 닫는 셈입니다.

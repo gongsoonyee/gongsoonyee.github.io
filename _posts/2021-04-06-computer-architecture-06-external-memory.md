@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 컴퓨터 구조 ]
 ---
 
-2021년 4월 6일 · @gongsoonyee
+2021년 4월 6일
 
 6차는 Stallings 교재 Chapter 6 **External Memory**입니다. 외부 기억장치의 기반인 자기 디스크부터 시작해, 여러 디스크를 묶어 성능과 신뢰성을 얻는 RAID, 점점 중요해지는 SSD, 광 디스크, 자기 테이프 순서로 다룹니다.
 

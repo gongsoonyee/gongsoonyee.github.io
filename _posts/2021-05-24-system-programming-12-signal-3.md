@@ -9,7 +9,7 @@ tags: [ 대학교, 리눅스, C ]
 math: true
 ---
 
-2021년 5월 24일 · @gongsoonyee
+2021년 5월 24일
 
 12차는 signal을 **보내는** 쪽의 system call을 마무리하고, 중간고사 대비 복습을 합니다.
 

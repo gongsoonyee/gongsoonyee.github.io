@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝, Python ]
 math: true
 ---
 
-2021년 10월 24일 · @gongsoonyee
+2021년 10월 24일
 
 8차는 다시 분류로 돌아와 **K-Nearest Neighbor(KNN)**와 **Decision Tree**를 다룹니다. 그 전에 분류 모델을 만들고 평가하는 절차부터 정리합니다.
 

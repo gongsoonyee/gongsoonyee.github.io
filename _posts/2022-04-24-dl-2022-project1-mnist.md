@@ -9,7 +9,7 @@ tags: [ 대학교, 딥러닝, Python ]
 image: assets/images/2022-04-24-dl-2022-project1-mnist/mnist-vs-test-examples.png
 ---
 
-2022년 4월 24일 · @gongsoonyee
+2022년 4월 24일
 
 첫 번째 텀 프로젝트는 **일반화 성능이 좋은 숫자 분류 모델**을 만드는 것이었습니다. 보고서 제목은 "MNIST: Training a neural network with a great generalization performance"였습니다.
 

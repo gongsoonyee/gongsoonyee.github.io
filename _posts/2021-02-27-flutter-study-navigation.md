@@ -8,7 +8,7 @@ tags: [ Flutter, Dart, 개발 기초 ]
 image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
-2021년 2월 22일 · @gongsoonyee
+2021년 2월 22일
 
 {% raw %}
 # 4. 화면 이동과 라우팅 연결하기

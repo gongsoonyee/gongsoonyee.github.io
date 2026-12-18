@@ -10,7 +10,7 @@ image: assets/images/2021-04-14-computer-network-02-application-layer/devtools-4
 math: true
 ---
 
-2021년 4월 14일 · @gongsoonyee
+2021년 4월 14일
 
 2차는 교재 2장, 프로토콜 스택의 맨 위인 **응용 계층**입니다. 웹(HTTP), 이메일(SMTP·IMAP), DNS, P2P, 비디오 스트리밍과 CDN을 차례로 살펴봅니다. 이번 장에 딸린 과제1(HTTP·DNS 문제)과 프로젝트1(웹 서버 구현)도 마지막 두 절에 정리했습니다. 슬라이드 그림 중 글로 옮기기 어려운 부분은 생략했습니다.
 

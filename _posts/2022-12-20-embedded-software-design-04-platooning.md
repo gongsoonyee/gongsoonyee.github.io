@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 로보틱스, Python ]
 ---
 
-2022년 12월 20일 · @gongsoonyee
+2022년 12월 20일
 
 | 차시 | 주제 |
 |---|---|

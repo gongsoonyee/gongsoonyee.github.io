@@ -10,7 +10,7 @@ image: assets/images/2021-03-25-operating-system-04-kernel-linked-list/bdlist-dm
 math: true
 ---
 
-2021년 3월 25일 · @gongsoonyee
+2021년 3월 25일
 
 4차는 커널 안에서 쓰는 자료구조, 그중에서도 커널 곳곳에 쓰이는 **연결 리스트**를 다룹니다. 실습은 생일 목록을 커널 리스트로 관리하는 모듈입니다.
 

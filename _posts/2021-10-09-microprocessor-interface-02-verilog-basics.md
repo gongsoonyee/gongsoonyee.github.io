@@ -9,7 +9,7 @@ tags: [ 대학교, Verilog ]
 math: true
 ---
 
-2021년 10월 9일 · @gongsoonyee
+2021년 10월 9일
 
 과제2는 교재 Ch03(기본 개념) Exercises 1, 4, 5와 Ch04(모듈과 포트) Exercises 3, 4를 푸는 문제였습니다. 문제지 인쇄본에 손으로 답을 적어 제출했습니다.
 

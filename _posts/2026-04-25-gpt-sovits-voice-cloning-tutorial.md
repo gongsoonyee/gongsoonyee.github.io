@@ -8,7 +8,7 @@ tags: [ 딥러닝, 음성 합성, 오픈소스, Python ]
 image: assets/images/2026-04-25-gpt-sovits-voice-cloning/08-inference.jpg
 ---
 
-2026년 4월 25일 · @gongsoonyee
+2026년 4월 25일
 
 ## 시작하게 된 계기
 

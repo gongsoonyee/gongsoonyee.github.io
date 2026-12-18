@@ -10,7 +10,7 @@ image: assets/images/2021-11-20-microprocessor-interface-08-clock-divider/clock-
 math: true
 ---
 
-2021년 11월 20일 · @gongsoonyee
+2021년 11월 20일
 
 과제8은 `Clock_divider`와 테스트벤치 `Clock_divider_tb`를 설계하고 시뮬레이션하는 과제였습니다. 이 분주기는 다음 과제의 UART에서 보레이트 클럭을 만드는 데 그대로 쓰입니다.
 

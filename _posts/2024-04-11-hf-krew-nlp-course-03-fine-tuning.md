@@ -8,7 +8,7 @@ tags: [ Hugging Face, 자연어 처리, Python ]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
-2024년 4월 11일 · @gongsoonyee
+2024년 4월 11일
 
 3주차는 처음으로 모델을 직접 학습시키는 장입니다. 두 문장이 같은 뜻인지 맞히는 **GLUE MRPC** 데이터셋으로 `bert-base-uncased`를 파인튜닝하는데, 같은 일을 **Trainer API**, **직접 짠 PyTorch 학습 루프**, **Accelerate** 세 가지 방식으로 해 봅니다.
 

@@ -9,7 +9,7 @@ image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.p
 math: true
 ---
 
-2019년 4월 25일 · @gongsoonyee
+2019년 4월 25일
 
 | 글 | 내용 |
 |---|---|

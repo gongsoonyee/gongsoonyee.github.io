@@ -10,7 +10,7 @@ image: assets/images/2024-04-12-re510-04-psmnet-stereo-matching/psmnet-architect
 math: true
 ---
 
-2024년 4월 12일 · @gongsoonyee
+2024년 4월 12일
 
 ![4차_PSMNet 스테레오 매칭]({{ '/assets/images/2024-04-12-re510-04-psmnet-stereo-matching/psmnet-architecture.png' | relative_url }})
 

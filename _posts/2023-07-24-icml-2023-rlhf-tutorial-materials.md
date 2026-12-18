@@ -9,7 +9,7 @@ image: assets/images/2023-07-24-icml-2023-rlhf-tutorial-materials/preference-mod
 math: true
 ---
 
-2023년 7월 24일 · @gongsoonyee
+2023년 7월 24일
 
 이 글은 ICML 2023에서 Nathan Lambert(Hugging Face)와 Dmitry Ustalov(Toloka AI)이 진행한 **Reinforcement Learning from Human Feedback** 튜토리얼을 정리한 글입니다. 전반부는 RLHF의 기술적 구조를, 후반부는 실제 성능을 좌우하는 인간 피드백 데이터의 설계와 품질관리를 다룹니다.
 

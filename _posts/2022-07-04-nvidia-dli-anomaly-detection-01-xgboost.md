@@ -9,7 +9,7 @@ image: assets/images/2022-07-04-nvidia-dli-anomaly-detection-01-xgboost/nvidia-l
 math: true
 ---
 
-2022년 7월 4일 · @gongsoonyee
+2022년 7월 4일
 
 | 글 | 내용 |
 |---|---|

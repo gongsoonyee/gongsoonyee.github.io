@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 컴퓨터 구조 ]
 ---
 
-2021년 3월 2일 · @gongsoonyee
+2021년 3월 2일
 
 
 | 차시 | 주제 | 과제 |

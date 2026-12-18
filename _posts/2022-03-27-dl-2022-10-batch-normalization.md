@@ -10,7 +10,7 @@ image: assets/images/2022-03-27-dl-2022-10-batch-normalization/mlp-depth-accurac
 math: true
 ---
 
-2022년 3월 27일 · @gongsoonyee
+2022년 3월 27일
 
 10차는 깊은 신경망을 잘 학습시키는 도구인 **Batch Normalization**과, 하이퍼파라미터를 고르는 방법을 다룹니다. 이어서 PyTorch로 MLP의 층 수를 바꿔 가며 MNIST를 학습한 과제 3-2를 적습니다.
 

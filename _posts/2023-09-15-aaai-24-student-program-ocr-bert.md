@@ -7,7 +7,7 @@ categories: [ Research ]
 tags: [ 논문, 자연어 처리, 연구 ]
 ---
 
-2023년 9월 15일 · @gongsoonyee
+2023년 9월 15일
 
 **AAAI-24 Student Program**에 낸 논문에 **공동저자**로 참여했습니다. 광학 센서로 읽은 문자 인식(OCR) 결과를 BERT와 코사인 유사도로 보정해 정확도를 높이는 연구입니다.
 

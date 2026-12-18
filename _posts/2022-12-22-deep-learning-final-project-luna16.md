@@ -9,7 +9,7 @@ tags: [ 대학교, 딥러닝, Python ]
 image: assets/images/2022-12-22-deep-learning-final-project-luna16/preprocessing-ct-to-patch.png
 ---
 
-2022년 12월 22일 · @gongsoonyee
+2022년 12월 22일
 
 학기 마지막 팀 프로젝트는 시나리오를 직접 세우고, 딥러닝 모델을 설계·비교해 최종 모델을 고르는 과제였습니다. 저희 팀은 **폐 CT에서 폐 결절을 찾는 분류 모델**을 만들었습니다.
 

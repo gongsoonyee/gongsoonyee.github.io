@@ -8,7 +8,7 @@ tags: [ 논문, 강화학습 ]
 math: true
 ---
 
-2024년 3월 27일 · @gongsoonyee
+2024년 3월 27일
 
 DQN 논문을 읽기 전에, 그 바탕이 되는 **Q-learning**부터 정리했습니다. Q-learning은 Watkins가 1989년 박사 논문 *Learning from Delayed Rewards*에서 제안했고, 1992년 Watkins와 Dayan이 *Machine Learning* 저널의 짧은 기술 노트 **"Q-learning"**에서 수렴을 엄밀하게 증명했습니다. 이 글은 1992년 논문을 중심으로 합니다.
 

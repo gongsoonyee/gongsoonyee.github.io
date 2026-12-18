@@ -9,7 +9,7 @@ tags: [ 대학교, 데이터 분석, SAS ]
 image: assets/images/2020-09-20-computational-statistics-03-sas-procedures-descriptive-stats/fish-weight-by-species-proc-plot.png
 ---
 
-2020년 9월 20일 · @gongsoonyee
+2020년 9월 20일
 
 3차는 SAS의 **프로시저(PROC)**를 다룹니다. 프로시저는 자료를 출력·정렬·분석하는 문법입니다. 출력·정렬·산점도 프로시저를 먼저 보고, 기술통계량을 구하는 UNIVARIATE와 MEANS로 넘어갑니다.
 

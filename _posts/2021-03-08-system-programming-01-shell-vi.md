@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 리눅스, C ]
 ---
 
-2021년 3월 8일 · @gongsoonyee
+2021년 3월 8일
 
 
 | 차시 | 주제 | 실습 |

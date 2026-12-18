@@ -8,7 +8,7 @@ tags: [ Claude Code, CLAUDE.md, AI 에이전트, 에이전트 스킬 ]
 image: assets/images/2026-09-27-claude-md-folder-structure/vscode-claude-folder.png
 ---
 
-2026년 9월 27일 · @gongsoonyee
+2026년 9월 27일
 
 ## 들어가며
 

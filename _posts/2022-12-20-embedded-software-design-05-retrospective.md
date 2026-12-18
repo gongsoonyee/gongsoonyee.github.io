@@ -9,7 +9,7 @@ tags: [ 대학교, 로보틱스, Python ]
 image: assets/images/2022-12-20-embedded-software-design-05-retrospective/ev3-car.jpg
 ---
 
-2022년 12월 20일 · @gongsoonyee
+2022년 12월 20일
 
 | 차시 | 주제 |
 |---|---|

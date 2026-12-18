@@ -8,7 +8,7 @@ tags: [ LLM, 자연어 처리 ]
 image: assets/images/2026-11-29-knowledge-graph-indexing-methods/hipporag2-method.png
 ---
 
-2026년 11월 29일 · @gongsoonyee
+2026년 11월 29일
 
 블로그에 글을 올릴 때마다 태그를 붙인다. `Kafka`와 `MirrorMaker 2`라는 태그를 같은 글에 붙이면 두 주제가 연결된다는 건 알 수 있다. 그런데 그 연결만으로는 MirrorMaker 2가 무엇을 복제하는지, 어떤 장애 때문에 복제가 늦어졌는지까지 알기 어렵다.
 

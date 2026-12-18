@@ -10,7 +10,7 @@ image: assets/images/2020-11-15-computational-statistics-11-r-graphs/cats-gender
 math: true
 ---
 
-2020년 11월 15일 · @gongsoonyee
+2020년 11월 15일
 
 11차는 R의 **그래프**입니다. 그래프는 자료와 미적 요소(aesthetic)의 결합이므로, 목적에 맞는 종류를 고르는 것이 먼저입니다.
 

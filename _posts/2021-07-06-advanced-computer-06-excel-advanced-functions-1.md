@@ -8,7 +8,7 @@ tags: [ 대학교, Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2021년 7월 6일 · @gongsoonyee
+2021년 7월 6일
 
 **고급 컴퓨터활용** 6강은 다른 표에서 값을 찾아오는 **찾기/참조 함수**와 대출·저축을 계산하는 **재무 함수**입니다.
 

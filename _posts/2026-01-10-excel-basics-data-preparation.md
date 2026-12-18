@@ -8,7 +8,7 @@ tags: [Excel, 엑셀, 데이터 분석]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2026년 1월 10일 · @gongsoonyee
+2026년 1월 10일
 
 ## 들어가며
 

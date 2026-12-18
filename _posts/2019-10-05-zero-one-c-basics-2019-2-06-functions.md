@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
-2019년 10월 5일 · @gongsoonyee
+2019년 10월 5일
 
 6주차는 함수입니다. 문제집에 이미 푼 A+B, 더하기 사이클이 다시 들어 있는데, 같은 문제를 함수로 나눠서 다시 짜 보는 것이 목적입니다.
 

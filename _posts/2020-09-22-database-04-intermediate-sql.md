@@ -9,7 +9,7 @@ tags: [ 대학교, 데이터베이스 ]
 image: assets/images/2020-09-22-database-04-intermediate-sql/quiz3-q2-natural-join.png
 ---
 
-2020년 9월 22일 · @gongsoonyee
+2020년 9월 22일
 
 4차는 **중급 SQL**입니다. 3차의 기본 질의 위에 외부 조인, 뷰, 트랜잭션, 무결성 제약조건, 권한 관리를 더합니다.
 

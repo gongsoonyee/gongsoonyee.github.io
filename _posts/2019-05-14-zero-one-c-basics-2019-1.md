@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
-2019년 5월 14일 · @gongsoonyee
+2019년 5월 14일
 
 마지막 7주차는 함수입니다. 반복되는 코드를 이름 붙여 묶고, 함수가 자기 자신을 부르는 재귀까지 다룹니다.
 

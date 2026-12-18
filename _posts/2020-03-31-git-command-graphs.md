@@ -8,7 +8,7 @@ tags: [ GitHub, 개발 기초, 개발 생산성 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2020년 3월 31일 · @gongsoonyee
+2020년 3월 31일
 
 ## 들어가며
 

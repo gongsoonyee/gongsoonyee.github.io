@@ -8,7 +8,7 @@ tags: [ GitHub, 개발 기초 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2019년 5월 10일 · @gongsoonyee
+2019년 5월 10일
 
 Git과 GitHub는 이름이 비슷해서 같은 것처럼 부르기 쉽지만, 하나는 도구이고 하나는 서비스다. **Git**은 내 컴퓨터에서 파일의 변경 이력을 관리하는 버전 관리 도구이고, **GitHub**는 Git 저장소를 인터넷에 올려 두고 다른 사람과 함께 쓰는 호스팅 서비스다.
 

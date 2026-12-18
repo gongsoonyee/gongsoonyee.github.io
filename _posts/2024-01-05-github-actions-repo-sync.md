@@ -8,7 +8,7 @@ tags: [ GitHub, GitHub Actions, 개발 생산성 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2024년 1월 5일 · @gongsoonyee
+2024년 1월 5일
 
 {% raw %}
 

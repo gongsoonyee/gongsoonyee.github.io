@@ -9,7 +9,7 @@ tags: [ 대학교, Verilog ]
 image: assets/images/2021-10-02-microprocessor-interface-01-ripple-carry-counter/ripple-counter-waveform.png
 ---
 
-2021년 10월 2일 · @gongsoonyee
+2021년 10월 2일
 
 | 과제 | 주제 | 내용 |
 |---|---|---|

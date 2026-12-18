@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 리눅스, C ]
 ---
 
-2021년 7월 5일 · @gongsoonyee
+2021년 7월 5일
 
 22차는 고급 IPC의 두 번째 주제인 **shared memory**입니다. 다음 과제(Assignment #3)는 셸에 pipe, cd 같은 기능을 추가하는 것이라는 안내도 있었습니다.
 

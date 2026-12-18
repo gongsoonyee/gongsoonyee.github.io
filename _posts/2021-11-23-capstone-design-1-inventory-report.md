@@ -9,7 +9,7 @@ tags: [ 대학교, 딥러닝 ]
 image: assets/images/2021-11-23-capstone-design-1-inventory-report/scenario-diagram.png
 ---
 
-2021년 11월 23일 · @gongsoonyee
+2021년 11월 23일
 
 | 순서 | 주제 | 내용 |
 |---|---|---|

@@ -8,7 +8,7 @@ tags: [ 대학교, Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2021년 7월 5일 · @gongsoonyee
+2021년 7월 5일
 
 **고급 컴퓨터활용** 5강부터 본격적으로 함수를 다룹니다. 함수를 쓰기 전에 먼저 알아야 하는 **셀 참조 방식**과, 가장 자주 쓰는 **기초 함수**를 정리했습니다.
 

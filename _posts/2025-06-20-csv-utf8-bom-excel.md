@@ -7,7 +7,7 @@ categories: [ Development ]
 tags: [ 데이터 분석, 개발 기초 ]
 image: assets/images/2025-06-20-csv-utf8-bom/dbeaver-output-insert-bom.png
 ---
-2025년 6월 20일 · @gongsoonyee
+2025년 6월 20일
 
 DBeaver에서 조회 결과를 CSV 파일로 내보내면서 인코딩을 **UTF-8**로 선택했습니다. 문제없을 거라 생각했는데 한글이 깨져 보였습니다.
 

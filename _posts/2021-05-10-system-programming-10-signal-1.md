@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 리눅스, C ]
 ---
 
-2021년 5월 10일 · @gongsoonyee
+2021년 5월 10일
 
 10차부터 프로세스 간 통신(IPC)에 들어갑니다. 첫 주제는 가장 원시적인 IPC인 **signal**입니다.
 

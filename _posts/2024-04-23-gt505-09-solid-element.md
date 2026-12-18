@@ -10,7 +10,7 @@ image: assets/images/2024-04-23-gt505-09-solid-element/stiffness-row1.png
 math: true
 ---
 
-2024년 4월 23일 · @gongsoonyee
+2024년 4월 23일
 
 8차 Q4(2-D, 4절점, 쌍선형)를 한 차원 올린 **8절점 육면체(brick) 요소**입니다. 형상함수는 삼선형이 되고, 미지수가 8개라 손으로 풀기 힘들어져 기호연산 도구를 씁니다.
 

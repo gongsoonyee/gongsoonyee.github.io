@@ -9,7 +9,7 @@ tags: [ 논문, 강화학습, 대학원 ]
 math: true
 ---
 
-2024년 4월 3일 · @gongsoonyee
+2024년 4월 3일
 
 대학원 세미나에서 발표한 **Playing Atari with Deep Reinforcement Learning**(DeepMind, 2013)을 정리했습니다. 흔히 **DQN**이라고 부르는 논문입니다.
 

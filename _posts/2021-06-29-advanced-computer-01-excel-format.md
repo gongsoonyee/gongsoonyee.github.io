@@ -8,7 +8,7 @@ tags: [ 대학교, Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2021년 6월 29일 · @gongsoonyee
+2021년 6월 29일
 
 **고급 컴퓨터활용** 수업의 Excel 파트 정리입니다. 1강에서는 셀 값은 그대로 두고 **보이는 모양만 바꾸는 서식**을 다뤘습니다.
 

@@ -9,7 +9,7 @@ tags: [ 자격증, 교육, SW 교육, 블록 코딩 ]
 image: assets/images/2023-10-16-sw-coding-instructor-lessons-03-scratch/crab-avoiding-cat-starter-stage.jpg
 ---
 
-2023년 10월 16일 · @gongsoonyee
+2023년 10월 16일
 
 | 글 | 차시 | 내용 |
 |---|---|---|

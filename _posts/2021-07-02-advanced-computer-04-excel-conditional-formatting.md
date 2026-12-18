@@ -8,7 +8,7 @@ tags: [ 대학교, Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2021년 7월 2일 · @gongsoonyee
+2021년 7월 2일
 
 **고급 컴퓨터활용** 4강은 **조건부 서식**입니다. 1강의 서식이 모든 셀에 같은 모양을 입혔다면, 조건부 서식은 **조건을 만족하는 셀에만** 서식을 적용합니다.
 

@@ -9,7 +9,7 @@ tags: [ 대학교, 데이터 분석, R ]
 image: assets/images/2020-10-25-computational-statistics-08-r-data-processing/results-table.png
 ---
 
-2020년 10월 25일 · @gongsoonyee
+2020년 10월 25일
 
 8차는 서로 다른 자료형을 담는 **리스트**와 스프레드시트 형태의 **데이터프레임**, 그리고 이들을 처리하는 함수를 다룹니다.
 

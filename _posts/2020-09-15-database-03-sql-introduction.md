@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 데이터베이스 ]
 ---
 
-2020년 9월 15일 · @gongsoonyee
+2020년 9월 15일
 
 3차는 **SQL**입니다. 분량이 가장 많은 차시로, 테이블을 만드는 DDL부터 조회(select), 집계, 하위 질의, 데이터 변경까지 SQL의 기본을 한 번에 다룹니다. 예제는 모두 2차의 대학 데이터베이스(instructor, teaches, course, section, student, takes, department)를 씁니다. 실습은 Oracle에서 진행했습니다.
 

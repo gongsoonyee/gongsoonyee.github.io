@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 자격증, 교육 ]
 ---
 
-2023년 11월 14일 · @gongsoonyee
+2023년 11월 14일
 
 **방과후학교지도사(After-school instructor) 1급** 자격을 취득했습니다. 두 달 전에 취득한 SW코딩지도사 1급과 함께, 학생들에게 코딩과 AI를 가르치는 활동의 바탕이 되는 자격입니다.
 

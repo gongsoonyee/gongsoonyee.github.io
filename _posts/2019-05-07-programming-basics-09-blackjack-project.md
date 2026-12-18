@@ -8,7 +8,7 @@ tags: [ 대학교, Python, 개발 기초 ]
 image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.png
 ---
 
-2019년 5월 7일 · @gongsoonyee
+2019년 5월 7일
 
 | 글 | 내용 |
 |---|---|

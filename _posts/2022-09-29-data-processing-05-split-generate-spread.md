@@ -9,7 +9,7 @@ tags: [ 대학교, 데이터 분석, R, Python ]
 image: assets/images/2022-09-29-data-processing-05-split-generate-spread/preprocessing-patterns.svg
 ---
 
-2022년 9월 29일 · @gongsoonyee
+2022년 9월 29일
 
 데이터 구조 전처리의 마지막 부분입니다. 예측 모델을 평가하기 위한 **분할**, 불균형한 데이터를 보완하는 **생성**, 집계 결과를 표 모양으로 바꾸는 **전개**를 다룹니다. 데이터는 공장 제조 레코드(`production.csv`), 월별 지표(`monthly_index.csv`), 호텔 예약 레코드를 썼습니다.
 

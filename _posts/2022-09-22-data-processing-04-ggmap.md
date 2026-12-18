@@ -10,7 +10,7 @@ image: assets/images/2022-09-22-data-processing-04-ggmap/seoul-roadmap.png
 math: true
 ---
 
-2022년 9월 22일 · @gongsoonyee
+2022년 9월 22일
 
 4차는 전처리 흐름에서 잠시 벗어나 **위치 데이터를 지도 위에 그리는 법**을 다룹니다. 호텔 예약 데이터의 고객 테이블에는 자택 위도·경도가 있는데, 이를 R `ggmap` 패키지로 구글 지도 위에 찍어 봅니다. 교재 발췌(ggmap 패키지 소개)도 함께 정리했습니다.
 

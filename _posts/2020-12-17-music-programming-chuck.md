@@ -9,7 +9,7 @@ tags: [ 대학교, 대회·행사, 후기, ChucK ]
 image: assets/images/2020-12-17-music-programming-chuck/chuck-code.png
 ---
 
-2020년 12월 17일 · @gongsoonyee
+2020년 12월 17일
 
 ![ChucK으로 음악 만들기: 음악프로그래밍 작품발표회]({{ '/assets/images/2020-12-17-music-programming-chuck/chuck-code.png' | relative_url }})
 

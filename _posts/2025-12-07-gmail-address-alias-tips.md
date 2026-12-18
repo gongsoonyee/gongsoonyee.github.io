@@ -8,7 +8,7 @@ tags: [Gmail, 업무 팁]
 image: assets/images/2025-12-07-gmail-address-alias-tips/gmail-icon.png
 ---
 
-2025년 12월 7일 · @gongsoonyee
+2025년 12월 7일
 
 하나의 Gmail 주소도 표기 방법을 조금 바꾸면 여러 용도로 나누어 쓸 수 있습니다. 별도의 계정을 만들 필요 없이 가입처를 구분하거나, 들어오는 메일을 자동으로 정리할 때 유용합니다.
 

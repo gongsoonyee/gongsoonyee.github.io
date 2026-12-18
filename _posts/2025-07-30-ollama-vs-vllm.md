@@ -8,7 +8,7 @@ tags: [ LLM, 오픈소스 ]
 image: assets/images/2025-07-30-ollama-vs-vllm/throughput-a100.png
 ---
 
-2025년 7월 30일 · @gongsoonyee
+2025년 7월 30일
 
 ## 들어가며
 

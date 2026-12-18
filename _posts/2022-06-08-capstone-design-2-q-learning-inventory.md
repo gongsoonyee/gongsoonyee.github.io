@@ -10,7 +10,7 @@ image: assets/images/2022-06-08-capstone-design-2-q-learning-inventory/input-var
 math: true
 ---
 
-2022년 6월 8일 · @gongsoonyee
+2022년 6월 8일
 
 | 순서 | 주제 | 내용 |
 |---|---|---|

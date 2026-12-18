@@ -9,7 +9,7 @@ tags: [ 대학원, 로보틱스, Python ]
 image: assets/images/2024-06-05-re510-07-carla-end-to-end-driving/carla-town.png
 ---
 
-2024년 6월 5일 · @gongsoonyee
+2024년 6월 5일
 
 ![7차_CARLA 자율주행]({{ '/assets/images/2024-06-05-re510-07-carla-end-to-end-driving/carla-town.png' | relative_url }})
 

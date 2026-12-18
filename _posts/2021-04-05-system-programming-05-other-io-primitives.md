@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 리눅스, C ]
 ---
 
-2021년 4월 5일 · @gongsoonyee
+2021년 4월 5일
 
 5차는 `open`, `creat`, `read`, `write`, `close`에 이어 나머지 I/O primitive인 `lseek`, `unlink`/`remove`, `fcntl`을 다룹니다.
 

@@ -10,7 +10,7 @@ image: assets/images/2021-04-20-computer-architecture-08-os-support/hw5-fifo-pag
 math: true
 ---
 
-2021년 4월 20일 · @gongsoonyee
+2021년 4월 20일
 
 8차는 Stallings 교재 Chapter 8 **Operating System Support**입니다. 이 과목은 하드웨어가 중심이지만, CPU가 시스템을 제어하는 방식, 특히 인터럽트의 역할과 메모리 계층 관리는 운영체제의 맥락에서 봐야 이해가 됩니다. 그래서 운영체제의 개요와 역사를 짚은 뒤, 컴퓨터 구조와 가장 관련이 깊은 두 기능인 **스케줄링**과 **메모리 관리**를 다룹니다.
 

@@ -8,7 +8,7 @@ tags: [개발 기초, 코드 품질]
 image: assets/images/2026-11-28-software-testing-types/software-test-types-by-purpose.png
 ---
 
-2026년 11월 28일 · @gongsoonyee
+2026년 11월 28일
 
 ## 목적에 따라 묶어 보기
 

@@ -8,7 +8,7 @@ tags: [ GitHub ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2025년 12월 3일 · @gongsoonyee
+2025년 12월 3일
 
 [GitHub 프로필 꾸미기]({{ '/github-profile-readme/' | relative_url }}) 글에서 방문자 수 배지로 hits.seeyoufarm.com을 썼는데, 지원이 끊겨서 다른 서비스로 바꿨습니다.
 

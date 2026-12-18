@@ -10,7 +10,7 @@ image: assets/images/2021-03-30-multimedia-05-segmentation-feature-extraction/ha
 math: true
 ---
 
-2021년 3월 30일 · @gongsoonyee
+2021년 3월 30일
 
 5차는 컴퓨터 비전의 **Intermediate-level** 단계입니다. 영상의 주요 내용을 정량적인 **특징 벡터**로 기술하는 단계로, 두 가지 접근이 있습니다.
 

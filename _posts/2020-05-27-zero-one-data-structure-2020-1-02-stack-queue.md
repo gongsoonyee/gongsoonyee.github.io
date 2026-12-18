@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C++ ]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
-2020년 5월 27일 · @gongsoonyee
+2020년 5월 27일
 
 2주차는 스택과 큐입니다. 둘 다 넣고 빼는 위치만 정해진 단순한 구조지만, 어디에 쓰는지 알아 두면 풀 수 있는 문제가 크게 늘어납니다.
 

@@ -6,7 +6,7 @@ tags: [AI 에이전트, 대회·행사, 후기]
 image: assets/images/2026-06-20-lipcoding-contest/group-photo.jpg
 ---
 
-2026년 6월 20일 · @gongsoonyee
+2026년 6월 20일
 
 ## 들어가며
 

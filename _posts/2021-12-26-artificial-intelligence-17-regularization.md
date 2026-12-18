@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 
-2021년 12월 26일 · @gongsoonyee
+2021년 12월 26일
 
 17차는 **Regularization**입니다. 지난 시간의 Matrix Factorization을 실제로 학습해 보면 overfitting이 생기는데, 이를 줄이는 방법으로 비용 함수에 파라미터 크기 항을 더합니다.
 

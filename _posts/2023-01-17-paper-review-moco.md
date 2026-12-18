@@ -9,7 +9,7 @@ image: assets/images/2023-01-17-paper-review-moco/moco-overview.png
 math: true
 ---
 
-2023년 1월 17일 · @gongsoonyee
+2023년 1월 17일
 
 **MoCo(Momentum Contrast)**는 레이블 없이 이미지 표현을 학습하는 대조학습(contrastive learning) 방법입니다. 대조학습을 "쿼리와 맞는 키를 사전에서 찾는 문제"로 다시 정의하고, 이 사전을 **크고(large)** **일관되게(consistent)** 유지하는 장치로 큐와 모멘텀 인코더를 제안했습니다. 자기지도학습(self-supervised learning) 논문을 순서대로 읽으면서 첫 번째로 정리한 글입니다.
 

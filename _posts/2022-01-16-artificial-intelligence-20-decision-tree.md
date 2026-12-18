@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 
-2022년 1월 16일 · @gongsoonyee
+2022년 1월 16일
 
 20차는 **Decision Tree** 복습입니다. [8차](/artificial-intelligence-08-classification-2/)와 [9차](/artificial-intelligence-09-classification-3/) 내용을 다시 묶되, 정보량과 entropy를 좀 더 직관적으로 설명하는 부분이 추가되었습니다.
 

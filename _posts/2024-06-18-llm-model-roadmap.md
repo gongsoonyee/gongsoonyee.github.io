@@ -9,7 +9,7 @@ tags: [ LLM, 자연어 처리, 대학원 ]
 math: true
 ---
 
-2024년 6월 18일 · @gongsoonyee
+2024년 6월 18일
 
 특정 논문 리뷰가 아니라, LLM을 이해하기 위한 큰 그림을 정리한 발표입니다. 앞부분에서는 **Transformer의 각 블록이 기존 Seq2Seq의 어떤 문제를 해결하는지**를, 뒷부분에서는 **단어 임베딩 → Encoder → Encoder-Decoder → Decoder 모델의 계보**를 다룹니다.
 

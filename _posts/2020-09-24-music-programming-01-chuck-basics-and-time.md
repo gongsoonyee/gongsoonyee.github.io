@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, ChucK ]
 ---
 
-2020년 9월 24일 · @gongsoonyee
+2020년 9월 24일
 
 이번 학기에 **음악프로그래밍(CSE2020)** 수업을 듣습니다. 코드로 소리를 만들고 곡을 연주하는 수업이고, 언어는 **ChucK**, 교재는 『Programming for Musicians and Digital Artists』입니다. 교재 1장부터 차례로 나가면서 매주 배운 내용을 정리해 두려고 합니다.
 

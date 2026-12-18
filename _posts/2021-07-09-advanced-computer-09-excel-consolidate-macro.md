@@ -8,7 +8,7 @@ tags: [ 대학교, Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2021년 7월 9일 · @gongsoonyee
+2021년 7월 9일
 
 **고급 컴퓨터활용** 9강은 흩어진 데이터를 한곳으로 모으는 **데이터 통합**과, 반복 작업을 자동화하는 **매크로**입니다.
 

@@ -10,7 +10,7 @@ image: assets/images/2022-11-18-big-data-team-project-2-preprocessing/boxplot-by
 math: true
 ---
 
-2022년 11월 18일 · @gongsoonyee
+2022년 11월 18일
 
 | 글 | 내용 |
 |---|---|

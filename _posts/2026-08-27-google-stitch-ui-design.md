@@ -8,7 +8,7 @@ tags: [ Google Stitch, UI 디자인, AI 에이전트 ]
 image: assets/images/2026-08-27-google-stitch-ui-design/google-stitch.jpg
 ---
 
-2026년 8월 27일 · @gongsoonyee
+2026년 8월 27일
 
 ## 들어가며
 

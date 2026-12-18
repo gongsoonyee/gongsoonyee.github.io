@@ -9,7 +9,7 @@ image: assets/images/2023-02-21-paper-review-simclr/simclr-framework.png
 math: true
 ---
 
-2023년 2월 21일 · @gongsoonyee
+2023년 2월 21일
 
 **SimCLR**는 이름 그대로 "단순한" 대조학습 프레임워크입니다. MoCo처럼 큐나 모멘텀 인코더를 두지 않고, 한 미니배치 안의 다른 샘플을 negative로 씁니다. 대신 어떤 요소가 좋은 표현을 만드는지 하나씩 실험해, **augmentation 조합**, **비선형 projection head**, **큰 배치와 긴 학습**이 중요하다는 것을 보였습니다. 앞서 정리한 MoCo와 비교하며 읽으면 좋습니다.
 

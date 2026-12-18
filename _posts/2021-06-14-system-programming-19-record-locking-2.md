@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 리눅스, C ]
 ---
 
-2021년 6월 14일 · @gongsoonyee
+2021년 6월 14일
 
 19차는 18차에서 도입한 **record locking**을 `fcntl`로 실제로 거는 방법을 다루고, 고급 IPC의 첫 주제인 message queue를 시작합니다.
 

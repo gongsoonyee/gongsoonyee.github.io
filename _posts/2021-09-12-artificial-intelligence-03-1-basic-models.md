@@ -10,7 +10,7 @@ image: assets/images/2021-09-12-artificial-intelligence-03-1-basic-models/logic-
 math: true
 ---
 
-2021년 9월 12일 · @gongsoonyee
+2021년 9월 12일
 
 3-1차는 머신러닝의 가장 기본 모델인 **Linear Regression**과 **Logistic Regression**을 다룹니다. Logistic Regression의 미분을 계산 그래프로 직접 유도하고, 이를 numpy로 구현하는 과제1로 이어졌습니다.
 

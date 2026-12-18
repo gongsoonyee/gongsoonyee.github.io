@@ -9,7 +9,7 @@ image: assets/images/2024-04-10-paper-review-sac/training-curves-benchmarks.png
 math: true
 ---
 
-2024년 4월 10일 · @gongsoonyee
+2024년 4월 10일
 
 DQN은 행동이 몇 개뿐인 Atari 게임에서는 잘 되지만, 로봇 관절처럼 **연속 행동 공간**에서는 $$\max_a Q(s,a)$$를 매번 구할 수 없습니다. 이 글은 연속 제어에서 표준처럼 쓰이게 된 **Soft Actor-Critic(SAC)**을 정리합니다.
 

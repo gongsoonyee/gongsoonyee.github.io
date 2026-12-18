@@ -9,7 +9,7 @@ math: true
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
-2024년 5월 9일 · @gongsoonyee
+2024년 5월 9일
 
 Hugging Face KREW의 NLP Course 스터디에서 **7장 Question Answering**을 맡아 발표했습니다. 코스 예제가 간단해서 발표를 두 부분으로 나눴습니다. 앞부분에서는 코스가 다루지 않는 **QA 태스크의 배경**(Context가 필요한 이유, 태스크 종류, 모델 구조, 평가 지표)을 정리하고, 뒷부분에서는 **SQuAD로 BERT를 파인튜닝하는 추출형 QA 코드**를 단계별로 뜯어봤습니다.
 

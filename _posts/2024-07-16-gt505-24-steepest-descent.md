@@ -10,7 +10,7 @@ image: assets/images/2024-07-16-gt505-24-steepest-descent/matlab-output.png
 math: true
 ---
 
-2024년 7월 16일 · @gongsoonyee
+2024년 7월 16일
 
 24차는 과제만 있습니다. 23차에서 본 "기울기(민감도)로 탐색 방향을 정하고 그 방향으로 이동"을 실제 알고리즘, 즉 최급강하법과 1차원 선탐색으로 한 번 돌려 보는 문제입니다.
 

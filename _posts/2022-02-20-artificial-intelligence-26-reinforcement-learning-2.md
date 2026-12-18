@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝, Python ]
 math: true
 ---
 
-2022년 2월 20일 · @gongsoonyee
+2022년 2월 20일
 
 26차는 Q-learning을 복습하고, **OpenAI Gym의 Taxi-v3** 환경에서 직접 구현해 봅니다.
 

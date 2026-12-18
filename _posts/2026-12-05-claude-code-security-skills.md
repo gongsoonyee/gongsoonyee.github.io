@@ -8,7 +8,7 @@ tags: [ AI 에이전트, Claude Code, 에이전트 스킬, 코드 품질, 보안
 image: assets/images/2026-12-05-claude-code-security-skills/caveman-logo-banner.png
 ---
 
-2026년 12월 5일, @gongsoonyee
+2026년 12월 5일
 
 ## 들어가며
 

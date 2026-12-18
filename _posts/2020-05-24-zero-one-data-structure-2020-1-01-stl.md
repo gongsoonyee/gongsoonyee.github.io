@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C++ ]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
-2020년 5월 24일 · @gongsoonyee
+2020년 5월 24일
 
 | 주차 | 주제 | 문제 수 |
 |---|---|---|

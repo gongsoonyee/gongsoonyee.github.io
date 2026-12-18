@@ -9,7 +9,7 @@ tags: [ ChucK, 회고 ]
 image: assets/images/2026-12-16-audio2chuck-studio/header.jpg
 ---
 
-2026년 12월 16일 · @gongsoonyee
+2026년 12월 16일
 
 최근 취미로 Audio2ChucK Studio라는 웹 도구를 개발하고 있습니다.
 

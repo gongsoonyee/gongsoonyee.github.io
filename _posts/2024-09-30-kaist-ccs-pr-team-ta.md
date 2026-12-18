@@ -7,7 +7,7 @@ categories: [ Study ]
 tags: [ 대학원 ]
 ---
 
-2024년 9월 30일 · @gongsoonyee
+2024년 9월 30일
 
 **KAIST 조천식모빌리티대학원** 학과 **홍보팀 TA**로 활동했습니다.
 

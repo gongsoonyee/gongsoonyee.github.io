@@ -9,7 +9,7 @@ tags: [ 대학교, Verilog ]
 image: assets/images/2021-11-13-microprocessor-interface-07-blocking-nonblocking/blocking-waveform.png
 ---
 
-2021년 11월 13일 · @gongsoonyee
+2021년 11월 13일
 
 과제7은 두 가지를 시뮬레이션으로 확인하는 과제였습니다. 첫째는 blocking(`=`)과 non-blocking(`<=`) 할당으로 두 레지스터의 값을 맞바꾸는 것이고, 둘째는 `begin-end` 블록 안에서 지연이 붙은 blocking 할당이 어떻게 실행되는지 보는 것입니다.
 

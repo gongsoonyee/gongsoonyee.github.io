@@ -8,7 +8,7 @@ tags: [ 개발 생산성, 개발 도구 ]
 image: assets/images/2023-02-10-windows-mac-key-remap/apple-modifier-keys.jpg
 ---
 
-2023년 2월 10일 · @gongsoonyee
+2023년 2월 10일
 
 ## 1. 맥북과 윈도우의 키 차이
 

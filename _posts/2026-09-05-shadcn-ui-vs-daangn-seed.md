@@ -6,7 +6,7 @@ tags: [ 프론트엔드, UI 디자인, AI 에이전트 ]
 image: assets/images/2026-09-05-shadcn-ui-vs-daangn-seed/shadcn-ui-superbig.png
 ---
 
-2026년 9월 5일 · @gongsoonyee
+2026년 9월 5일
 
 ## "해줘"로 만든 화면은 왜 늘 2% 부족할까
 

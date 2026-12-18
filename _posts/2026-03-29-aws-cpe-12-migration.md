@@ -8,7 +8,7 @@ tags: [ AWS, 클라우드, 자격증 ]
 image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
-2026년 3월 29일 · @gongsoonyee
+2026년 3월 29일
 
 | 글 | 내용 |
 |---|---|

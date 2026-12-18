@@ -10,7 +10,7 @@ image: assets/images/2020-11-22-computational-statistics-12-r-discrete-distribut
 math: true
 ---
 
-2020년 11월 22일 · @gongsoonyee
+2020년 11월 22일
 
 12차는 R로 **이산 확률분포**를 계산합니다. 확률분포는 확률변수 $$X$$가 특정 값을 가질 확률 $$P(X=x)$$를 나타내는 함수입니다.
 

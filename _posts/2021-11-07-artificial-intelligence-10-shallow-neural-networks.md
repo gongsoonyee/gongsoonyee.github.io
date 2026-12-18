@@ -10,7 +10,7 @@ image: assets/images/2021-11-07-artificial-intelligence-10-shallow-neural-networ
 math: true
 ---
 
-2021년 11월 7일 · @gongsoonyee
+2021년 11월 7일
 
 10차는 Logistic Regression에 은닉층을 하나 더한 **Shallow Neural Network**입니다. 과제1에서 Logistic Regression으로 풀리지 않았던 XOR을 이번에는 신경망으로 풉니다.
 

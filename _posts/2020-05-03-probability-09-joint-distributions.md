@@ -10,7 +10,7 @@ image: assets/images/2020-05-03-probability-09-joint-distributions/hw9-triangle-
 math: true
 ---
 
-2020년 5월 3일 · @gongsoonyee
+2020년 5월 3일
 
 지금까지는 확률변수를 하나씩 봤습니다. 9차부터는 **두 확률변수를 함께** 봅니다. 둘이 같이 어떤 값을 가질 확률(결합분포), 하나만 따로 본 분포(주변분포), 그리고 둘이 얼마나 함께 움직이는지(공분산, 상관계수)를 다룹니다.
 

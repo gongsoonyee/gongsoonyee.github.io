@@ -10,7 +10,7 @@ image: assets/images/2020-11-29-computational-statistics-13-r-continuous-distrib
 math: true
 ---
 
-2020년 11월 29일 · @gongsoonyee
+2020년 11월 29일
 
 13차는 **연속 확률분포**입니다. 12차와 같은 `d/p/q/r` 함수 체계로 지수·카이제곱·정규·t-분포를 계산합니다.
 

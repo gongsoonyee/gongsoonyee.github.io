@@ -10,7 +10,7 @@ image: assets/images/2020-10-18-computational-statistics-07-r-data-structures/ca
 math: true
 ---
 
-2020년 10월 18일 · @gongsoonyee
+2020년 10월 18일
 
 7차는 R의 가장 기본 자료구조인 **벡터**와, 벡터에 행·열 수를 정한 **행렬**을 다룹니다. 벡터는 같은 자료형 스칼라의 1차원 배열이고, index는 1부터 시작합니다.
 

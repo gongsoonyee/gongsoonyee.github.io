@@ -8,7 +8,7 @@ tags: [ 백준, 알고리즘, GitHub ]
 image: assets/images/baekjoon/baekjoon-logo.png
 ---
 
-2022년 5월 29일 · @gongsoonyee
+2022년 5월 29일
 
 ![백준 로고]({{ '/assets/images/baekjoon/baekjoon-logo.png' | relative_url }})
 

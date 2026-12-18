@@ -10,7 +10,7 @@ image: assets/images/2024-07-09-gt505-23-optimization-basics/shelf-optimization-
 math: true
 ---
 
-2024년 7월 9일 · @gongsoonyee
+2024년 7월 9일
 
 21·22차는 정성적인 개념설계(무엇을 만들까, 어느 개념으로 갈까)였습니다. 개념이 정해지면 이제 치수와 형상을 "가장 좋게" 정하는 정량적 단계, 즉 설계 최적화로 넘어갑니다. Part I의 FEM은 여기서 목적함수와 제약을 계산하는 해석 도구로 들어옵니다.
 

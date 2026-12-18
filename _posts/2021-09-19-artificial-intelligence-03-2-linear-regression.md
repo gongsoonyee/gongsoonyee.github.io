@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 
-2021년 9월 19일 · @gongsoonyee
+2021년 9월 19일
 
 3-2차는 지난 시간의 Logistic Regression 유도를 그대로 Linear Regression에 적용해 봅니다. 두 모델은 모델 식과 손실만 다르고 학습 절차는 같습니다.
 

@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 
-2022년 1월 23일 · @gongsoonyee
+2022년 1월 23일
 
 21차는 머신러닝 실무의 기본 개념을 짚고, **Support Vector Machine(SVM)**을 시작합니다.
 

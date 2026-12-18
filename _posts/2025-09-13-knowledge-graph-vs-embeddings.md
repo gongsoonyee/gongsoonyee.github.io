@@ -8,7 +8,7 @@ tags: [ LLM, 자연어 처리 ]
 image: assets/images/2025-09-13-knowledge-graph-vs-embeddings/graphrag-knowledge-graph.jpg
 ---
 
-2025년 9월 13일 · @gongsoonyee
+2025년 9월 13일
 
 ## 들어가며
 

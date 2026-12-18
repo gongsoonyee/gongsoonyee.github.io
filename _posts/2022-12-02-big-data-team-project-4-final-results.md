@@ -9,7 +9,7 @@ tags: [ 대학교, 데이터 분석, R ]
 image: assets/images/2022-12-02-big-data-team-project-4-final-results/knn-test-auc-by-k.png
 ---
 
-2022년 12월 2일 · @gongsoonyee
+2022년 12월 2일
 
 | 글 | 내용 |
 |---|---|

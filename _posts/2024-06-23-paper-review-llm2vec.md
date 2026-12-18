@@ -9,7 +9,7 @@ tags: [ 논문, LLM, 자연어 처리 ]
 math: true
 ---
 
-2024년 6월 23일 · @gongsoonyee
+2024년 6월 23일
 
 **LLM2Vec**은 decoder-only LLM을 텍스트 임베딩 모델로 바꾸는 간단한 비지도 방법입니다. ① 양방향 attention ② Masked Next Token Prediction(MNTP) ③ 비지도 대조학습(SimCSE), 이 세 단계만으로 강력한 텍스트 인코더를 얻습니다.
 

@@ -9,7 +9,7 @@ tags: [ 대학원, 로보틱스, ROS ]
 image: assets/images/2024-04-01-re510-03-gazebo-mobile-robot/class2-vehicle-lidar.png
 ---
 
-2024년 4월 1일 · @gongsoonyee
+2024년 4월 1일
 
 ![3차_Gazebo 시뮬레이터]({{ '/assets/images/2024-04-01-re510-03-gazebo-mobile-robot/class2-vehicle-lidar.png' | relative_url }})
 

@@ -6,7 +6,7 @@ tags: [ 보안, 개인정보, 오픈소스 ]
 image: assets/images/2026-05-03-maigret-osint/maigret-logo.png
 ---
 
-2026년 5월 3일 · @gongsoonyee
+2026년 5월 3일
 
 ## 들어가며
 

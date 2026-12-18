@@ -8,7 +8,7 @@ tags: [ GitHub, 오픈소스 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2023년 5월 9일 · @gongsoonyee
+2023년 5월 9일
 
 GitHub에서 오픈소스 프로젝트를 찾아보다 보면 `awesome-python`, `awesome-react`, `awesome-baekjoon`처럼 `awesome-`으로 시작하는 저장소를 종종 발견할 수 있습니다.
 

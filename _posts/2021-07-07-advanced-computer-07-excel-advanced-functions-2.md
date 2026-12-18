@@ -8,7 +8,7 @@ tags: [ 대학교, Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2021년 7월 7일 · @gongsoonyee
+2021년 7월 7일
 
 **고급 컴퓨터활용** 7강은 텍스트와 숫자를 다루는 함수, 그리고 지금까지 배운 함수를 **여러 개 겹쳐 쓰는** 연습입니다.
 

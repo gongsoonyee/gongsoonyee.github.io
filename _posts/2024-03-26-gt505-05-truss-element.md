@@ -10,7 +10,7 @@ image: assets/images/2024-03-26-gt505-05-truss-element/truss-shape-function.png
 math: true
 ---
 
-2024년 3월 26일 · @gongsoonyee
+2024년 3월 26일
 
 4차에서 "요소를 만들어 두면 $$\mathbf{KU} = \mathbf R$$만 풀면 된다"고 했습니다. 이번에는 가장 단순한 요소인 1-D 트러스로 요소 강성행렬 $$[k^E]$$를 실제로 유도하고, 전체 $$[K]$$로 조립해서 손으로 풀어 봅니다.
 

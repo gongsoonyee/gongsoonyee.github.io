@@ -10,7 +10,7 @@ image: assets/images/2023-05-25-cc511-12-simple-linear-regression/truck-regressi
 math: true
 ---
 
-2023년 3월 2일 · @gongsoonyee
+2023년 3월 2일
 
 ![0차_과목 소개]({{ '/assets/images/2023-05-25-cc511-12-simple-linear-regression/truck-regression-residuals.png' | relative_url }})
 

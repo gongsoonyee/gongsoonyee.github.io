@@ -9,7 +9,7 @@ tags: [ 대학교, 데이터 분석, R, Python ]
 math: true
 ---
 
-2022년 9월 1일 · @gongsoonyee
+2022년 9월 1일
 
 
 | 차시 | 주제 | 과제/실습 |

@@ -8,7 +8,7 @@ tags: [ GitHub, 오픈소스 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2024년 2월 20일 · @gongsoonyee
+2024년 2월 20일
 
 GitHub 프로필 왼쪽 아래에 있는 동그란 배지는 **GitHub Achievements**다. GitHub에서 특정 활동을 하면 자동으로 받는 업적 배지로, 지금까지 받은 배지와 앞으로 받을 수 있는 배지를 정리했습니다.
 

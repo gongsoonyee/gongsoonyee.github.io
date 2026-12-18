@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
-2019년 9월 26일 · @gongsoonyee
+2019년 9월 26일
 
 3주차는 배열과 정렬입니다. 배열 다루기에 익숙해진 뒤, 직접 정렬을 짜 보고 입력이 많을 때 쓰는 계수 정렬까지 봅니다.
 

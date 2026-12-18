@@ -9,7 +9,7 @@ tags: [ 대학교, 컴퓨터 비전, Python ]
 image: assets/images/2021-04-06-multimedia-05-midterm-panorama/stitcher-panorama.jpg
 ---
 
-2021년 4월 6일 · @gongsoonyee
+2021년 4월 6일
 
 5차 실습 #6의 두 번째 과제는 중간고사를 대신하는 과제였습니다. 영상 4장으로 파노라마를 만들되, OpenCV의 `cv2.Stitcher_create()`를 쓴 경우와 쓰지 않은 경우를 비교하고 문제점과 해결방안을 논의하는 것입니다. 먼저 실습 #6에서 배운 파노라마 생성 방법을 정리하고, 이어서 과제 결과를 정리합니다.
 

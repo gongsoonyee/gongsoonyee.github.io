@@ -10,7 +10,7 @@ image: assets/images/2024-06-13-gt505-term-project-parking-system/ansys-total-de
 math: true
 ---
 
-2024년 6월 13일 · @gongsoonyee
+2024년 6월 13일
 
 텀프로젝트 주제는 **"Design & Static Analysis of Mechanical Parking System using FEA Method"**, 포크식 기계식 주차장 리프트의 설계와 정적 해석입니다. 이 글은 **중간 제안 발표** 단계까지의 내용으로, 주제 선정 근거와 해석 계획, 일정을 정리하고, 마지막에 최종 정적 해석 결과를 붙였습니다.
 

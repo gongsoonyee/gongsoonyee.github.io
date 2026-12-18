@@ -9,7 +9,7 @@ tags: [ 논문, 강화학습, 로보틱스 ]
 math: true
 ---
 
-2023년 9월 12일 · @gongsoonyee
+2023년 9월 12일
 
 두 로봇이 처음 만났는데도 한 로봇은 냉장고에서 과일을 꺼내고, 다른 로봇은 서랍에서 그릇을 꺼내 자연스럽게 식탁을 차릴 수 있을까요? **Adaptive Coordination in Social Embodied Rearrangement**(ICML 2023)는 이 문제를 **zero-shot coordination(ZSC)**으로 다룹니다.
 

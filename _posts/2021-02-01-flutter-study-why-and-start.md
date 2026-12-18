@@ -8,7 +8,7 @@ tags: [ Flutter, Dart, 개발 기초 ]
 image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
-2021년 2월 1일 · @gongsoonyee
+2021년 2월 1일
 
 {% raw %}
 # 1. 왜 Flutter를 공부해보기로 했나

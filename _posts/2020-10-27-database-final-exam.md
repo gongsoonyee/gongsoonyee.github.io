@@ -10,7 +10,7 @@ image: assets/images/2020-10-27-database-final-exam/q3-closure-derivation.jpg
 math: true
 ---
 
-2020년 10월 27일 · @gongsoonyee
+2020년 10월 27일
 
 데이터베이스 시리즈의 마지막 글로, 기말고사 문제를 정리합니다. 범위는 3·6차(SQL, 관계 대수)와 7·8차(스키마, 함수 종속, 정규화)입니다.
 

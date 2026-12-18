@@ -8,7 +8,7 @@ tags: [ Hugging Face, 오픈소스 ]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
-2024년 5월 16일 · @gongsoonyee
+2024년 5월 16일
 
 ![Hugging Face 공식 문서 번역 프로젝트]({{ '/assets/images/2024-04-05-pseudo-lab-hf-krew-translation-kickoff/krew-group-photo.jpg' | relative_url }})
 

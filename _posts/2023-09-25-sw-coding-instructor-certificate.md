@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 자격증, 교육, SW 교육 ]
 ---
 
-2023년 9월 25일 · @gongsoonyee
+2023년 9월 25일
 
 **SW코딩지도사(SW Coding Instructor) 1급** 자격을 취득했습니다.
 

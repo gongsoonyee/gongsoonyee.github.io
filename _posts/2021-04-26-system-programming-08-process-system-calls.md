@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 리눅스, C ]
 ---
 
-2021년 4월 26일 · @gongsoonyee
+2021년 4월 26일
 
 8차는 `fork`로 복사만 하는 데서 한 걸음 나아가, 프로세스 안의 프로그램을 **교체**하는 exec 계열 system call을 다룹니다.
 

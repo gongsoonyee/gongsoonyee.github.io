@@ -9,7 +9,7 @@ tags: [ 대학교, Verilog ]
 image: assets/images/2021-10-30-microprocessor-interface-05-vending-machine-fsm/srff-waveform.png
 ---
 
-2021년 10월 30일 · @gongsoonyee
+2021년 10월 30일
 
 과제5는 SR-FF, Level_to_pulse, Vending Machine 세 프로젝트의 Verilog 코드, 테스트벤치, 시뮬레이션 결과를 제출하는 과제였습니다. 마지막 자판기는 현재 상태와 입력으로 출력을 정하는 **Mealy FSM**으로 설계했습니다.
 

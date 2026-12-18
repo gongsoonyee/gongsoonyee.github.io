@@ -8,7 +8,7 @@ tags: [ Hugging Face, LLM, 자연어 처리, 대회·행사 ]
 image: assets/images/2024-06-15-pseudocon-8th-hf-krew-supernova-rag/pseudocon-8th-poster.jpg
 ---
 
-2024년 6월 15일 · @gongsoonyee
+2024년 6월 15일
 
 ## 들어가며
 

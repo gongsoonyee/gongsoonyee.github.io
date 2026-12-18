@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 
-2021년 12월 5일 · @gongsoonyee
+2021년 12월 5일
 
 14차부터 몇 차례는 기말을 앞둔 복습입니다. 첫 번째는 **Linear / Logistic Regression**으로, [3-1차](/artificial-intelligence-03-1-basic-models/)와 [3-2차](/artificial-intelligence-03-2-linear-regression/) 내용을 다시 묶었습니다. 여기서는 새로 나온 예제와 정리 위주로 적습니다.
 

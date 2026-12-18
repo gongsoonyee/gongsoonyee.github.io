@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
-2019년 9월 23일 · @gongsoonyee
+2019년 9월 23일
 
 2주차는 조건문과 반복문입니다. 조건을 논리 연산자로 묶는 법과, 언제 끝날지 모르는 입력을 반복문으로 받는 법을 익힙니다.
 

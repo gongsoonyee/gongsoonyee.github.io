@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 
-2021년 10월 3일 · @gongsoonyee
+2021년 10월 3일
 
 5차는 함께 일어나는 항목들의 패턴을 찾는 **Frequent Pattern Mining**입니다. 그중 연관 규칙(Association Rule)과 Apriori 알고리즘을 다룹니다. 시작 부분에서 Naive Bayes의 $$p(C_k \mid \mathbf{x}) \propto p(\mathbf{x} \mid C_k)p(C_k)$$, $$p(\mathbf{x} \mid C_k) = \prod_i p(x_i \mid C_k)$$를 짧게 복습했습니다.
 

@@ -8,7 +8,7 @@ categories: [ Study ]
 tags: [ 대학교, 리눅스, C ]
 ---
 
-2021년 3월 29일 · @gongsoonyee
+2021년 3월 29일
 
 4차는 파일을 다루는 가장 기본적인 system call, 즉 **파일 I/O primitive**입니다.
 

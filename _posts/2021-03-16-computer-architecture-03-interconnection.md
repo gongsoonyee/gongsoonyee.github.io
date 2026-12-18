@@ -10,7 +10,7 @@ image: assets/images/2021-03-16-computer-architecture-03-interconnection/hw2-io-
 math: true
 ---
 
-2021년 3월 16일 · @gongsoonyee
+2021년 3월 16일
 
 3차는 교재 Chapter 3 **컴퓨터 기능과 상호 연결의 최상위 관점**입니다. 컴퓨터가 명령어를 어떻게 가져와 실행하는지, 인터럽트가 그 흐름에 어떻게 끼어드는지 보고, 구성 요소들을 잇는 버스와 점대점 연결(QPI, PCIe)을 살펴봅니다. 마지막 절은 같은 차시에 받은 보충 자료인 버스 설계와 타이밍입니다.
 

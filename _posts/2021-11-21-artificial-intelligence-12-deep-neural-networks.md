@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝, Python ]
 math: true
 ---
 
-2021년 11월 21일 · @gongsoonyee
+2021년 11월 21일
 
 12차는 은닉층을 여러 개 쌓은 **Deep Neural Network**입니다. 먼저 Shallow NN 과제의 벡터화 해설을 보고, DNN 구조와 학습 방법, PyTorch 구현으로 넘어갑니다.
 

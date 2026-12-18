@@ -9,7 +9,7 @@ tags: [ 자격증, 교육, 알고리즘, SW 교육 ]
 image: assets/images/2023-10-09-sw-coding-instructor-lessons-02-unplugged/binary-dot-cards.png
 ---
 
-2023년 10월 9일 · @gongsoonyee
+2023년 10월 9일
 
 | 글 | 차시 | 내용 |
 |---|---|---|

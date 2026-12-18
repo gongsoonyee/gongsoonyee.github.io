@@ -9,7 +9,7 @@ tags: [ 대학교, 운영체제, 리눅스, C ]
 image: assets/images/2021-03-18-operating-system-03-system-call-kernel-module/test-sys-hello-retval.png
 ---
 
-2021년 3월 18일 · @gongsoonyee
+2021년 3월 18일
 
 3차는 본격적인 커널 프로그래밍의 시작입니다. 커널에 기능을 넣는 두 가지 길, 즉 **시스템 콜 추가**와 **커널 모듈**을 다룹니다.
 

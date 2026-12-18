@@ -8,7 +8,7 @@ tags: [ AI 에이전트, 지식 그래프, 오픈소스, LLM ]
 image: assets/images/2026-08-12-graphify-code-knowledge-graph/graph-hero.png
 ---
 
-2026년 8월 12일 · @gongsoonyee
+2026년 8월 12일
 
 ![Graphify로 만든 FastAPI 코드 지식 그래프]({{ '/assets/images/2026-08-12-graphify-code-knowledge-graph/graph-hero.png' | relative_url }})
 

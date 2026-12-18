@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C ]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
-2019년 5월 11일 · @gongsoonyee
+2019년 5월 11일
 
 6주차는 이중배열(2차원 배열)입니다. 행렬, 격자, 여러 줄의 문자열처럼 가로세로가 있는 자료를 담습니다.
 

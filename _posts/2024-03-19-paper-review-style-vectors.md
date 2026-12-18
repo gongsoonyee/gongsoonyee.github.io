@@ -9,7 +9,7 @@ image: assets/images/2024-03-19-paper-review-style-vectors/style-vector-steering
 math: true
 ---
 
-2024년 3월 19일 · @gongsoonyee
+2024년 3월 19일
 
 이 논문은 텍스트를 생성하는 동안 LLM의 hidden layer activation에 **style vector**를 더해, 출력을 긍정/부정 같은 감성, 기쁨/분노 같은 감정, 현대 영어/셰익스피어풍 같은 문체로 유도하는 방법을 다룹니다. 스타일 벡터를 구하는 두 가지 방법, 즉 steering vector를 학습해서 만드는 **training-based style vector**와 특정 스타일의 입력 문장을 넣었을 때 기록한 activation을 평균해서 만드는 **activation-based style vector**를 비교합니다. 결론은 별도 학습이 필요 없는 activation 기반 방식이 성능과 비용 모두에서 낫다는 것입니다.
 

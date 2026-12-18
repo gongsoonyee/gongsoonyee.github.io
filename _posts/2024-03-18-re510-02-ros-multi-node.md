@@ -9,7 +9,7 @@ tags: [ 대학원, 로보틱스, ROS, C++ ]
 image: assets/images/2024-03-18-re510-02-ros-multi-node/launch-ns1-nodes.png
 ---
 
-2024년 3월 18일 · @gongsoonyee
+2024년 3월 18일
 
 1차에서 이미 ROS 위의 코드를 다뤘지만, 이번에는 ROS가 구체적으로 무엇이고 노드끼리 어떻게 통신하는지를 확인했습니다.
 

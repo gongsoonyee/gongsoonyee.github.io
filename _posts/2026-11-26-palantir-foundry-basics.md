@@ -8,7 +8,7 @@ tags: [ 데이터 분석, 자격증, 후기 ]
 image: assets/images/2026-11-26-palantir-foundry-basics/completion.png
 ---
 
-2026년 11월 26일 · @gongsoonyee
+2026년 11월 26일
 
 Palantir Learn의 **파운드리 기초 과정**을 들었습니다. 데이터 플랫폼의 기본 개념부터 온톨로지와 애플리케이션, 기존 시스템과의 통합까지 짧은 영상으로 살펴보는 입문 과정입니다.
 

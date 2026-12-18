@@ -10,7 +10,7 @@ image: assets/images/2024-06-25-gt505-21-concept-generation/design-learning-free
 math: true
 ---
 
-2024년 6월 25일 · @gongsoonyee
+2024년 6월 25일
 
 19차까지가 Part I, FEM으로 "주어진 형상을 해석"하는 법이었다면, 21차부터는 Part II인 설계·최적화입니다. "무엇을 만들지 자체를 어떻게 정하나"로 관점이 바뀌고, 그 첫 단계가 개념설계입니다.
 

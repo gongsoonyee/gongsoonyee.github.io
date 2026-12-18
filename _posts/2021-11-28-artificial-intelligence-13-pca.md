@@ -10,7 +10,7 @@ image: assets/images/2021-11-28-artificial-intelligence-13-pca/mlp-pca-tsne-a0-a
 math: true
 ---
 
-2021년 11월 28일 · @gongsoonyee
+2021년 11월 28일
 
 13차는 대표적인 차원 축소 기법인 **PCA**입니다. 강의 자체는 짧고, 같은 시간에 공지된 중간 텀프로젝트(신경망 은닉층을 PCA와 t-SNE로 시각화하기)와 이어집니다.
 

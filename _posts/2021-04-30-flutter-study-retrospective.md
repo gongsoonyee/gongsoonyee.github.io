@@ -8,7 +8,7 @@ tags: [ Flutter, Dart, 개발 기초 ]
 image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
 
-2021년 4월 19일 · @gongsoonyee
+2021년 4월 19일
 
 {% raw %}
 # 12. Flutter 앱을 고치며 배운 것 정리하기

@@ -9,7 +9,7 @@ tags: [ 대학교, 운영체제, 리눅스, C ]
 image: assets/images/2021-04-15-operating-system-11-ptrace/my-ptrace-syscall-trace.png
 ---
 
-2021년 4월 15일 · @gongsoonyee
+2021년 4월 15일
 
 11차는 디버거와 strace의 기반이 되는 system call인 **ptrace**입니다. ptrace는 두 번에 걸쳐 다뤘습니다. 첫 번째 시간(시스템 콜 추적)은 과제8의 예제 위주로 정리하고, 강의 내용은 두 번째 시간(프로세스 해킹)을 기준으로 정리합니다.
 

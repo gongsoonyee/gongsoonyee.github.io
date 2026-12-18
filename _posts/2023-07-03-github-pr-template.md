@@ -8,7 +8,7 @@ tags: [ GitHub, GitLab, 개발 생산성 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2023년 7월 3일 · @gongsoonyee
+2023년 7월 3일
 
 ## 들어가며
 

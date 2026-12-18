@@ -8,7 +8,7 @@ tags: [ Hugging Face, 자연어 처리, Python ]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
-2024년 5월 2일 · @gongsoonyee
+2024년 5월 2일
 
 6주차는 **Tokenizers** 장입니다. 2장에서 토크나이저를 "문장을 숫자로 바꾸는 도구"로만 썼다면, 이번에는 토크나이저를 새로 학습하고, fast 토크나이저가 주는 정보를 활용하고, BPE·WordPiece·Unigram이 실제로 어떻게 어휘를 만드는지 들여다봅니다. 다음 주 QA 발표의 전처리를 이해하는 데 가장 직접적으로 필요한 장이기도 합니다.
 

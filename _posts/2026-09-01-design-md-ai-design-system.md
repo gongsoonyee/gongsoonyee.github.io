@@ -8,7 +8,7 @@ tags: [ DESIGN.md, 디자인 시스템, AI 에이전트 ]
 image: assets/images/2026-09-01-design-md-ai-design-system/design-md.jpg
 ---
 
-2026년 9월 1일 · @gongsoonyee
+2026년 9월 1일
 
 ## 들어가며
 

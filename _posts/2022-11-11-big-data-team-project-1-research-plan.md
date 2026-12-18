@@ -9,7 +9,7 @@ tags: [ 대학교, 데이터 분석, R, Python ]
 image: assets/images/2022-11-11-big-data-team-project-1-research-plan/walking-logistic-bmi-waist.png
 ---
 
-2022년 11월 11일 · @gongsoonyee
+2022년 11월 11일
 
 | 글 | 내용 |
 |---|---|

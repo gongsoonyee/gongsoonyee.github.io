@@ -8,7 +8,7 @@ tags: [ Python, Jupyter Notebook, 개발 도구 ]
 image: assets/images/2021-02-05-jupyter-notebook-install-guide/jupyter-logo.png
 ---
 
-2021년 2월 5일 · @gongsoonyee
+2021년 2월 5일
 
 ## 들어가며
 

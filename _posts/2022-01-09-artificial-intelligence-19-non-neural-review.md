@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝 ]
 math: true
 ---
 
-2022년 1월 9일 · @gongsoonyee
+2022년 1월 9일
 
 복습 네 번째는 신경망이 아닌 분류 알고리즘(k-NN, Naive Bayes, Decision tree, SVM)입니다. 이번 자료는 그중 **k-NN**과 **Naive Bayes**를 다루고, 앞에서 보지 않았던 metric 조건, Gaussian Naive Bayes, smoothing이 새로 나옵니다.
 

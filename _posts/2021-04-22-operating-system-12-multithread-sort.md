@@ -9,7 +9,7 @@ tags: [ 대학교, 운영체제, 리눅스, C ]
 image: assets/images/2021-04-22-operating-system-12-multithread-sort/mthread-sort-four-runs.png
 ---
 
-2021년 4월 22일 · @gongsoonyee
+2021년 4월 22일
 
 12차는 7차의 스도쿠 검증기에 이어 다시 **pthread**를 다룹니다. 이번에는 합병 정렬을 여러 스레드로 나눠 수행합니다.
 

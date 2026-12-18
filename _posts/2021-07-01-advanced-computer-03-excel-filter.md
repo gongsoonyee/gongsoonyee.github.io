@@ -8,7 +8,7 @@ tags: [ 대학교, Excel ]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2021년 7월 1일 · @gongsoonyee
+2021년 7월 1일
 
 **고급 컴퓨터활용** 3강은 데이터 표에서 조건에 맞는 레코드만 골라 보는 **필터** 기능입니다. Excel은 자동필터와 고급 필터 두 가지를 제공합니다.
 

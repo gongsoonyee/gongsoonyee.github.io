@@ -9,7 +9,7 @@ tags: [ 대학교, 네트워크 ]
 math: true
 ---
 
-2021년 5월 5일 · @gongsoonyee
+2021년 5월 5일
 
 4차가 라우터 하나의 forwarding(data plane)이었다면, 5차는 그 forwarding table을 **누가 어떻게 채우는가**, 즉 control plane입니다. 라우팅 알고리즘 두 가지(link state, distance vector)를 먼저 보고, 인터넷에서 실제로 쓰는 OSPF와 BGP, 중앙집중식 SDN, 그리고 ICMP와 네트워크 관리까지 다룹니다. 수업에서는 distance vector 부분을 예제와 함께 특히 자세히 다뤘습니다.
 

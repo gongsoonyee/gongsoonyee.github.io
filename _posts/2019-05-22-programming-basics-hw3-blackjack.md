@@ -8,7 +8,7 @@ tags: [ 대학교, Python, 개발 기초 ]
 image: assets/images/2019-03-05-programming-basics-00-introduction/python-logo.png
 ---
 
-2019년 5월 22일 · @gongsoonyee
+2019년 5월 22일
 
 ![과제3_블랙잭 게임]({{ '/assets/images/2019-05-22-programming-basics-hw3-blackjack/blackjack-game-screen.jpg' | relative_url }})
 

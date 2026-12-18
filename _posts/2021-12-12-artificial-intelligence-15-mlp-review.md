@@ -9,7 +9,7 @@ tags: [ 대학교, 머신러닝, Python ]
 math: true
 ---
 
-2021년 12월 12일 · @gongsoonyee
+2021년 12월 12일
 
 복습 두 번째는 **MLP(다층 퍼셉트론)**입니다. [10차](/artificial-intelligence-10-shallow-neural-networks/), [11차](/artificial-intelligence-11-nns-in-pytorch/), [12차](/artificial-intelligence-12-deep-neural-networks/) 내용을 한 흐름으로 묶었습니다.
 

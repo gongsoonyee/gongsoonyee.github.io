@@ -9,7 +9,7 @@ tags: [ 논문, 자연어 처리, 대학원 ]
 math: true
 ---
 
-2024년 5월 21일 · @gongsoonyee
+2024년 5월 21일
 
 논문 리뷰 세미나에서 발표한 **Language-Conditioned Imitation Learning for Robot Manipulation Tasks**(NeurIPS 2020)를 정리했습니다.
 

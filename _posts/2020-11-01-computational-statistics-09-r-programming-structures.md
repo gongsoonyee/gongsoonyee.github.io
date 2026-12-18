@@ -9,7 +9,7 @@ tags: [ 대학교, 데이터 분석, R ]
 image: assets/images/2020-11-01-computational-statistics-09-r-programming-structures/cardgame-code-and-output.png
 ---
 
-2020년 11월 1일 · @gongsoonyee
+2020년 11월 1일
 
 9차는 R로 **프로그램을 짜는 구조**를 다룹니다. 함수, 조건문과 반복문, 연산자, 입출력과 문자열 처리입니다.
 

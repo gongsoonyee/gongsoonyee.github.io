@@ -8,7 +8,7 @@ tags: [ GitHub ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2022년 12월 1일 · @gongsoonyee
+2022년 12월 1일
 
 GitHub 프로필 README를 꾸며 보기로 했습니다.
 같은 아이디의 레포지토리를 만들면 GitHub 프로필 메인 페이지에 뜬다고 해서 한번 해 봤습니다.

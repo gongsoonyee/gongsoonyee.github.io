@@ -8,7 +8,7 @@ tags: [ Hugging Face, 자연어 처리, Python ]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
-2024년 4월 18일 · @gongsoonyee
+2024년 4월 18일
 
 4주차는 코스 1부(1~4장)의 마지막 장으로, 지금까지 내려받기만 하던 **Hugging Face Hub**에 내 모델을 올리는 방법을 다룹니다. 분량은 짧지만, 지난주에 파인튜닝한 모델을 남과 공유하는 마지막 단계입니다.
 

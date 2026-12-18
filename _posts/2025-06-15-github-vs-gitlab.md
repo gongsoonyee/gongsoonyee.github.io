@@ -8,7 +8,7 @@ tags: [ GitHub, GitLab ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
-2025년 6월 15일 · @gongsoonyee
+2025년 6월 15일
 
 ## 들어가며
 

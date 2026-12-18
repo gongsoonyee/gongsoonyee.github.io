@@ -8,7 +8,7 @@ tags: [Excel, VBA, 생성형 AI]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
-2026년 1월 14일 · @gongsoonyee
+2026년 1월 14일
 
 ## 들어가며
 

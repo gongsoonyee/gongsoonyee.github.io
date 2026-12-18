@@ -9,7 +9,7 @@ tags: [ 대학교, 알고리즘, Java ]
 math: true
 ---
 
-2020년 3월 5일 · @gongsoonyee
+2020년 3월 5일
 
 
 | 차시 | 주제 | 과제 |

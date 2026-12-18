@@ -8,7 +8,7 @@ tags: [ 대학교, 알고리즘, 백준, C++ ]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
-2020년 6월 8일 · @gongsoonyee
+2020년 6월 8일
 
 마지막 6주차는 맵, 덱, 힙입니다. 모두 STL로 바로 쓸 수 있지만, 힙은 안에서 어떻게 동작하는지까지 정리했습니다.
 

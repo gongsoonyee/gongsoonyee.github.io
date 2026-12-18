@@ -9,7 +9,7 @@ tags: [ 대학교, 데이터 분석, SAS ]
 image: assets/images/2020-09-27-computational-statistics-04-sas-graphs/holidays-by-month-bar.png
 ---
 
-2020년 9월 27일 · @gongsoonyee
+2020년 9월 27일
 
 4차는 SAS로 **그래프**를 출력하는 방법입니다. 이 차시는 별도 강의 자료 없이 1차 SAS 실습자료의 그래프 단원을 바탕으로 정리했습니다.
 

@@ -9,7 +9,7 @@ tags: [ 대학교, Verilog ]
 image: assets/images/2021-11-27-microprocessor-interface-09-uart/uart-transmitter-waveform.png
 ---
 
-2021년 11월 27일 · @gongsoonyee
+2021년 11월 27일
 
 마지막 과제는 **UART**(Universal Asynchronous Receiver Transmitter)입니다. 먼저 강의에서 다룬 직렬 통신과 UART의 구조를 정리하고, 이어서 과제로 완성한 UART 최상위 모듈, 송신기, 수신기와 시뮬레이션 결과를 정리합니다.
 
