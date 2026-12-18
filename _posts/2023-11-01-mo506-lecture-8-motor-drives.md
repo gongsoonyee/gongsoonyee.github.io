@@ -13,11 +13,18 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 - 페이지 수: 21
 - PDF 텍스트 레이어에서 추출한 본문입니다. 이미지에만 포함된 문구는 추출되지 않을 수 있습니다.
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+모터 드라이브가 전원과 모터 사이에서 전력을 변환하고 속도·토크를 제어하는 흐름을 공부했다. 모터만이 아니라 전력전자 회로와 제어가 함께 있어야 차량 구동이 원하는 대로 동작한다는 점을 메모했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 4페이지](/assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png)
 
-## 페이지 1
+### 페이지 1
 
 > MO506 (PD551)
 >
@@ -32,7 +39,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > KAIST
 
-## 페이지 2
+### 페이지 2
 
 > Contents
 >
@@ -50,7 +57,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 2
 
-## 페이지 3
+### 페이지 3
 
 > Protection of Circuit
 >
@@ -59,7 +66,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 3
 
-## 페이지 4
+### 페이지 4
 
 > Full-Wave Rectifier Circuits
 >
@@ -70,7 +77,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 4
 
-## 페이지 5
+### 페이지 5
 
 > DC Motor Drives
 >
@@ -92,7 +99,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 5
 
-## 페이지 6
+### 페이지 6
 
 > Voltage Regulator
 >
@@ -110,7 +117,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 6
 
-## 페이지 7
+### 페이지 7
 
 > Voltage Regulator
 >
@@ -135,7 +142,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 7
 
-## 페이지 8
+### 페이지 8
 
 > Voltage Regulator
 >
@@ -153,7 +160,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 8
 
-## 페이지 9
+### 페이지 9
 
 > Buck Converter (1/5)
 >
@@ -168,7 +175,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 9
 
-## 페이지 10
+### 페이지 10
 
 > Buck Converter (2/5)
 >
@@ -186,7 +193,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 10
 
-## 페이지 11
+### 페이지 11
 
 > Buck Converter (3/5)
 >
@@ -203,7 +210,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 11
 
-## 페이지 12
+### 페이지 12
 
 > Buck Converter (4/5)
 >
@@ -220,7 +227,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 12
 
-## 페이지 13
+### 페이지 13
 
 > Buck Converter (5/5)
 >
@@ -238,7 +245,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 13
 
-## 페이지 14
+### 페이지 14
 
 > Boost Converter (1/5)
 >
@@ -262,7 +269,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 14
 
-## 페이지 15
+### 페이지 15
 
 > Boost Converter (2/5)
 >
@@ -281,7 +288,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 15
 
-## 페이지 16
+### 페이지 16
 
 > Boost Converter (3/5)
 >
@@ -296,7 +303,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 16
 
-## 페이지 17
+### 페이지 17
 
 > Boost Converter (4/5)
 >
@@ -313,7 +320,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 17
 
-## 페이지 18
+### 페이지 18
 
 > Boost Converter (5/5)
 >
@@ -334,7 +341,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 18
 
-## 페이지 19
+### 페이지 19
 
 > Driver Current Issues
 >
@@ -359,7 +366,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 19
 
-## 페이지 20
+### 페이지 20
 
 > Inverter
 >
@@ -372,7 +379,7 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 > 20
 
-## 페이지 21
+### 페이지 21
 
 > Reference
 >
@@ -384,10 +391,3 @@ image: assets/images/course-mo506/MO506_lecture_08_motor_drives_p004.png
 >
 >
 > 23
-
----
-
-## 학습 기록
-
-이번 장에서는 모터 드라이브가 전원과 모터 사이에서 전력을 변환하고 속도·토크를 제어하는 흐름을 공부했다. 모터만이 아니라 전력전자 회로와 제어가 함께 있어야 차량 구동이 원하는 대로 동작한다는 점을 메모했다.
-

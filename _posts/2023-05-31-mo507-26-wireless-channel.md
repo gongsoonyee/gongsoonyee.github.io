@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_26_page_424.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+송신기와 수신기 사이에서 신호가 겪는 무선 채널의 영향을 살펴봤다. 전파 경로와 환경이 신호 세기와 품질을 바꾸며, 이후 다이버시티와 채널 용량 분석의 바탕이 된다는 점을 메모했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 424페이지](/assets/images/course-mo507/MO507_chapter_26_page_424.png)
 
-## 페이지 420
+### 페이지 420
 > Course Outline
 >
 > 1. The Wireless Channel
@@ -25,10 +32,10 @@ image: assets/images/course-mo507/MO507_chapter_26_page_424.png
 >
 > 3. Capacity of Wireless Channels
 
-## 페이지 421
+### 페이지 421
 > 1. The Wireless Channel
 
-## 페이지 422
+### 페이지 422
 > Wireless Mulipath Channel
 >
 >
@@ -38,7 +45,7 @@ image: assets/images/course-mo507/MO507_chapter_26_page_424.png
 > large scale fading
 > small scale fading
 
-## 페이지 423
+### 페이지 423
 > Large-scale fading
 > • In free space, received power attenuates like 1/r2.
 >
@@ -52,7 +59,7 @@ image: assets/images/course-mo507/MO507_chapter_26_page_424.png
 > • More important for cell site planning, less for
 > communication system design.
 
-## 페이지 424
+### 페이지 424
 > Small-scale multipath fading
 > • Wireless communication typically happens at very high
 > carrier frequency. (eg. fc = 900 MHz or 1.9 GHz for
@@ -67,7 +74,7 @@ image: assets/images/course-mo507/MO507_chapter_26_page_424.png
 > • Primary driver behind wireless communication system
 > design.
 
-## 페이지 425
+### 페이지 425
 > Physical Models
 >
 > • Wireless channels can be modeled as linear time-
@@ -83,13 +90,13 @@ image: assets/images/course-mo507/MO507_chapter_26_page_424.png
 > • Consider first the special case when the channel is time-
 > invariant:
 
-## 페이지 426
+### 페이지 426
 > Flat and Frequency-Selective Fading
 >
 > • Fading occurs when there is destructive interference of
 > the multipaths that contribute to a tap.
 
-## 페이지 427
+### 페이지 427
 > [OCR 추출]
 > Det
 >
@@ -405,7 +412,7 @@ image: assets/images/course-mo507/MO507_chapter_26_page_424.png
 >
 > frequency (GHz)
 
-## 페이지 428
+### 페이지 428
 > Two-path Example
 > v= 60 km/hr, f_c = 900 MHz:
 >
@@ -413,7 +420,7 @@ image: assets/images/course-mo507/MO507_chapter_26_page_424.png
 > reflected path has shift of - 50 Hz
 > Doppler spread = 100 Hz
 
-## 페이지 429
+### 페이지 429
 > Correlation over Time
 > • Specifies by autocorrelation
 > function and power spectral
@@ -421,7 +428,7 @@ image: assets/images/course-mo507/MO507_chapter_26_page_424.png
 > • Example: Clarke’s (or Jake’s)
 > model.
 
-## 페이지 430
+### 페이지 430
 > Additive Gaussian Noise
 >
 > • Complete baseband-equivalent channel model:
@@ -430,10 +437,3 @@ image: assets/images/course-mo507/MO507_chapter_26_page_424.png
 >
 >
 > • Will use this throughout the course.
-
----
-
-## 학습 기록
-
-이번 장에서는 송신기와 수신기 사이에서 신호가 겪는 무선 채널의 영향을 살펴봤다. 전파 경로와 환경이 신호 세기와 품질을 바꾸며, 이후 다이버시티와 채널 용량 분석의 바탕이 된다는 점을 메모했다.
-

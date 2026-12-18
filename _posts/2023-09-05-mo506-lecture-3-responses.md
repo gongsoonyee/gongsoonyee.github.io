@@ -13,11 +13,18 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 - 페이지 수: 65
 - PDF 텍스트 레이어에서 추출한 본문입니다. 이미지에만 포함된 문구는 추출되지 않을 수 있습니다.
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+전기 회로에 입력이 들어왔을 때 신호와 응답이 어떻게 나타나는지 살펴봤다. 시간에 따른 응답을 입력과 시스템 특성의 관계로 읽는 관점을 중심으로 공부했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 4페이지](/assets/images/course-mo506/MO506_lecture_03_responses_p004.png)
 
-## 페이지 1
+### 페이지 1
 
 > MO506 (PD551)
 >
@@ -32,7 +39,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > KAIST
 
-## 페이지 2
+### 페이지 2
 
 > Questions
 >
@@ -53,7 +60,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 2
 
-## 페이지 3
+### 페이지 3
 
 > Contents
 >
@@ -78,7 +85,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 3
 
-## 페이지 4
+### 페이지 4
 
 > Transient Response and Steady-State Response
 >
@@ -103,7 +110,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 > 𝑑𝑡
 > 4
 
-## 페이지 5
+### 페이지 5
 
 > RC Circuit
 >
@@ -136,7 +143,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 5
 
-## 페이지 6
+### 페이지 6
 
 > RC Circuit
 >
@@ -171,7 +178,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 6
 
-## 페이지 7
+### 페이지 7
 
 > RC Circuit
 >
@@ -201,7 +208,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 7
 
-## 페이지 8
+### 페이지 8
 
 > RC Circuit
 >
@@ -224,7 +231,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 8
 
-## 페이지 9
+### 페이지 9
 
 > RL Circuit
 >
@@ -258,7 +265,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 > (Napier’s number, base of natural logarithm)
 > 9
 
-## 페이지 10
+### 페이지 10
 
 > RC and RL Circuits with General Sources
 >
@@ -280,7 +287,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 10
 
-## 페이지 11
+### 페이지 11
 
 > Particular Solution and Complementary Solution
 >
@@ -293,7 +300,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 11
 
-## 페이지 12
+### 페이지 12
 
 > Solution of RC and RL Circuits with General Sources
 >
@@ -314,7 +321,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 12
 
-## 페이지 13
+### 페이지 13
 
 > Example: First-Order Circuit
 >
@@ -328,7 +335,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 13
 
-## 페이지 14
+### 페이지 14
 
 > Mechanical Analog
 >
@@ -345,7 +352,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 14
 
-## 페이지 15
+### 페이지 15
 
 > Solution of Second-Order Equation
 >
@@ -375,7 +382,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 > 𝑑𝑡 - 𝑑𝑡
 > 15
 
-## 페이지 16
+### 페이지 16
 
 > Solution of Second-Order Equation
 >
@@ -404,7 +411,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 16
 
-## 페이지 17
+### 페이지 17
 
 > Complementary Solution
 >
@@ -430,7 +437,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 > ζ > 1, ζ = 1, ζ<1
 > 17
 
-## 페이지 18
+### 페이지 18
 
 > Complementary Solution
 >
@@ -454,7 +461,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 > ∵ 𝑒 0123 = 𝑒 0 (cos 𝑏 + 𝑗 sin 𝑏)
 > 18
 
-## 페이지 19
+### 페이지 19
 
 > Step Response
 >
@@ -471,7 +478,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 19
 
-## 페이지 20
+### 페이지 20
 
 > Example: Second-Order Circuit
 >
@@ -484,7 +491,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 20
 
-## 페이지 21
+### 페이지 21
 
 > DC Steady State
 >
@@ -497,7 +504,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 21
 
-## 페이지 22
+### 페이지 22
 
 > Signals
 >
@@ -506,7 +513,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 22
 
-## 페이지 23
+### 페이지 23
 
 > Frequency and Period
 >
@@ -533,7 +540,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 23
 
-## 페이지 24
+### 페이지 24
 
 > Continuous vs. Discrete Signals
 >
@@ -542,7 +549,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 24
 
-## 페이지 25
+### 페이지 25
 
 > Continuous vs. Discrete Signals
 >
@@ -566,7 +573,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 25
 
-## 페이지 26
+### 페이지 26
 
 > Analog to Digital Conversion
 >
@@ -592,7 +599,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 26
 
-## 페이지 27
+### 페이지 27
 
 > Sampling
 >
@@ -614,7 +621,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 27
 
-## 페이지 28
+### 페이지 28
 
 > Quantization
 >
@@ -638,7 +645,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 28
 
-## 페이지 29
+### 페이지 29
 
 > Types of Signals (Analog and Digital)
 >
@@ -662,7 +669,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 29
 
-## 페이지 30
+### 페이지 30
 
 > Time and Frequency Domains
 >
@@ -671,7 +678,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 30
 
-## 페이지 31
+### 페이지 31
 
 > Time Domain and Frequency Domain Signals
 >
@@ -689,7 +696,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 31
 
-## 페이지 32
+### 페이지 32
 
 > Time Domain and Frequency Domain Signals
 >
@@ -700,7 +707,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 32
 
-## 페이지 33
+### 페이지 33
 
 > Application of Fourier Series
 >
@@ -709,7 +716,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 33
 
-## 페이지 34
+### 페이지 34
 
 > Fourier Transform
 >
@@ -735,7 +742,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 34
 
-## 페이지 35
+### 페이지 35
 
 > Fourier Transform
 >
@@ -774,7 +781,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 35
 
-## 페이지 36
+### 페이지 36
 
 > Fourier Transform Pairs
 >
@@ -783,7 +790,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 36
 
-## 페이지 37
+### 페이지 37
 
 > Question
 >
@@ -803,7 +810,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 37
 
-## 페이지 38
+### 페이지 38
 
 > Frequency Response
 >
@@ -812,7 +819,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 38
 
-## 페이지 39
+### 페이지 39
 
 > Definition of Impedance
 >
@@ -843,7 +850,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 39
 
-## 페이지 40
+### 페이지 40
 
 > Application of Phasor (Frequency Response)
 >
@@ -852,7 +859,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 40
 
-## 페이지 41
+### 페이지 41
 
 > General Two-Port Network
 >
@@ -870,7 +877,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 41
 
-## 페이지 42
+### 페이지 42
 
 > Transfer Function
 >
@@ -879,7 +886,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 42
 
-## 페이지 43
+### 페이지 43
 
 > dB Scale
 >
@@ -888,7 +895,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 43
 
-## 페이지 44
+### 페이지 44
 
 > dB Scale
 >
@@ -915,7 +922,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 44
 
-## 페이지 45
+### 페이지 45
 
 > Example of Low Pass Filter
 >
@@ -937,7 +944,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 45
 
-## 페이지 46
+### 페이지 46
 
 > Phasor Representation
 >
@@ -946,7 +953,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 46
 
-## 페이지 47
+### 페이지 47
 
 > RC Circuit in Steady State
 >
@@ -971,7 +978,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 47
 
-## 페이지 48
+### 페이지 48
 
 > Sinusoidal Signals
 >
@@ -992,7 +999,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 48
 
-## 페이지 49
+### 페이지 49
 
 > Definition of Phasor
 >
@@ -1016,7 +1023,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 49
 
-## 페이지 50
+### 페이지 50
 
 > Meaning of Phasor
 >
@@ -1039,7 +1046,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 50
 
-## 페이지 51
+### 페이지 51
 
 > Example 1 – Phasor Calculation (1)
 >
@@ -1065,7 +1072,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 51
 
-## 페이지 52
+### 페이지 52
 
 > Example 2 – Phasor Calculation (2)
 >
@@ -1089,7 +1096,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 52
 
-## 페이지 53
+### 페이지 53
 
 > Complex Impedance (1) – Inductance
 >
@@ -1113,7 +1120,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 53
 
-## 페이지 54
+### 페이지 54
 
 > Complex Impedance (2) – Current and Voltage of Inductor
 >
@@ -1124,7 +1131,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 54
 
-## 페이지 55
+### 페이지 55
 
 > Complex Impedance (3) – Capacitance
 >
@@ -1151,7 +1158,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 > 𝑗𝜔𝐶 𝜔𝐶
 > 55
 
-## 페이지 56
+### 페이지 56
 
 > Complex Impedance (4) – Current and Voltage of Capacitor
 >
@@ -1162,7 +1169,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 56
 
-## 페이지 57
+### 페이지 57
 
 > Complex Impedance (5) – Resistance
 >
@@ -1179,7 +1186,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 57
 
-## 페이지 58
+### 페이지 58
 
 > Circuit Analysis using Phasors and Impedances
 >
@@ -1204,7 +1211,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 58
 
-## 페이지 59
+### 페이지 59
 
 > Example
 >
@@ -1228,7 +1235,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 59
 
-## 페이지 60
+### 페이지 60
 
 > More Complex Passive Circuit Components
 >
@@ -1264,7 +1271,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 60
 
-## 페이지 61
+### 페이지 61
 
 > Example of Circuit Analysis: Wireless Power Transfer System
 >
@@ -1292,7 +1299,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 61
 
-## 페이지 62
+### 페이지 62
 
 > Root-Mean-Square Value
 >
@@ -1327,7 +1334,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 62
 
-## 페이지 63
+### 페이지 63
 
 > RMS of a Sinusoid
 >
@@ -1361,7 +1368,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 63
 
-## 페이지 64
+### 페이지 64
 
 > Power Calculation
 >
@@ -1394,7 +1401,7 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 > 64
 
-## 페이지 65
+### 페이지 65
 
 > Questions
 >
@@ -1414,10 +1421,3 @@ image: assets/images/course-mo506/MO506_lecture_03_responses_p004.png
 >
 >
 > 65
-
----
-
-## 학습 기록
-
-이번 장에서는 전기 회로에 입력이 들어왔을 때 신호와 응답이 어떻게 나타나는지 살펴봤다. 시간에 따른 응답을 입력과 시스템 특성의 관계로 읽는 관점을 중심으로 공부했다.
-

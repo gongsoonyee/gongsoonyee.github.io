@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+실내에서의 다중경로 페이딩과 벽체 손실 등 전파 영향을 공부했다. 실내 구조와 재료가 신호에 미치는 영향을 고려해야 실제 무선 링크 품질을 예측할 수 있다는 점을 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 603페이지](/assets/images/course-mo507/MO507_chapter_31_page_603.png)
 
-## 페이지 599
+### 페이지 599
 > V. Propagation Effects Observed
 > Indoors
 >
@@ -30,7 +37,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 1
 
-## 페이지 600
+### 페이지 600
 > Multipath Fading for CW Signals
 >
 >
@@ -42,7 +49,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 2
 
-## 페이지 601
+### 페이지 601
 > Summary of Fading at Both Ends of the
 > Link to an Elevated Base Station
 >
@@ -66,7 +73,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 > λ/2 λ/2
 > 3
 
-## 페이지 602
+### 페이지 602
 > Fading When Both Ends of Link in Clutter
 >
 >
@@ -89,7 +96,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 4
 
-## 페이지 603
+### 페이지 603
 > Measuring Fading on a Circular Path
 >
 > Antenna on a
@@ -109,7 +116,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 5
 
-## 페이지 604
+### 페이지 604
 > Fast Fading on a Non-LOS Indoor Link
 > - Tx rotated around a circle of radius ≈ 1 m
 > - One complete revolution corresponds to 300 samples of received signal
@@ -126,7 +133,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 6
 
-## 페이지 605
+### 페이지 605
 > Single and Double Ended Averages
 > - Averages obtained rotating Tx only versus rotating both Tx and Rx around
 > circles inside a building. Tx and Rx locate one floor apart in hallways
@@ -148,7 +155,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 7
 
-## 페이지 606
+### 페이지 606
 > Averaging at One or Both Ends of Link
 >
 > Tx ν Tn Rx ν Rn
@@ -175,7 +182,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 8
 
-## 페이지 607
+### 페이지 607
 > Averaging at One End of Link
 > The single end space average is
 >
@@ -208,7 +215,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 9
 
-## 페이지 608
+### 페이지 608
 > Averaging at Both Ends of Link
 > The double ended space average is
 > 1 
@@ -247,7 +254,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >  )]
 > 10
 
-## 페이지 609
+### 페이지 609
 > Double Ended and Frequency Averages
 > 2
 > Thus the double ended space average P = ∑ an is the sum of the
@@ -272,7 +279,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 11
 
-## 페이지 610
+### 페이지 610
 > Fading on LOS and Non-LOS Indoor Links
 >
 > f = 5.2 GHz
@@ -299,7 +306,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 > Sample number around a 22λ circle
 > 12
 
-## 페이지 611
+### 페이지 611
 > CDF of Fading for LOS and Non-LOS Links
 >
 > f = 5.2 GHz
@@ -317,7 +324,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 > Normalized Power (dB to mean)
 > 13
 
-## 페이지 612
+### 페이지 612
 > Frequency Dependent Fading at 5.2 GHz
 > H.K. Chung and H.L. Bertoni, "Indoor Propagation Characteristics
 > at 5.2 GHz in Home and Office Environments," Journal of
@@ -331,7 +338,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 14
 
-## 페이지 613
+### 페이지 613
 > Summary of Fading Characteristics for
 > In-Building Links
 >
@@ -348,7 +355,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 15
 
-## 페이지 614
+### 페이지 614
 > Amplitude Dependence of Indoor
 > Signals
 >
@@ -361,7 +368,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 16
 
-## 페이지 615
+### 페이지 615
 > Approximate Measure of Wall Loss
 > Receiving antenna on rotor is placed in
 > Living Room and transmitting antenna
@@ -381,7 +388,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 17
 
-## 페이지 616
+### 페이지 616
 > Excess Path Loss Measured at 5.2 GHz
 > One interior wall between Tx,Rx Two interior walls between Tx, Rx
 >
@@ -395,7 +402,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 18
 
-## 페이지 617
+### 페이지 617
 > Summary of Excess Wall Loss at 5.2 GHz
 >
 >
@@ -409,7 +416,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 19
 
-## 페이지 618
+### 페이지 618
 > Wall Loss at 2.45 GHz
 >
 >
@@ -417,7 +424,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 20
 
-## 페이지 619
+### 페이지 619
 > Wall Loss at 900 - 1800 MHz
 > • COST Action 231 (ISBN 92-828-5416-7) for 900 - 1800 MHz:
 > – Light wall loss = 3.4 dB
@@ -436,7 +443,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 21
 
-## 페이지 620
+### 페이지 620
 > Floor Plan of an Academic Building
 >
 >
@@ -448,7 +455,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 22
 
-## 페이지 621
+### 페이지 621
 > Path Loss Over Floor of Academic Building
 >
 >
@@ -456,7 +463,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 23
 
-## 페이지 622
+### 페이지 622
 > Distance Dependence of Average Signal
 > Inside Large Building at 850 MHz
 >
@@ -474,7 +481,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 > Devastravatham, et al., Proc. IEEE ICC’90, p. 1334
 > 24
 
-## 페이지 623
+### 페이지 623
 > Estimating Average Path Loss by Accounting
 > for Wall Transmission Only
 >
@@ -505,7 +512,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 25
 
-## 페이지 624
+### 페이지 624
 > WalkAbouts Inside a Building
 > For propagation over one floor :
 >  λ  2 −αR /10
@@ -523,7 +530,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 26
 
-## 페이지 625
+### 페이지 625
 > Path Loss Between Floors
 >
 >
@@ -553,7 +560,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 27
 
-## 페이지 626
+### 페이지 626
 > ~ 20 dB Fades Due to People Blocking Path
 >
 >
@@ -566,7 +573,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 28
 
-## 페이지 627
+### 페이지 627
 > Summary of Amplitude Dependence Indoors
 >
 > • Wall and floor loss increase somewhat with frequency
@@ -584,7 +591,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 29
 
-## 페이지 628
+### 페이지 628
 > Spatial Fading of Pulsed Signals
 >
 > • Envelope Detector
@@ -597,7 +604,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 30
 
-## 페이지 629
+### 페이지 629
 > Detector Output for Pulsed Source
 > Transmitted Pulse Envelope of received voltage
 > p(t) e jω t Ve(t)
@@ -621,7 +628,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 31
 
-## 페이지 630
+### 페이지 630
 > Time Delay Profiles for Pulsed Sources
 >
 >
@@ -636,7 +643,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 32
 
-## 페이지 631
+### 페이지 631
 > Impulse Response Due to Multipath
 > V(t)
 > Source
@@ -658,7 +665,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 > = sum of ray powers
 > 33
 
-## 페이지 632
+### 페이지 632
 > Multipath Response for Finite Width Pulse
 > V(t)
 > Source Overlapping Pulse Envelopes
@@ -682,7 +689,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 34
 
-## 페이지 633
+### 페이지 633
 > Spatial Fading of Ray Clusters
 > Seen from Power Delay Profiles at 16 Points Along a Line and Separated by λ /4
 >
@@ -704,7 +711,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 35
 
-## 페이지 634
+### 페이지 634
 > Indoor Power Delay Profiles at 2.4 GHz
 >
 >
@@ -720,7 +727,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 36
 
-## 페이지 635
+### 페이지 635
 > Determining the Fading Statistics of Individual
 > Receive Pulses
 > 1. Divide received signal into N time bins of duration Tc.
@@ -747,7 +754,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 37
 
-## 페이지 636
+### 페이지 636
 > CDF of Indoor Pulse Fading Statistics
 >
 >
@@ -759,7 +766,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 38
 
-## 페이지 637
+### 페이지 637
 > Spatial Averaging of Power Delay Profile
 > 1
 > P ( t) = ∫∫
@@ -785,7 +792,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 39
 
-## 페이지 638
+### 페이지 638
 > Spatial Average Power Profile (cont.)
 > Tc = width of pulse ≈ 1 BW < 1 10 MHz = 100 ns.
 > Relative delay ∆τ n ≈ 1m c = 3.3 ns << Tc .
@@ -810,7 +817,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 40
 
-## 페이지 639
+### 페이지 639
 > Method for Finding Small Area Time Delay Profile
 >
 > Fixed Unit
@@ -839,7 +846,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 41
 
-## 페이지 640
+### 페이지 640
 > Delay Spread and Coherence
 > Bandwidth
 >
@@ -852,7 +859,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 42
 
-## 페이지 641
+### 페이지 641
 > Excess Delay and RMS Delay Spread
 >
 > Mean Excess Delay
@@ -886,7 +893,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 43
 
-## 페이지 642
+### 페이지 642
 > Delay Spread vs Distance and Room Size
 > 50
 > House4
@@ -922,7 +929,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 > Room Area (m2)
 > 44
 
-## 페이지 643
+### 페이지 643
 > Coherence Bandwidth of the Channel
 > • Pulse response carries information about the frequency
 > dependence of the channel
@@ -947,7 +954,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 45
 
-## 페이지 644
+### 페이지 644
 > Fourier Transform Pair of Channel Response
 >
 >
@@ -958,7 +965,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 > Communications,”IEEE, CH2424-0/87/0000-0076, 1987
 > 46
 
-## 페이지 645
+### 페이지 645
 > Coherence Function from Measured |H(f)|
 > C(f,∆f)
 >
@@ -979,7 +986,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 47
 
-## 페이지 646
+### 페이지 646
 > Coherence Bandwidth of Channels
 > (f = 5.2 GHz)
 >
@@ -988,7 +995,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 48
 
-## 페이지 647
+### 페이지 647
 > Coherence Function from Impulse Response
 > Channel response h ( t) in the time domain and H ( f ) in the frequency domain
 > Coherence function : R(∆f ) = E [ H ∗ ( f + ∆f ) H ( f )]
@@ -1026,7 +1033,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 > −∞
 > 49
 
-## 페이지 648
+### 페이지 648
 > Example of Coherence Function
 > Suppose that the power delay profile is
 > P(t) dB
@@ -1054,7 +1061,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 > 2πτ RMS
 > 50
 
-## 페이지 649
+### 페이지 649
 > Measured Delay Profile and Its Transform
 > (Retail Store, f = 2.4 GHz)
 > P(t) R(∆f)
@@ -1066,7 +1073,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 > Trans. on Veh. Tech., Vol. 45, pp. 579-592,1996.
 > 51
 
-## 페이지 650
+### 페이지 650
 > Coherence Bandwidth of Channels
 > (Engineering Building and Retail Store, f = 2.4 GHz)
 >
@@ -1092,7 +1099,7 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 >
 > 52
 
-## 페이지 651
+### 페이지 651
 > Summary of Delay Spread and Coherence
 > Bandwidth
 > • Indoor LOS paths at 1.5 and 2.4 GHz
@@ -1110,10 +1117,3 @@ image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 > – Narrow coherence bandwidth
 >
 > 53
-
----
-
-## 학습 기록
-
-이번 장에서는 실내에서의 다중경로 페이딩과 벽체 손실 등 전파 영향을 공부했다. 실내 구조와 재료가 신호에 미치는 영향을 고려해야 실제 무선 링크 품질을 예측할 수 있다는 점을 정리했다.
-

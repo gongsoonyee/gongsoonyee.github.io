@@ -13,11 +13,18 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 - 페이지 수: 57
 - PDF 텍스트 레이어에서 추출한 본문입니다. 이미지에만 포함된 문구는 추출되지 않을 수 있습니다.
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+자기장과 자속, 코일에서 생기는 전자기적 현상을 중심으로 자성체와 자기 회로를 공부했다. 전기 에너지가 자기장을 매개로 전달·변환되는 관계를 모터와 구동 장치의 기초로 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 4페이지](/assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png)
 
-## 페이지 1
+### 페이지 1
 
 > MO506 (PD551)
 >
@@ -32,7 +39,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > KAIST
 
-## 페이지 2
+### 페이지 2
 
 > Questions
 >
@@ -54,7 +61,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 2
 
-## 페이지 3
+### 페이지 3
 
 > Contents
 >
@@ -78,7 +85,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 3
 
-## 페이지 4
+### 페이지 4
 
 > Electric Field and Magnetic Field
 >
@@ -105,7 +112,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 4
 
-## 페이지 5
+### 페이지 5
 
 > Electromagnetic Field
 >
@@ -118,7 +125,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 5
 
-## 페이지 6
+### 페이지 6
 
 > Divergence
 >
@@ -137,7 +144,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 6
 
-## 페이지 7
+### 페이지 7
 
 > Curl
 >
@@ -156,7 +163,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 7
 
-## 페이지 8
+### 페이지 8
 
 > Coulomb’s Law
 >
@@ -182,7 +189,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 8
 
-## 페이지 9
+### 페이지 9
 
 > Electric Charge Density and Electric Flux
 >
@@ -207,7 +214,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 9
 
-## 페이지 10
+### 페이지 10
 
 > Gauss’ Law
 > 𝜌
@@ -230,7 +237,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 10
 
-## 페이지 11
+### 페이지 11
 
 > Bio-Savart Law
 >
@@ -254,7 +261,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 11
 
-## 페이지 12
+### 페이지 12
 
 > Ampere’s Law
 >
@@ -278,7 +285,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 > Ø N: Number of conductors
 > 12
 
-## 페이지 13
+### 페이지 13
 
 > Ampere’s Law
 >
@@ -300,7 +307,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 > H
 > 13
 
-## 페이지 14
+### 페이지 14
 
 > Faraday’s Law
 >
@@ -327,7 +334,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 14
 
-## 페이지 15
+### 페이지 15
 
 > Faraday’s Law
 >
@@ -354,7 +361,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 > http://youtu.be/61GI5FrX2wk
 > 15
 
-## 페이지 16
+### 페이지 16
 
 > Change of Magnetic Flux through a Loop
 >
@@ -383,7 +390,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 16
 
-## 페이지 17
+### 페이지 17
 
 > Wave Equation
 >
@@ -414,7 +421,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 > 𝜕𝑡 𝜕𝑡
 > 17
 
-## 페이지 18
+### 페이지 18
 
 > Magnetic Field
 >
@@ -423,7 +430,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 18
 
-## 페이지 19
+### 페이지 19
 
 > Generation of Magnetic Field
 >
@@ -449,7 +456,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 19
 
-## 페이지 20
+### 페이지 20
 
 > Magnetic Field Intensity and Magnetic Flux Density
 >
@@ -474,7 +481,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 20
 
-## 페이지 21
+### 페이지 21
 
 > Direction of Magnetic Field
 >
@@ -494,7 +501,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 21
 
-## 페이지 22
+### 페이지 22
 
 > Force on a Charge
 >
@@ -524,7 +531,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 22
 
-## 페이지 23
+### 페이지 23
 
 > Force on Current-Carrying Wires
 >
@@ -557,7 +564,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 23
 
-## 페이지 24
+### 페이지 24
 
 > Electromagnetic Induction
 >
@@ -577,7 +584,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 24
 
-## 페이지 25
+### 페이지 25
 
 > Electromagnetic Induction
 >
@@ -604,7 +611,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 25
 
-## 페이지 26
+### 페이지 26
 
 > Electromagnetic Induction
 >
@@ -626,7 +633,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 26
 
-## 페이지 27
+### 페이지 27
 
 > Voltage Induced in Field-Cutting Conductor
 >
@@ -646,7 +653,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 27
 
-## 페이지 28
+### 페이지 28
 
 > Magnetic Material
 >
@@ -667,7 +674,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 28
 
-## 페이지 29
+### 페이지 29
 
 > Electrical Circuit and Magnetic Circuit
 >
@@ -689,7 +696,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 > 𝜎𝐴
 > 29
 
-## 페이지 30
+### 페이지 30
 
 > Magnetic Circuit Analysis
 >
@@ -715,7 +722,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 30
 
-## 페이지 31
+### 페이지 31
 
 > Example
 >
@@ -728,7 +735,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 31
 
-## 페이지 32
+### 페이지 32
 
 > Example
 >
@@ -760,7 +767,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 32
 
-## 페이지 33
+### 페이지 33
 
 > Magnetic Saturation
 >
@@ -769,7 +776,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 33
 
-## 페이지 34
+### 페이지 34
 
 > Core Loss
 >
@@ -783,7 +790,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 34
 
-## 페이지 35
+### 페이지 35
 
 > Magnetic Energy
 >
@@ -804,7 +811,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 35
 
-## 페이지 36
+### 페이지 36
 
 > Transducer
 >
@@ -827,7 +834,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 > § thermocouple
 > 36
 
-## 페이지 37
+### 페이지 37
 
 > Magnetic Actuators and Sensors
 >
@@ -851,7 +858,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 37
 
-## 페이지 38
+### 페이지 38
 
 > Magnetic Actuator
 >
@@ -869,7 +876,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 38
 
-## 페이지 39
+### 페이지 39
 
 > Magnetic Sensor
 >
@@ -888,7 +895,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 39
 
-## 페이지 40
+### 페이지 40
 
 > Lorentz Force
 >
@@ -903,7 +910,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 40
 
-## 페이지 41
+### 페이지 41
 
 > Hall Effect Sensor
 >
@@ -918,7 +925,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 41
 
-## 페이지 42
+### 페이지 42
 
 > Hall Effect Sensor
 >
@@ -941,7 +948,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 > Hall effect measurement setup for electrons.
 > 42
 
-## 페이지 43
+### 페이지 43
 
 > Hall Effect Sensor
 >
@@ -952,7 +959,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 43
 
-## 페이지 44
+### 페이지 44
 
 > Application of Hall Effect Sensor
 >
@@ -961,7 +968,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 44
 
-## 페이지 45
+### 페이지 45
 
 > Application of Hall Effect Sensor: Compass in Smart Phone
 >
@@ -970,7 +977,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 45
 
-## 페이지 46
+### 페이지 46
 
 > Speed Sensor
 >
@@ -996,7 +1003,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 46
 
-## 페이지 47
+### 페이지 47
 
 > Inductive Recording Heads
 >
@@ -1008,7 +1015,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 47
 
-## 페이지 48
+### 페이지 48
 
 > DC Magnetic Actuators – Solenoid Actuator
 >
@@ -1022,7 +1029,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 48
 
-## 페이지 49
+### 페이지 49
 
 > Lamination
 >
@@ -1034,7 +1041,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 49
 
-## 페이지 50
+### 페이지 50
 
 > DC Magnetic Actuators – Solenoid Actuator
 >
@@ -1065,7 +1072,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 50
 
-## 페이지 51
+### 페이지 51
 
 > DC Magnetic Actuators – Solenoid Actuator
 >
@@ -1091,7 +1098,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 51
 
-## 페이지 52
+### 페이지 52
 
 > DC Magnetic Actuators – Solenoid Actuator
 >
@@ -1104,7 +1111,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 52
 
-## 페이지 53
+### 페이지 53
 
 > DC Magnetic Actuators – Voice Coil Actuator
 >
@@ -1122,7 +1129,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 53
 
-## 페이지 54
+### 페이지 54
 
 > Other Actuators
 >
@@ -1133,7 +1140,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 54
 
-## 페이지 55
+### 페이지 55
 
 > Pulse-Width Modulation
 >
@@ -1144,7 +1151,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 55
 
-## 페이지 56
+### 페이지 56
 
 > Step Motor
 >
@@ -1155,7 +1162,7 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 > 56
 
-## 페이지 57
+### 페이지 57
 
 > Rotary Actuator
 >
@@ -1170,10 +1177,3 @@ image: assets/images/course-mo506/MO506_lecture_06_magnetics_p004.png
 >
 >
 > 57
-
----
-
-## 학습 기록
-
-이번 장에서는 자기장과 자속, 코일에서 생기는 전자기적 현상을 중심으로 자성체와 자기 회로를 공부했다. 전기 에너지가 자기장을 매개로 전달·변환되는 관계를 모터와 구동 장치의 기초로 정리했다.
-

@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+안테나에서 방사되는 구면파와 전자기파의 기본 특성을 공부했다. 파동이 공간으로 퍼져 나가고 수신 안테나에 도달하는 과정을 무선 통신의 출발점으로 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 368페이지](/assets/images/course-mo507/MO507_chapter_25_page_368.png)
 
-## 페이지 367
+### 페이지 367
 > III. Spherical Waves and
 > Radiation
 > Antennas radiate spherical waves into free space
@@ -29,7 +36,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 1
 
-## 페이지 368
+### 페이지 368
 > Radio Channel Encompasses Cables,
 > Antennas and Environment Between
 >
@@ -49,7 +56,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 2
 
-## 페이지 369
+### 페이지 369
 > Examples of Different Cellular Antennas
 >
 > Half wave dipole
@@ -68,7 +75,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 3
 
-## 페이지 370
+### 페이지 370
 > PCS Antennas
 >
 >
@@ -76,7 +83,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 4
 
-## 페이지 371
+### 페이지 371
 > Base Station Antennas
 >
 >
@@ -84,7 +91,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 5
 
-## 페이지 372
+### 페이지 372
 > Antennas Radiate Electromagnetic Waves
 >
 > Transmitting
@@ -101,7 +108,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 6
 
-## 페이지 373
+### 페이지 373
 > Spherical Waves Radiated by Antennas
 > z
 > E For large r, localized current sources
@@ -135,7 +142,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 7
 
-## 페이지 374
+### 페이지 374
 > Power Radiation Pattern
 >
 > P(θ)
@@ -151,7 +158,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 8
 
-## 페이지 375
+### 페이지 375
 > Omnidirectional Antennas
 >
 >
@@ -159,7 +166,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 9
 
-## 페이지 376
+### 페이지 376
 > Parabolic Reflector Antenna
 >
 >
@@ -167,7 +174,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 10
 
-## 페이지 377
+### 페이지 377
 > Horn Antennas
 >
 >
@@ -175,7 +182,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 11
 
-## 페이지 378
+### 페이지 378
 > Log Periodic Dipole Array
 >
 >
@@ -183,7 +190,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 12
 
-## 페이지 379
+### 페이지 379
 > Dual Polarization Patch Antenna
 >
 >
@@ -191,7 +198,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 13
 
-## 페이지 380
+### 페이지 380
 > Total Radiated Power
 > PT = ∫∫ P ⋅ ar dA, where dA = r2 sinθ dθdφ P
 > sphere
@@ -228,7 +235,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 14
 
-## 페이지 381
+### 페이지 381
 > Antenna Gain and Radiation Resistance for
 > No Resistive Loss
 > Directive gain = g(θ,φ)= |f (θ,φ)|2 and
@@ -248,7 +255,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > 4π
 > 15
 
-## 페이지 382
+### 페이지 382
 > Antenna Directivity, Gain, Efficiency
 >
 > Maximum Pointing Vector Pm (r)
@@ -270,7 +277,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 16
 
-## 페이지 383
+### 페이지 383
 > Short (Hertzian) Dipole Antenna
 > The radiated field can be
 > z written in the desired form
@@ -297,7 +304,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > 3  λ
 > 17
 
-## 페이지 384
+### 페이지 384
 > Half Wave Dipole Antenna
 > e − jkr
 > The radiated field can be written: E = a E ZI f (θ )
@@ -327,7 +334,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > η 2π
 > 18
 
-## 페이지 385
+### 페이지 385
 > Summary of Antenna Radiation
 > • Radiation in free space takes the form of spherical
 > waves
@@ -341,7 +348,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > of the radiated power
 > 19
 
-## 페이지 386
+### 페이지 386
 > Receiving Antennas and Reciprocity
 >
 > I1 I2
@@ -365,7 +372,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 20
 
-## 페이지 387
+### 페이지 387
 > Circuit Relation for Radiation into Free Space
 >
 > Z11-Z12 Z22-Z12
@@ -391,7 +398,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > where Rr2 = radiation resistance of antenna 2
 > 21
 
-## 페이지 388
+### 페이지 388
 > Received Power and Path Loss Ratio
 > I2
 > Z11-Z12 + Z22-Z12
@@ -419,7 +426,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > Final expression forPG is the same if antenna 2 radiates and antenna 1 receives.
 > 22
 
-## 페이지 389
+### 페이지 389
 > Effective Area of Receiving Antenna
 >
 > g(θ ,φ )
@@ -443,7 +450,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 23
 
-## 페이지 390
+### 페이지 390
 > Effective Area for a Hertzian Dipole
 > z
 > I θ
@@ -473,7 +480,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > - - -
 > 24
 
-## 페이지 391
+### 페이지 391
 > Effective Area for a Hertzian Dipole - cont.
 >
 > For matched termination :
@@ -497,7 +504,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 25
 
-## 페이지 392
+### 페이지 392
 > Path Gain and Path Loss in Free Space
 > For any antenna
 > Ae1 Ae 2  A  λ2 λ2
@@ -523,7 +530,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 26
 
-## 페이지 393
+### 페이지 393
 > Path Gain in dB for Antennas in Free Space
 >
 >   λ 2
@@ -542,7 +549,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > r=1 r =10 r =100 r =1000
 > 27
 
-## 페이지 394
+### 페이지 394
 > Summary of Antennas as Receivers
 >
 > • Directive properties of antennas is the same for
@@ -556,7 +563,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 28
 
-## 페이지 395
+### 페이지 395
 > Noise Limit on Received Power
 >
 > • Minimum power for reception set by noise and
@@ -573,7 +580,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >  N
 > 29
 
-## 페이지 396
+### 페이지 396
 > Sources of Thermal Noise
 >
 > Sky Temp ~5o -150o K
@@ -592,7 +599,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 30
 
-## 페이지 397
+### 페이지 397
 > Thermal Noise Power N
 > N = kTs ∆f
 > – Boltsman’s constant = k =1.38x10-23 watts/(Hz oK)
@@ -607,7 +614,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 31
 
-## 페이지 398
+### 페이지 398
 > WalkAbout Phones
 >
 > Frequency band 450 MHz λ = 0.667 m
@@ -623,7 +630,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 32
 
-## 페이지 399
+### 페이지 399
 > Maximum Range WalkAbouts in Free
 > Space
 >
@@ -644,7 +651,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 33
 
-## 페이지 400
+### 페이지 400
 > Summary of Noise
 >
 > • Noise and interference set the limit on the
@@ -659,7 +666,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 34
 
-## 페이지 401
+### 페이지 401
 > Ground and Buildings Influence Radio
 > Propagation
 > • Reflection and transmission at ground, walls
@@ -676,7 +683,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 35
 
-## 페이지 402
+### 페이지 402
 > Two Ray Model for Antennas Over Flat Earth
 > (Antennas are Assumed to be Isotropic)
 > E1 r1
@@ -704,7 +711,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > a = 1 horizontal (TE) polarization
 > 36
 
-## 페이지 403
+### 페이지 403
 > Reflection Coefficients at Plane Earth
 > Vertical (TM) and Horizontal (TE) Polarizations
 >
@@ -731,7 +738,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > Incident Angle θ, degree
 > 37
 
-## 페이지 404
+### 페이지 404
 > Path Gain vs. Antenna Separation
 > (h1 = 8.7 m and h2 = 1.8 m)
 > -40
@@ -762,7 +769,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > Distance (m)
 > 38
 
-## 페이지 405
+### 페이지 405
 > Sherman Island/Rural
 >
 >
@@ -770,7 +777,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 39
 
-## 페이지 406
+### 페이지 406
 > Sherman Island Measurements vs. Theory
 >
 >
@@ -778,7 +785,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 40
 
-## 페이지 407
+### 페이지 407
 > Flat Earth Path Loss Dependence for Large R
 > If R >> h1 and h2 then
 >
@@ -821,7 +828,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 41
 
-## 페이지 408
+### 페이지 408
 > Path Gain of Two Ray Model
 > 2
 >  λ   hh 
@@ -850,7 +857,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 42
 
-## 페이지 409
+### 페이지 409
 > Maximum Range for WalkAbouts
 > on Flat Earth
 > 2
@@ -873,7 +880,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > R < 5.3× 103 m = 5.3 km or 3.2 miles
 > 43
 
-## 페이지 410
+### 페이지 410
 > Fresnel Zone Gives Region of Propagation
 >
 >
@@ -891,7 +898,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 44
 
-## 페이지 411
+### 페이지 411
 > Fresnel Zone Interpretation of Break Point
 >
 > Fresnel zone
@@ -912,7 +919,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > λ
 > 45
 
-## 페이지 412
+### 페이지 412
 > Regression Fits to the 2-Ray Model on Either
 > Side of the Break Point
 > -50
@@ -939,7 +946,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > Distance (m) RB
 > 46
 
-## 페이지 413
+### 페이지 413
 > Six Ray Model to Account for Reflections
 > From Buildings Along the Street
 >
@@ -969,7 +976,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > 2. Ray reflected from ground
 > 47
 
-## 페이지 414
+### 페이지 414
 > Six Ray Model of the Street Canyon
 > For x >> h1 ,h2 polarization coupling at walls can be neglected.
 >  Rn 
@@ -992,7 +999,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >  4π  0
 > 48
 
-## 페이지 415
+### 페이지 415
 > Six Ray Model for Street Canyon
 > f = 900 MHz, h1= 10 m, h2= 1.8 m, w = 30 m, zT = zR = 8 m
 >
@@ -1024,7 +1031,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > Distance (m)
 > 49
 
-## 페이지 416
+### 페이지 416
 > Received Signal on LOS Route
 > f = 1937 MHz, hBS= 3.2 m, hm = 1.6 m
 >
@@ -1035,7 +1042,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 50
 
-## 페이지 417
+### 페이지 417
 > Summary of Ray Models for
 > Line-of-Sight (LOS) Conditions
 > • Ray models describes ground reflection for
@@ -1049,7 +1056,7 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 >
 > 51
 
-## 페이지 418
+### 페이지 418
 > Cylindrical Waves Due to Line Source
 > The concept of a cylindrical wave will
 > be useful for discussing diffraction Line
@@ -1069,12 +1076,5 @@ image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 > to conserve power.
 > 52
 
-## 페이지 419
+### 페이지 419
 > Diversity Schemes
-
----
-
-## 학습 기록
-
-이번 장에서는 안테나에서 방사되는 구면파와 전자기파의 기본 특성을 공부했다. 파동이 공간으로 퍼져 나가고 수신 안테나에 도달하는 과정을 무선 통신의 출발점으로 정리했다.
-

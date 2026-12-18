@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+차량 통신에 쓰이는 DSRC와 WAVE의 구조와 역할을 공부했다. 차량 간·차량과 인프라 간 통신이 안전 메시지와 교통 서비스로 이어지는 흐름을 메모했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 189페이지](/assets/images/course-mo507/MO507_chapter_06_page_189.png)
 
-## 페이지 188
+### 페이지 188
 > DSRC and WAVE for Vehicular Networks
 >
 >
@@ -28,11 +35,11 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > are adopted from external
 > sources
 
-## 페이지 189
+### 페이지 189
 > Applications of DSRC/WAVE
 > Highway Rail Intersection Interface
 
-## 페이지 190
+### 페이지 190
 > DSRC and WAVE
 >
 >
@@ -47,7 +54,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > band(in Japan and Europe)
 > - Unique feature of low latency
 
-## 페이지 191
+### 페이지 191
 > DSRC vs. WAVE
 > DSRC :
 >
@@ -67,7 +74,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > - Expected to be merging DSRC
 
-## 페이지 192
+### 페이지 192
 > Difference in PHY Layer between
 > WAVE and IEEE 802.11a
 >
@@ -83,7 +90,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > more delay
 > spread
 
-## 페이지 193
+### 페이지 193
 > Media Access Control of WAVE
 >
 > Two Different Type Applications
@@ -105,7 +112,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > transmits Jam Signal so that other nodes
 > wait over random time interval
 
-## 페이지 194
+### 페이지 194
 > Protocol Stack of DSRC/WAVE
 >
 >
@@ -127,7 +134,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > Control
 > Physical
 
-## 페이지 195
+### 페이지 195
 > Unique Capabilities of DSRC/WAVE
 >
 > Low-latency transmission characteristic of WAVE/ DSRC can satisfy the
@@ -135,22 +142,22 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > vehicle-to-any (V2X) and provide real-time alerts to notify drivers about the
 > changes in the surrounding roadside environment
 
-## 페이지 196
+### 페이지 196
 > Difference between DSRC/WAVE and other radio
 > communications
 
-## 페이지 197
+### 페이지 197
 > Difference between DSRC and other radio
 > communications
 
-## 페이지 198
+### 페이지 198
 > Comparison of WAVE and Wi-Fi OFDM Parameters(USA)
 
-## 페이지 199
+### 페이지 199
 > Comparison with Existing DSRC@
 > Unlicensed 902-928MHz(USA)
 
-## 페이지 200
+### 페이지 200
 > OBUs and RSUs
 >
 > Equipment in the DSRC Service will be comprised of On-Board Units
@@ -169,10 +176,10 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > - An RSU broadcasts data to OBUs or exchanges data with
 > OBUs in its communications zone.
 
-## 페이지 201
+### 페이지 201
 > DSRC Performance Envelopes
 
-## 페이지 202
+### 페이지 202
 > 5.9 GHz DSRC BAND PLAN
 > with 10 MHz CHANNELS & POWER LIMITS
 >
@@ -186,11 +193,11 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > Class 3 33 dBm EIRP Up to 400 meters
 > Class 4 44.8 dBm EIRP Up to 1000 meters
 
-## 페이지 203
+### 페이지 203
 > 5.9 GHz DSRC BAND PLAN
 > with 10 MHz CHANNELS & POWER LIMITS
 
-## 페이지 204
+### 페이지 204
 > WAVE Properties
 >
 > Bandwidth and Latency
@@ -211,7 +218,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > - IPv4 not supported Open Test Architecture (OTA)
 > - High security overhead for 1609.2 ECC signing/authentication/encryption
 
-## 페이지 205
+### 페이지 205
 > WAVE Properties
 >
 > Available channels/frequencies
@@ -231,13 +238,13 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > - 224 and 256-bit ECC for broadcast data payload signing and
 > authentication
 
-## 페이지 206
+### 페이지 206
 > WAVE Service Advertisement and WAVE Short Message
 
-## 페이지 207
+### 페이지 207
 > The 802.11 MAC Sub-layer Protocol
 
-## 페이지 208
+### 페이지 208
 > Introduction to OFDM and the
 > IEEE 802.11a Standard
 >
@@ -246,7 +253,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 1
 
-## 페이지 209
+### 페이지 209
 > Motivation
 >
 > • High bit-rate wireless applications in a multipath radio
@@ -261,7 +268,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > technologies.
 > 2
 
-## 페이지 210
+### 페이지 210
 > Multipath Transmission
 >
 > • Fading due to constructive and destructive addition of
@@ -277,7 +284,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 3
 
-## 페이지 211
+### 페이지 211
 > Delay Spread
 >
 > • Power delay profile conveys the multipath delay spread
@@ -293,7 +300,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 4
 
-## 페이지 212
+### 페이지 212
 > A Solution for ISI channels
 >
 > • Conversion of a high-data rate stream into several low-rate
@@ -309,7 +316,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 5
 
-## 페이지 213
+### 페이지 213
 > OFDM
 >
 > • OFDM is a multicarrier block transmission system.
@@ -324,7 +331,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 6
 
-## 페이지 214
+### 페이지 214
 > OFDM terminology
 >
 > • Orthogonal carriers referred to as subcarriers {fi,i=0,....N-1}.
@@ -338,7 +345,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 7
 
-## 페이지 215
+### 페이지 215
 > OFDM Transmitter
 >
 > BPSK/
@@ -360,7 +367,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 8
 
-## 페이지 216
+### 페이지 216
 > Scrambler
 >
 > - Physical layer encryption
@@ -371,7 +378,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 9
 
-## 페이지 217
+### 페이지 217
 > Convolution Encoder : Error Correcting Coder
 >
 >
@@ -383,7 +390,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 10
 
-## 페이지 218
+### 페이지 218
 > Interleaver : Bit level or Block level
 >
 >
@@ -391,7 +398,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 11
 
-## 페이지 219
+### 페이지 219
 > Interference between OFDM Symbols
 >
 > • Transmitted Signal
@@ -412,7 +419,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > • Solution could be guard interval between OFDM symbols
 > 12
 
-## 페이지 220
+### 페이지 220
 > Cyclic Prefix
 >
 > • Zeros used in the guard time can alleviate interference
@@ -428,7 +435,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 13
 
-## 페이지 221
+### 페이지 221
 > Cyclic Prefix
 >
 > • Convert a linear convolution channel into a circular
@@ -443,7 +450,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 14
 
-## 페이지 222
+### 페이지 222
 > Cyclic Prefix Illustration
 >
 > Tg Tos
@@ -463,7 +470,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > Tos - OFDM Symbol Period - N * Ts
 > 15
 
-## 페이지 223
+### 페이지 223
 > OFDM Transmitter :
 > OFDM Symbol Construction
 >
@@ -488,7 +495,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 16
 
-## 페이지 224
+### 페이지 224
 > OFDM Mathematics
 > N −1
 > s (t ) = ∑ X k e j 2π f k t t ≡ [ 0,Τos]
@@ -511,7 +518,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > For p ≠ q Where fk=k/T
 > 17
 
-## 페이지 225
+### 페이지 225
 > Transmitted Spectrum
 >
 >
@@ -519,7 +526,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 18
 
-## 페이지 226
+### 페이지 226
 > OFDM and FFT
 >
 > • Samples of the multicarrier signal can be obtained using
@@ -535,7 +542,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 19
 
-## 페이지 227
+### 페이지 227
 > OFDM Signal
 > ∞ N −1
 > s (t ) ∑ (∑ X
@@ -553,7 +560,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 20
 
-## 페이지 228
+### 페이지 228
 > By sampling the low pass equivalent signal at a rate N times
 > higher than the OFDM symbol rate 1/Tos, OFDM frame
 > can be expressed as:
@@ -581,7 +588,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 21
 
-## 페이지 229
+### 페이지 229
 > Interpretation of IFFT&FFT
 >
 > • IFFT at the transmitter & FFT at the receiver
@@ -595,7 +602,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > • FFT at the receiver to obtain the data.
 > 22
 
-## 페이지 230
+### 페이지 230
 > OFDM Receiver
 >
 >
@@ -614,7 +621,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 23
 
-## 페이지 231
+### 페이지 231
 > Synchronization
 >
 > • Timing and frequency offset can influence performance.
@@ -628,7 +635,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 24
 
-## 페이지 232
+### 페이지 232
 > Peak to Average Ratio
 >
 > • Multicarrier signals have high PAR as compared to single
@@ -643,7 +650,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 25
 
-## 페이지 233
+### 페이지 233
 > Peak to Average Power Ratio
 >
 >
@@ -651,7 +658,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 26
 
-## 페이지 234
+### 페이지 234
 > The IEEE 802.11a Standard
 >
 > • Belongs to the IEEE 802.11 system of specifications
@@ -666,7 +673,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 27
 
-## 페이지 235
+### 페이지 235
 > Key Physical Layer Things
 >
 > • Use of OFDM for transmission.
@@ -679,7 +686,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 28
 
-## 페이지 236
+### 페이지 236
 > Multiple Data Rates/Modes
 >
 >
@@ -687,7 +694,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 29
 
-## 페이지 237
+### 페이지 237
 > OFDM Parameters
 > • Useful Symbol Duration - 3.2µs
 >
@@ -703,7 +710,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 30
 
-## 페이지 238
+### 페이지 238
 > Transmitter Features
 >
 > • 1/2 rate convolution encoder combined with puncturing
@@ -719,7 +726,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > • Windowing operation for pulse shaping.
 > 31
 
-## 페이지 239
+### 페이지 239
 > Data Subcarriers
 >
 > • DC subcarrier (0th) not used since it can cause
@@ -733,7 +740,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 32
 
-## 페이지 240
+### 페이지 240
 > Receiver
 > • Synchronization
 > • Channel Estimation and Equalization
@@ -744,7 +751,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > • De-Scrambling
 > 33
 
-## 페이지 241
+### 페이지 241
 > 802.11a Receiver
 >
 >
@@ -765,7 +772,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 34
 
-## 페이지 242
+### 페이지 242
 > Frequency offset estimation continued….
 > • Implementing the self correlation scheme for short
 > preamble sequence,
@@ -791,7 +798,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > 35
 
-## 페이지 243
+### 페이지 243
 > [OCR 추출]
 > Channe-A, Packet=54bytes
 >
@@ -991,7 +998,7 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 >
 > Eb/NO in dB
 
-## 페이지 244
+### 페이지 244
 > [OCR 추출]
 > Synchronization, Mbps. Packet=54bytes
 >
@@ -1444,10 +1451,3 @@ image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 > 26
 >
 > Eb/NO in dB
-
----
-
-## 학습 기록
-
-이번 장에서는 차량 통신에 쓰이는 DSRC와 WAVE의 구조와 역할을 공부했다. 차량 간·차량과 인프라 간 통신이 안전 메시지와 교통 서비스로 이어지는 흐름을 메모했다.
-

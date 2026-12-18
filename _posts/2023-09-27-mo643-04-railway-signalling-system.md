@@ -13,7 +13,15 @@ tags: [ 대학원 ]
 
 
 
-## 페이지 156
+## 먼저 보는 핵심
+
+철도 신호 시스템이 열차의 위치와 운행 권한을 관리하는 방식을 공부했다. 신호와 제어 체계가 열차 간 간격을 확보하고 안전한 운행을 지원한다는 점을 중심으로 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 페이지 156
 > Railway Signalling System
 >
 >
@@ -21,7 +29,7 @@ tags: [ 대학원 ]
 >
 > *Contents are adopted and modified version of sources in internet
 
-## 페이지 157
+### 페이지 157
 > ERTMS
 >
 >
@@ -41,7 +49,7 @@ tags: [ 대학원 ]
 > signalling (ETCS). Both are well established and in advanced public implementation worldwide. Now it
 > begins to start attention for the 3rd part of ETML i.e. for fleet management or passenger information.
 
-## 페이지 158
+### 페이지 158
 > ERTMS
 > GSM-R (Global System for Mobile Communications - Railways) is the second ERTMS system, the European
 > radio communications standard for railway operations. Based on GSM radio technology, GSM-R uses
@@ -55,13 +63,13 @@ tags: [ 대학원 ]
 >
 > ETMI is related to traffic management center handling time table, monitoring traffic, and so on.
 
-## 페이지 159
+### 페이지 159
 > Why ETCS?
 >
 >
 > • Improvement of Operation efficiency (Comparison of the based on the operation control method)
 
-## 페이지 160
+### 페이지 160
 > ERTMS
 >
 >
@@ -69,10 +77,10 @@ tags: [ 대학원 ]
 >
 > ETCS
 
-## 페이지 161
+### 페이지 161
 > GSM-R Mobile Communication System
 
-## 페이지 162
+### 페이지 162
 > GSM-R
 > GSM-R, Global System for Mobile Communications – Railway or GSM-
 > Railway is an international wireless communications standard
@@ -86,7 +94,7 @@ tags: [ 대학원 ]
 > GSM-R mast and cabinet,
 > GSM-R 'Shark's-Fin' Mobile Antenna
 
-## 페이지 163
+### 페이지 163
 > ETCS
 > • It is an automatic cab-based train protection system (ATP) to
 > replace existing national ATP systems
@@ -100,7 +108,7 @@ tags: [ 대학원 ]
 > of a seamless railway system and increase railway’s
 > competitiveness
 
-## 페이지 164
+### 페이지 164
 > ETCS
 > • Level 1
 >
@@ -130,7 +138,7 @@ tags: [ 대학원 ]
 >
 > • Spacing of trains by automatic control (moving block)
 
-## 페이지 165
+### 페이지 165
 > ETCS
 >
 >
@@ -146,7 +154,7 @@ tags: [ 대학원 ]
 > Level 3: As level 2, but train location and train integrity supervision no
 > longer rely on trackside equipment such as track circuits or axle counters.
 
-## 페이지 166
+### 페이지 166
 > ETCS – Level 1
 >
 >
@@ -154,10 +162,10 @@ tags: [ 대학원 ]
 >
 > Euro-balise sends signaling ahead to on-board ETCS system
 
-## 페이지 167
+### 페이지 167
 > ETCS – Level 1
 
-## 페이지 168
+### 페이지 168
 > ETCS – Level 2
 >
 >
@@ -168,10 +176,10 @@ tags: [ 대학원 ]
 > information are used for interlocking system and forwarded to RBC and then
 > to ETCS level 2 on-board system. Old railway compatible.
 
-## 페이지 169
+### 페이지 169
 > ETCS – Level 2
 
-## 페이지 170
+### 페이지 170
 > ETCS – Level 3
 >
 >
@@ -181,16 +189,16 @@ tags: [ 대학원 ]
 > in moving block control unlike fixed block control with ETCS level 2.
 > Fit fot High-speed trains.
 
-## 페이지 171
+### 페이지 171
 > Centralized Traffic Control
 
-## 페이지 172
+### 페이지 172
 > Centralized Traffic Control
 
-## 페이지 173
+### 페이지 173
 > Centralized Traffic Control
 
-## 페이지 174
+### 페이지 174
 > Interlocking
 >
 >
@@ -201,7 +209,7 @@ tags: [ 대학원 ]
 > 2. The principles to achieve a safe interconnection between points and signals are also generally called
 > “interlocking”.
 
-## 페이지 175
+### 페이지 175
 > Interlocking
 > • mechanical interlocking plants, a locking bed is constructed, consisting of steel bars forming a grid.
 > The levers that operate switches, derails, signals or other appliances are connected to the bars running in
@@ -217,7 +225,7 @@ tags: [ 대학원 ]
 >
 > Mechanical Interlocking System
 
-## 페이지 176
+### 페이지 176
 > Interlocking
 >
 >
@@ -235,10 +243,10 @@ tags: [ 대학원 ]
 > • H/W and S/W modules are state-of-the-art and can be flexibly configured to suit the most diverse
 > customer requirements.
 
-## 페이지 177
+### 페이지 177
 > ETCS for train operation
 
-## 페이지 178
+### 페이지 178
 > Train Control
 > • Train protection systems are used to control traffic
 > movement by technical means. They are especially needed in cases of high
@@ -247,7 +255,7 @@ tags: [ 대학원 ]
 > practical testing at least since the beginning of the 1930s in Europe. Stopping
 > a running train is the main goal of any train protection system.[2]
 
-## 페이지 179
+### 페이지 179
 > Why ETCS?
 > • ETCS=European Train Control System, Core of ERTMS, system for
 > signaling and train control
@@ -264,7 +272,7 @@ tags: [ 대학원 ]
 > • ETCS is a on-board equipment and the ETCS level is defined with
 > infrastructure
 
-## 페이지 180
+### 페이지 180
 > Why ETCS?
 > • Safe travel is the first goal of train operation
 > • How to secure safety?
@@ -277,7 +285,7 @@ tags: [ 대학원 ]
 > by (Euro)Balise typically installed between rails
 > -GSM-R radio delivering such information
 
-## 페이지 181
+### 페이지 181
 > ETCS Level 1
 >
 >
@@ -291,7 +299,7 @@ tags: [ 대학원 ]
 > possible to implement EuroLoop (loop infill) or a radio based solution (radio
 > infill) which continuously transmits data over a longer distance.
 
-## 페이지 182
+### 페이지 182
 > ETCS Level 2
 >
 >
@@ -306,7 +314,7 @@ tags: [ 대학원 ]
 > Note that location information provided by Eurobalises is more accurate
 > than others obtained by different methods
 
-## 페이지 183
+### 페이지 183
 > ETCS Level 3
 >
 >
@@ -321,7 +329,7 @@ tags: [ 대학원 ]
 > information. ETCS L3 is currently still under standardization. Balise might still
 > report position of it and thus the train on it
 
-## 페이지 184
+### 페이지 184
 > Moving Block vs Fixed Block
 > In railway signalling, a moving block is a signalling block system where
 > the blocks are defined in real time by computers as safe zones around
@@ -338,7 +346,7 @@ tags: [ 대학원 ]
 > time; adjust the block for safety and headway is affected, adjust the
 > block for headway and safety is affected.
 
-## 페이지 185
+### 페이지 185
 > Eurobalise
 >
 >
@@ -348,7 +356,7 @@ tags: [ 대학원 ]
 > between rails, provides information to
 > ETCS trains wirelessly
 
-## 페이지 186
+### 페이지 186
 > Eurobalise
 >
 >
@@ -364,7 +372,7 @@ tags: [ 대학원 ]
 > To BTM
 > =variable balise
 
-## 페이지 187
+### 페이지 187
 > Eurobalise
 > Balise
 > Balise is an electronic beacon or transponder placed between the rails of a railway as part of an
@@ -390,7 +398,7 @@ tags: [ 대학원 ]
 >
 > *ATP is replaced with ETCS system
 
-## 페이지 188
+### 페이지 188
 > Euroloop
 > The Euroloop Subsystem (ELS) provides signalling in-fill information
 > in advance as regard to the
@@ -398,10 +406,3 @@ tags: [ 대학원 ]
 > become available. This improves the
 > availability of ETCS Level 1 train systems as it allows train operation
 > without speed slow-down.
-
----
-
-## 학습 기록
-
-이번 장에서는 철도 신호 시스템이 열차의 위치와 운행 권한을 관리하는 방식을 공부했다. 신호와 제어 체계가 열차 간 간격을 확보하고 안전한 운행을 지원한다는 점을 중심으로 정리했다.
-

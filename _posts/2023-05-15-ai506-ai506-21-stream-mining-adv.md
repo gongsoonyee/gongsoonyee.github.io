@@ -11,7 +11,15 @@ tags: [ 대학원 ]
 - 페이지 수: 27
 - PDF 텍스트 레이어에서 추출한 본문입니다. 이미지에만 포함된 문구는 추출되지 않을 수 있습니다.
 
-## 페이지 1
+## 먼저 보는 핵심
+
+스트림 마이닝의 확장 주제를 공부하며, 지속적으로 변하는 데이터에서 질의와 요약을 유지하는 문제를 정리했다. 정확한 전체 저장 대신 제한된 공간으로 필요한 통계와 패턴을 추적하는 관점을 복습했다.
+
+---
+
+## 강의자료 원문
+
+### 페이지 1
 
 > AI506: Data Mining
 > and Search
@@ -22,7 +30,7 @@ tags: [ 대학원 ]
 > Many slides are borrowed from https://web.stanford.edu/class/cs345a/slides/14-
 > streams.pdf and some of them are modified.
 
-## 페이지 2
+### 페이지 2
 
 > Filtering Data Streams
 > • Each element of data stream is a tuple
@@ -39,7 +47,7 @@ tags: [ 대학원 ]
 >
 > 2/27
 
-## 페이지 3
+### 페이지 3
 
 > Applications
 > • Example: Email spam filtering
@@ -56,7 +64,7 @@ tags: [ 대학원 ]
 >
 > 3/27
 
-## 페이지 4
+### 페이지 4
 
 > First Cut Solution (1)
 > • Given a set of keys S that we want to filter
@@ -73,7 +81,7 @@ tags: [ 대학원 ]
 >
 > 4/27
 
-## 페이지 5
+### 페이지 5
 
 > First Cut Solution (2)
 > Output the item since it may be in S
@@ -91,7 +99,7 @@ tags: [ 대학원 ]
 > ◦ If the item is in S we surely output it, if not we
 > may still output it 5/27
 
-## 페이지 6
+### 페이지 6
 
 > First Cut Solution (3)
 > |S| = 1 billion email addresses
@@ -109,7 +117,7 @@ tags: [ 대학원 ]
 >
 > 6/27
 
-## 페이지 7
+### 페이지 7
 
 > Analysis: Throwing Darts (1)
 > • More accurate analysis for the number of false
@@ -127,7 +135,7 @@ tags: [ 대학원 ]
 >
 > 7/27
 
-## 페이지 8
+### 페이지 8
 
 > Analysis: Throwing Darts (2)
 > • We have m darts, n targets
@@ -146,7 +154,7 @@ tags: [ 대학원 ]
 > hits target X
 > 8/27
 
-## 페이지 9
+### 페이지 9
 
 > Analysis: Throwing Darts (3)
 > • Fraction of 1s in the array B
@@ -162,7 +170,7 @@ tags: [ 대학원 ]
 >
 > 9/27
 
-## 페이지 10
+### 페이지 10
 
 > Roadmap
 > • Problem: Filtering Data Streams
@@ -176,7 +184,7 @@ tags: [ 대학원 ]
 >
 > 10/48
 
-## 페이지 11
+### 페이지 11
 
 > Bloom Filter
 > • Consider: |S| = m, |B| = n
@@ -193,7 +201,7 @@ tags: [ 대학원 ]
 > ▪Otherwise discard the element x
 > 11/27
 
-## 페이지 12
+### 페이지 12
 
 > Bloom Filter – Analysis
 > • What fraction of the bit vector B are 1s?
@@ -211,7 +219,7 @@ tags: [ 대학원 ]
 >
 > 12/27
 
-## 페이지 13
+### 페이지 13
 
 > Bloom Filter – Analysis (2) 0.2
 >
@@ -252,7 +260,7 @@ tags: [ 대학원 ]
 >
 > 13/27
 
-## 페이지 14
+### 페이지 14
 
 > Bloom Filter: Wrap-up
 > • Bloom filters guarantee no false negatives, and use
@@ -269,7 +277,7 @@ tags: [ 대학원 ]
 >
 > 14/27
 
-## 페이지 15
+### 페이지 15
 
 > Roadmap
 > • Problem: Filtering Data Streams
@@ -283,7 +291,7 @@ tags: [ 대학원 ]
 >
 > 15/48
 
-## 페이지 16
+### 페이지 16
 
 > Counting Distinct Elements
 > • Problem:
@@ -301,7 +309,7 @@ tags: [ 대학원 ]
 >
 > 16/27
 
-## 페이지 17
+### 페이지 17
 
 > Applications
 > • How many different words are found among the
@@ -319,7 +327,7 @@ tags: [ 대학원 ]
 >
 > 17/27
 
-## 페이지 18
+### 페이지 18
 
 > Using Small Storage
 > • Real problem: What if we do not have space
@@ -335,7 +343,7 @@ tags: [ 대학원 ]
 >
 > 18/27
 
-## 페이지 19
+### 페이지 19
 
 > Roadmap
 > • Problem: Filtering Data Streams
@@ -349,7 +357,7 @@ tags: [ 대학원 ]
 >
 > 19/48
 
-## 페이지 20
+### 페이지 20
 
 > Flajolet-Martin Approach
 > • Pick a hash function h that maps each of the N
@@ -367,7 +375,7 @@ tags: [ 대학원 ]
 >
 > 20/27
 
-## 페이지 21
+### 페이지 21
 
 > Why It Works: Intuition
 > • Very very rough and heuristic intuition why
@@ -384,7 +392,7 @@ tags: [ 대학원 ]
 > see one with zero-suffix of length r
 > 21/27
 
-## 페이지 22
+### 페이지 22
 
 > Why It Works: More formally
 > • Now we show why Flajolet-Martin works
@@ -401,7 +409,7 @@ tags: [ 대학원 ]
 >
 > 22/27
 
-## 페이지 23
+### 페이지 23
 
 > Why It Works: More formally
 > • What is the probability that a given h(a) ends
@@ -418,7 +426,7 @@ tags: [ 대학원 ]
 >
 > 23/27
 
-## 페이지 24
+### 페이지 24
 
 > Why It Works: More formally
 > −r m − r 2r ( m 2− r ) − m 2− r
@@ -437,7 +445,7 @@ tags: [ 대학원 ]
 > • Thus, 2R will almost always be around m!
 > 24/27
 
-## 페이지 25
+### 페이지 25
 
 > Why It Doesn’t Work
 > • E[2R] is actually infinite
@@ -453,7 +461,7 @@ tags: [ 대학원 ]
 > ▪Then take the average of the medians
 > 25/27
 
-## 페이지 26
+### 페이지 26
 
 > Roadmap
 > • Problem: Filtering Data Streams
@@ -467,7 +475,7 @@ tags: [ 대학원 ]
 >
 > 26/48
 
-## 페이지 27
+### 페이지 27
 
 > Summary
 > • Problem 1. Filtering Data Streams
@@ -482,10 +490,3 @@ tags: [ 대학원 ]
 >
 >
 > 27/27
-
----
-
-## 학습 기록
-
-이번 장에서는 스트림 마이닝의 확장 주제를 공부하며, 지속적으로 변하는 데이터에서 질의와 요약을 유지하는 문제를 정리했다. 정확한 전체 저장 대신 제한된 공간으로 필요한 통계와 패턴을 추적하는 관점을 복습했다.
-

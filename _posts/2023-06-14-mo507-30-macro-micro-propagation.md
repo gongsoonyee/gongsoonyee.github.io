@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+매크로·마이크로 셀 환경의 전파 특성을 비교했다. 셀 크기와 주변 지형·건물, 이동 환경에 따라 전파 손실과 다중경로가 달라진다는 점을 메모했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 527페이지](/assets/images/course-mo507/MO507_chapter_30_page_527.png)
 
-## 페이지 524
+### 페이지 524
 > IV. Propagation Characteristics
 > Observed in Macro / Micro Cells
 >
@@ -30,7 +37,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 1
 
-## 페이지 525
+### 페이지 525
 > Direct Observation of Multipath at
 > the Mobile and at the Base Station
 >
@@ -44,7 +51,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 2
 
-## 페이지 526
+### 페이지 526
 > Angles of Arrival at a Street Level
 > - CW Measurement at 900 MHz in Tokyo using 22º spot beam antenna -
 > From base station
@@ -61,7 +68,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 3
 
-## 페이지 527
+### 페이지 527
 > Received Power Envelope P(t) for
 > Omnidirectional Subscriber Antennas
 > Paris, France Red Bank, NJ
@@ -77,7 +84,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 4
 
-## 페이지 528
+### 페이지 528
 > Delay Spread for Continuous Time Signals
 >
 > Mean Excess Delay
@@ -110,7 +117,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 5
 
-## 페이지 529
+### 페이지 529
 > CDF of tRMS for Outdoor Links
 > - Measured at 1800 MHz for many subscriber location in Sweden
 > - Signals received at base station by horizontal and vertical antennas for
@@ -132,7 +139,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 6
 
-## 페이지 530
+### 페이지 530
 > Greenstein Model of Measured DS in Urban and
 > Suburban Areas
 >
@@ -151,7 +158,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 7
 
-## 페이지 531
+### 페이지 531
 > Space-Time Rays Measured at Street Level
 > - 890 MHz Measurement in Paris -
 >
@@ -175,7 +182,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 8
 
-## 페이지 532
+### 페이지 532
 > Space-Time Rays at an Elevated Base Station
 > - 1800 MHz measurements in Aalborg, Denmark -
 >
@@ -199,7 +206,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 9
 
-## 페이지 533
+### 페이지 533
 > Delay Spread (DS) and Angle Spread (AS) for
 > Discrete Arrivals
 > From mth ray from the jth mobile
@@ -241,7 +248,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 10
 
-## 페이지 534
+### 페이지 534
 > Coordinate Invariant Method for
 > Computing AS
 >
@@ -273,7 +280,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 11
 
-## 페이지 535
+### 페이지 535
 > CDF of RMS Angle Spreads
 > - Measured at 1800 MHz for many subscriber locations in Sweden
 > - Signals received at base station by horizontal and vertical antennas for
@@ -298,7 +305,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 12
 
-## 페이지 536
+### 페이지 536
 > Ray Model for Street Level Mobiles
 > Rays arrive from all directions in the horizontal plane and up to 45º in the
 > vertical direction
@@ -316,7 +323,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 13
 
-## 페이지 537
+### 페이지 537
 > Ray Model of Received Voltage and Power
 > Complex received voltage envelope at position x along the street
 > V ( x )e jψ ( x ) = ∑ An e− jkLn e jφ n
@@ -335,7 +342,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 14
 
-## 페이지 538
+### 페이지 538
 > Ray Fields Are Locally Like Plane Waves
 >
 > νn
@@ -353,7 +360,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 15
 
-## 페이지 539
+### 페이지 539
 > Relation to Plane Wave Interference
 >
 > Phase variation for small displacement s about a location x,
@@ -370,7 +377,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 16
 
-## 페이지 540
+### 페이지 540
 > Small Area Average Power
 >
 > jψ ( x ) 2
@@ -404,7 +411,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 17
 
-## 페이지 541
+### 페이지 541
 > Summary of the Ray Model of Propagation
 >
 > • Propagation to or from the mobile can take place along
@@ -421,7 +428,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 18
 
-## 페이지 542
+### 페이지 542
 > Effects Caused by Multipath
 > for CW Excitation
 >
@@ -438,7 +445,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 19
 
-## 페이지 543
+### 페이지 543
 > Multipath Arrivals Set Up a Standing Wave
 > Pattern in Space
 >
@@ -447,7 +454,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 20
 
-## 페이지 544
+### 페이지 544
 > Interference Effects of Multiple Rays
 > 1
 >   2
@@ -467,7 +474,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 21
 
-## 페이지 545
+### 페이지 545
 > Received Signal as Omni Antenna Moves
 > Through Standing Wave Pattern
 >
@@ -486,7 +493,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 22
 
-## 페이지 546
+### 페이지 546
 > Rayleigh and Rician
 > Cumulative Distribution Function (CDF)
 > 1.0
@@ -515,7 +522,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 23
 
-## 페이지 547
+### 페이지 547
 > Complex Autocorrelation Function
 > Measures the degree to which the signal V ( x )e jψ ( x ) received at one antenna
 > is predicted by the signal V ( x − s)e jψ ( x − s) received at a second antenna
@@ -541,7 +548,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 24
 
-## 페이지 548
+### 페이지 548
 > Autocorrelation Function for Ray Fields
 > If the voltage is the sum of ray fields V ( x )e jψ ( x ) = ∑ An e− jkLn ( x )e jφ n
 > n
@@ -571,7 +578,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 25
 
-## 페이지 549
+### 페이지 549
 > C(s) Measured Street Level
 >
 > Measurements made at
@@ -596,7 +603,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 26
 
-## 페이지 550
+### 페이지 550
 > Correlation at Elevated Base Station
 > CR(s)
 > Ray theory for small θ M :
@@ -621,7 +628,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 27
 
-## 페이지 551
+### 페이지 551
 > Summary of Fading at Both Ends of Link for an
 > Elevated Base Station
 >
@@ -641,7 +648,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > λ/2 λ/2
 > 28
 
-## 페이지 552
+### 페이지 552
 > Measured Doppler Spread
 >
 >
@@ -656,7 +663,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 29
 
-## 페이지 553
+### 페이지 553
 > Frequency Fading Due to Multipath
 > (910 MHz in Toronto)
 >
@@ -681,7 +688,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 30
 
-## 페이지 554
+### 페이지 554
 > Slow Time Fading Measured by
 > a Stationary Subscriber (900 MHz)
 >
@@ -704,7 +711,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 31
 
-## 페이지 555
+### 페이지 555
 > Local Scattering Produces
 > Cross-Polarization
 >
@@ -723,7 +730,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 32
 
-## 페이지 556
+### 페이지 556
 > Cross Polarization Coupling Measured at Base
 > Stations in Sweden
 > Horizontal-to
@@ -753,7 +760,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 33
 
-## 페이지 557
+### 페이지 557
 > Cross Correlation of Complex and Real Signals
 >
 > Cross correlation of two complex functions with zero mean
@@ -777,7 +784,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > E {•} is the expectation value or average.
 > 34
 
-## 페이지 558
+### 페이지 558
 > Fast Fading Patterns of Horizontal and Vertical
 > Polarization Are Uncorrelated
 > Cross correlations of
@@ -800,7 +807,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 35
 
-## 페이지 559
+### 페이지 559
 > Summary of Multipath Effects
 >
 > • Multipath arrivals set up a standing wave pattern in space
@@ -818,7 +825,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 36
 
-## 페이지 560
+### 페이지 560
 > Statistical Properties of the
 > Shadow Fading
 >
@@ -834,7 +841,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 37
 
-## 페이지 561
+### 페이지 561
 > How to Find Shadow Fading From
 > Drive Test Measurements
 > • Drive tests conducted over many small areas of
@@ -851,7 +858,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 38
 
-## 페이지 562
+### 페이지 562
 > Separating Shadow Fading from Range
 > Dependence
 > Small area average power plotted versus logR
@@ -872,7 +879,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 39
 
-## 페이지 563
+### 페이지 563
 > CDF of Shadow Fading Measured Simultaneously
 > at Two Frequencies (955 MHz and 1845 MHz)
 > Fading distributions of small
@@ -896,7 +903,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 40
 
-## 페이지 564
+### 페이지 564
 > Interpreting the Shadow Fading Statistics
 >
 > (U − U ) dB
@@ -916,7 +923,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > Shadow loss has weak frequency dependence.
 > 41
 
-## 페이지 565
+### 페이지 565
 > Multiple Distance Scales of Signal Variation
 > Shadow Fading U k − U
 > Small Area Average
@@ -935,7 +942,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 42
 
-## 페이지 566
+### 페이지 566
 > Shadow Fading Statistics
 > • For many small areas (sectors) k = 1, 2, ... at the same
 > distance R from the base station
@@ -961,7 +968,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > π
 > 43
 
-## 페이지 567
+### 페이지 567
 > Autocorrelation of the Shadow Fading at
 > 900MHz
 >
@@ -979,7 +986,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 44
 
-## 페이지 568
+### 페이지 568
 > Cross Correlation of the Shadow Loss for Links
 > to Two Different Base Stations
 >
@@ -1003,7 +1010,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 45
 
-## 페이지 569
+### 페이지 569
 > Propagation Model for Shadow Fading
 > As the subscriber moves along street, the received signal passes over
 > buildings of different height, or misses the last row of buildings
@@ -1027,7 +1034,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 46
 
-## 페이지 570
+### 페이지 570
 > Summary of Shadow Fading Statistics
 >
 >
@@ -1045,7 +1052,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 47
 
-## 페이지 571
+### 페이지 571
 > Range Dependence of the Received Signal
 >
 >
@@ -1061,7 +1068,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 48
 
-## 페이지 572
+### 페이지 572
 > Range Dependence of Macrocells & Microcells
 >
 > • Early system using macrocells (R < 20 km)
@@ -1079,7 +1086,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 49
 
-## 페이지 573
+### 페이지 573
 > Scale of City Blocks Compare to Cell Size
 >
 >
@@ -1110,7 +1117,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > 0km 1 2 3 4
 > 50
 
-## 페이지 574
+### 페이지 574
 > Measurements of Propagation Characteristics in
 > Different Cities for High Base Station Antennas
 > • Field Strength and Its Variability in VHF and UHF
@@ -1121,7 +1128,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 51
 
-## 페이지 575
+### 페이지 575
 > Range Dependence Measured in Tokyo
 >
 >
@@ -1133,7 +1140,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 52
 
-## 페이지 576
+### 페이지 576
 > Range Dependence Measurements in
 > Philadelphia at 820 MHz
 >
@@ -1147,7 +1154,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 53
 
-## 페이지 577
+### 페이지 577
 > Range Dependence for Composite of Five Base
 > Station Sites in Philadelphia at 820 MHz
 >
@@ -1167,7 +1174,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 54
 
-## 페이지 578
+### 페이지 578
 > Definition of Path Loss and Path Gain
 > Power Received
 > PG ≡ Path Gain =
@@ -1188,7 +1195,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 55
 
-## 페이지 579
+### 페이지 579
 > Hata-Okumura Model for Median Path Loss
 >
 > • Urban area:
@@ -1209,7 +1216,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 56
 
-## 페이지 580
+### 페이지 580
 > Hata-Okumura Model (cont.)
 > • Urban area (cont.):
 > – For a small or medium-sized city:
@@ -1229,7 +1236,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 57
 
-## 페이지 581
+### 페이지 581
 > Range index of Hata-Okumura Model
 >
 > n = ( 44.9 - 6.55 loghb ) / 10
@@ -1250,7 +1257,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 58
 
-## 페이지 582
+### 페이지 582
 > Measurement of Path Loss for
 > Low Base Station Antennas of Microcells
 >
@@ -1259,7 +1266,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 59
 
-## 페이지 583
+### 페이지 583
 > Drive Routes for Microcell Measurements
 > in San Francisco
 >
@@ -1274,7 +1281,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 60
 
-## 페이지 584
+### 페이지 584
 > Mission District of San Francisco
 >
 >
@@ -1282,7 +1289,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 61
 
-## 페이지 585
+### 페이지 585
 > Drive Routes In the Mission District
 >
 >
@@ -1290,7 +1297,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 62
 
-## 페이지 586
+### 페이지 586
 > Received Signal on LOS Route in Mission
 > f = 1937 MHz, hBS= 3.2 m, hm = 1.6 m
 >
@@ -1301,7 +1308,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 63
 
-## 페이지 587
+### 페이지 587
 > Received Signal on Staircase Route in
 > the Sunset District vs. Distance Traveled
 > f = 1937 MHz, hBS= 8.7 m, hm = 1.6 m
@@ -1312,7 +1319,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > Telesis Technology Laboratories, Experimental License Progress Report to the FCC, August, 1991.
 > 64
 
-## 페이지 588
+### 페이지 588
 > Regression Fit to Received Signal Versus R
 > on Staircase Route in Sunset District
 >
@@ -1322,7 +1329,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > Telesis Technology Laboratories, Experimental License Progress Report to the FCC, August, 1991.
 > 65
 
-## 페이지 589
+### 페이지 589
 > Received Signal on Zig-Zag Route in
 > the Sunset District vs. Distance Traveled
 > f = 1937 MHz, hBS= 8.7 m, hm = 1.6 m
@@ -1333,7 +1340,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > Telesis Technology Laboratories, Experimental License Progress Report to the FCC, August, 1991.
 > 66
 
-## 페이지 590
+### 페이지 590
 > Regression Fit to Received Signal Versus R on the
 > Transverse Portions of the Zig-Zag Route
 >
@@ -1343,7 +1350,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > Telesis Technology Laboratories, Experimental License Progress Report to the FCC, August, 1991.
 > 67
 
-## 페이지 591
+### 페이지 591
 > Regression Fit to Received Signal Versus R
 > on the Lateral Portions of the Zig-Zag Route
 >
@@ -1354,7 +1361,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 68
 
-## 페이지 592
+### 페이지 592
 > Comparison of Regression Fits on
 > Different Paths in Sunset
 >
@@ -1365,7 +1372,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > Suburban Environments,” IEEE Trans. Veh. Tech., vol. 43, no. 3, pp. 743-752, 1994.
 > 69
 
-## 페이지 593
+### 페이지 593
 > Har-Xia-Bertoni Model for
 > Low Base Station Antennas
 > • Expressions fit to regression lines for:
@@ -1383,7 +1390,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 70
 
-## 페이지 594
+### 페이지 594
 > Har-Xia-Bertoni Model for LOS Paths
 > f G = frequency in GHz
 > Rk = distance in km
@@ -1403,7 +1410,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 71
 
-## 페이지 595
+### 페이지 595
 > Har-Xia-Bertoni Model for Obscured Paths in
 > Residential Environments
 > f G = frequency in GHz
@@ -1420,7 +1427,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > + [29.18 − 6.70 sgn (∆h )log(1 + ∆h )]log Rk
 > 72
 
-## 페이지 596
+### 페이지 596
 > Har-Xia-Bertoni Model for Obscured Paths
 > in High Rise Environments
 > fG = frequency in GHz
@@ -1439,7 +1446,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 > 73
 
-## 페이지 597
+### 페이지 597
 > Comparison of Hata and Har Models
 > For base station antenna heights outside measurement
 > limits of both models
@@ -1459,7 +1466,7 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 > Two models go into each other for middle height base station antennas
 > 74
 
-## 페이지 598
+### 페이지 598
 > Summary of Range Dependence
 >
 > • Range dependence over large distances takes the form
@@ -1475,10 +1482,3 @@ image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 >
 >
 > 75
-
----
-
-## 학습 기록
-
-이번 장에서는 매크로·마이크로 셀 환경의 전파 특성을 비교했다. 셀 크기와 주변 지형·건물, 이동 환경에 따라 전파 손실과 다중경로가 달라진다는 점을 메모했다.
-

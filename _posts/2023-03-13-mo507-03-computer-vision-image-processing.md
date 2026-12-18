@@ -12,18 +12,25 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+컴퓨터 비전과 이미지 처리의 기본 흐름을 교통 문제에 연결해 공부했다. 영상에서 필요한 특징을 추출하고 객체나 상황을 인식하는 과정이 교통 모니터링과 자동화의 기반임을 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 54페이지](/assets/images/course-mo507/MO507_chapter_03_page_054.png)
 
-## 페이지 53
+### 페이지 53
 > Intelligent Transportation System (ITS) -
 > Overview
 >
 >
 > Overview of Computer Vision
 
-## 페이지 54
+### 페이지 54
 > What is Computer Vision?
 > • Deals with the development of the theoretical and
 > algorithmic basis by which useful information
@@ -31,13 +38,13 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 > and analyzed from a single or multiple o 2D
 > images of the world.
 
-## 페이지 55
+### 페이지 55
 > Computer Vision, Also Known As ...
 > • Image Analysis
 > • Scene Analysis
 > • Image Understanding
 
-## 페이지 56
+### 페이지 56
 > Some Related Disciplines
 > • Image Processing
 > • Computer Graphics
@@ -45,7 +52,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 > • Robotics
 > • Artificial Intelligence
 
-## 페이지 57
+### 페이지 57
 > Image Processing
 >
 >
@@ -53,23 +60,23 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > • Image Enhancement
 
-## 페이지 58
+### 페이지 58
 > Image Processing (cont’d)
 > • Image Restoration(e.g., correcting out-focus
 > images)
 
-## 페이지 59
+### 페이지 59
 > Image Processing (cont’d)
 > • Image Compression
 
-## 페이지 60
+### 페이지 60
 > Computer Graphics
 > • Geometric modeling
 
-## 페이지 61
+### 페이지 61
 > Computer Vision
 
-## 페이지 62
+### 페이지 62
 > Robotic Vision
 > • Application of computer vision in
 > robotics.
@@ -77,7 +84,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 > – Autonomous robot navigation
 > – Inspection and assembly
 
-## 페이지 63
+### 페이지 63
 > Pattern Recognition
 > • Has a very long history (research work in this field
 > started in the 60s).
@@ -90,7 +97,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 > • Many pattern recognition principles are used
 > extensively in computer vision.
 
-## 페이지 64
+### 페이지 64
 > Artificial Intelligence
 > • Concerned with designing systems that are intelligent
 > and with studying computational aspects of
@@ -103,7 +110,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 > • Computer vision is considered a sub-field of artificial
 > intelligence.
 
-## 페이지 65
+### 페이지 65
 > Why is Computer Vision
 > Difficult?
 > • It is a many-to-one mapping
@@ -118,7 +125,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 > • It is computationally intensive
 > • We do not understand the recognition
 
-## 페이지 66
+### 페이지 66
 > Practical Considerations
 >
 > • Impose constraints to recover the scene
@@ -132,59 +139,59 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 > – Is the solution robust?
 > • Industrial computer vision systems work very well
 
-## 페이지 67
+### 페이지 67
 > An Industrial Computer Vision System
 
-## 페이지 68
+### 페이지 68
 > The Three Processing Levels
 >
 > • Low-level processing
 > – Standard procedures are applied to improve image quality
 > – Procedures are required to have no intelligent capabilities.
 
-## 페이지 69
+### 페이지 69
 > The Three Processing Levels (cont’d)
 >
 > • Intermediate-level processing
 > – Extract and characterize components in the image
 > – Some intelligent capabilities are required.
 
-## 페이지 70
+### 페이지 70
 > The Three Processing Levels (cont’d)
 >
 > • High-level processing
 > – Recognition and interpretation.
 > – Procedures require high intelligent capabilities.
 
-## 페이지 71
+### 페이지 71
 > Recognition Cues
 > Scene interpretation, even of complex, cluttered scenes is a
 > straightforward task for humans.
 
-## 페이지 72
+### 페이지 72
 > Recognition Cues (cont’d)
 > How are we able to discern reality and an image of reality?
 > What clues are present in the image?
 > What knowledge do we use to process this image?
 
-## 페이지 73
+### 페이지 73
 > The role of color
 > What is this object?
 > Does color play a role in recognition?
 > Might this be easier to recognize from a different view?
 
-## 페이지 74
+### 페이지 74
 > The role of texture
 > • Characteristic image texture can help us readily
 > recognize objects.
 
-## 페이지 75
+### 페이지 75
 > The role of shape
 
-## 페이지 76
+### 페이지 76
 > The role of grouping
 
-## 페이지 77
+### 페이지 77
 > Mathematics in Computer
 > Vision
 > • In the early days of computer vision, vision systems
@@ -201,7 +208,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 > – Optimization Theory
 > – Control Theory
 
-## 페이지 78
+### 페이지 78
 > Computer Vision Applications
 > • Industrial inspection/quality control
 > • Surveillance and security
@@ -212,26 +219,26 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 > • Autonomous vehicles
 > • Virtual reality and much more …...
 
-## 페이지 79
+### 페이지 79
 > Visual Inspection
 
-## 페이지 80
+### 페이지 80
 > Character Recognition
 
-## 페이지 81
+### 페이지 81
 > Document Handling
 
-## 페이지 82
+### 페이지 82
 > Signature Verification
 
-## 페이지 83
+### 페이지 83
 > Biometrics
 
-## 페이지 84
+### 페이지 84
 > Fingerprint Verification /
 > Identification
 
-## 페이지 85
+### 페이지 85
 > Fingerprint Identification Research
 > at UNR
 > Minutiae Matching
@@ -241,10 +248,10 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > Delaunay Triangulation
 
-## 페이지 86
+### 페이지 86
 > Object Recognition
 
-## 페이지 87
+### 페이지 87
 > Object Recognition Research
 > at UNR
 > reference view 1 reference view 2
@@ -254,78 +261,78 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > novel view recognized
 
-## 페이지 88
+### 페이지 88
 > Indexing into Databases
 > • Shape content
 
-## 페이지 89
+### 페이지 89
 > Indexing into Databases
 > (cont’d)
 > • Color, texture
 
-## 페이지 90
+### 페이지 90
 > Target Recognition
 > • Department of Defense (Army, Airforce,
 > Navy)
 
-## 페이지 91
+### 페이지 91
 > Interpretation of Aerial
 > Photography
 > Interpretation of aerial photography is a problem domain in both
 > computer vision and photogrammetry.
 
-## 페이지 92
+### 페이지 92
 > Autonomous Vehicles
 > • Land, Underwater, Space
 
-## 페이지 93
+### 페이지 93
 > Traffic Monitoring
 
-## 페이지 94
+### 페이지 94
 > Face Detection
 
-## 페이지 95
+### 페이지 95
 > Face Recognition
 
-## 페이지 96
+### 페이지 96
 > Face Detection/Recognition
 > Research at UNR
 
-## 페이지 97
+### 페이지 97
 > Facial Expression Recognition
 
-## 페이지 98
+### 페이지 98
 > Hand Gesture Recognition
 > • Smart Human-Computer User
 > Interfaces
 > • Sign Language Recognition
 
-## 페이지 99
+### 페이지 99
 > Human Activity Recognition
 
-## 페이지 100
+### 페이지 100
 > Medical Applications
 > • skin cancer breast cancer
 
-## 페이지 101
+### 페이지 101
 > Astronomy Applications
 > Research at UNR
 > • Identify radio galaxies having a special morphology
 > called “bent-double” (in collaboration with Lawrence
 > Livermore National Laboratory)
 
-## 페이지 102
+### 페이지 102
 > Morphing
 
-## 페이지 103
+### 페이지 103
 > Inserting Artificial Objects into a
 > Scene
 
-## 페이지 104
+### 페이지 104
 > Intelligent Transportation
 > Systems – Overview II
 
-## 페이지 105
+### 페이지 105
 > Digital Image Acquisition
 > Sensor array
 >
@@ -344,7 +351,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > www.ece.lsu.edu/gunturk/EE7730/L1.ppt, 2~28pages 2
 
-## 페이지 106
+### 페이지 106
 > Digital Image Acquisition
 >
 > Two types of quantization:
@@ -360,7 +367,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > Bahadir K. Gunturk 3
 
-## 페이지 107
+### 페이지 107
 > Digital Image Acquisition
 > • 256x256 - Found on very cheap
 > cameras, this resolution is so low that
@@ -393,7 +400,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 4
 
-## 페이지 108
+### 페이지 108
 > Matrix Representation of Images
 > • A digital image can be written as a matrix
 >
@@ -416,7 +423,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 5
 
-## 페이지 109
+### 페이지 109
 > Image Resolution
 >
 >
@@ -424,7 +431,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 6
 
-## 페이지 110
+### 페이지 110
 > Bit Depth – Grayscale Resolution
 >
 >
@@ -438,7 +445,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 7
 
-## 페이지 111
+### 페이지 111
 > Bit Depth – Grayscale Resolution
 >
 >
@@ -452,7 +459,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 8
 
-## 페이지 112
+### 페이지 112
 > Digital Color Images
 > • xR [n1 , n2 ]
 > xG [n1 , n2 ]
@@ -463,7 +470,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 9
 
-## 페이지 113
+### 페이지 113
 > Video
 > • x[n1 , n2 , n3 ]
 > n1 = vertical position
@@ -476,7 +483,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 10
 
-## 페이지 114
+### 페이지 114
 > Why do we process images?
 > • To facilitate their storage and transmission
 > • To prepare them for display or printing
@@ -490,7 +497,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 11
 
-## 페이지 115
+### 페이지 115
 > Image Processing Example
 > • Image Restoration
 >
@@ -504,7 +511,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 12
 
-## 페이지 116
+### 페이지 116
 > Image Processing Example
 > • Noise Removal
 >
@@ -517,7 +524,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 13
 
-## 페이지 117
+### 페이지 117
 > Image Processing Example
 > • Image Enhancement
 >
@@ -530,7 +537,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 14
 
-## 페이지 118
+### 페이지 118
 > Image Processing Example
 > • Artifact Reduction in Digital Cameras
 >
@@ -541,7 +548,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 15
 
-## 페이지 119
+### 페이지 119
 > Image Processing Example
 > • Image Compression
 >
@@ -555,7 +562,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 16
 
-## 페이지 120
+### 페이지 120
 > Image Processing Example
 > • Object Segmentation
 >
@@ -568,7 +575,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 17
 
-## 페이지 121
+### 페이지 121
 > Image Processing Example
 > • Resolution Enhancement
 >
@@ -577,7 +584,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 18
 
-## 페이지 122
+### 페이지 122
 > Image Processing Example
 > • Watermarking
 >
@@ -597,7 +604,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 19
 
-## 페이지 123
+### 페이지 123
 > Image Processing Example
 > • Face Recognition
 >
@@ -614,7 +621,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 20
 
-## 페이지 124
+### 페이지 124
 > Image Processing Example
 >  Fingerprint Matching
 >
@@ -623,7 +630,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 21
 
-## 페이지 125
+### 페이지 125
 > Image Processing Example
 >  Segmentation
 >
@@ -632,7 +639,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 22
 
-## 페이지 126
+### 페이지 126
 > Image Processing Example
 >  Texture Analysis and Synthesis
 >
@@ -646,7 +653,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 23
 
-## 페이지 127
+### 페이지 127
 > Image Processing Example
 > • Face detection and tracking
 >
@@ -660,7 +667,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 24
 
-## 페이지 128
+### 페이지 128
 > Image Processing Example
 >  Face Tracking
 >
@@ -669,7 +676,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 25
 
-## 페이지 129
+### 페이지 129
 > Image Processing Example
 >  Object Tracking
 >
@@ -678,7 +685,7 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 > 26
 
-## 페이지 130
+### 페이지 130
 > Image Processing Example
 >  Visually Guided Surgery
 >
@@ -686,10 +693,3 @@ image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 >
 >
 > 27
-
----
-
-## 학습 기록
-
-이번 장에서는 컴퓨터 비전과 이미지 처리의 기본 흐름을 교통 문제에 연결해 공부했다. 영상에서 필요한 특징을 추출하고 객체나 상황을 인식하는 과정이 교통 모니터링과 자동화의 기반임을 정리했다.
-

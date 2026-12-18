@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+교통 인프라 시스템의 범위와 구성 요소를 큰 그림으로 살펴봤다. 교통수단과 기반시설, 운영이 서로 맞물려 이동 서비스를 만든다는 관점으로 과목의 출발점을 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 2페이지](/assets/images/course-mo507/MO507_chapter_01_page_002.png)
 
-## 페이지 1
+### 페이지 1
 > GT507
 > Transportation Infrastructure Systems
 > Overview
@@ -30,13 +37,13 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 > are adopted from external
 > sources
 
-## 페이지 2
+### 페이지 2
 > Future Intelligent Transportation System (ITS)
 > -Traditional Transportation System : Vehicle operation w/o any assistance from GPS,
 > internet, adjacent vehicles, or others
 > -(C-)ITS : Vehicle operation w/ assistance(s) from GPS, internet, adjacent vehicles, or others
 
-## 페이지 3
+### 페이지 3
 > Definitions…
 > Vehicle : A mobile machine that transports passengers or goods
 >
@@ -49,10 +56,10 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 > transportation of goods and persons from
 > one place to another.
 
-## 페이지 4
+### 페이지 4
 > Roadway Vehicle – Passenger Car
 
-## 페이지 5
+### 페이지 5
 > Structure of Passenger Car
 >
 >
@@ -60,7 +67,7 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 >
 > Powertrain = Engine + Transmission (+ Drive Shafts + Differentials + Drive Wheels)
 
-## 페이지 6
+### 페이지 6
 > Other Roadway Vehicles
 >
 >
@@ -73,14 +80,14 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 >
 > Bus
 
-## 페이지 7
+### 페이지 7
 > Locomotive Structure
 >
 > -Train vs. Locomotive
 > -Steam Locomotive, Diesel Locomotive, Electric Locomotive (KTX)
 > -Electric Locomotive
 
-## 페이지 8
+### 페이지 8
 > Major Transportation Systems
 > • Highways
 > • Railroads
@@ -89,7 +96,7 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 > • Pipeline
 > • Conveyor
 
-## 페이지 9
+### 페이지 9
 > Mobility & Accessibility
 > • Mobility refers to the ability to move between
 > different activity sites
@@ -102,7 +109,7 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 > then it provides very high accessibility
 > • Mobility and accessibility are inversely related.
 
-## 페이지 10
+### 페이지 10
 > Functional Classification of
 > Highway Systems
 > • Primary System
@@ -115,7 +122,7 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 > – Other district Roads
 > – Village Roads
 
-## 페이지 11
+### 페이지 11
 > Mobility & Accessibility
 >
 > Expressways
@@ -137,7 +144,7 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 >
 > Accessibility
 
-## 페이지 12
+### 페이지 12
 > Functional Classification of
 > Railroad Systems
 >
@@ -157,7 +164,7 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 >
 > * Korea : KTX and others(새마을/무궁화/?)
 
-## 페이지 13
+### 페이지 13
 > Mobility & Accessibility
 >
 > Eurocity
@@ -178,7 +185,7 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 >
 > Accessibility
 
-## 페이지 14
+### 페이지 14
 > Railroad Station for Railroad
 >
 >
@@ -186,13 +193,13 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 > -Railroad switching
 > -Signaling system
 
-## 페이지 15
+### 페이지 15
 > Railroad
 
-## 페이지 16
+### 페이지 16
 > Railroad and Power Supply System
 
-## 페이지 17
+### 페이지 17
 > Railroad and Power Supply System
 >
 >
@@ -210,7 +217,7 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 >
 > Shaped Magnetic Field In Resonance (SMFIR)
 
-## 페이지 18
+### 페이지 18
 > Railroad for Express Trains
 >
 >
@@ -223,7 +230,7 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 >
 > HEMU-400x
 
-## 페이지 19
+### 페이지 19
 > Track Inspection Car
 >
 >
@@ -236,7 +243,7 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 > examining rail tracks for flaws that could
 > lead to catastrophic failures
 
-## 페이지 20
+### 페이지 20
 > AIRPORT for Airways
 >
 > Airport
@@ -245,14 +252,14 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 > and blimps take off and land.
 > -place where aircraft may also be stored or maintained.
 
-## 페이지 21
+### 페이지 21
 > TOP 10 AIRPORTS IN THE WORLD FOR 2008 (BEST AIRPORTS
 > IN THE WORLD)
 > Skytrax
 >
 > 1.Hong Kong International Airport
 
-## 페이지 22
+### 페이지 22
 > 2.Singapore Changi Airport
 > 3.Incheon International Airport, Seoul, South Korea
 > 4.Kuala Lumpur KLIA
@@ -263,10 +270,3 @@ image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 > 9.Helsinki-Vantaa Airport, Finland
 > 10.Cape Town International Airport, South Africa
 > -by World Airport Survey
-
----
-
-## 학습 기록
-
-이번 장에서는 교통 인프라 시스템의 범위와 구성 요소를 큰 그림으로 살펴봤다. 교통수단과 기반시설, 운영이 서로 맞물려 이동 서비스를 만든다는 관점으로 과목의 출발점을 정리했다.
-

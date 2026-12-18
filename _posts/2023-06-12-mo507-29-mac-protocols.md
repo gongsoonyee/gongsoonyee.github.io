@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+여러 사용자가 하나의 통신 매체를 공유할 때 접근을 조정하는 MAC 프로토콜을 공부했다. 충돌과 대기, 자원 배분 문제를 줄이면서 매체를 효율적으로 쓰는 설계가 핵심이라고 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 474페이지](/assets/images/course-mo507/MO507_chapter_29_page_474.png)
 
-## 페이지 473
+### 페이지 473
 > MAC Protocols
 >
 >
@@ -24,7 +31,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 1
 
-## 페이지 474
+### 페이지 474
 > Multiple Access or Medium Access Control (MAC)
 > protocols
 > • Single shared broadcast channel; collision
@@ -41,7 +48,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 2
 
-## 페이지 475
+### 페이지 475
 > Channel Partitioning MAC protocols
 >
 > TDMA: time division multiple access
@@ -61,7 +68,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 3
 
-## 페이지 476
+### 페이지 476
 > Random Access Protocols
 > Listen before transmit
 > • When node has packet to send
@@ -81,7 +88,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > – CSMA, CSMA/CA, CSMA/CD
 > 4
 
-## 페이지 477
+### 페이지 477
 > Hidden and Exposed Terminals
 > • Hidden terminals
 > – A sends to B, C cannot receive A
@@ -103,7 +110,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 5
 
-## 페이지 478
+### 페이지 478
 > 802.11 DCF Operation
 > Use special signaling packets
 >
@@ -124,7 +131,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 6
 
-## 페이지 479
+### 페이지 479
 > Comparison
 > Channel partitioning MAC protocols:
 > – share channel efficiently and fairly at high load
@@ -141,7 +148,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 7
 
-## 페이지 480
+### 페이지 480
 > MAC Requirements in Sensor Networks
 >
 > • Important requirements of MAC prot
@@ -157,7 +164,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 8
 
-## 페이지 481
+### 페이지 481
 > Energy Efficient Operation
 > End user
 > Event
@@ -177,7 +184,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > Radio off
 > 9
 
-## 페이지 482
+### 페이지 482
 > Time Uncertainty Problem
 > • Scenario: A and B need to communicate
 > Packet ready
@@ -199,7 +206,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 10
 
-## 페이지 483
+### 페이지 483
 > S-MAC Design Overview
 > • Tradeoffs
 > Latency
@@ -214,7 +221,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 11
 
-## 페이지 484
+### 페이지 484
 > Coordinated Sleeping
 > • Nodes coordinate on sleep schedules
 > – Nodes periodically broadcast schedules
@@ -230,7 +237,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >  Not network-wide, just within the neighborhood!
 > 12
 
-## 페이지 485
+### 페이지 485
 > Collision / Overhearing Avoidance
 >
 > • Adopt IEEE 802.11
@@ -248,7 +255,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 13
 
-## 페이지 486
+### 페이지 486
 > Example
 >
 >
@@ -256,7 +263,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 14
 
-## 페이지 487
+### 페이지 487
 > Message Passing
 > • How to efficiently transmit a long message?
 > • Single packet vs. fragmentations
@@ -273,7 +280,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 15
 
-## 페이지 488
+### 페이지 488
 > Evaluation
 > Wins:
 > • Periodically sleep reduced energy consumption in idle
@@ -294,7 +301,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 16
 
-## 페이지 489
+### 페이지 489
 > B-MAC Design Overview
 > • Develop a very simple MAC protocol that can
 > be configured by the applications at runtime.
@@ -311,7 +318,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 17
 
-## 페이지 490
+### 페이지 490
 > Clear Channel Assessment
 > • Find out whether the channel is idle
 > – If too pessimistic: waste bandwidth
@@ -330,7 +337,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > a single sample is taken
 > 18
 
-## 페이지 491
+### 페이지 491
 > Low Power Listening: Preamble Sampling
 > Packet ready
 > @ Tx Rx ready
@@ -353,7 +360,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 19
 
-## 페이지 492
+### 페이지 492
 > Evaluation
 > Wins:
 > • No control packets overhead.
@@ -375,7 +382,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 20
 
-## 페이지 493
+### 페이지 493
 > Wakeup Frames: STEM Packet ready
 > @ Tx Rx ready
 >
@@ -397,7 +404,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 21
 
-## 페이지 494
+### 페이지 494
 > Hybrid MAC: Predictive Duty-cycle
 > Framework Packet ready
 > @ Tx
@@ -421,7 +428,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 22
 
-## 페이지 495
+### 페이지 495
 > Uncertainty-driven Duty Cycling
 > RATS + MAC
 > BMAC → UBMAC
@@ -448,7 +455,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > above
 > 23
 
-## 페이지 496
+### 페이지 496
 > Experiment in TinyOS
 > • Set-up
 > – Multiple motes, 1 parent and rest are designated as child nodes.
@@ -470,7 +477,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 24
 
-## 페이지 497
+### 페이지 497
 > Evaluation
 > Wins:
 > • Flexibility is the key!
@@ -492,7 +499,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 25
 
-## 페이지 498
+### 페이지 498
 > IEEE 802.15.4
 > Wireless MAC and PHY layer specifications for Low-rate Wireless
 > Personal Area Networks (LR-WPANs)
@@ -524,7 +531,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 26
 
-## 페이지 499
+### 페이지 499
 > 802.15.4 MAC
 >  Desired features
 >  Extremely low power consumption
@@ -545,7 +552,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 27
 
-## 페이지 500
+### 페이지 500
 > Combined topologies
 >
 >
@@ -553,7 +560,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 28
 
-## 페이지 501
+### 페이지 501
 > IEEE 802.15.4 superframe structure
 >
 >
@@ -561,7 +568,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 29
 
-## 페이지 502
+### 페이지 502
 > Conclusion
 > • One-fit-all solution for MAC protocols does not exist.
 >
@@ -584,7 +591,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > 30
 
-## 페이지 503
+### 페이지 503
 > Medium Access Control for
 > Transportation Systems
 >
@@ -592,10 +599,10 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 
 > Some slides are adopted.
 
-## 페이지 504
+### 페이지 504
 > Wireless LAN for Railroad
 
-## 페이지 505
+### 페이지 505
 > Wireless LAN for Railroad
 >
 >
@@ -604,7 +611,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > S1 SN
 > S2 S3
 
-## 페이지 506
+### 페이지 506
 > Flat Architecture vs. Hierarchical
 > Architecture
 >
@@ -629,7 +636,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > sensors
 
-## 페이지 507
+### 페이지 507
 > Safe Train Operation and Sensors
 >
 >
@@ -639,7 +646,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > detection of curved rail segment could help avoid derailing accident
 > (courtesy of Google.com).
 
-## 페이지 508
+### 페이지 508
 > Medium Access Control
 > • Shared media basis for broadcast networks
 > – Inexpensive: radio over air; copper or coaxial cable
@@ -658,7 +665,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > M 5
 > …
 
-## 페이지 509
+### 페이지 509
 > Types of Medium sharing
 >
 > Medium sharing techniques
@@ -671,7 +678,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > Scheduling Random access
 
-## 페이지 510
+### 페이지 510
 > Static Channelization
 >
 > Satellite Channel
@@ -680,7 +687,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > uplink fin downlink fout
 
-## 페이지 511
+### 페이지 511
 > Channelization Scheme
 > • Channelization
 > – Semi-static bandwidth allocation of portion
@@ -692,7 +699,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > – Cellular telephone networks
 > – Terrestrial & satellite broadcast radio & TV
 
-## 페이지 512
+### 페이지 512
 > Why Non-Channelization?
 > • Inflexible in allocation of bandwidth to users with
 > different requirements
@@ -739,7 +746,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > ρ
 
-## 페이지 513
+### 페이지 513
 > Scheduling
 >
 >
@@ -758,7 +765,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > Stations
 
-## 페이지 514
+### 페이지 514
 > Scheduling : Reservation
 > • Centralized systems: A central controller accepts requests
 > from stations and issues grants to transmit
@@ -773,7 +780,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > Central
 > Controller
 
-## 페이지 515
+### 페이지 515
 > Example : Reservation
 >  Initially stations 3 & 5 have reservations to transmit frames
 >
@@ -790,7 +797,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > r 3 5 r 3 5 r 3 5 8 r 3 5 8 r 3
 > t
 
-## 페이지 516
+### 페이지 516
 > Scheduling : Polling
 > • Centralized polling systems: A central controller
 > transmits polling messages to stations according to a
@@ -803,7 +810,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > Central
 > Controller
 
-## 페이지 517
+### 페이지 517
 > Polling System Options
 > • Service Limits: How much is a station
 > allowed to transmit per poll?
@@ -818,7 +825,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > – Issue polls for stations with message of
 > priority k or higher
 
-## 페이지 518
+### 페이지 518
 > Random Access
 > Multitapped Bus
 >
@@ -832,13 +839,13 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 >
 > Transmissions can occur; need retransmission strategy
 
-## 페이지 519
+### 페이지 519
 > Wireless LAN
 > AdHoc: station-to-station
 > Infrastructure: stations to base station
 > Random access & polling
 
-## 페이지 520
+### 페이지 520
 > What is a LAN?
 > Local area means:
 > • Private ownership
@@ -853,7 +860,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > – Broadcast all messages to all machines in the LAN
 > • Need a medium access control protocol
 
-## 페이지 521
+### 페이지 521
 > Typical LAN Structure
 >  Transmission
 > Medium
@@ -870,7 +877,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > ROM
 > RAM
 
-## 페이지 522
+### 페이지 522
 > Medium Access Control Sublayer
 >
 > • In IEEE 802.1, Data Link Layer divided
@@ -883,7 +890,7 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > 2. Logical Link Control Sublayer
 > – Between Network layer & MAC sublayer
 
-## 페이지 523
+### 페이지 523
 > MAC Sub-layer
 > IEEE 802 OSI
 >
@@ -906,10 +913,3 @@ image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 > Physical Various physical layers
 > layer
 > layer
-
----
-
-## 학습 기록
-
-이번 장에서는 여러 사용자가 하나의 통신 매체를 공유할 때 접근을 조정하는 MAC 프로토콜을 공부했다. 충돌과 대기, 자원 배분 문제를 줄이면서 매체를 효율적으로 쓰는 설계가 핵심이라고 정리했다.
-

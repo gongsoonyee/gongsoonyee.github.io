@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_12_page_277.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+도시철도를 지자체가 추진하는 절차와 기본계획·노선별 설계 과정을 공부했다. 광역철도와 비교해 사업 주체와 행정 절차가 어떻게 달라지는지 중심으로 살펴봤다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 277페이지](/assets/images/course-mo507/MO507_chapter_12_page_277.png)
 
-## 페이지 276
+### 페이지 276
 > 6. 도시철도 건설절차
 >
 > 도시철도는 지자체가 주체가 되어 건설하며 절차는 아래와 같음
@@ -42,7 +49,7 @@ image: assets/images/course-mo507/MO507_chapter_12_page_277.png
 >
 > 32
 
-## 페이지 277
+### 페이지 277
 > 6. 도시철도 건설절차
 >
 >
@@ -69,7 +76,7 @@ image: assets/images/course-mo507/MO507_chapter_12_page_277.png
 >
 > 33
 
-## 페이지 278
+### 페이지 278
 > 6. 도시철도 건설절차
 >
 > 도시철도망구축계획 확정 및 고시(국토해양부)
@@ -94,7 +101,7 @@ image: assets/images/course-mo507/MO507_chapter_12_page_277.png
 >
 > 34
 
-## 페이지 279
+### 페이지 279
 > 6. 도시철도 건설절차
 >
 > 예비타당성조사 대상사업 선정(기획재정부)
@@ -123,7 +130,7 @@ image: assets/images/course-mo507/MO507_chapter_12_page_277.png
 >
 > 35
 
-## 페이지 280
+### 페이지 280
 > 6. 도시철도 건설절차
 >
 >
@@ -154,7 +161,7 @@ image: assets/images/course-mo507/MO507_chapter_12_page_277.png
 >
 > 36
 
-## 페이지 281
+### 페이지 281
 > 6. 도시철도 건설절차
 >
 > 본 타당성평가 및 노선별 도시철도 기본계획 수립
@@ -179,7 +186,7 @@ image: assets/images/course-mo507/MO507_chapter_12_page_277.png
 >
 > 37
 
-## 페이지 282
+### 페이지 282
 > 6. 도시철도 건설절차
 >
 >
@@ -203,7 +210,7 @@ image: assets/images/course-mo507/MO507_chapter_12_page_277.png
 >
 > 38
 
-## 페이지 283
+### 페이지 283
 > 6. 도시철도 건설절차
 >
 >
@@ -229,7 +236,7 @@ image: assets/images/course-mo507/MO507_chapter_12_page_277.png
 >
 > 39
 
-## 페이지 284
+### 페이지 284
 > 6. 도시철도 건설절차
 >
 > 사업계획 승인(국토교통부)
@@ -257,10 +264,3 @@ image: assets/images/course-mo507/MO507_chapter_12_page_277.png
 >
 >
 > 40
-
----
-
-## 학습 기록
-
-이번 장에서는 도시철도를 지자체가 추진하는 절차와 기본계획·노선별 설계 과정을 공부했다. 광역철도와 비교해 사업 주체와 행정 절차가 어떻게 달라지는지 중심으로 살펴봤다.
-

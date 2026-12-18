@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+ITS를 위한 센서와 감지 인프라를 살펴봤다. 어떤 데이터를 어디서 수집하고 통신망을 통해 어떻게 전달하는지가 이후 교통 정보와 제어의 품질을 좌우한다는 점을 공부했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 143페이지](/assets/images/course-mo507/MO507_chapter_04_page_143.png)
 
-## 페이지 131
+### 페이지 131
 > Intelligent Transportation
 > Systems –Sensing Infrastructure
 >
@@ -26,7 +33,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > CEE 320
 > Steve Muench
 
-## 페이지 132
+### 페이지 132
 > Outline
 >
 > 1. What are traffic detectors?
@@ -35,19 +42,19 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > 3. Detector types
 > 4. Use Example
 
-## 페이지 133
+### 페이지 133
 > What Are Traffic Detectors?
 
-## 페이지 134
+### 페이지 134
 > Traffic Detection Systems Structure
 >
 >
 > Detector Processor/Controller Storage
 
-## 페이지 135
+### 페이지 135
 > Why Is Traffic Detection Important?
 
-## 페이지 136
+### 페이지 136
 > Why Is Traffic Detection Important?
 >
 >
@@ -55,7 +62,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > Freeway Monitoring
 
-## 페이지 137
+### 페이지 137
 > Why Is Traffic Detection Important?
 >
 >
@@ -63,7 +70,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > Actuated Signal Control
 
-## 페이지 138
+### 페이지 138
 > Why Is Traffic Detection Important?
 >
 >
@@ -71,7 +78,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > Ramp Meter Control
 
-## 페이지 139
+### 페이지 139
 > Why Is Traffic Detection Important?
 >
 >
@@ -79,7 +86,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > Road Discipline Enforcement
 
-## 페이지 140
+### 페이지 140
 > Why Is Traffic Detection Important?
 >
 >
@@ -87,7 +94,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > Dynamic Traffic Assignment
 
-## 페이지 141
+### 페이지 141
 > Why Is Traffic Detection Important?
 >
 > ! !
@@ -105,7 +112,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > Quality Data
 
-## 페이지 142
+### 페이지 142
 > Traffic Detector Types
 > • Inductive loops
 > • Video
@@ -117,7 +124,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > • Radio frequency
 > • Global positioning system (GPS)
 
-## 페이지 143
+### 페이지 143
 > Share of Detector Types at new ATMS Sites
 >
 >
@@ -138,7 +145,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > 8.17%
 > AVI, 3.92% VIP, 14.55%
 
-## 페이지 144
+### 페이지 144
 > Popular Traffic Detector Types
 >
 >
@@ -146,7 +153,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > Inductive loops Video Image Processors (VIPs)
 
-## 페이지 145
+### 페이지 145
 > Popular Traffic Detector Types
 >
 >
@@ -160,7 +167,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > Photos and picture from Electronic Integrated Systems, Inc.
 
-## 페이지 146
+### 페이지 146
 > Popular Traffic Detector Types
 >
 >
@@ -168,7 +175,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > Infrared Sensors Magnetic Sensors
 
-## 페이지 147
+### 페이지 147
 > Popular Traffic Detector Types
 >
 >
@@ -176,7 +183,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > Radio Frequency Tag
 
-## 페이지 148
+### 페이지 148
 > Popular Traffic Detector Types
 > ASIM TT 298: Doppler RADAR, ultrasonic, passive infrared.
 >
@@ -185,11 +192,11 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > Volume, classification, speed, occupancy, queue detection, wrong-way
 
-## 페이지 149
+### 페이지 149
 > Popular Traffic Detector Types
 > ASIM TT 298: Doppler RADAR, ultrasonic, passive infrared.
 
-## 페이지 150
+### 페이지 150
 > Popular Traffic Detector Types
 >
 >
@@ -204,7 +211,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > = microwave doppler radar (speed)
 
-## 페이지 151
+### 페이지 151
 > Popular Traffic Detector Types
 >
 >
@@ -212,7 +219,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > GPS-Based Tracking Systems
 
-## 페이지 152
+### 페이지 152
 > Inductance Loop Detectors
 >
 > • Most popular
@@ -221,10 +228,10 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > Photos from Never
 > Fail Loop Systems, Inc.
 
-## 페이지 153
+### 페이지 153
 > Inductance Loop Detectors
 
-## 페이지 154
+### 페이지 154
 > Inductance Loop Detectors
 > • A Schematic Diagram
 >
@@ -235,10 +242,10 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > capacitance and results in an inductance which increases with
 > increased operating frequency.
 
-## 페이지 155
+### 페이지 155
 > Loop Detector Signatures
 
-## 페이지 156
+### 페이지 156
 > Inductance Loop Detectors
 >
 > Field Component
@@ -253,10 +260,10 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > Loop Cable
 > wires DEUs
 
-## 페이지 157
+### 페이지 157
 > Inductance Loop Detectors
 
-## 페이지 158
+### 페이지 158
 > Inductance Loop Detectors
 > Loop inductance decreases when a car is on top of it.
 > Inductance
@@ -271,7 +278,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > toff
 > Time
 
-## 페이지 159
+### 페이지 159
 > Inductance Loop Detectors
 >
 > Inductance
@@ -288,7 +295,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > per interval
 > – Volume (N): vehicles per interval
 
-## 페이지 160
+### 페이지 160
 > Dual Loop Detector
 >
 > • Formed by two consecutive single loop
@@ -299,7 +306,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > lloop ldist
 
-## 페이지 161
+### 페이지 161
 > Dual Loop Detectors
 >
 >
@@ -316,7 +323,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > Measured vehicle lengths are used to classify vehicles into
 > different categories, such as long and short.
 
-## 페이지 162
+### 페이지 162
 > Inductance Loop Detectors
 > Only 20 sec aggregated data are available from TSMC
 >
@@ -333,7 +340,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > s Station User
 > cabinet
 
-## 페이지 163
+### 페이지 163
 > Can We Get Speed from a Single Loop?
 >
 > • Perhaps…
@@ -349,7 +356,7 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > EVL ~ vehicle length + detector length
 
-## 페이지 164
+### 페이지 164
 > Can We Get Speed from a Single Loop?
 >
 > • Using typical traffic data
@@ -366,20 +373,20 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > g=
 > EVL × 100 100 converts percent to decimal
 
-## 페이지 165
+### 페이지 165
 > Inductance Loop Detectors
 
-## 페이지 166
+### 페이지 166
 > Video Image Processors
 
-## 페이지 167
+### 페이지 167
 > Video Image Processors
 
-## 페이지 168
+### 페이지 168
 > A Use Example: Ramp
 > Metering
 
-## 페이지 169
+### 페이지 169
 > Ramp Meter Schematic
 >
 >
@@ -388,13 +395,13 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 > Diagram from
 > ITS Decision website
 
-## 페이지 170
+### 페이지 170
 > Example: SR 520
 
-## 페이지 171
+### 페이지 171
 > What is the Difference?
 
-## 페이지 172
+### 페이지 172
 > Primary References
 > • Cosgrove, C. and Cutchin, C. (2003). ITS Decision. Website hosted by the
 > California Center for Innovative Transportation at the University of
@@ -402,10 +409,3 @@ image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 >
 > • Wang, Y. (2004). CEE 599F, Advanced Traffic Detection Systems Course
 > Pak. Civil and Environmental Engineering, University of Washington.
-
----
-
-## 학습 기록
-
-이번 장에서는 ITS를 위한 센서와 감지 인프라를 살펴봤다. 어떤 데이터를 어디서 수집하고 통신망을 통해 어떻게 전달하는지가 이후 교통 정보와 제어의 품질을 좌우한다는 점을 공부했다.
-

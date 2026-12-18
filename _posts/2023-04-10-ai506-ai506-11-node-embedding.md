@@ -11,7 +11,15 @@ tags: [ 대학원 ]
 - 페이지 수: 34
 - PDF 텍스트 레이어에서 추출한 본문입니다. 이미지에만 포함된 문구는 추출되지 않을 수 있습니다.
 
-## 페이지 1
+## 먼저 보는 핵심
+
+그래프의 각 노드를 저차원 벡터로 바꾸는 Node Embedding을 공부했다. 그래프에서 가까운 관계나 구조적 유사성을 벡터 공간에 보존하면 노드 분류와 유사도 검색 같은 후속 분석에 활용할 수 있다는 점을 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 페이지 1
 
 > AI506: Data Mining
 > and Search
@@ -23,7 +31,7 @@ tags: [ 대학원 ]
 > Most slides are borrowed from http://snap.stanford.edu/proj/embeddings-www/,
 > and some of them are modified.
 
-## 페이지 2
+### 페이지 2
 
 > Node Embedding
 > • Goal: Efficient task-independent feature learning
@@ -42,7 +50,7 @@ tags: [ 대학원 ]
 > ◦ Link prediction
 > 2/34
 
-## 페이지 3
+### 페이지 3
 
 > Node Embedding
 > • Intuition: Find embedding of nodes to d-
@@ -56,7 +64,7 @@ tags: [ 대학원 ]
 >
 > 3/34
 
-## 페이지 4
+### 페이지 4
 
 > Setup
 > • Assume we have a graph G:
@@ -69,7 +77,7 @@ tags: [ 대학원 ]
 >
 > 4/34
 
-## 페이지 5
+### 페이지 5
 
 > Node Embedding
 > • Goal is to encode nodes so that similarity in the
@@ -81,7 +89,7 @@ tags: [ 대학원 ]
 >
 > 5/34
 
-## 페이지 6
+### 페이지 6
 
 > Embedding Nodes
 > •Goal:
@@ -94,7 +102,7 @@ tags: [ 대학원 ]
 >
 > 6/34
 
-## 페이지 7
+### 페이지 7
 
 > Learning Node Embeddings
 > 1. Define a node similarity function
@@ -111,7 +119,7 @@ tags: [ 대학원 ]
 >
 > 7/34
 
-## 페이지 8
+### 페이지 8
 
 > How to Define Node Similarity?
 > • How to Define Node Similarity?
@@ -125,7 +133,7 @@ tags: [ 대학원 ]
 >
 > 8/34
 
-## 페이지 9
+### 페이지 9
 
 > Roadmap
 > • Node Embedding: Overview
@@ -139,7 +147,7 @@ tags: [ 대학원 ]
 >
 > 9/34
 
-## 페이지 10
+### 페이지 10
 
 > Adjacency-based Similarity
 > • Similarity function is just the edge weight
@@ -152,7 +160,7 @@ tags: [ 대학원 ]
 >
 > 10/34
 
-## 페이지 11
+### 페이지 11
 
 > Adjacency-based Similarity
 >
@@ -167,7 +175,7 @@ tags: [ 대학원 ]
 > • Only works in limited cases
 > 11/34
 
-## 페이지 12
+### 페이지 12
 
 > Adjacency-based Similarity
 > • Drawbacks:
@@ -183,7 +191,7 @@ tags: [ 대학원 ]
 >
 > 12/34
 
-## 페이지 13
+### 페이지 13
 
 > Roadmap
 > • Node Embedding: Overview
@@ -197,7 +205,7 @@ tags: [ 대학원 ]
 >
 > 13/34
 
-## 페이지 14
+### 페이지 14
 
 > Multi-hop Similarity
 > • Hop-based Similarity
@@ -214,7 +222,7 @@ tags: [ 대학원 ]
 >
 > 14/34
 
-## 페이지 15
+### 페이지 15
 
 > Multi-hop Similarity
 > • Path-based Similarity
@@ -231,7 +239,7 @@ tags: [ 대학원 ]
 >
 > 15/34
 
-## 페이지 16
+### 페이지 16
 
 > Multi-hop Similarity
 > • Overlap-based Similiarty
@@ -248,7 +256,7 @@ tags: [ 대학원 ]
 >
 > 16/34
 
-## 페이지 17
+### 페이지 17
 
 > Multi-hop Similarity
 >
@@ -262,7 +270,7 @@ tags: [ 대학원 ]
 >
 > 17/34
 
-## 페이지 18
+### 페이지 18
 
 > Multi-hop Similarity
 > Drawbacks:
@@ -274,7 +282,7 @@ tags: [ 대학원 ]
 >
 > 18/34
 
-## 페이지 19
+### 페이지 19
 
 > Roadmap
 > • Node Embedding: Overview
@@ -288,7 +296,7 @@ tags: [ 대학원 ]
 >
 > 19/34
 
-## 페이지 20
+### 페이지 20
 
 > Random-walk Embeddings
 >
@@ -303,7 +311,7 @@ tags: [ 대학원 ]
 > neighborhood information
 > 20/34
 
-## 페이지 21
+### 페이지 21
 
 > Random-walk Embeddings
 >
@@ -320,7 +328,7 @@ tags: [ 대학원 ]
 >
 > 21/34
 
-## 페이지 22
+### 페이지 22
 
 > Random Walk Optimization
 > 1. Run short random walks starting from each
@@ -337,7 +345,7 @@ tags: [ 대학원 ]
 >
 > 22/34
 
-## 페이지 23
+### 페이지 23
 
 > Random Walk Optimization
 > −
@@ -353,7 +361,7 @@ tags: [ 대학원 ]
 >
 > 23/34
 
-## 페이지 24
+### 페이지 24
 
 > Random Walk Optimization
 > • Putting things together:
@@ -365,7 +373,7 @@ tags: [ 대학원 ]
 > Finding embeddings 𝒛𝒖 that minimize 𝑳
 > 24/34
 
-## 페이지 25
+### 페이지 25
 
 > Random Walk Optimization
 > • But doing this naively is too expensive!!
@@ -380,7 +388,7 @@ tags: [ 대학원 ]
 >
 > 25/34
 
-## 페이지 26
+### 페이지 26
 
 > Negative Sampling
 > • Solution: Negative sampling
@@ -395,7 +403,7 @@ tags: [ 대학원 ]
 >
 > 26/34
 
-## 페이지 27
+### 페이지 27
 
 > Negative Sampling
 > random distribution
@@ -411,7 +419,7 @@ tags: [ 대학원 ]
 >
 > 27/34
 
-## 페이지 28
+### 페이지 28
 
 > How should We Randomly Walk?
 > • So far we have described how to optimize
@@ -428,7 +436,7 @@ tags: [ 대학원 ]
 >
 > 28/34
 
-## 페이지 29
+### 페이지 29
 
 > node2vec: Biased Walks
 > • Idea: use flexible, biased random walks that can
@@ -446,7 +454,7 @@ tags: [ 대학원 ]
 > u s1
 > Closer to 𝒖 29/34
 
-## 페이지 30
+### 페이지 30
 
 > Biased Random Walks
 > • 2nd-order Biased random walk 𝑅 has two
@@ -465,7 +473,7 @@ tags: [ 대학원 ]
 > u s1 1/p => Normalize them
 > 30/34
 
-## 페이지 31
+### 페이지 31
 
 > DeepWalk 0.2110 0.1768 0.
 > LINE 0.0784 0.1447 0.
@@ -524,7 +532,7 @@ tags: [ 대학원 ]
 > iscount for performance gain observed purely because of the im- ance networ k gener ated by node2vec with label 31/34
 > appear color s
 
-## 페이지 32
+### 페이지 32
 
 > Roadmap
 > • Node Embedding: Overview
@@ -538,7 +546,7 @@ tags: [ 대학원 ]
 >
 > 32/34
 
-## 페이지 33
+### 페이지 33
 
 > Conclusions
 > Node Embedding:
@@ -554,7 +562,7 @@ tags: [ 대학원 ]
 >
 > 33/34
 
-## 페이지 34
+### 페이지 34
 
 > Conclusions
 > • Limitations of what we covered in this lecture
@@ -571,10 +579,3 @@ tags: [ 대학원 ]
 >
 >
 > 34/34
-
----
-
-## 학습 기록
-
-이번 장에서는 그래프의 각 노드를 저차원 벡터로 바꾸는 Node Embedding을 공부했다. 그래프에서 가까운 관계나 구조적 유사성을 벡터 공간에 보존하면 노드 분류와 유사도 검색 같은 후속 분석에 활용할 수 있다는 점을 정리했다.
-

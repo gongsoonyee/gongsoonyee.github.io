@@ -12,14 +12,22 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 - 페이지 수: 60
 - PDF 텍스트 레이어에서 추출한 본문입니다. 이미지에만 포함된 문구는 추출되지 않을 수 있습니다.
 
-## 페이지 1
+## 먼저 보는 핵심
+
+인코더와 디코더가 입력을 잠재 표현으로 압축하고 다시 복원하는 오토인코더의 구조를 공부했다. 재구성 결과와 잠재 공간을 살펴보며, 압축 표현이 데이터의 중요한 특징을 담도록 학습된다는 점을 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 페이지 1
 
 > AI504: Programming for Artificial Intelligence
 >
 > Week 4: Autoencoders
 
 
-## 페이지 2
+### 페이지 2
 
 > Today’s Topic
 > • Latent representation
@@ -30,12 +38,12 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Denoising autoencoder
 > • Sparse autoencoder
 
-## 페이지 3
+### 페이지 3
 
 > Latent Representation
 
 ![잠재 표현 — PDF 3페이지](/assets/images/course-ai504/04_autoencoders_p003.png)
-## 페이지 4
+### 페이지 4
 
 > Latent Representation
 > • Man/Woman classification with an MLP.
@@ -63,7 +71,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > …
 > …
 
-## 페이지 5
+### 페이지 5
 
 > Latent Representation
 > • 4-dimensional hidden representation
@@ -96,7 +104,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > This is a 4-dimensional latent representation vector for the given image.
 > …
 
-## 페이지 6
+### 페이지 6
 
 > Latent Representation
 >
@@ -119,7 +127,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 >
 > 0.1
 
-## 페이지 7
+### 페이지 7
 
 > Latent Representation
 > Original Space (784-D) Latent Space (4-D)
@@ -144,7 +152,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > 0.1
 > 0.6
 
-## 페이지 8
+### 페이지 8
 
 > Latent Representation
 > Latent Space (4-D)
@@ -173,7 +181,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > 0.1
 > 0.6
 
-## 페이지 9
+### 페이지 9
 
 > Latent Space
 > • How did we learn this space?
@@ -187,7 +195,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 >
 > Learning the 2D space for classification
 
-## 페이지 10
+### 페이지 10
 
 > Latent Space
 > • Your latent space is shaped by your loss function (your task)
@@ -197,7 +205,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Word embedding
 > • French-English translation
 
-## 페이지 11
+### 페이지 11
 
 > Latent Space
 > • Your latent space is shaped by your loss function (your task)
@@ -208,11 +216,11 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • French-English translation
 > • Image compression
 
-## 페이지 12
+### 페이지 12
 
 > Autoencoders
 
-## 페이지 13
+### 페이지 13
 
 > Autoencoder
 > • Consists of Encoder and Decoder
@@ -232,7 +240,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > Code , Latent Variables, Latent Representation
 
 ![인코더-디코더 오토인코더 — PDF 13페이지](/assets/images/course-ai504/04_autoencoders_p013.png)
-## 페이지 14
+### 페이지 14
 
 > Autoencoder
 > • Consists of Encoder and Decoder
@@ -274,7 +282,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > …
 > x x’
 
-## 페이지 15
+### 페이지 15
 
 > Autoencoder
 > • Consists of Encoder and Decoder
@@ -320,7 +328,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 >
 > x x’
 
-## 페이지 16
+### 페이지 16
 
 > Autoencoder
 > • Mean Squared Error (MSE) loss
@@ -370,7 +378,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 >
 > x x’
 
-## 페이지 17
+### 페이지 17
 
 > Autoencoder
 > • Using muliple layers
@@ -413,7 +421,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > …
 > x x’
 
-## 페이지 18
+### 페이지 18
 
 > Autoencoder
 > • Compression
@@ -455,7 +463,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 >
 > x x’
 
-## 페이지 19
+### 페이지 19
 
 > Autoencoder
 > • Compression
@@ -502,7 +510,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 >
 > x x’
 
-## 페이지 20
+### 페이지 20
 
 > Autoencoder
 > • Compression
@@ -550,7 +558,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 >
 > x x’
 
-## 페이지 21
+### 페이지 21
 
 > Autoencoders VS PCA
 > • PCA • Autoencoder
@@ -561,7 +569,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Ignore small variance • Implicitly ignore small variance
 > • Use kernels to map to higher dim space • Can easily map to higher dim space
 
-## 페이지 22
+### 페이지 22
 
 > Autoencoder
 > • Encoding to a higher dimensional space
@@ -596,11 +604,11 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 >
 > …
 
-## 페이지 23
+### 페이지 23
 
 > Training Process
 
-## 페이지 24
+### 페이지 24
 
 > Training Neural Networks
 > • Split into train/validation/test
@@ -611,7 +619,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Training Loop
 > • Evaluate best M on test set
 
-## 페이지 25
+### 페이지 25
 
 > Training Neural Networks
 > • Split into train/validation/test
@@ -619,7 +627,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Consider N-fold cross validation
 > ➔ Can use scikit-learn train_test_split
 
-## 페이지 26
+### 페이지 26
 
 > Training Neural Networks
 > • Split into train/validation/test
@@ -631,7 +639,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • When streaming from DB, video, audio
 > ➔Use torch.utils.data.Dataset & torch.utils.data.DataLoader
 
-## 페이지 27
+### 페이지 27
 
 > Training Neural Networks
 > • Split into train/validation/test
@@ -641,7 +649,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Cross entropy, MSE, L2 Regularization
 > ➔ Use torch.nn.* (or define your own)
 
-## 페이지 28
+### 페이지 28
 
 > Training Neural Networks
 > • Split into train/validation/test
@@ -652,7 +660,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • SGD, Adagrad, Adam, Adamax, etc.
 > ➔ Use torch.optim.*
 
-## 페이지 29
+### 페이지 29
 
 > Training Neural Networks
 > • Split into train/validation/test
@@ -663,7 +671,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Training Loop
 > • Evaluate best M on test set
 
-## 페이지 30
+### 페이지 30
 
 > Training Neural Networks
 > • Split into train/validation/test • Repeat for N epochs
@@ -677,7 +685,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Evaluate best M on test set • Evaluate M on validation set
 > • If best validation perf, save M
 
-## 페이지 31
+### 페이지 31
 
 > Training Neural Networks
 > • Split into train/validation/test • Repeat for N epochs
@@ -688,7 +696,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Training Loop
 > • Evaluate best M on test set
 
-## 페이지 32
+### 페이지 32
 
 > Training Neural Networks
 > • Split into train/validation/test • Repeat for N epochs
@@ -701,7 +709,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Training Loop
 > • Evaluate best M on test set
 
-## 페이지 33
+### 페이지 33
 
 > Training Neural Networks
 > • Split into train/validation/test • Repeat for N epochs
@@ -713,7 +721,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Training Loop
 > • Evaluate best M on test set
 
-## 페이지 34
+### 페이지 34
 
 > Training Neural Networks
 > • Split into train/validation/test • Repeat for N epochs
@@ -725,7 +733,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Training Loop (Also print c every once in a while)
 > • Evaluate best M on test set
 
-## 페이지 35
+### 페이지 35
 
 > Training Neural Networks
 > • Split into train/validation/test • Repeat for N epochs
@@ -740,7 +748,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > c.backward()
 > O.step()
 
-## 페이지 36
+### 페이지 36
 
 > Training Neural Networks
 > • Split into train/validation/test • Repeat for N epochs
@@ -751,7 +759,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Training Loop
 > • Evaluate best M on test set
 
-## 페이지 37
+### 페이지 37
 
 > Training Neural Networks
 > • Split into train/validation/test • Repeat for N epochs
@@ -765,7 +773,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • y == y’, (y – y’)2
 > • Calculate validation performance
 
-## 페이지 38
+### 페이지 38
 
 > Training Neural Networks
 > • Split into train/validation/test • Repeat for N epochs
@@ -778,7 +786,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > ➔copy.deepcopy(M.state_dict())
 > • Evaluate best M on test set or torch.save(M.state_dict(), path)
 
-## 페이지 39
+### 페이지 39
 
 > Training Neural Networks
 > • Split into train/validation/test
@@ -789,7 +797,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Training Loop
 > • Evaluate best M on test set
 
-## 페이지 40
+### 페이지 40
 
 > Training Neural Networks
 > • Split into train/validation/test • Load best M
@@ -800,7 +808,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Training Loop
 > • Evaluate best M on test set
 
-## 페이지 41
+### 페이지 41
 
 > Training Neural Networks
 > • Split into train/validation/test • Load best M
@@ -811,7 +819,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Training Loop
 > • Evaluate best M on test set
 
-## 페이지 42
+### 페이지 42
 
 > Training Neural Networks
 > • Split into train/validation/test • Load best M
@@ -826,11 +834,11 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Calculate test performance
 > • Accuracy, AUROC, RMSE, etc.
 
-## 페이지 43
+### 페이지 43
 
 > Visualization
 
-## 페이지 44
+### 페이지 44
 
 > Visualizing Latent Representations
 > 0.5
@@ -858,7 +866,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 >
 > -0.9
 
-## 페이지 45
+### 페이지 45
 
 > Visualizing Latent Representations
 > 0.5
@@ -886,19 +894,19 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 >
 > -0.9
 
-## 페이지 46
+### 페이지 46
 
 > Visualizing Latent Representation
 > • It’s easier to draw (or scatter) on a 2D plane
 
-## 페이지 47
+### 페이지 47
 
 > Visualizing Latent Representations
 > • We need an additional dimension reduction
 > • From dim(z) to 2
 > • So that we can plot on a 2D plane.
 
-## 페이지 48
+### 페이지 48
 
 > Visualizing Latent Representations
 > • We need an additional dimension reduction
@@ -909,7 +917,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • t-SNE
 > • UMAP
 
-## 페이지 49
+### 페이지 49
 
 > Visualizing Latent Representations
 > • Popular algorithms
@@ -924,7 +932,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Needs explicit installation
 > • Depends on scikit-learn
 
-## 페이지 50
+### 페이지 50
 
 > Visualizing Latent Representations
 > • Popular algorithms
@@ -940,11 +948,11 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > • Needs explicit installation
 > • Depends on scikit-learn
 
-## 페이지 51
+### 페이지 51
 
 > Autoencoder Variants
 
-## 페이지 52
+### 페이지 52
 
 > Sparse Autoencoder
 > • Induce sparse latent representations
@@ -961,7 +969,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > 0
 > z
 
-## 페이지 53
+### 페이지 53
 
 > Sparse Autoencoder
 > • Induce sparse latent representations
@@ -981,7 +989,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > 0
 > z
 
-## 페이지 54
+### 페이지 54
 
 > Sparse Autoencoder
 > • Induce sparse latent representations
@@ -1004,7 +1012,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > 0
 > z
 
-## 페이지 55
+### 페이지 55
 
 > Sparse Autoencoder
 > • Induce sparse latent representations
@@ -1026,7 +1034,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > 0
 > z
 
-## 페이지 56
+### 페이지 56
 
 > Denoising Autoencoder
 > • Reconstruct an input with random noise (i.e. corrupted input)
@@ -1041,7 +1049,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > 0.6
 > 𝐱 𝐱෤ 𝐳 𝐱′
 
-## 페이지 57
+### 페이지 57
 
 > Denoising Autoencoder
 > • Reconstruct an input with random noise (i.e. corrupted input)
@@ -1056,7 +1064,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > 0.6
 > 𝐱 𝐱෤ 𝐳 𝐱′
 
-## 페이지 58
+### 페이지 58
 
 > Denoising Autoencoder
 > • Reconstruct an input with random noise (i.e. corrupted input)
@@ -1071,7 +1079,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > 0.6
 > 𝐱 𝐱෤ 𝐳 𝐱′
 
-## 페이지 59
+### 페이지 59
 
 > Denoising Autoencoder
 > • Reconstruct an input with random noise (i.e. corrupted input)
@@ -1090,7 +1098,7 @@ image: assets/images/course-ai504/04_autoencoders_p003.png
 > �𝐱 𝐱�෤ 𝐳� 𝐱′
 > �′ • Usually Gaussian noise
 
-## 페이지 60
+### 페이지 60
 
 > AI504: Programming for Artificial Intelligence
 >
@@ -1859,10 +1867,3 @@ for i in range(5):
 ## 다음 회차: VAE
 
 05회차의 VAE 개요와 원본 실습·풀이 노트북은 [05_vae.md](/ai504-05-vae/)에 정리했다.
-
----
-
-## 학습 기록
-
-이번 장에서는 인코더와 디코더가 입력을 잠재 표현으로 압축하고 다시 복원하는 오토인코더의 구조를 공부했다. 재구성 결과와 잠재 공간을 살펴보며, 압축 표현이 데이터의 중요한 특징을 담도록 학습된다는 점을 정리했다.
-

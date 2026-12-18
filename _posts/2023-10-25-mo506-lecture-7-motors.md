@@ -13,11 +13,18 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 - 페이지 수: 68
 - PDF 텍스트 레이어에서 추출한 본문입니다. 이미지에만 포함된 문구는 추출되지 않을 수 있습니다.
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+전동기가 전기 에너지를 회전 운동으로 바꾸는 원리를 공부했다. 토크와 속도, 전류 및 자기장의 관계를 중심으로 모터 종류와 차량 구동에서의 역할을 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 4페이지](/assets/images/course-mo506/MO506_lecture_07_motors_p004.png)
 
-## 페이지 1
+### 페이지 1
 
 > MO506 (PD551)
 >
@@ -32,7 +39,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > KAIST
 
-## 페이지 2
+### 페이지 2
 
 > History of Electric Vehicle
 >
@@ -52,7 +59,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 > York are electric vehicles.
 > 2
 
-## 페이지 3
+### 페이지 3
 
 > History of Electric Vehicle
 >
@@ -75,7 +82,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 3
 
-## 페이지 4
+### 페이지 4
 
 > History of Electric Vehicle
 >
@@ -95,7 +102,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 4
 
-## 페이지 5
+### 페이지 5
 
 > Category of Electric Motors
 >
@@ -123,7 +130,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 5
 
-## 페이지 6
+### 페이지 6
 
 > Power Range of Motors
 >
@@ -150,7 +157,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 6
 
-## 페이지 7
+### 페이지 7
 
 > Motor and Internal Combustion Engine
 >
@@ -167,7 +174,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 7
 
-## 페이지 8
+### 페이지 8
 
 > DC Motors
 >
@@ -176,7 +183,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 8
 
-## 페이지 9
+### 페이지 9
 
 > DC Motor
 >
@@ -185,7 +192,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 9
 
-## 페이지 10
+### 페이지 10
 
 > DC Motor for EV
 >
@@ -194,7 +201,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 10
 
-## 페이지 11
+### 페이지 11
 
 > Advantages and Disadvantages of DC Motors
 >
@@ -214,7 +221,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 11
 
-## 페이지 12
+### 페이지 12
 
 > Applications of DC Motors
 >
@@ -233,7 +240,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 12
 
-## 페이지 13
+### 페이지 13
 
 > DC Motor
 >
@@ -242,7 +249,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 13
 
-## 페이지 14
+### 페이지 14
 
 > Rotor Assembly of DC Motor
 >
@@ -251,7 +258,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 14
 
-## 페이지 15
+### 페이지 15
 
 > DC motor and generator
 >
@@ -268,7 +275,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 15
 
-## 페이지 16
+### 페이지 16
 
 > DC motor and generator
 >
@@ -284,7 +291,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 16
 
-## 페이지 17
+### 페이지 17
 
 > DC motor
 >
@@ -293,7 +300,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 17
 
-## 페이지 18
+### 페이지 18
 
 > Two-Pole DC Motor
 >
@@ -302,7 +309,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 18
 
-## 페이지 19
+### 페이지 19
 
 > Four-Pole DC Motor
 >
@@ -311,7 +318,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 19
 
-## 페이지 20
+### 페이지 20
 
 > Brushless DC (BLDC) Motor
 >
@@ -326,7 +333,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 20
 
-## 페이지 21
+### 페이지 21
 
 > Equivalent Circuit of DC Motor
 >
@@ -346,7 +353,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 > 𝜔# : angular velocity of the rotor
 > 21
 
-## 페이지 22
+### 페이지 22
 
 > Series-Connected DC Motors
 >
@@ -360,7 +367,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 22
 
-## 페이지 23
+### 페이지 23
 
 > Series-Connected DC Motors
 >
@@ -387,7 +394,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 23
 
-## 페이지 24
+### 페이지 24
 
 > Series-Connected DC Motors: Torque-Speed Characteristic
 >
@@ -408,7 +415,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 24
 
-## 페이지 25
+### 페이지 25
 
 > Magnetization Curve
 >
@@ -427,7 +434,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 25
 
-## 페이지 26
+### 페이지 26
 
 > Core Loss
 >
@@ -441,7 +448,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 26
 
-## 페이지 27
+### 페이지 27
 
 > Magnetic Energy
 >
@@ -462,7 +469,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 27
 
-## 페이지 28
+### 페이지 28
 
 > Magnetization Curve
 >
@@ -478,7 +485,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 28
 
-## 페이지 29
+### 페이지 29
 
 > Shunt-Connected DC Motor
 >
@@ -493,7 +500,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 29
 
-## 페이지 30
+### 페이지 30
 
 > Shunt-Connected DC Motor
 >
@@ -515,7 +522,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 30
 
-## 페이지 31
+### 페이지 31
 
 > Torque-Speed Characteristic
 >
@@ -548,7 +555,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 31
 
-## 페이지 32
+### 페이지 32
 
 > Example: DC Machine Performance Calculations
 >
@@ -571,7 +578,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 32
 
-## 페이지 33
+### 페이지 33
 
 > Example: DC Machine Performance Calculations
 >
@@ -600,7 +607,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 33
 
-## 페이지 34
+### 페이지 34
 
 > Example: Shunt-Connected DC Motor
 >
@@ -612,7 +619,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 34
 
-## 페이지 35
+### 페이지 35
 
 > Example: Shunt-Connected DC Motor
 >
@@ -649,7 +656,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 35
 
-## 페이지 36
+### 페이지 36
 
 > Other DC Motors
 >
@@ -670,7 +677,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 36
 
-## 페이지 37
+### 페이지 37
 
 > Speed Control of DC Motors
 >
@@ -684,7 +691,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 37
 
-## 페이지 38
+### 페이지 38
 
 > Speed Control of DC Motors
 >
@@ -699,7 +706,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 38
 
-## 페이지 39
+### 페이지 39
 
 > Speed Control of DC Motors
 >
@@ -714,7 +721,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 39
 
-## 페이지 40
+### 페이지 40
 
 > Speed Control of DC Motors
 >
@@ -731,7 +738,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 > à IA becomes very large, and the machine speeds up very rapidly.
 > 40
 
-## 페이지 41
+### 페이지 41
 
 > Video Clip on Motors
 >
@@ -753,7 +760,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 41
 
-## 페이지 42
+### 페이지 42
 
 > AC Motors
 >
@@ -762,7 +769,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 42
 
-## 페이지 43
+### 페이지 43
 
 > Arago’s Disk
 >
@@ -771,7 +778,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 43
 
-## 페이지 44
+### 페이지 44
 
 > Mechanism of Induction Motor
 >
@@ -782,7 +789,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 > current motors: Synchronous motor and induction motor, 2017.
 > 44
 
-## 페이지 45
+### 페이지 45
 
 > Induction Motor with Squirrel Cage Rotor
 >
@@ -791,7 +798,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 45
 
-## 페이지 46
+### 페이지 46
 
 > Three-Phase Induction Motor
 >
@@ -802,7 +809,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 46
 
-## 페이지 47
+### 페이지 47
 
 > Balanced Three-Phase Circuits
 >
@@ -820,7 +827,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 47
 
-## 페이지 48
+### 페이지 48
 
 > Three-Phase Induction Motor
 >
@@ -833,7 +840,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 48
 
-## 페이지 49
+### 페이지 49
 
 > Rotating Operation of Induction Motor
 >
@@ -845,7 +852,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 49
 
-## 페이지 50
+### 페이지 50
 
 > Three-Phase Induction Motor
 >
@@ -859,7 +866,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 50
 
-## 페이지 51
+### 페이지 51
 
 > Three-Phase Induction Motor
 >
@@ -888,7 +895,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 51
 
-## 페이지 52
+### 페이지 52
 
 > Three-Phase Induction Motor
 >
@@ -905,7 +912,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 52
 
-## 페이지 53
+### 페이지 53
 
 > Induction Motor
 >
@@ -922,7 +929,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 53
 
-## 페이지 54
+### 페이지 54
 
 > Induction Motor – Skew of Cage Bars
 >
@@ -934,7 +941,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 54
 
-## 페이지 55
+### 페이지 55
 
 > Synchronous Speed
 >
@@ -957,7 +964,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 55
 
-## 페이지 56
+### 페이지 56
 
 > Induction Motor – Slip and Speed
 >
@@ -983,7 +990,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 56
 
-## 페이지 57
+### 페이지 57
 
 > Torque-Speed Characteristic for Induction Motor
 >
@@ -1003,7 +1010,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 57
 
-## 페이지 58
+### 페이지 58
 
 > Torque-Speed Characteristic for Induction Motor
 >
@@ -1012,7 +1019,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 58
 
-## 페이지 59
+### 페이지 59
 
 > Torque-Speed Characteristic for Induction Motor
 >
@@ -1027,7 +1034,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 59
 
-## 페이지 60
+### 페이지 60
 
 > Torque-Speed Characteristic
 >
@@ -1042,7 +1049,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 60
 
-## 페이지 61
+### 페이지 61
 
 > Equivalent Circuit Analysis
 >
@@ -1061,7 +1068,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 61
 
-## 페이지 62
+### 페이지 62
 
 > Equivalent Circuit Analysis
 >
@@ -1072,7 +1079,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 62
 
-## 페이지 63
+### 페이지 63
 
 > Selection of Induction Motors
 >
@@ -1095,7 +1102,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 63
 
-## 페이지 64
+### 페이지 64
 
 > Synchronous Motor
 >
@@ -1112,7 +1119,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 64
 
-## 페이지 65
+### 페이지 65
 
 > Torque-Speed Characteristic
 > 120𝑓
@@ -1124,7 +1131,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 65
 
-## 페이지 66
+### 페이지 66
 
 > Alternator
 >
@@ -1135,7 +1142,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 66
 
-## 페이지 67
+### 페이지 67
 
 > Video Clip on Motors
 >
@@ -1156,7 +1163,7 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 > 67
 
-## 페이지 68
+### 페이지 68
 
 > Summary of DC and AC Motors
 >
@@ -1172,10 +1179,3 @@ image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 >
 >
 > 68
-
----
-
-## 학습 기록
-
-이번 장에서는 전동기가 전기 에너지를 회전 운동으로 바꾸는 원리를 공부했다. 토크와 속도, 전류 및 자기장의 관계를 중심으로 모터 종류와 차량 구동에서의 역할을 정리했다.
-

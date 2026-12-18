@@ -13,7 +13,15 @@ tags: [ 대학원 ]
 
 
 
-## 페이지 1
+## 먼저 보는 핵심
+
+철도 운송의 기본 개념과 철도가 담당하는 수송 역할을 공부했다. 철도 시스템을 선로·차량·운영이 함께 움직이는 체계로 보고 과목의 출발점을 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 페이지 1
 > © 2010 Chris Barkan. All Rights Reserved. 1 REES Module #2 - Introduction to Rail Transportation 1
 >
 >
@@ -29,7 +37,7 @@ tags: [ 대학원 ]
 > © 2010 University of Illinois Board of
 > Trustees. All Rights Reserved.
 
-## 페이지 2
+### 페이지 2
 > How many think rail transport is
 > obsolete in the US?
 > US rail freight traffic
@@ -39,14 +47,14 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 2 REES Module #2 - Introduction to Rail Transportation 2
 
-## 페이지 3
+### 페이지 3
 > © 2010 Chris Barkan. All Rights Reserved. 3 REES Module #2 - Introduction to Rail Transportation 3
 >
 >
 > Rail is the principal means of economically mov
 > ing large, heavy freight long distances overland
 
-## 페이지 4
+### 페이지 4
 > Rail uniquely combines speed and
 > © 2010 Chris Barkan. All Rights Reserved. 4 REES Module #2 - Introduction to Rail Transportation 4
 >
@@ -55,7 +63,7 @@ tags: [ 대학원 ]
 >
 > energy efficiency
 
-## 페이지 5
+### 페이지 5
 > Elements of Railway
 > Engineering
 >
@@ -65,7 +73,7 @@ tags: [ 대학원 ]
 > 5 Reserved.
 > © 2010 Chris Barkan. All Rights REES Module #2 - Introduction to Rail Transportation 5
 
-## 페이지 6
+### 페이지 6
 > Q: What country has the best rail
 > transportation system in the world?
 > A: It depends!
@@ -85,7 +93,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 6 REES Module #2 - Introduction to Rail Transportation 6
 
-## 페이지 7
+### 페이지 7
 > North American freight transportation
 > volume by mode
 > 1600
@@ -114,7 +122,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 7 REES Module #2 - Introduction to Rail Transportation 7
 
-## 페이지 8
+### 페이지 8
 > So who cares about freight transportation?
 >
 >
@@ -123,7 +131,7 @@ tags: [ 대학원 ]
 > Everyone should!
 > © 2010 Chris Barkan. All Rights Reserved. 8 REES Module #2 - Introduction to Rail Transportation 8
 
-## 페이지 9
+### 페이지 9
 > Why is railroad freight transport so important now,
 > and even more so in the future?
 > • Lets consider the alternatives for inland transport
@@ -134,7 +142,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 9 REES Module #2 - Introduction to Rail Transportation 9
 
-## 페이지 10
+### 페이지 10
 > Truck Pros and Cons
 > • Pros: Speed, reliability, network coverage
 > • Cons: Energy efficiency, safety, land use, pollution, cost, congestion (beca
@@ -149,7 +157,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 10 REES Module #2 - Introduction to Rail Transportation 10
 
-## 페이지 11
+### 페이지 11
 > US Truck Freight Flows
 >
 >
@@ -158,7 +166,7 @@ tags: [ 대학원 ]
 > • The highway network is increasingly congested
 > © 2010 Chris Barkan. All Rights Reserved. 11 REES Module #2 - Introduction to Rail Transportation 11
 
-## 페이지 12
+### 페이지 12
 > Truck Congestion
 >
 >
@@ -166,7 +174,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 12 REES Module #2 - Introduction to Rail Transportation 12
 
-## 페이지 13
+### 페이지 13
 > Waterways Pros and Cons
 > • Pros: Energy efficiency, low cost, low pollution, safety,
 > capacity
@@ -177,7 +185,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 13 REES Module #2 - Introduction to Rail Transportation 13
 
-## 페이지 14
+### 페이지 14
 > US Waterway Freight Flows
 >
 >
@@ -185,7 +193,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 14 REES Module #2 - Introduction to Rail Transportation 14
 
-## 페이지 15
+### 페이지 15
 > Major (Class 1) Freight Railroads
 >
 >
@@ -194,7 +202,7 @@ tags: [ 대학원 ]
 > …also over 500 short line & regional railroads
 > © 2010 Chris Barkan. All Rights Reserved. 15 REES Module #2 - Introduction to Rail Transportation 15
 
-## 페이지 16
+### 페이지 16
 > Major freight
 > railroads
 >
@@ -216,7 +224,7 @@ tags: [ 대학원 ]
 > (From Vantuono 2000)
 > © 2010 Chris Barkan. All Rights Reserved. 16 REES Module #2 - Introduction to Rail Transportation 16
 
-## 페이지 17
+### 페이지 17
 > U.S. Railroad Network Showing Note the importance of the “gateways”
 > Freight Traffic Volume Chicago, St. Louis, Kansas City,
 > Memphis, New Orleans
@@ -229,7 +237,7 @@ tags: [ 대학원 ]
 > SOURCE: US Dept. of Transportation, Federal Railroad Administration tern and eastern railroads
 > © 2010 Chris Barkan. All Rights Reserved. 17 REES Module #2 - Introduction to Rail Transportation 17
 
-## 페이지 18
+### 페이지 18
 > Basics of freight railcar weight and capacity
 > • The nominal capacity of a typical, 4-axle railcar today is 110 tons
 > (formerly was 100 ton)
@@ -258,7 +266,7 @@ tags: [ 대학원 ]
 > i.e lighter car larger capacity)
 > 18 REES Module #2 - Introduction to Rail Transportation 18
 
-## 페이지 19
+### 페이지 19
 > Freight train size & gross tonnage
 > • Typical freight train is about 100 cars (generally range from 50 to 150 cars)
 > • 100 x 110 = 11,000 tons of lading
@@ -286,7 +294,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 19 REES Module #2 - Introduction to Rail Transportation 19
 
-## 페이지 20
+### 페이지 20
 > Flatcar
 > Types of freight cars
 > Boxcar
@@ -325,7 +333,7 @@ tags: [ 대학원 ]
 > agtironhe2
 > ap rs0
 
-## 페이지 21
+### 페이지 21
 > Number of Freight C
 > ars of Different Types
 > • 1.5 million freight cars operating
@@ -352,7 +360,7 @@ tags: [ 대학원 ]
 > tioAnR2
 > )1
 
-## 페이지 22
+### 페이지 22
 > Railroad Traffic Mix: 2005
 > is King!
 > • Coal was
@@ -377,7 +385,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 22 (From AAR)
 
-## 페이지 23
+### 페이지 23
 > Class 1 railroad freight revenue - 2004
 > Intermodal* - $8.8
 > Coal - $8.4
@@ -399,7 +407,7 @@ tags: [ 대학원 ]
 > tioAnR2
 > )3
 
-## 페이지 24
+### 페이지 24
 > Intermodal freight
 > Trailers
 >
@@ -425,7 +433,7 @@ tags: [ 대학원 ]
 > wc tidonbytoindRivaidiluaTlrpahnostopgorarptahteirosn 24
 > ne
 
-## 페이지 25
+### 페이지 25
 > Rail intermodal traffic 1990 - 2004
 > Total
 > (77% increase)
@@ -447,7 +455,7 @@ tags: [ 대학원 ]
 > trailer on flatcar (TOFC) declined through 1990s but now beginning to pickup
 > © 2010 Chris Barkan. All Rights Reserved. 25 REES Module #2 - Introduction to Rail Transportation 25
 
-## 페이지 26
+### 페이지 26
 > Where are all these containers coming from?
 >
 >
@@ -456,7 +464,7 @@ tags: [ 대학원 ]
 > Container ships from Pacific rim countries
 > © 2010 Chris Barkan. All Rights Reserved. 26 REES Module #2 - Introduction to Rail Transportation 26
 
-## 페이지 27
+### 페이지 27
 > Rail movement of intermodal traffic in US
 >
 >
@@ -469,7 +477,7 @@ tags: [ 대학원 ]
 > are by far the dominant
 > © 2010 Chris Barkan. All Rights Reserved. 27 REES Module #2 - Introduction to Rail Transportation 27
 
-## 페이지 28
+### 페이지 28
 > Aerial view of ports of
 > Los Angeles and Long Beach
 >
@@ -494,7 +502,7 @@ tags: [ 대학원 ]
 > dramatic growth in intermodal traffic
 > © 2010 Chris Barkan. All Rights Reserved. 28 REES Module #2 - Introduction to Rail Transportation 28
 
-## 페이지 29
+### 페이지 29
 > Solution: Build a new rail line
 > below grade to connect the po
 > rts to the main rail lines near d
@@ -505,7 +513,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 29 REES Module #2 - Introduction to Rail Transportation 29
 
-## 페이지 30
+### 페이지 30
 > Finished “trench”,
 > trackage, and new
 > junction under co
@@ -516,7 +524,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 30 REES Module #2 - Introduction to Rail Transportation 30
 
-## 페이지 31
+### 페이지 31
 > New bridge construction as part of Alameda
 > Corridor Project
 >
@@ -531,7 +539,7 @@ tags: [ 대학원 ]
 > nterference between rail and highway traffic.
 > © 2010 Chris Barkan. All Rights Reserved. 31 REES Module #2 - Introduction to Rail Transportation 31
 
-## 페이지 32
+### 페이지 32
 > © 2010 Chris Barkan. All Rights Reserved. 32 REES Module #2 - Introduction to Rail Transportation 32
 >
 > Completed Alameda Corridor
@@ -541,7 +549,7 @@ tags: [ 대학원 ]
 >
 > • Opened April 2002 - on time and on budget.
 
-## 페이지 33
+### 페이지 33
 > Q: Where is all this freight traffic headed?
 >
 >
@@ -550,7 +558,7 @@ tags: [ 대학원 ]
 > A: CHICAGO!!!
 > © 2010 Chris Barkan. All Rights Reserved. 33 REES Module #2 - Introduction to Rail Transportation 33
 
-## 페이지 34
+### 페이지 34
 > Q: How many freight cars pass
 > through Chicago per day?
 >
@@ -576,7 +584,7 @@ tags: [ 대학원 ]
 > atzioin
 > ne3)4
 
-## 페이지 35
+### 페이지 35
 > Is this a case of :
 > “If we build it will they come?”
 > NO!!!
@@ -599,7 +607,7 @@ tags: [ 대학원 ]
 > ehotwsne
 > Rdebsyeirnvdeivdid.ual photographers 35 REES Module #2 - Introduction to Rail Transportation 35
 
-## 페이지 36
+### 페이지 36
 > Chicago
 > CREATE
 > Plan
@@ -619,7 +627,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 36 REES Module #2 - Introduction to Rail Transportation 36
 
-## 페이지 37
+### 페이지 37
 > Major railroad stock price increases
 > over the past four years
 >
@@ -629,7 +637,7 @@ tags: [ 대학원 ]
 > Wall Street has noticed, So should you!
 > © 2010 Chris Barkan. All Rights Reserved. 37 REES Module #2 - Introduction to Rail Transportation 37
 
-## 페이지 38
+### 페이지 38
 > Copyright: Robert Morris Photography Copyright: J.E. Landrum
 >
 > Opportunities!
@@ -641,7 +649,7 @@ tags: [ 대학원 ]
 > Copyright Ernest H. Robl; all rights reserved. Used with permission
 > © 2010 Chris Barkan. All Rights Reserved. 38 REES Module #2 - Introduction to Rail Transportation 38
 
-## 페이지 39
+### 페이지 39
 > Copyright Restrictions and Disclaimer
 > Presentation Author
 > Chris Barkan
@@ -673,7 +681,7 @@ tags: [ 대학원 ]
 >
 > © 2010 Chris Barkan. All Rights Reserved. 39 REES Module #2 - Introduction to Rail Transportation 39
 
-## 페이지 40
+### 페이지 40
 > [OCR 추출]
 > "=
 >
@@ -703,7 +711,7 @@ tags: [ 대학원 ]
 >
 > March 2011
 
-## 페이지 41
+### 페이지 41
 > [OCR 추출]
 > Permanent Way
 >
@@ -723,7 +731,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, 2011
 
-## 페이지 42
+### 페이지 42
 > [OCR 추출]
 > = oan
 >
@@ -951,7 +959,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, 2011
 
-## 페이지 43
+### 페이지 43
 > [OCR 추출]
 > = “Le
 >
@@ -1257,7 +1265,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, 2011
 
-## 페이지 44
+### 페이지 44
 > [OCR 추출]
 > Components
 >
@@ -1283,7 +1291,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, 2011
 
-## 페이지 45
+### 페이지 45
 > [OCR 추출]
 > # What are the advantages of using rails in the
 >
@@ -1291,7 +1299,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, 2011
 
-## 페이지 46
+### 페이지 46
 > [OCR 추출]
 > Functions of Components
 >
@@ -1319,7 +1327,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, 2011
 
-## 페이지 47
+### 페이지 47
 > [OCR 추출]
 > Principal Components of an Electric
 >
@@ -1393,7 +1401,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, 2011
 
-## 페이지 48
+### 페이지 48
 > [OCR 추출]
 > A
 >
@@ -1659,7 +1667,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, 2011
 
-## 페이지 49
+### 페이지 49
 > [OCR 추출]
 > Variations: Ballastless Track
 >
@@ -1681,7 +1689,7 @@ tags: [ 대학원 ]
 >
 > 10
 
-## 페이지 50
+### 페이지 50
 > [OCR 추출]
 > Alignment of Railway
 >
@@ -1705,7 +1713,7 @@ tags: [ 대학원 ]
 >
 > 11
 
-## 페이지 51
+### 페이지 51
 > [OCR 추출]
 > Requirements of Ideal Alignment
 >
@@ -1727,7 +1735,7 @@ tags: [ 대학원 ]
 >
 > 12
 
-## 페이지 52
+### 페이지 52
 > [OCR 추출]
 > Requirements of Ideal Alignment
 >
@@ -1753,7 +1761,7 @@ tags: [ 대학원 ]
 >
 > 13
 
-## 페이지 53
+### 페이지 53
 > [OCR 추출]
 > Requirements of Ideal Alignment
 >
@@ -1783,7 +1791,7 @@ tags: [ 대학원 ]
 >
 > 14
 
-## 페이지 54
+### 페이지 54
 > [OCR 추출]
 > ae
 >
@@ -1863,7 +1871,7 @@ tags: [ 대학원 ]
 >
 > 15
 
-## 페이지 55
+### 페이지 55
 > [OCR 추출]
 > Selection of Alignment
 >
@@ -1891,7 +1899,7 @@ tags: [ 대학원 ]
 >
 > 16
 
-## 페이지 56
+### 페이지 56
 > [OCR 추출]
 > “1 |
 >
@@ -1919,7 +1927,7 @@ tags: [ 대학원 ]
 >
 > March 2011
 
-## 페이지 57
+### 페이지 57
 > [OCR 추출]
 > Factors Affecting Selection of an
 >
@@ -1957,7 +1965,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, BUET
 
-## 페이지 58
+### 페이지 58
 > [OCR 추출]
 > Gauge of Railway
 >
@@ -1989,7 +1997,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, BUET
 
-## 페이지 59
+### 페이지 59
 > [OCR 추출]
 > es of Gauges
 >
@@ -2011,7 +2019,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, BUET
 
-## 페이지 60
+### 페이지 60
 > [OCR 추출]
 > Types of Gauges
 >
@@ -2037,7 +2045,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, BUET
 
-## 페이지 61
+### 페이지 61
 > [OCR 추출]
 > Choice of Gauge
 >
@@ -2069,7 +2077,7 @@ tags: [ 대학원 ]
 >
 > 6
 
-## 페이지 62
+### 페이지 62
 > [OCR 추출]
 > Reason for non-uniformity
 >
@@ -2085,10 +2093,10 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, BUET
 
-## 페이지 63
+### 페이지 63
 > train
 
-## 페이지 64
+### 페이지 64
 > [OCR 추출]
 > Dual-gauge Tracks
 >
@@ -2186,7 +2194,7 @@ tags: [ 대학원 ]
 >
 > Charisma Choudhury, BUET
 
-## 페이지 65
+### 페이지 65
 > [OCR 추출]
 > Double gauge
 >
@@ -2226,7 +2234,7 @@ tags: [ 대학원 ]
 >
 > 10
 
-## 페이지 66
+### 페이지 66
 > [OCR 추출]
 > iN Aaa
 >
@@ -2360,7 +2368,7 @@ tags: [ 대학원 ]
 >
 > \1
 
-## 페이지 67
+### 페이지 67
 > [OCR 추출]
 > Factors Affecting Selection of an
 >
@@ -2398,7 +2406,7 @@ tags: [ 대학원 ]
 >
 > 12
 
-## 페이지 68
+### 페이지 68
 > [OCR 추출]
 > Factors Affecting Selection of an
 >
@@ -2426,7 +2434,7 @@ tags: [ 대학원 ]
 >
 > 13
 
-## 페이지 69
+### 페이지 69
 > [OCR 추출]
 > Factors Affecting Selection of an
 >
@@ -2437,10 +2445,3 @@ tags: [ 대학원 ]
 > Charisma Choudhury, BUET
 >
 > 14
-
----
-
-## 학습 기록
-
-이번 장에서는 철도 운송의 기본 개념과 철도가 담당하는 수송 역할을 공부했다. 철도 시스템을 선로·차량·운영이 함께 움직이는 체계로 보고 과목의 출발점을 정리했다.
-

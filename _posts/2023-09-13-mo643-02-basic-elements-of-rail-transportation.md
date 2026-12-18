@@ -13,7 +13,15 @@ tags: [ 대학원 ]
 
 
 
-## 페이지 70
+## 먼저 보는 핵심
+
+철도 운송을 이루는 기본 요소와 각 구성품의 역할을 살펴봤다. 선로와 차량, 하중 및 운행 조건이 서로 연결되어 안전한 운송을 만든다는 점을 메모했다.
+
+---
+
+## 강의자료 원문
+
+### 페이지 70
 > special trackwork such as replacement of track components
 > 1
 >
@@ -36,7 +44,7 @@ tags: [ 대학원 ]
 > •Rail and Fastenings
 > •Special Trackwork
 
-## 페이지 71
+### 페이지 71
 > Basic elements of
 > rail transportation
 >
@@ -49,7 +57,7 @@ tags: [ 대학원 ]
 >
 > 2
 
-## 페이지 72
+### 페이지 72
 > Basics of freight railcar weight and capacity
 > • The nominal capacity of a typical, 4-axle railcar today is 110 tons
 > (formerly was 100 ton)
@@ -78,7 +86,7 @@ tags: [ 대학원 ]
 > Trucks or " bogies" 3
 > i.e lighter car larger capacity)
 
-## 페이지 73
+### 페이지 73
 > Railcar weight per axle and per wheel
 >
 >
@@ -93,7 +101,7 @@ tags: [ 대학원 ]
 > ads to the subgrade.
 > 4
 
-## 페이지 74
+### 페이지 74
 > What is the load path from rail vehicle to track system?
 > Sideframe Bolster
 > Center-bowl
@@ -118,7 +126,7 @@ tags: [ 대학원 ]
 > Tie
 > Ballast
 
-## 페이지 75
+### 페이지 75
 > Bogie(Truck) of Railway Car
 >
 >
@@ -142,7 +150,7 @@ tags: [ 대학원 ]
 >
 > -Minimizing generation of track irregularities and rail abrasion
 
-## 페이지 76
+### 페이지 76
 > Wheel/rail contact “ patch”
 >
 >
@@ -153,7 +161,7 @@ tags: [ 대학원 ]
 > the contact patch? 6
 > s me
 
-## 페이지 77
+### 페이지 77
 > Which side of the wheel should the flange be on?
 >
 >
@@ -163,7 +171,7 @@ tags: [ 대학원 ]
 > Flange on the inside is stable, rather then unstable,
 > when there is a lateral force such as in curves.
 
-## 페이지 78
+### 페이지 78
 > Cross-sectional view
 > of wheel/rail interface
 > and track system
@@ -181,7 +189,7 @@ tags: [ 대학원 ]
 >
 > 8
 
-## 페이지 79
+### 페이지 79
 > Track
 > • Track is a dynamic syst
 > em of interacting comp
@@ -199,7 +207,7 @@ tags: [ 대학원 ]
 >
 > 9
 
-## 페이지 80
+### 페이지 80
 > Track Superelevation
 > • Needed to counter centrifugal force
 > ea = 0.0007DV2
@@ -216,7 +224,7 @@ tags: [ 대학원 ]
 > – Overbalance -
 > Cars lean to low rail
 
-## 페이지 81
+### 페이지 81
 > Unbalanced Superelevation
 > • Required because of varying speeds
 > • Set for predominate traffic
@@ -236,7 +244,7 @@ tags: [ 대학원 ]
 >
 > 11
 
-## 페이지 82
+### 페이지 82
 > Superelevation Runoff and Spirals
 > • Transition from tangent to full curvature
 > TS (Tangent to Spiral)
@@ -249,7 +257,7 @@ tags: [ 대학원 ]
 >
 > 12
 
-## 페이지 83
+### 페이지 83
 > Rail
 > • Rail is the single most valuable asset
 > owned by the railroad industry
@@ -269,7 +277,7 @@ tags: [ 대학원 ]
 > – Base
 > 13
 
-## 페이지 84
+### 페이지 84
 > AREMA* rail specifications
 >
 >
@@ -284,7 +292,7 @@ tags: [ 대학원 ]
 > is the professional association of the North American railway engineering community
 > and maintains the railroad industry track engineering standards.
 
-## 페이지 85
+### 페이지 85
 > Fasteners & tie plates
 > • The tie plate supports the rail and distributes the load over a larger section of the
 > tie surface.
@@ -302,7 +310,7 @@ tags: [ 대학원 ]
 >
 > 15
 
-## 페이지 86
+### 페이지 86
 > Cross ties
 > • Crossties are the next step in
 > load distribution
@@ -321,7 +329,7 @@ tags: [ 대학원 ]
 > y railroads and AAR
 > 16
 
-## 페이지 87
+### 페이지 87
 > Types of ties
 >
 >
@@ -335,7 +343,7 @@ tags: [ 대학원 ]
 >
 > 17
 
-## 페이지 88
+### 페이지 88
 > Wood Tie Replacement Process
 > • Ties first marked for replacement
 > • Automated
@@ -347,7 +355,7 @@ tags: [ 대학원 ]
 >
 > 18
 
-## 페이지 89
+### 페이지 89
 > Ballast & sub-ballast cross-section*
 > Rails
 >
@@ -371,7 +379,7 @@ tags: [ 대학원 ]
 > * AREMA recommended practice.
 > 19
 
-## 페이지 90
+### 페이지 90
 > Track deflections under unloaded and loaded car
 >
 >
@@ -383,7 +391,7 @@ tags: [ 대학원 ]
 > 20
 > one for each truck
 
-## 페이지 91
+### 페이지 91
 > Rail is a beam on an elastic foundation
 >
 >
@@ -395,7 +403,7 @@ tags: [ 대학원 ]
 > wear and damage track components
 > 21
 
-## 페이지 92
+### 페이지 92
 > “ Pumping” has particularly serious consequences for ballast
 >
 >
@@ -411,7 +419,7 @@ tags: [ 대학원 ]
 > • The solution is to replace the ballast, or “clean” it by removing it and separating
 > fines from the remaining rock 22
 
-## 페이지 93
+### 페이지 93
 > Screw spikes and spring clips
 >
 >
@@ -420,7 +428,7 @@ tags: [ 대학원 ]
 > • This “premium” system for fastening rail to ties is more expensive than
 > conventional cut spike system 23
 
-## 페이지 94
+### 페이지 94
 > Premium fastening systems are used when
 > economics justify the greater expense
 >
@@ -439,7 +447,7 @@ tags: [ 대학원 ]
 > invest in more costly, but better-performing components and systems?
 > • That is, if I spend more to build it, will I spend less maintaining it?
 
-## 페이지 95
+### 페이지 95
 > High-speed rail and rail transit systems need
 > particularly high-performance track systems
 >
@@ -456,7 +464,7 @@ tags: [ 대학원 ]
 > 25
 > Photos Copyright Ernest H. Robl; all rights reserved. Used with permission
 
-## 페이지 96
+### 페이지 96
 > Advanced track systems:
 > Slab track and ladder track
 >
@@ -468,7 +476,7 @@ tags: [ 대학원 ]
 > high-speed rail and rail transit systems
 > • Starting to be used in North America 26
 
-## 페이지 97
+### 페이지 97
 > Q: What do railroads call the special t
 > rackwork that allows diverging moves?
 > • Answer: Turnouts
@@ -490,7 +498,7 @@ tags: [ 대학원 ]
 > – Stock rail, closure
 > rails and lead rail 27
 
-## 페이지 98
+### 페이지 98
 > Principal Parts of a Turnout
 >
 >
@@ -498,12 +506,12 @@ tags: [ 대학원 ]
 >
 > 28
 
-## 페이지 99
+### 페이지 99
 > Bolted rail joints versus co
 > ntinuously welded rail (CWR)
 > 29
 
-## 페이지 100
+### 페이지 100
 > Rail joints
 >
 >
@@ -520,7 +528,7 @@ tags: [ 대학원 ]
 > roadbed and other track component life
 > 30
 
-## 페이지 101
+### 페이지 101
 > Confusing railroad “ crossing” terminology
 > • Crossing: Two tracks crossing each other,
 > Sometimes referred to as a “ra il
@@ -545,7 +553,7 @@ tags: [ 대학원 ]
 >
 > 33
 
-## 페이지 102
+### 페이지 102
 > Crossings aka “ diamonds”
 >
 >
@@ -560,7 +568,7 @@ tags: [ 대학원 ]
 >
 > 34
 
-## 페이지 103
+### 페이지 103
 > Double slip
 > switch
 >
@@ -574,7 +582,7 @@ tags: [ 대학원 ]
 > Double or scissors
 > crossover
 
-## 페이지 104
+### 페이지 104
 > Double-slip switches are sometimes
 > referred to as “ Puzzle switches”
 >
@@ -585,7 +593,7 @@ tags: [ 대학원 ]
 >
 > 37
 
-## 페이지 105
+### 페이지 105
 > Copyright Restrictions and Disclaimer
 > Presentation Author
 > Jerry Rose
@@ -614,10 +622,3 @@ tags: [ 대학원 ]
 > correctness, accuracy or reliability of the content or other material in the file.
 >
 > 38
-
----
-
-## 학습 기록
-
-이번 장에서는 철도 운송을 이루는 기본 요소와 각 구성품의 역할을 살펴봤다. 선로와 차량, 하중 및 운행 조건이 서로 연결되어 안전한 운송을 만든다는 점을 메모했다.
-

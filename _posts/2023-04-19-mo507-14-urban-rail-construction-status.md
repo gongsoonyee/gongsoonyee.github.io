@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+도시철도 건설 현황을 노선 연장, 사업비, 기간과 추진 단계로 비교했다. 여러 노선의 진행 상황을 표로 읽으며 계획과 실제 사업 진척을 함께 보는 연습을 했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 287페이지](/assets/images/course-mo507/MO507_chapter_14_page_287.png)
 
-## 페이지 286
+### 페이지 286
 > 8. 도시철도 건설현황
 >
 > 구분 노 선 연장(㎞) 구 간 총사업비(억원) 사업기간 추진현황
@@ -42,7 +49,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 42
 
-## 페이지 287
+### 페이지 287
 > 8. 도시철도 건설현황
 >
 > 서울도시철도 9호선 2단계
@@ -62,7 +69,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 43
 
-## 페이지 288
+### 페이지 288
 > 8. 도시철도 건설현황
 >
 > 서울도시철도 9호선 2-2단계
@@ -83,7 +90,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 44
 
-## 페이지 289
+### 페이지 289
 > 8. 도시철도 건설현황
 >
 > 부산도시철도 1호선 다대포연장
@@ -103,7 +110,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 45
 
-## 페이지 290
+### 페이지 290
 > 8. 도시철도 건설현황
 >
 > 부산도시철도 1호선 양산 연장
@@ -123,7 +130,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 46
 
-## 페이지 291
+### 페이지 291
 > 8. 도시철도 건설현황
 >
 > 부산도시철도 사상~하단
@@ -144,7 +151,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 47
 
-## 페이지 292
+### 페이지 292
 > 8. 도시철도 건설현황
 >
 > 대구도시철도 1호선 서편연장
@@ -164,7 +171,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 48
 
-## 페이지 293
+### 페이지 293
 > 8. 도시철도 건설현황
 >
 > 대구도시철도 3호선
@@ -186,7 +193,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 49
 
-## 페이지 294
+### 페이지 294
 > 8. 도시철도 건설현황
 >
 > 인천도시철도 1호선 송도연장
@@ -211,7 +218,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 50
 
-## 페이지 295
+### 페이지 295
 > 8. 도시철도 건설현황
 >
 > 인천도시철도 2호선
@@ -237,7 +244,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 51
 
-## 페이지 296
+### 페이지 296
 > 8. 도시철도 건설현황
 >
 > 서울도시철도 7호선 석남연장
@@ -259,7 +266,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 52
 
-## 페이지 297
+### 페이지 297
 > 8. 도시철도 건설현황
 >
 > 대전도시철도 2호선
@@ -283,7 +290,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 53
 
-## 페이지 298
+### 페이지 298
 > 8. 도시철도 건설현황
 >
 > 광주도시철도 2호선
@@ -311,7 +318,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 54
 
-## 페이지 299
+### 페이지 299
 > 8. 도시철도 건설현황
 >
 > 김포 경전철
@@ -335,7 +342,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 55
 
-## 페이지 300
+### 페이지 300
 > 8. 도시철도 건설현황
 >
 > 우이~신설 경전철
@@ -362,7 +369,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 56
 
-## 페이지 301
+### 페이지 301
 > 8. 도시철도 건설현황
 >
 > 신림선 경전철
@@ -390,7 +397,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 57
 
-## 페이지 302
+### 페이지 302
 > 8. 도시철도 건설현황
 >
 > 마창진 경전철
@@ -410,7 +417,7 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 > 58
 
-## 페이지 303
+### 페이지 303
 > 8. 도시철도 건설현황
 >
 > 수원 경전철
@@ -428,10 +435,3 @@ image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 >
 >
 > 59
-
----
-
-## 학습 기록
-
-이번 장에서는 도시철도 건설 현황을 노선 연장, 사업비, 기간과 추진 단계로 비교했다. 여러 노선의 진행 상황을 표로 읽으며 계획과 실제 사업 진척을 함께 보는 연습을 했다.
-

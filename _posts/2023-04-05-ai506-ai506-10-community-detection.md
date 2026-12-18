@@ -11,7 +11,15 @@ tags: [ 대학원 ]
 - 페이지 수: 53
 - PDF 텍스트 레이어에서 추출한 본문입니다. 이미지에만 포함된 문구는 추출되지 않을 수 있습니다.
 
-## 페이지 1
+## 먼저 보는 핵심
+
+그래프 안에서 서로 조밀하게 연결된 노드 집단을 찾는 커뮤니티 탐지를 공부했다. 커뮤니티는 경계가 항상 명확하지 않으므로, 연결 구조와 분할 품질을 기준으로 결과를 해석해야 한다는 점을 메모했다.
+
+---
+
+## 강의자료 원문
+
+### 페이지 1
 
 > AI506: Data Mining
 > and Search
@@ -23,7 +31,7 @@ tags: [ 대학원 ]
 > Many slides are borrowed from http://infolab.stanford.edu/~ullman/mmds/ch10n.pdf,
 > and some of them are modified.
 
-## 페이지 2
+### 페이지 2
 
 > Network Communities
 > • Networks of tightly connected groups
@@ -38,7 +46,7 @@ tags: [ 대학원 ]
 >
 > 2/53
 
-## 페이지 3
+### 페이지 3
 
 > Twitter & Facebook
 > • Discovering social circles, circles of trust:
@@ -49,7 +57,7 @@ tags: [ 대학원 ]
 > [McAuley, Leskovec: Discovering social circles in ego networks, 2012]
 > 3/53
 
-## 페이지 4
+### 페이지 4
 
 > Social Network Data
 > • Zachary’s Karate club network:
@@ -62,7 +70,7 @@ tags: [ 대학원 ]
 >
 > 4/53
 
-## 페이지 5
+### 페이지 5
 
 > Micro-Markets in Sponsored Search
 > • Find micro-markets by partitioning the query-to-
@@ -77,7 +85,7 @@ tags: [ 대학원 ]
 > [Andersen, Lang: Communities from seed sets, 2006]
 > 5/53
 
-## 페이지 6
+### 페이지 6
 
 > Finding Network Communities
 > • How to automatically find such densely connected
@@ -94,7 +102,7 @@ tags: [ 대학원 ]
 >
 > 6/53
 
-## 페이지 7
+### 페이지 7
 
 > Roadmap
 > • Community Detection: Overview
@@ -109,7 +117,7 @@ tags: [ 대학원 ]
 >
 > 7/53
 
-## 페이지 8
+### 페이지 8
 
 > Method 1: Strength of Weak Ties
 > • Edge betweenness: Number of
@@ -124,7 +132,7 @@ tags: [ 대학원 ]
 > in a real network in a real network
 > 8/53
 
-## 페이지 9
+### 페이지 9
 
 > Method 1: Girvan-Newman
 > • Divisive hierarchical clustering based on the notion
@@ -142,7 +150,7 @@ tags: [ 대학원 ]
 >
 > 9/53
 
-## 페이지 10
+### 페이지 10
 
 > Girvan-Newman: Example
 >
@@ -159,7 +167,7 @@ tags: [ 대학원 ]
 > betweenness at every step
 > 10/53
 
-## 페이지 11
+### 페이지 11
 
 > Girvan-Newman: Example
 > Step 1: Step 2:
@@ -174,7 +182,7 @@ tags: [ 대학원 ]
 >
 > 11/53
 
-## 페이지 12
+### 페이지 12
 
 > Girvan-Newman: Results
 > • Zachary’s Karate club:
@@ -185,7 +193,7 @@ tags: [ 대학원 ]
 >
 > 12/53
 
-## 페이지 13
+### 페이지 13
 
 > How to select the number of clusters?
 > • Modularity is useful for selecting the number of
@@ -198,7 +206,7 @@ tags: [ 대학원 ]
 > (expected # edges within group s) ]
 > 13/53
 
-## 페이지 14
+### 페이지 14
 
 > Modularity 𝑸
 > • A measure of how well a network is partitioned
@@ -214,7 +222,7 @@ tags: [ 대학원 ]
 >
 > 14/53
 
-## 페이지 15
+### 페이지 15
 
 > Null Model: Configuration Model
 > • Given real 𝑮 on 𝒏 nodes and 𝒎 edges,
@@ -239,7 +247,7 @@ tags: [ 대학원 ]
 > 𝑢∈𝑁
 > 15/53
 
-## 페이지 16
+### 페이지 16
 
 > Modularity
 > • Modularity of partitioning S of graph G:
@@ -260,7 +268,7 @@ tags: [ 대학원 ]
 >
 > 16/53
 
-## 페이지 17
+### 페이지 17
 
 > Roadmap
 > • Community Detection: Overview
@@ -275,7 +283,7 @@ tags: [ 대학원 ]
 >
 > 17/53
 
-## 페이지 18
+### 페이지 18
 
 > Louvain: Overview
 > • Idea: to identify communities by directly maximizing
@@ -291,7 +299,7 @@ tags: [ 대학원 ]
 >
 > 18/53
 
-## 페이지 19
+### 페이지 19
 
 > Louvain: Overview (cont.)
 > • Louvain algorithm greedily maximizes modularity
@@ -307,7 +315,7 @@ tags: [ 대학원 ]
 >
 > 19/53
 
-## 페이지 20
+### 페이지 20
 
 > st
 > Louvain: 1 Phase
@@ -326,7 +334,7 @@ tags: [ 대학원 ]
 >
 > 20/53
 
-## 페이지 21
+### 페이지 21
 
 > st
 > Louvain: 1 Phase (cont.)
@@ -342,7 +350,7 @@ tags: [ 대학원 ]
 >
 > 21/53
 
-## 페이지 22
+### 페이지 22
 
 > nd
 > Louvain: 2 Phase
@@ -363,7 +371,7 @@ tags: [ 대학원 ]
 >
 > 22/53
 
-## 페이지 23
+### 페이지 23
 
 > Louvain: Overview
 >
@@ -379,7 +387,7 @@ tags: [ 대학원 ]
 >
 > 23/53
 
-## 페이지 24
+### 페이지 24
 
 > Louvain: Application
 >
@@ -388,7 +396,7 @@ tags: [ 대학원 ]
 >
 > 24/53
 
-## 페이지 25
+### 페이지 25
 
 > Roadmap
 > • Community Detection: Overview
@@ -403,7 +411,7 @@ tags: [ 대학원 ]
 >
 > 25/53
 
-## 페이지 26
+### 페이지 26
 
 > Graph Partitioning
 > • Undirected graph 𝑮(𝑽, 𝑬): 1 5
@@ -423,7 +431,7 @@ tags: [ 대학원 ]
 >
 > 26/53
 
-## 페이지 27
+### 페이지 27
 
 > Graph Partitioning
 > • What makes a good partition?
@@ -443,7 +451,7 @@ tags: [ 대학원 ]
 > A B
 > 27/53
 
-## 페이지 28
+### 페이지 28
 
 > Graph Cuts
 > • Express partitioning objectives as a function of
@@ -463,7 +471,7 @@ tags: [ 대학원 ]
 >
 > 28/53
 
-## 페이지 29
+### 페이지 29
 
 > Graph Cut Criterion
 > • Criterion: Minimum-cut
@@ -480,7 +488,7 @@ tags: [ 대학원 ]
 >
 > 29/53
 
-## 페이지 30
+### 페이지 30
 
 > Graph Cut Criteria
 > • Criterion: Normalized-cut [Shi-Malik, ’97]
@@ -500,7 +508,7 @@ tags: [ 대학원 ]
 >
 > 30/53
 
-## 페이지 31
+### 페이지 31
 
 > Spectral Partitioning
 > • Use 𝒗𝟐 to partition the graph
@@ -518,7 +526,7 @@ tags: [ 대학원 ]
 > - What is the Laplacian matrix?
 > - Why does its eigenvector matter? 31/53
 
-## 페이지 32
+### 페이지 32
 
 > Laplacian Matrix
 > • Adjacency matrix (A):
@@ -539,7 +547,7 @@ tags: [ 대학원 ]
 >
 > 32/53
 
-## 페이지 33
+### 페이지 33
 
 > Laplacian Matrix
 > • Degree matrix (D):
@@ -561,7 +569,7 @@ tags: [ 대학원 ]
 >
 > 33/53
 
-## 페이지 34
+### 페이지 34
 
 > Laplacian Matrix
 > • Laplacian matrix (L): 1 2 3 4 5 6
@@ -584,7 +592,7 @@ tags: [ 대학원 ]
 >
 > 34/53
 
-## 페이지 35
+### 페이지 35
 
 > λ2 of Laplacian Matrix
 > • Smallest eigenvalue of L: 𝜆1 = 0
@@ -601,7 +609,7 @@ tags: [ 대학원 ]
 >
 > 35/53
 
-## 페이지 36
+### 페이지 36
 
 > λ2 of Laplacian Matrix
 > 𝒙𝑻 𝑳𝒙
@@ -622,7 +630,7 @@ tags: [ 대학원 ]
 > ◦ = σ 𝑖,𝑗 ∈𝐸(𝑥𝑖 + 𝑥𝑗 − 2𝑥𝑖 𝑥𝑗 ) = σ 𝒊,𝒋 ∈𝑬 𝒙𝒊 − 𝒙𝒋
 > 36/53
 
-## 페이지 37
+### 페이지 37
 
 > Spectral Partitioning
 > • Use 𝒗𝟐 to partition the graph
@@ -637,7 +645,7 @@ tags: [ 대학원 ]
 >
 > Rank in 𝒗𝟐 37/53
 
-## 페이지 38
+### 페이지 38
 
 > Why Does it Work?
 > 𝒙𝑻 𝑳𝒙
@@ -656,7 +664,7 @@ tags: [ 대학원 ]
 > Balancing Partitions
 > 38/53
 
-## 페이지 39
+### 페이지 39
 
 > k-Way Spectral Clustering
 > • How do we partition a graph into k clusters?
@@ -674,7 +682,7 @@ tags: [ 대학원 ]
 >
 > 39/53
 
-## 페이지 40
+### 페이지 40
 
 > Roadmap
 > • Community Detection: Overview
@@ -689,7 +697,7 @@ tags: [ 대학원 ]
 >
 > 40/53
 
-## 페이지 41
+### 페이지 41
 
 > Overlapping Communities
 > • Communities in real-world graphs are overlapping
@@ -708,7 +716,7 @@ tags: [ 대학원 ]
 > Stanford (Squash) Nodes: Facebook Users
 > Edges: Friendships 41/53
 
-## 페이지 42
+### 페이지 42
 
 > Overlapping Communities
 > • Non-overlapping vs. overlapping communities
@@ -718,7 +726,7 @@ tags: [ 대학원 ]
 >
 > 42/53
 
-## 페이지 43
+### 페이지 43
 
 > How to Find?
 > • Assumption:
@@ -748,7 +756,7 @@ tags: [ 대학원 ]
 >
 > 43/53
 
-## 페이지 44
+### 페이지 44
 
 > Community-Affiliation Graph
 > Communities, C pA pB
@@ -768,7 +776,7 @@ tags: [ 대학원 ]
 >
 > 44/53
 
-## 페이지 45
+### 페이지 45
 
 > AGM: Generative Process
 > Communities, C pA pB
@@ -791,7 +799,7 @@ tags: [ 대학원 ]
 > If 𝒖, 𝒗 share no communities: 𝑷 𝒖, 𝒗 = 𝜺
 > 45/53
 
-## 페이지 46
+### 페이지 46
 
 > Detecting Communities
 > • Detecting communities with AGM:
@@ -814,7 +822,7 @@ tags: [ 대학원 ]
 > 3) Parameters pc
 > 46/53
 
-## 페이지 47
+### 페이지 47
 
 > Maximum Likelihood Estimation
 > • Our goal: Find 𝚯 = 𝑩(𝑽, 𝑪, 𝑴, 𝒑𝑪 ) such that:
@@ -832,7 +840,7 @@ tags: [ 대학원 ]
 >
 > 47/53
 
-## 페이지 48
+### 페이지 48
 
 > From AGM to BigCLAM
 > • Relaxation: Memberships have strengths
@@ -850,7 +858,7 @@ tags: [ 대학원 ]
 >
 > 48/53
 
-## 페이지 49
+### 페이지 49
 
 > Factor Matrix 𝑭
 > • Community membership strength matrix 𝑭
@@ -878,7 +886,7 @@ tags: [ 대학원 ]
 > strength of 𝒖’s membership
 > membership to 𝑨 strengths of 𝒖 49/53
 
-## 페이지 50
+### 페이지 50
 
 > From AGM to BigCLAM
 > • Community 𝑨 links nodes 𝒖, 𝒗 independently:
@@ -896,7 +904,7 @@ tags: [ 대학원 ]
 > Node community
 > membership strengths 50/53
 
-## 페이지 51
+### 페이지 51
 
 > BigCLAM: How to find F
 > • Task: Given a network 𝑮(𝑽, 𝑬), estimate 𝑭
@@ -913,7 +921,7 @@ tags: [ 대학원 ]
 > • Main idea: Coordinate gradient ascent
 > ◦ Update 𝐹 row by row, while fixing the others 51/53
 
-## 페이지 52
+### 페이지 52
 
 > Roadmap
 > • Community Detection: Overview
@@ -928,7 +936,7 @@ tags: [ 대학원 ]
 >
 > 52/53
 
-## 페이지 53
+### 페이지 53
 
 > Conclusions
 > • Network communities:
@@ -945,10 +953,3 @@ tags: [ 대학원 ]
 >
 >
 > 53/53
-
----
-
-## 학습 기록
-
-이번 장에서는 그래프 안에서 서로 조밀하게 연결된 노드 집단을 찾는 커뮤니티 탐지를 공부했다. 커뮤니티는 경계가 항상 명확하지 않으므로, 연결 구조와 분할 품질을 기준으로 결과를 해석해야 한다는 점을 메모했다.
-

@@ -11,7 +11,15 @@ tags: [ 대학원 ]
 - 페이지 수: 46
 - PDF 텍스트 레이어에서 추출한 본문입니다. 이미지에만 포함된 문구는 추출되지 않을 수 있습니다.
 
-## 페이지 1
+## 먼저 보는 핵심
+
+추천 시스템의 기본 접근으로 빈발 항목 집합과 콘텐츠 기반 추천을 공부했다. 항목 자체의 속성이나 함께 선택된 패턴을 이용해 후보를 제안하는 방식이 어떤 상황에 맞는지 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 페이지 1
 
 > AI506: Data Mining
 > and Search
@@ -23,7 +31,7 @@ tags: [ 대학원 ]
 > Most slides are borrowed from http://mmds.org/mmds/v2.1/ch09-recsys1.pdf,
 > and some of them are modified.
 
-## 페이지 2
+### 페이지 2
 
 > Recommendations: Example
 >
@@ -32,7 +40,7 @@ tags: [ 대학원 ]
 >
 > 2/46
 
-## 페이지 3
+### 페이지 3
 
 > Recommendations: Example
 >
@@ -41,7 +49,7 @@ tags: [ 대학원 ]
 >
 > 3/46
 
-## 페이지 4
+### 페이지 4
 
 > Recommendations: Example
 >
@@ -50,7 +58,7 @@ tags: [ 대학원 ]
 >
 > 4/46
 
-## 페이지 5
+### 페이지 5
 
 > Recommendations: Example
 >
@@ -59,7 +67,7 @@ tags: [ 대학원 ]
 >
 > 5/46
 
-## 페이지 6
+### 페이지 6
 
 > Recommendations: Example
 >
@@ -68,7 +76,7 @@ tags: [ 대학원 ]
 >
 > 6/46
 
-## 페이지 7
+### 페이지 7
 
 > Recommendations: Example
 > Examples:
@@ -88,7 +96,7 @@ tags: [ 대학원 ]
 >
 > 7/46
 
-## 페이지 8
+### 페이지 8
 
 > Formal Model
 > •X = set of Customers
@@ -103,7 +111,7 @@ tags: [ 대학원 ]
 >
 > 8/46
 
-## 페이지 9
+### 페이지 9
 
 > Utility Matrix
 > Avatar LOTR Matrix Pirates
@@ -117,7 +125,7 @@ tags: [ 대학원 ]
 > ? ? ? 0.4
 > 9/46
 
-## 페이지 10
+### 페이지 10
 
 > Key Problems
 > • (1) Gathering “known” ratings for matrix
@@ -137,7 +145,7 @@ tags: [ 대학원 ]
 >
 > 10/46
 
-## 페이지 11
+### 페이지 11
 
 > (1) Gathering Ratings
 > • Explicit
@@ -155,7 +163,7 @@ tags: [ 대학원 ]
 >
 > 11/46
 
-## 페이지 12
+### 페이지 12
 
 > (2) Extrapolating Utilities
 > • Key problem: Utility matrix U is sparse
@@ -175,7 +183,7 @@ tags: [ 대학원 ]
 >
 > 12/46
 
-## 페이지 13
+### 페이지 13
 
 > Roadmap
 > • Recommendation: Intro
@@ -188,7 +196,7 @@ tags: [ 대학원 ]
 >
 > 13/46
 
-## 페이지 14
+### 페이지 14
 
 > Content-based Recommendations
 > • Main idea: Recommend items to customer x
@@ -206,7 +214,7 @@ tags: [ 대학원 ]
 >
 > 14/46
 
-## 페이지 15
+### 페이지 15
 
 > Plan of Action
 > Item profiles
@@ -226,7 +234,7 @@ tags: [ 대학원 ]
 > User profile
 > 15/46
 
-## 페이지 16
+### 페이지 16
 
 > Plan of Action: Step 1
 > • Item Profile: a set (vector) of features
@@ -237,7 +245,7 @@ tags: [ 대학원 ]
 >
 > 16/46
 
-## 페이지 17
+### 페이지 17
 
 > Plan of Action: Step 2
 > • User profile:
@@ -252,7 +260,7 @@ tags: [ 대학원 ]
 >
 > 17/46
 
-## 페이지 18
+### 페이지 18
 
 > Plan of Action: Step 3
 > • Matching using Cosine Similarity:
@@ -268,7 +276,7 @@ tags: [ 대학원 ]
 >
 > 18/46
 
-## 페이지 19
+### 페이지 19
 
 > Plan of Action: Step 4
 > • Recommend items with high cosine similarity
@@ -278,7 +286,7 @@ tags: [ 대학원 ]
 >
 > 19/46
 
-## 페이지 20
+### 페이지 20
 
 > Profiles and Prediction
 > • For each item, create an item profile
@@ -298,7 +306,7 @@ tags: [ 대학원 ]
 >
 > 20/46
 
-## 페이지 21
+### 페이지 21
 
 > Pros: Content-based Approach
 > • +: No need for data on other users
@@ -316,7 +324,7 @@ tags: [ 대학원 ]
 >
 > 21/46
 
-## 페이지 22
+### 페이지 22
 
 > Cons: Content-based Approach
 > • –: Finding the appropriate features is hard
@@ -333,7 +341,7 @@ tags: [ 대학원 ]
 >
 > 22/46
 
-## 페이지 23
+### 페이지 23
 
 > Roadmap
 > • Recommendation: Intro
@@ -346,7 +354,7 @@ tags: [ 대학원 ]
 >
 > 23/46
 
-## 페이지 24
+### 페이지 24
 
 > Collaborative Filtering
 > • Consider user 𝒙
@@ -364,7 +372,7 @@ tags: [ 대학원 ]
 >
 > 24/46
 
-## 페이지 25
+### 페이지 25
 
 > Finding “Similar” Users
 > • Idea: Use ratings instead of ages, genders, etc…
@@ -384,7 +392,7 @@ tags: [ 대학원 ]
 > σ𝒔∈𝑺𝒙 𝒓𝒙𝒔 − 𝒓𝒙 𝟐 σ𝒔∈𝑺𝑦 𝒓𝑦𝒔 − 𝒓𝑦
 > 25/46
 
-## 페이지 26
+### 페이지 26
 
 > Finding “Similar” Users
 > • Example: Similarity between Alice and Bob
@@ -403,7 +411,7 @@ tags: [ 대학원 ]
 >
 > 26/46
 
-## 페이지 27
+### 페이지 27
 
 > Finding “Similar” Users
 > • Example: Similarity between Alice and Carol
@@ -423,7 +431,7 @@ tags: [ 대학원 ]
 >
 > 27/46
 
-## 페이지 28
+### 페이지 28
 
 > Rating Predictions
 > • Define similarity 𝒔𝒊𝒎 𝒙, 𝑦 of users 𝒙 and 𝑦
@@ -441,7 +449,7 @@ tags: [ 대학원 ]
 >
 > 28/46
 
-## 페이지 29
+### 페이지 29
 
 > Item-Item Collaborative Filtering
 > • So far: User-user collaborative filtering
@@ -459,7 +467,7 @@ tags: [ 대학원 ]
 >
 > 29/46
 
-## 페이지 30
+### 페이지 30
 
 > Item-Item CF (|N|=2)
 > users
@@ -473,7 +481,7 @@ tags: [ 대학원 ]
 >
 > 30/46
 
-## 페이지 31
+### 페이지 31
 
 > Item-Item CF (|N|=2)
 > users
@@ -487,7 +495,7 @@ tags: [ 대학원 ]
 >
 > 31/46
 
-## 페이지 32
+### 페이지 32
 
 > Item-Item CF (|N|=2)
 > users
@@ -516,7 +524,7 @@ tags: [ 대학원 ]
 >
 > 32/46
 
-## 페이지 33
+### 페이지 33
 
 > Item-Item CF (|N|=2)
 > users
@@ -543,7 +551,7 @@ tags: [ 대학원 ]
 >
 > 33/46
 
-## 페이지 34
+### 페이지 34
 
 > Item-Item CF (|N|=2)
 > users
@@ -561,7 +569,7 @@ tags: [ 대학원 ]
 >
 > 34/46
 
-## 페이지 35
+### 페이지 35
 
 > Pros/Cons of Collaborative Filtering
 > • + Works for any kind of item
@@ -581,7 +589,7 @@ tags: [ 대학원 ]
 >
 > 35/46
 
-## 페이지 36
+### 페이지 36
 
 > Hybrid Methods
 > • Implement two or more different recommenders
@@ -597,7 +605,7 @@ tags: [ 대학원 ]
 >
 > 36/46
 
-## 페이지 37
+### 페이지 37
 
 > Roadmap
 > • Recommendation: Intro
@@ -610,7 +618,7 @@ tags: [ 대학원 ]
 >
 > 37/46
 
-## 페이지 38
+### 페이지 38
 
 > Evaluation
 > movies
@@ -631,7 +639,7 @@ tags: [ 대학원 ]
 >
 > 38/46
 
-## 페이지 39
+### 페이지 39
 
 > Evaluation
 > movies
@@ -653,7 +661,7 @@ tags: [ 대학원 ]
 >
 > 39/46
 
-## 페이지 40
+### 페이지 40
 
 > Evaluation
 > movies
@@ -675,7 +683,7 @@ tags: [ 대학원 ]
 >
 > 40/46
 
-## 페이지 41
+### 페이지 41
 
 > Evaluation
 > movies
@@ -697,7 +705,7 @@ tags: [ 대학원 ]
 >
 > 41/46
 
-## 페이지 42
+### 페이지 42
 
 > Evaluating Predictions
 > • Compare predictions with known ratings
@@ -718,7 +726,7 @@ tags: [ 대학원 ]
 > ▪ Tradeoff curve between false positives and false negatives
 > 42/46
 
-## 페이지 43
+### 페이지 43
 
 > Problems with Error Measures
 > • Narrow focus on accuracy may misses the point
@@ -734,7 +742,7 @@ tags: [ 대학원 ]
 >
 > 43/46
 
-## 페이지 44
+### 페이지 44
 
 > Collaborative Filtering: Complexity
 > • Expensive step is finding k most similar customers:
@@ -750,7 +758,7 @@ tags: [ 대학원 ]
 >
 > 44/46
 
-## 페이지 45
+### 페이지 45
 
 > Tip: Add Data
 > • Leverage all the data
@@ -768,7 +776,7 @@ tags: [ 대학원 ]
 >
 > 45/46
 
-## 페이지 46
+### 페이지 46
 
 > Roadmap
 > • Recommendation Systems (1)
@@ -785,10 +793,3 @@ tags: [ 대학원 ]
 >
 >
 > 46/46
-
----
-
-## 학습 기록
-
-이번 장에서는 추천 시스템의 기본 접근으로 빈발 항목 집합과 콘텐츠 기반 추천을 공부했다. 항목 자체의 속성이나 함께 선택된 패턴을 이용해 후보를 제안하는 방식이 어떤 상황에 맞는지 정리했다.
-

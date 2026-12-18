@@ -13,7 +13,15 @@ tags: [ 대학원 ]
 
 
 
-## 페이지 106
+## 먼저 보는 핵심
+
+열차의 에너지와 동력, 교통 제어를 함께 살펴봤다. 차량이 움직이는 데 필요한 에너지와 운행을 조정하는 제어가 철도 운영의 효율과 안전에 어떻게 이어지는지 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 페이지 106
 > Train Energy, Power and Traffic Control
 > J. Riley Edwards
 > University of Illinois at Urbana-Champaign
@@ -25,7 +33,7 @@ tags: [ 대학원 ]
 > Trustees. All Rights Reserve
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 1
 
-## 페이지 107
+### 페이지 107
 > Train energy, power
 > and traffic control
 > Q1: What is objective of a rail
@@ -43,7 +51,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 2
 
-## 페이지 108
+### 페이지 108
 > ALMOST EVERYTHING! Railway Elements Affecting
 > Transportation Capacity
 >
@@ -52,7 +60,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 3
 
-## 페이지 109
+### 페이지 109
 > Comparison of truck vs. rail energy efficiency
 > What distance can each mode transport a given amount of freight for
 > a given amount of energy?
@@ -70,7 +78,7 @@ tags: [ 대학원 ]
 > (AAR & FRA data)
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 4
 
-## 페이지 110
+### 페이지 110
 > Why?
 > • What are the two primary aspects of transportation energy
 > efficiency?
@@ -84,7 +92,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 5
 
-## 페이지 111
+### 페이지 111
 > What is resistance and how is it measured?
 >
 >
@@ -103,7 +111,7 @@ tags: [ 대학원 ]
 > this method
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 6
 
-## 페이지 112
+### 페이지 112
 > RESISTANCE (lbs./ton) Speed and Resistance by Transport Mode
 >
 >
@@ -127,7 +135,7 @@ tags: [ 대학원 ]
 > SPEED (mph)
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 7
 
-## 페이지 113
+### 페이지 113
 > Trains require less force to move than trucks
 >
 > • What are the principal reasons?
@@ -148,7 +156,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 8
 
-## 페이지 114
+### 페이지 114
 > Sources of rail vehicle resistance
 > C = resistances
 > that vary as the
@@ -176,7 +184,7 @@ tags: [ 대학원 ]
 > V = velocity
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 9
 
-## 페이지 115
+### 페이지 115
 > Measurement of train resistance
 > • Substantial research early in the 20th century, already over 80 yea
 > rs, led to the development of a general formula for train resistance
@@ -200,7 +208,7 @@ tags: [ 대학원 ]
 > Ro= 8.2+0.11V+0.01V2
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 10
 
-## 페이지 116
+### 페이지 116
 > Speed and resistance for conventional freight train
 >
 >
@@ -219,7 +227,7 @@ tags: [ 대학원 ]
 > resistance is increasingly the most important term
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 11
 
-## 페이지 117
+### 페이지 117
 > Resistance versus speed for a 10,000 ton train
 >
 >
@@ -229,7 +237,7 @@ tags: [ 대학원 ]
 > at each speed, by the total tonnage of the train.
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 12
 
-## 페이지 118
+### 페이지 118
 > POWER!
 >
 >
@@ -242,7 +250,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 13
 
-## 페이지 119
+### 페이지 119
 > Physics of power, force and speed
 > • Work = force x distance W = F xD
 > • Power is the rate at which work is done
@@ -264,7 +272,7 @@ tags: [ 대학원 ]
 > Speed
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 14
 
-## 페이지 120
+### 페이지 120
 > Typical modern freight locomotive
 >
 > 6,000 horsepower,
@@ -281,7 +289,7 @@ tags: [ 대학원 ]
 > 100 cars x 143 tons each = 14,300 tons
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 15
 
-## 페이지 121
+### 페이지 121
 > Speed/tractive effort curve for a
 > modern locomotive
 >
@@ -295,7 +303,7 @@ tags: [ 대학원 ]
 > Tractive effort is measured in pounds of force available as a function of speed
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 16
 
-## 페이지 122
+### 페이지 122
 > How do we relate tractive effort curves
 > Tractive effort & train resistance curves
 > to train resistance?
@@ -316,7 +324,7 @@ tags: [ 대학원 ]
 > pounds in North America) so we can simply overlay the curves
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 17
 
-## 페이지 123
+### 페이지 123
 > The difference
 > What is thebetween tractive
 > relationship effort
@@ -340,7 +348,7 @@ tags: [ 대학원 ]
 > hed, where it is zero. Consequently, the rate of acceleration declines with speed.
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 18
 
-## 페이지 124
+### 페이지 124
 > Multiple unit control
 >
 >
@@ -359,7 +367,7 @@ tags: [ 대학원 ]
 > grades.
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 19
 
-## 페이지 125
+### 페이지 125
 > What if we need
 > Two units, more
 > double thepower?
@@ -371,7 +379,7 @@ tags: [ 대학원 ]
 > Capability of “multiple unit” control makes this possible
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 20
 
-## 페이지 126
+### 페이지 126
 > Freight Train Time/Speed Graph
 >
 >
@@ -389,7 +397,7 @@ tags: [ 대학원 ]
 > change if a second locomotive is added?
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 21
 
-## 페이지 127
+### 페이지 127
 > Freight Train Time/Speed Graph - 2 Units
 >
 >
@@ -405,7 +413,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 22
 
-## 페이지 128
+### 페이지 128
 > Freight Train Distance/Speed Graph
 >
 >
@@ -421,7 +429,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 23
 
-## 페이지 129
+### 페이지 129
 > Freight Train Distance/Speed Graph
 >
 >
@@ -435,7 +443,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 24
 
-## 페이지 130
+### 페이지 130
 > Horsepower to trailing tonnage ratio for
 > different types of trains
 >
@@ -457,7 +465,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 25
 
-## 페이지 131
+### 페이지 131
 > Highest horsepower to trailing ton ratio
 > BNSF Fast UPS test train
 > = 6 hp:trailing ton
@@ -475,7 +483,7 @@ tags: [ 대학원 ]
 > = 10 hp:ton
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 26
 
-## 페이지 132
+### 페이지 132
 > Time/distance graph
 > freight train with one locomotive
 >
@@ -484,7 +492,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 1
 
-## 페이지 133
+### 페이지 133
 > Stopping the train
 > • From a safety standpoint, stopping the train
 > is even more important than accelerating it.
@@ -501,7 +509,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 2
 
-## 페이지 134
+### 페이지 134
 > Distance/Speed Graph - Stopping
 >
 >
@@ -513,7 +521,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 3
 
-## 페이지 135
+### 페이지 135
 > Railroad grade crossings
 > • Laws of physics dictate that a train
 > cannot stop if a motor vehicle is on
@@ -530,7 +538,7 @@ tags: [ 대학원 ]
 > Photos Copyright Ernest H. Robl; all rights reserved. Used with permission
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 4
 
-## 페이지 136
+### 페이지 136
 > Key differences between railroad
 > and motor vehicle traffic control
 > • Safe stopping distance of a
@@ -553,7 +561,7 @@ tags: [ 대학원 ]
 > ain? Requires different type of traffic control system than motor vehicles.
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 5
 
-## 페이지 137
+### 페이지 137
 > Simple possible solution
 >
 > • Allow only one train on a track
@@ -573,7 +581,7 @@ tags: [ 대학원 ]
 > – Low density line
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 6
 
-## 페이지 138
+### 페이지 138
 > What if there is more traffic, and line
 > capacity needs to be increased?
 > • How can the capacity of a line
@@ -596,7 +604,7 @@ tags: [ 대학원 ]
 > in “block stations” located every few miles along the rail line
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 7
 
-## 페이지 139
+### 페이지 139
 > Safe stopping distance
 > SAFE STOPPING DISTANCE
 >
@@ -616,7 +624,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 8
 
-## 페이지 140
+### 페이지 140
 > “Home” and “Distant” signals
 > • Good Solution:
 > “Home Signal” that train crew
@@ -637,7 +645,7 @@ tags: [ 대학원 ]
 > of its status.
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 9
 
-## 페이지 141
+### 페이지 141
 > Manual Block Signal Control
 >
 >
@@ -645,7 +653,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 10
 
-## 페이지 142
+### 페이지 142
 > Direct Traffic Control
 >
 >
@@ -659,7 +667,7 @@ tags: [ 대학원 ]
 > ommunicate block occupancy status
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 11
 
-## 페이지 143
+### 페이지 143
 > Q: What are the drawbacks of the
 > manual block system?
 > A: It is labor intensive
@@ -671,7 +679,7 @@ tags: [ 대학원 ]
 > railway traffic control. How could one do that?
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 12
 
-## 페이지 144
+### 페이지 144
 > Basic railway track circuits
 >
 >
@@ -688,7 +696,7 @@ tags: [ 대학원 ]
 > or a broken rail in the block.
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 13
 
-## 페이지 145
+### 페이지 145
 > Automatic
 > block signals
 >
@@ -697,7 +705,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 14
 
-## 페이지 146
+### 페이지 146
 > Centralized Traffic Control
 > • A system by which the movement of trains over routes and through bl
 > ocks is directed by signals controlled from a designated point
@@ -713,7 +721,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 15
 
-## 페이지 147
+### 페이지 147
 > Positive Train
 > Control (PTC)
 >
@@ -726,7 +734,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 16
 
-## 페이지 148
+### 페이지 148
 > PTC Background
 >
 > • Rail Safety Improvement Act of 2008 mandates
@@ -743,7 +751,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 17
 
-## 페이지 149
+### 페이지 149
 > PTC and CBTC
 >
 > • Positive Train Control (PTC) is a system designed to
@@ -762,7 +770,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 18
 
-## 페이지 150
+### 페이지 150
 > PTC vs. CBTC
 >
 > • PTC is a performance standard based on
@@ -778,7 +786,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 19
 
-## 페이지 151
+### 페이지 151
 > A Review of Current
 > Traffic Control Systems
 > • Authority transmitted via:
@@ -798,7 +806,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 20
 
-## 페이지 152
+### 페이지 152
 > Real Time Train Speed and Location Data
 >
 > • Information for dispatcher: • Information for train crew:
@@ -815,7 +823,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 21
 
-## 페이지 153
+### 페이지 153
 > Moving Blocks
 >
 > • Enables train separation to be based on
@@ -837,7 +845,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 22
 
-## 페이지 154
+### 페이지 154
 > Benefits of Moving Blocks
 >
 > • Reduce time lost during passes on single track
@@ -855,7 +863,7 @@ tags: [ 대학원 ]
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 23
 
-## 페이지 155
+### 페이지 155
 > Copyright Restrictions and Disclaimer
 > Presentation Author
 > J. Riley Edwards
@@ -885,10 +893,3 @@ tags: [ 대학원 ]
 > he correctness, accuracy or reliability of the content or other material in the file.
 >
 > © 2010 J. Riley Edwards and Chris Barkan. All Rights Reserved. REES Module #3 - Train Energy, Power and Traffic Control 24
-
----
-
-## 학습 기록
-
-이번 장에서는 열차의 에너지와 동력, 교통 제어를 함께 살펴봤다. 차량이 움직이는 데 필요한 에너지와 운행을 조정하는 제어가 철도 운영의 효율과 안전에 어떻게 이어지는지 정리했다.
-

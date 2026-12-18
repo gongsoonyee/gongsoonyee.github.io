@@ -13,11 +13,18 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 - 페이지 수: 67
 - PDF 텍스트 레이어에서 추출한 본문입니다. 이미지에만 포함된 문구는 추출되지 않을 수 있습니다.
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+반도체 소자의 기본 동작과 전류·전압 특성을 공부했다. 소자 수준의 스위칭과 제어가 차량 전자 회로와 전력 변환의 기반이 된다는 점을 연결해 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 4페이지](/assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png)
 
-## 페이지 1
+### 페이지 1
 
 > MO506 (PD551)
 >
@@ -32,7 +39,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > KAIST
 
-## 페이지 2
+### 페이지 2
 
 > Questions
 >
@@ -53,7 +60,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 2
 
-## 페이지 3
+### 페이지 3
 
 > Contents
 >
@@ -77,7 +84,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 3
 
-## 페이지 4
+### 페이지 4
 
 > Semiconductors in modern automobiles
 >
@@ -86,7 +93,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 4
 
-## 페이지 5
+### 페이지 5
 
 > Semiconductor Business for Automotive
 >
@@ -96,7 +103,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 > Source: Hyundai Autron
 > 5
 
-## 페이지 6
+### 페이지 6
 
 > Semiconductor Business Ecosystem
 >
@@ -129,7 +136,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 > Source: https://semiwiki.com/semiconductor-manufacturers/307494-the-semiconductor-ecosystem-explained
 > 6
 
-## 페이지 7
+### 페이지 7
 
 > Growth of Automotive Semiconductor Market
 >
@@ -144,7 +151,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 7
 
-## 페이지 8
+### 페이지 8
 
 > Electronics in Automobile
 >
@@ -157,7 +164,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 8
 
-## 페이지 9
+### 페이지 9
 
 > Conductors
 >
@@ -185,7 +192,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 9
 
-## 페이지 10
+### 페이지 10
 
 > Insulators
 >
@@ -201,7 +208,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 10
 
-## 페이지 11
+### 페이지 11
 
 > Semiconductors
 >
@@ -225,7 +232,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 11
 
-## 페이지 12
+### 페이지 12
 
 > Semiconductors
 >
@@ -251,7 +258,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 12
 
-## 페이지 13
+### 페이지 13
 
 > Periodic Table
 >
@@ -260,7 +267,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 13
 
-## 페이지 14
+### 페이지 14
 
 > Doping of Semiconductors (N-Type)
 >
@@ -289,7 +296,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 14
 
-## 페이지 15
+### 페이지 15
 
 > Doping of Semiconductors (P-Type)
 >
@@ -318,7 +325,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 15
 
-## 페이지 16
+### 페이지 16
 
 > PN Junction
 >
@@ -345,7 +352,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 16
 
-## 페이지 17
+### 페이지 17
 
 > PN Junction
 >
@@ -379,7 +386,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 17
 
-## 페이지 18
+### 페이지 18
 
 > PN Junction
 >
@@ -388,7 +395,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 18
 
-## 페이지 19
+### 페이지 19
 
 > Forward Bias and Reverse Bias
 >
@@ -418,7 +425,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 > 19
 > 19
 
-## 페이지 20
+### 페이지 20
 
 > Diode
 >
@@ -441,7 +448,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 20
 
-## 페이지 21
+### 페이지 21
 
 > Diode
 >
@@ -471,7 +478,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 21
 
-## 페이지 22
+### 페이지 22
 
 > Approximation of Diode Characteristic
 >
@@ -500,7 +507,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 22
 
-## 페이지 23
+### 페이지 23
 
 > Example
 >
@@ -527,7 +534,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 23
 
-## 페이지 24
+### 페이지 24
 
 > Half-Wave Rectifier
 >
@@ -540,7 +547,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 24
 
-## 페이지 25
+### 페이지 25
 
 > Half-Wave Rectifier for Battery Charger
 >
@@ -553,7 +560,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 25
 
-## 페이지 26
+### 페이지 26
 
 > Half-Wave Rectifier with Smoothing Capacitor
 >
@@ -576,7 +583,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 > 2
 > 26
 
-## 페이지 27
+### 페이지 27
 
 > Full-Wave Rectifier Circuits
 >
@@ -587,7 +594,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 27
 
-## 페이지 28
+### 페이지 28
 
 > Full-Wave Rectifier Circuits
 >
@@ -598,7 +605,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 28
 
-## 페이지 29
+### 페이지 29
 
 > Clipper Circuit
 >
@@ -609,7 +616,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 29
 
-## 페이지 30
+### 페이지 30
 
 > Clamp Circuit
 >
@@ -625,7 +632,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 30
 
-## 페이지 31
+### 페이지 31
 
 > Linear Small-Signal Circuits
 >
@@ -656,7 +663,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 > $&
 > 31
 
-## 페이지 32
+### 페이지 32
 
 > Linear Small-Signal Circuits
 >
@@ -668,7 +675,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 32
 
-## 페이지 33
+### 페이지 33
 
 > Light Emitting Diode
 >
@@ -688,7 +695,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 33
 
-## 페이지 34
+### 페이지 34
 
 > Light Emitting Diode
 >
@@ -715,7 +722,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 34
 
-## 페이지 35
+### 페이지 35
 
 > Transistor
 >
@@ -724,7 +731,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 35
 
-## 페이지 36
+### 페이지 36
 
 > Diode
 >
@@ -754,7 +761,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 > 36
 > 36
 
-## 페이지 37
+### 페이지 37
 
 > Bipolar Junction Transistor (BJT)
 >
@@ -787,7 +794,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 37
 
-## 페이지 38
+### 페이지 38
 
 > Bipolar Junction Transistor (BJT)
 >
@@ -816,7 +823,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 38
 
-## 페이지 39
+### 페이지 39
 
 > V-I Characteristic of BJT
 >
@@ -844,7 +851,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 39
 
-## 페이지 40
+### 페이지 40
 
 > V-I Characteristic of BJT
 >
@@ -868,7 +875,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 40
 
-## 페이지 41
+### 페이지 41
 
 > BJT Amplifiers
 >
@@ -902,7 +909,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 41
 
-## 페이지 42
+### 페이지 42
 
 > BJT Switches
 >
@@ -933,7 +940,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 42
 
-## 페이지 43
+### 페이지 43
 
 > Enhancement Metal-Oxide-Silicon Field Effect Transistor
 >
@@ -971,7 +978,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 43
 
-## 페이지 44
+### 페이지 44
 
 > The D-MOSFET
 >
@@ -1009,7 +1016,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 44
 
-## 페이지 45
+### 페이지 45
 
 > The D-MOSFET
 >
@@ -1053,7 +1060,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 45
 
-## 페이지 46
+### 페이지 46
 
 > The E-MOSFET
 >
@@ -1092,7 +1099,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 46
 
-## 페이지 47
+### 페이지 47
 
 > Structure of Field-Effect Transistors
 >
@@ -1101,7 +1108,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 47
 
-## 페이지 48
+### 페이지 48
 
 > N-channel MOSFET (NMOS)
 >
@@ -1113,7 +1120,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 48
 
-## 페이지 49
+### 페이지 49
 
 > NMOS in Triode Region
 >
@@ -1126,7 +1133,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 49
 
-## 페이지 50
+### 페이지 50
 
 > NMOS in Triode and Saturation Regions
 >
@@ -1138,7 +1145,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 50
 
-## 페이지 51
+### 페이지 51
 
 > Characteristic Curves for an NMOS transistor
 >
@@ -1147,7 +1154,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 51
 
-## 페이지 52
+### 페이지 52
 
 > Transfer Curve of MOSFET
 >
@@ -1177,7 +1184,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 52
 
-## 페이지 53
+### 페이지 53
 
 > MOSFET as a Switch
 >
@@ -1189,7 +1196,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 > 53
 > 53
 
-## 페이지 54
+### 페이지 54
 
 > Contact and Non-Contact Switches
 >
@@ -1209,7 +1216,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 > 54
 > 54
 
-## 페이지 55
+### 페이지 55
 
 > Integrated Circuit (IC) Fabrication
 >
@@ -1229,7 +1236,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 55
 
-## 페이지 56
+### 페이지 56
 
 > IC Fabrication Process
 >
@@ -1249,7 +1256,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 56
 
-## 페이지 57
+### 페이지 57
 
 > CMOS Structures
 >
@@ -1258,7 +1265,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 57
 
-## 페이지 58
+### 페이지 58
 
 > CMOS Process
 >
@@ -1267,7 +1274,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 58
 
-## 페이지 59
+### 페이지 59
 
 > Examples of Static Logic Gates
 >
@@ -1276,7 +1283,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 59
 
-## 페이지 60
+### 페이지 60
 
 > Examples of Static Logic Gates
 >
@@ -1287,7 +1294,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 60
 
-## 페이지 61
+### 페이지 61
 
 > Examples of Static Logic Gates
 >
@@ -1298,7 +1305,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 61
 
-## 페이지 62
+### 페이지 62
 
 > Examples of Static Logic Gates
 >
@@ -1309,7 +1316,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 62
 
-## 페이지 63
+### 페이지 63
 
 > Examples of Static Logic Gates
 >
@@ -1318,7 +1325,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 63
 
-## 페이지 64
+### 페이지 64
 
 > Resistance
 >
@@ -1338,7 +1345,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 64
 
-## 페이지 65
+### 페이지 65
 
 > Capacitors
 >
@@ -1349,7 +1356,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 65
 
-## 페이지 66
+### 페이지 66
 
 > IC Packages
 >
@@ -1386,7 +1393,7 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 > 66
 
-## 페이지 67
+### 페이지 67
 
 > IC Packages
 >
@@ -1404,10 +1411,3 @@ image: assets/images/course-mo506/MO506_lecture_04_semiconductor_p004.png
 >
 >
 > 67
-
----
-
-## 학습 기록
-
-이번 장에서는 반도체 소자의 기본 동작과 전류·전압 특성을 공부했다. 소자 수준의 스위칭과 제어가 차량 전자 회로와 전력 변환의 기반이 된다는 점을 연결해 정리했다.
-

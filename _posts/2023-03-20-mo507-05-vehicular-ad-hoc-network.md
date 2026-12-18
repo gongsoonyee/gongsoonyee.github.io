@@ -12,15 +12,22 @@ image: assets/images/course-mo507/MO507_chapter_05_page_174.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+차량들이 고정된 기지국에만 의존하지 않고 서로 연결되는 차량 애드혹 네트워크를 공부했다. 이동성이 큰 환경에서 네트워크 연결과 메시지 전달을 유지하는 문제가 핵심이라고 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 174페이지](/assets/images/course-mo507/MO507_chapter_05_page_174.png)
 
-## 페이지 173
+### 페이지 173
 > A study of the vehicular
 > ad hoc network
 
-## 페이지 174
+### 페이지 174
 > Overview( 1/7)
 >
 >
@@ -28,7 +35,7 @@ image: assets/images/course-mo507/MO507_chapter_05_page_174.png
 >
 > 2
 
-## 페이지 175
+### 페이지 175
 > Overview( 2/7)
 >
 >
@@ -36,7 +43,7 @@ image: assets/images/course-mo507/MO507_chapter_05_page_174.png
 >
 > 3
 
-## 페이지 176
+### 페이지 176
 > Overview( 3/7)
 > • Safety: 6 Million crashes, 41,000 fatalities in
 > U.S. per year ($150 Billion)
@@ -52,7 +59,7 @@ image: assets/images/course-mo507/MO507_chapter_05_page_174.png
 >
 > 4
 
-## 페이지 177
+### 페이지 177
 > Overview( 4/7)
 >
 >
@@ -60,7 +67,7 @@ image: assets/images/course-mo507/MO507_chapter_05_page_174.png
 >
 > 5
 
-## 페이지 178
+### 페이지 178
 > Overview( 5/7)
 >
 > • Over the last
@@ -78,7 +85,7 @@ image: assets/images/course-mo507/MO507_chapter_05_page_174.png
 >
 > 6
 
-## 페이지 179
+### 페이지 179
 > Overview( 6/7)
 > • Vehicular Ad-hoc NETworks( VANET) are specia
 > l cases of MANET.
@@ -95,7 +102,7 @@ image: assets/images/course-mo507/MO507_chapter_05_page_174.png
 >
 > 7
 
-## 페이지 180
+### 페이지 180
 > Overview( 7/7)
 >
 > • New applications of wireless ad hoc netw
@@ -111,30 +118,23 @@ image: assets/images/course-mo507/MO507_chapter_05_page_174.png
 >
 > 8
 
-## 페이지 181
+### 페이지 181
 > UTIS (Korea)
 
-## 페이지 182
+### 페이지 182
 > UTIS (Korea)
 
-## 페이지 183
+### 페이지 183
 > UTIS (Korea)
 
-## 페이지 184
+### 페이지 184
 > Indoor navigation
 
-## 페이지 185
+### 페이지 185
 > Integrated navigation service
 
-## 페이지 186
+### 페이지 186
 > Integrated navigation service
 
-## 페이지 187
+### 페이지 187
 > Seamless trans-modal transportation service
-
----
-
-## 학습 기록
-
-이번 장에서는 차량들이 고정된 기지국에만 의존하지 않고 서로 연결되는 차량 애드혹 네트워크를 공부했다. 이동성이 큰 환경에서 네트워크 연결과 메시지 전달을 유지하는 문제가 핵심이라고 정리했다.
-

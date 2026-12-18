@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+광역철도 건설 사업별 노선, 사업비, 기간과 추진 현황을 살펴봤다. 계획된 노선이 실제 교통망으로 이어지기까지 사업 단계와 진행 상황을 함께 확인해야 한다고 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 264페이지](/assets/images/course-mo507/MO507_chapter_11_page_264.png)
 
-## 페이지 263
+### 페이지 263
 > 5. 광역철도 건설현황
 >
 >
@@ -43,7 +50,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 19
 
-## 페이지 264
+### 페이지 264
 > 5. 광역철도 건설현황
 >
 > 광역철도 노선도
@@ -53,7 +60,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 20
 
-## 페이지 265
+### 페이지 265
 > 5. 광역철도 건설현황
 >
 > 경의선 복선전철
@@ -77,7 +84,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 21
 
-## 페이지 266
+### 페이지 266
 > 5. 광역철도 건설현황
 >
 > 수인선 복선전철
@@ -103,7 +110,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 22
 
-## 페이지 267
+### 페이지 267
 > 5. 광역철도 건설현황
 >
 > 분당선연장 복선전철
@@ -128,7 +135,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 23
 
-## 페이지 268
+### 페이지 268
 > 5. 광역철도 건설현황
 >
 > 망우~금곡선 복선전철
@@ -152,7 +159,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 24
 
-## 페이지 269
+### 페이지 269
 > 5. 광역철도 건설현황
 >
 > 신안산선 복선전철
@@ -177,7 +184,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 25
 
-## 페이지 270
+### 페이지 270
 > 5. 광역철도 건설현황
 >
 > 진접선 복선전철
@@ -203,7 +210,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 26
 
-## 페이지 271
+### 페이지 271
 > 5. 광역철도 건설현황
 >
 > 별내선 복선전철
@@ -228,7 +235,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 27
 
-## 페이지 272
+### 페이지 272
 > 5. 광역철도 건설현황
 >
 > 하남선 복선전철
@@ -250,7 +257,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 28
 
-## 페이지 273
+### 페이지 273
 > 5. 광역철도 건설현황
 >
 > 신분당선(용산~강남 BTO) 복선전철
@@ -278,7 +285,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 29
 
-## 페이지 274
+### 페이지 274
 > 5. 광역철도 건설현황
 >
 > 신분당선(정자~광교 BTO) 복선전철
@@ -307,7 +314,7 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 > 30
 
-## 페이지 275
+### 페이지 275
 > 5. 광역철도 건설현황
 >
 > 신분당선(광교~호매실) 복선전철
@@ -332,10 +339,3 @@ image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 >
 >
 > 31
-
----
-
-## 학습 기록
-
-이번 장에서는 광역철도 건설 사업별 노선, 사업비, 기간과 추진 현황을 살펴봤다. 계획된 노선이 실제 교통망으로 이어지기까지 사업 단계와 진행 상황을 함께 확인해야 한다고 정리했다.
-

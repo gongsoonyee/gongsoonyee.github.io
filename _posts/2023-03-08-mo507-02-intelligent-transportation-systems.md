@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+지능형 교통 시스템과 차량 통신이 교통 운영에 정보를 더하는 방식을 공부했다. 차량·도로·센터 사이의 정보 교환이 안전과 효율을 높이는 데 어떻게 쓰이는지 메모했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 26페이지](/assets/images/course-mo507/MO507_chapter_02_page_026.png)
 
-## 페이지 23
+### 페이지 23
 > Transportation Infrastructure Systems
 > Overview
 >
@@ -30,13 +37,13 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > are adopted from various
 > sources
 
-## 페이지 24
+### 페이지 24
 > Outline
 > • Intelligent Transportation Systems
 > • ITS Applications
 > • Vehicular communication
 
-## 페이지 25
+### 페이지 25
 > Outline
 > • Intelligent Transportation Systems
 > • ITS Applications
@@ -46,7 +53,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > • Vehicular communication
 > • Telecom Service Integration
 
-## 페이지 26
+### 페이지 26
 > [OCR 추출]
 > Intelligent |Transportation | System
 >
@@ -72,7 +79,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 >
 > enhance operational efficiency
 
-## 페이지 27
+### 페이지 27
 > Problems Caused by Congestion
 >
 >
@@ -82,7 +89,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > – Air pollution
 > – Accident risk
 
-## 페이지 28
+### 페이지 28
 > Optional Solutions
 >
 > • Construct new roads
@@ -95,11 +102,11 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > • Increase existing infrastructure capacity
 > – Uses intelligent transportation systems (ITS)
 
-## 페이지 29
+### 페이지 29
 > Alternative transportation :
 > mass public transportation vs. personal private transportation
 
-## 페이지 30
+### 페이지 30
 > Road capacity
 >
 > • Maximum traffic flow obtainable on a given roadway using all
@@ -119,7 +126,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > ramps that control the rate at which vehicles are allowed to enter the mainline facility, provide this function (at the
 > expense of increased delay for those waiting at the ramps).
 
-## 페이지 31
+### 페이지 31
 > How Much Traffic Capacity Is There?
 >
 >
@@ -141,7 +148,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > Incidents: more delay is caused by incidents than
 > by recurring peak period congestion.
 
-## 페이지 32
+### 페이지 32
 > How Much Traffic Capacity Is There?
 >
 >
@@ -149,7 +156,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > Remaining Effective Capacity
 > Highway Capacity
 
-## 페이지 33
+### 페이지 33
 > Five Primary Functional Areas of ITS
 >
 > • Advanced Traffic Management Systems (ATMS)
@@ -158,13 +165,13 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > • Advanced Public Transportation Systems (APTS)
 > • Advanced Vehicle Control Systems (AVCS)
 
-## 페이지 34
+### 페이지 34
 > ATMS
 
-## 페이지 35
+### 페이지 35
 > ATIS
 
-## 페이지 36
+### 페이지 36
 > CVO
 >
 >
@@ -178,7 +185,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > • Share information across state lines and with Federal
 > information systems
 
-## 페이지 37
+### 페이지 37
 > APTS(Bus Information System)
 >
 > GPS
@@ -198,7 +205,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 >
 > Bus Stop
 
-## 페이지 38
+### 페이지 38
 > AVCS
 >
 >
@@ -207,7 +214,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > Cruise Control (ICC)
 > System
 
-## 페이지 39
+### 페이지 39
 > Benefits from ITS
 > • Time Savings
 > • Improved Throughput
@@ -216,7 +223,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > • Increased Customer Satisfaction
 > • Energy and Environmental Benefits
 
-## 페이지 40
+### 페이지 40
 > Outline
 > • Intelligent Transportation Systems
 > • ITS Applications
@@ -224,11 +231,11 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > = Telecommunication + Infomatics
 > • Vehicular communication
 
-## 페이지 41
+### 페이지 41
 > Weather information systems
 > • Monitor the weather information
 
-## 페이지 42
+### 페이지 42
 > Traffic and transit management
 > • Traffic Signals
 > • Monitoring throughput:
@@ -240,7 +247,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > Ramp metering
 > - Public transport
 
-## 페이지 43
+### 페이지 43
 > Real-time information
 > • Automobile traffic
 > • Public transport
@@ -248,7 +255,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > • Airport arrivals/departures
 > • News, banking, stocks…
 
-## 페이지 44
+### 페이지 44
 > Parking
 > • Information on
 > availability
@@ -256,7 +263,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > - Available facility
 > - Actual spot
 
-## 페이지 45
+### 페이지 45
 > Traffic Stream Characteristics
 >
 >
@@ -277,16 +284,16 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > • Spacing, or space headway between vehicles (distance per vehicle);
 > • Concentration (measured by density or occupancy)
 
-## 페이지 46
+### 페이지 46
 > Incident management
 > • CCATS & CCIDS: Video-Based Solutions for
 > Data Collection and Incident Detection
 > (Europe)
 
-## 페이지 47
+### 페이지 47
 > Traffic Distribution Information
 
-## 페이지 48
+### 페이지 48
 > Outline
 > • Intelligent Transportation Systems
 > • ITS Applications
@@ -294,7 +301,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > = Telecommunication + Infomatics
 > • Vehicular communication
 
-## 페이지 49
+### 페이지 49
 > Motivation for Vehicular
 > Communication (VC)
 > • The main goal of VC is convenient and safe.
@@ -308,7 +315,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > – Active navigation services
 > – Weather information
 
-## 페이지 50
+### 페이지 50
 > Vehicular Communication
 > Technology
 > • Inside car
@@ -323,7 +330,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > • Car to Internet
 > – 3G, LTE
 
-## 페이지 51
+### 페이지 51
 > VANET
 > • Vehicular ad hoc networks (VANETs), a subclass of
 > mobile Ad Hoc networks (MANETs), is a promising
@@ -336,7 +343,7 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > – Car-to-car communication(C2CC)
 > – vehicle ad hoc networks (VANETs)
 
-## 페이지 52
+### 페이지 52
 > IEEE 802.11p
 > • IEEE 802.11p is a draft amendment to the IEEE
 > 802.11 standard to add wireless access in the
@@ -349,10 +356,3 @@ image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 > licensed ITS band of 5.9 GHz (5.85-5.925 GHz).
 > IEEE 1609 is a higher layer standard on which
 > IEEE 802.11p is based.
-
----
-
-## 학습 기록
-
-이번 장에서는 지능형 교통 시스템과 차량 통신이 교통 운영에 정보를 더하는 방식을 공부했다. 차량·도로·센터 사이의 정보 교환이 안전과 효율을 높이는 데 어떻게 쓰이는지 메모했다.
-

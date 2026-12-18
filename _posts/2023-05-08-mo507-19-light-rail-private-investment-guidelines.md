@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_19_page_338.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+경전철 민간투자사업의 추진 지침과 관리 기준을 살펴봤다. 사업을 서둘러 추진하기보다 수요·재정·공공성 검토와 일관된 절차가 중요하다는 점을 메모했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 338페이지](/assets/images/course-mo507/MO507_chapter_19_page_338.png)
 
-## 페이지 337
+### 페이지 337
 > 13. 경전철 민간투자사업 업무처리지침 주요내용
 >
 >
@@ -37,7 +44,7 @@ image: assets/images/course-mo507/MO507_chapter_19_page_338.png
 >
 > 93
 
-## 페이지 338
+### 페이지 338
 > 13. 경전철 민간투자사업 업무처리지침 주요내용
 >
 > 지침 주요내용
@@ -59,7 +66,7 @@ image: assets/images/course-mo507/MO507_chapter_19_page_338.png
 >
 > 94
 
-## 페이지 339
+### 페이지 339
 > 13. 경전철 민간투자사업 업무처리지침 주요내용
 >
 >
@@ -80,13 +87,13 @@ image: assets/images/course-mo507/MO507_chapter_19_page_338.png
 >
 > 95
 
-## 페이지 340
+### 페이지 340
 > 감사합니다
 >
 >
 > 96
 
-## 페이지 341
+### 페이지 341
 > [ Railway Site ]
 >
 > - IRJ ( International Railway Journal ), www.railjournal.com
@@ -106,10 +113,3 @@ image: assets/images/course-mo507/MO507_chapter_19_page_338.png
 > - RFF, www.rff.fr/en/
 > KAIST 교육자료(5)
 > 무단공개 및 배포 금지
-
----
-
-## 학습 기록
-
-이번 장에서는 경전철 민간투자사업의 추진 지침과 관리 기준을 살펴봤다. 사업을 서둘러 추진하기보다 수요·재정·공공성 검토와 일관된 절차가 중요하다는 점을 메모했다.
-

@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_07_page_247.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+철도와 도시철도의 유형을 분류하고 각 체계의 역할을 비교했다. 수송 규모와 운행 환경에 따라 철도 시스템을 구분하는 기준을 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 247페이지](/assets/images/course-mo507/MO507_chapter_07_page_247.png)
 
-## 페이지 245
+### 페이지 245
 > 광역·도시철도의 이해
 >
 > 2014. 3
@@ -27,7 +34,7 @@ image: assets/images/course-mo507/MO507_chapter_07_page_247.png
 > 장항선 개량 2단계 타당성조사 및 기본계획 1
 > ‹#›
 
-## 페이지 246
+### 페이지 246
 > 목차
 >
 >
@@ -49,7 +56,7 @@ image: assets/images/course-mo507/MO507_chapter_07_page_247.png
 >
 > 2
 
-## 페이지 247
+### 페이지 247
 > 1. 철도의 분류
 >
 >
@@ -79,7 +86,7 @@ image: assets/images/course-mo507/MO507_chapter_07_page_247.png
 >
 > 3
 
-## 페이지 248
+### 페이지 248
 > 1. 철도의 분류
 >
 >
@@ -108,7 +115,7 @@ image: assets/images/course-mo507/MO507_chapter_07_page_247.png
 >
 > 4
 
-## 페이지 249
+### 페이지 249
 > 1. 철도의 분류
 >
 >
@@ -138,7 +145,7 @@ image: assets/images/course-mo507/MO507_chapter_07_page_247.png
 >
 > 5
 
-## 페이지 250
+### 페이지 250
 > 1. 철도의 분류
 >
 >
@@ -167,10 +174,3 @@ image: assets/images/course-mo507/MO507_chapter_07_page_247.png
 >
 >
 > 6
-
----
-
-## 학습 기록
-
-이번 장에서는 철도와 도시철도의 유형을 분류하고 각 체계의 역할을 비교했다. 수송 규모와 운행 환경에 따라 철도 시스템을 구분하는 기준을 정리했다.
-

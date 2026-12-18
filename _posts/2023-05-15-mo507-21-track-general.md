@@ -12,11 +12,18 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 
 
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+궤도의 구성과 철도 시스템에서 선로가 맡는 역할을 공부했다. 레일과 침목, 도상 등 요소가 열차 하중을 지지하고 안정적인 주행을 보장하는 관계를 살펴봤다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 346페이지](/assets/images/course-mo507/MO507_chapter_21_page_346.png)
 
-## 페이지 345
+### 페이지 345
 > 궤도일반
 >
 >
@@ -35,14 +42,14 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 >
 > ⑥ 차량기지는 이들 3요소를 효과적으로 운용하기 위한 지원 시설
 
-## 페이지 346
+### 페이지 346
 > 궤도일반
 >
 >
 >
 > 선로구조물
 
-## 페이지 347
+### 페이지 347
 > 궤도일반
 >
 >
@@ -62,7 +69,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 >
 > < 표준궤도단면 >
 
-## 페이지 348
+### 페이지 348
 > 궤도일반
 >
 >
@@ -90,7 +97,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 >
 > ※ 레일의 종류는 주로 중량 및 형상, 재료의 기계적, 화학적 성질에 따라 분류
 
-## 페이지 349
+### 페이지 349
 > 궤도일반
 >
 >
@@ -109,7 +116,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 >
 > 일반철도 자갈궤도용 고속철도 자갈, 콘크리트궤도용 고속철도 콘크리트궤도용
 
-## 페이지 350
+### 페이지 350
 > 궤도일반
 >
 >
@@ -131,7 +138,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 > 차량 주행에 수반하는 진동 에너지를 흡수
 > - 종 류 : 자갈도상, 콘크리트도상
 
-## 페이지 351
+### 페이지 351
 > 궤도일반
 >
 >
@@ -151,7 +158,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 > - 열차 반복하중에 의한 도상자갈의 파쇄, 토사혼입으로 배수불량
 > - 탄성부족으로 인한 자갈치기나 갱신작업 필요
 
-## 페이지 352
+### 페이지 352
 > 궤도일반
 >
 >
@@ -176,7 +183,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 >
 > - 유지보수 작업소음 저감
 
-## 페이지 353
+### 페이지 353
 > 궤도일반
 >
 >
@@ -196,7 +203,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 > (판넬형) ∙J – Slab (JR)
 > ∙IPA
 
-## 페이지 354
+### 페이지 354
 > 궤도일반
 >
 >
@@ -209,7 +216,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 > < KCT-Ⅱ 궤도 >
 > (경부고속철도 2단계)
 
-## 페이지 355
+### 페이지 355
 > 궤도일반
 >
 >
@@ -218,7 +225,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 > < Rheda-2000 궤도 >
 > (경부고속철도1단계, 호남고속철도)
 
-## 페이지 356
+### 페이지 356
 > 궤도일반
 >
 >
@@ -227,7 +234,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 > < STEDEF 궤도 >
 > (서울 2기, 대구 1호선, 부산 2호선)
 
-## 페이지 357
+### 페이지 357
 > 궤도일반
 >
 >
@@ -236,7 +243,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 > < LVT궤도 >
 > (인천 1호선, 국철 분당선, 전라선 터널)
 
-## 페이지 358
+### 페이지 358
 > 궤도일반
 >
 >
@@ -245,7 +252,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 > < ALT 궤도 >
 > (서울지하철 1호선, 국철 중앙선)
 
-## 페이지 359
+### 페이지 359
 > 궤도일반
 >
 > 분기기
@@ -272,7 +279,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 > KAIST 교육자료(5)
 > 무단공개 및 배포 금지
 
-## 페이지 360
+### 페이지 360
 > 궤도일반
 >
 >
@@ -287,7 +294,7 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 >
 > <자갈궤도용> <콘크리트궤도용>
 
-## 페이지 361
+### 페이지 361
 > 궤도일반
 >
 >
@@ -299,10 +306,3 @@ image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 >
 >
 > < 자갈궤도용 > < 콘크리트궤도용 >
-
----
-
-## 학습 기록
-
-이번 장에서는 궤도의 구성과 철도 시스템에서 선로가 맡는 역할을 공부했다. 레일과 침목, 도상 등 요소가 열차 하중을 지지하고 안정적인 주행을 보장하는 관계를 살펴봤다.
-

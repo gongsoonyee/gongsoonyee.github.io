@@ -13,11 +13,18 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 - 페이지 수: 39
 - PDF 텍스트 레이어에서 추출한 본문입니다. 이미지에만 포함된 문구는 추출되지 않을 수 있습니다.
 
-## 대표 이미지
+## 먼저 보는 핵심
 
+차량 전기 시스템의 기본 구성과 전기적 기초를 공부했다. 차량에서 전원·부하·배선이 어떻게 연결되는지 큰 흐름을 먼저 잡고, 뒤의 반도체·모터 주제를 이해할 바탕으로 정리했다.
+
+---
+
+## 강의자료 원문
+
+### 대표 이미지
 ![대표 슬라이드 — 원본 PDF 4페이지](/assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png)
 
-## 페이지 1
+### 페이지 1
 
 > MO506 (PD551)
 >
@@ -32,7 +39,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > KAIST
 
-## 페이지 2
+### 페이지 2
 
 > Questions
 >
@@ -51,7 +58,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 2
 
-## 페이지 3
+### 페이지 3
 
 > Contents
 >
@@ -70,7 +77,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 3
 
-## 페이지 4
+### 페이지 4
 
 > Bohr Atom
 >
@@ -98,7 +105,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 4
 
-## 페이지 5
+### 페이지 5
 
 > The Four Fundamental Forces in Universe (Particle Physics)
 >
@@ -112,7 +119,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 5
 
-## 페이지 6
+### 페이지 6
 
 > The Four Fundamental Forces in Universe (Particle Physics)
 >
@@ -141,7 +148,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 6 Ref.) http://wikipedia.org
 
-## 페이지 7
+### 페이지 7
 
 > Periodic Table
 >
@@ -150,7 +157,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 7
 
-## 페이지 8
+### 페이지 8
 
 > Conductors
 >
@@ -177,7 +184,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 8
 
-## 페이지 9
+### 페이지 9
 
 > Current
 >
@@ -194,7 +201,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 9
 
-## 페이지 10
+### 페이지 10
 
 > Voltage
 >
@@ -207,7 +214,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 10
 
-## 페이지 11
+### 페이지 11
 
 > Resistor
 >
@@ -216,7 +223,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 11
 
-## 페이지 12
+### 페이지 12
 
 > Equivalent Circuit
 >
@@ -235,7 +242,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 12
 
-## 페이지 13
+### 페이지 13
 
 > Kirchhoff’s Current Law
 >
@@ -253,7 +260,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 > Node c: −𝑖% − 𝑖& − 𝑖' = 0
 > 13
 
-## 페이지 14
+### 페이지 14
 
 > Kirchhoff’s Voltage Law
 >
@@ -265,7 +272,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 14
 
-## 페이지 15
+### 페이지 15
 
 > Example of KVL
 >
@@ -274,7 +281,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 15
 
-## 페이지 16
+### 페이지 16
 
 > Series Resistance
 >
@@ -283,7 +290,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 16
 
-## 페이지 17
+### 페이지 17
 
 > Parallel Resistance
 >
@@ -292,7 +299,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 17
 
-## 페이지 18
+### 페이지 18
 
 > Example of Series and Parallel Resistances
 >
@@ -301,7 +308,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 18
 
-## 페이지 19
+### 페이지 19
 
 > Voltage Division
 >
@@ -325,7 +332,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 19
 
-## 페이지 20
+### 페이지 20
 
 > Current Division
 >
@@ -349,7 +356,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 20
 
-## 페이지 21
+### 페이지 21
 
 > Example
 >
@@ -360,7 +367,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 21
 
-## 페이지 22
+### 페이지 22
 
 > Direct Current and Alternating Current
 >
@@ -369,7 +376,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 22
 
-## 페이지 23
+### 페이지 23
 
 > Impedance
 >
@@ -397,7 +404,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 23
 
-## 페이지 24
+### 페이지 24
 
 > Impedance
 >
@@ -424,7 +431,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 24
 
-## 페이지 25
+### 페이지 25
 
 > Capacitor
 >
@@ -443,7 +450,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 25
 
-## 페이지 26
+### 페이지 26
 
 > Operation of Capacitor
 >
@@ -452,7 +459,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 26
 
-## 페이지 27
+### 페이지 27
 
 > Displacement Current
 >
@@ -474,7 +481,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 27
 
-## 페이지 28
+### 페이지 28
 
 > Displacement Current in a Capacitor
 >
@@ -483,7 +490,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 28
 
-## 페이지 29
+### 페이지 29
 
 > Capacitance of a Capacitor
 >
@@ -500,7 +507,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 29
 
-## 페이지 30
+### 페이지 30
 
 > Capacitances in Series and Parallel
 >
@@ -509,7 +516,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 30
 
-## 페이지 31
+### 페이지 31
 
 > Equivalent Circuit of a Capacitor
 >
@@ -520,7 +527,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 31
 
-## 페이지 32
+### 페이지 32
 
 > Example of Circuit with a Capacitor (1)
 >
@@ -529,7 +536,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 32
 
-## 페이지 33
+### 페이지 33
 
 > Example of Circuit with a Capacitor (2)
 >
@@ -538,7 +545,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 33
 
-## 페이지 34
+### 페이지 34
 
 > Inductor
 >
@@ -568,7 +575,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 > 𝑑𝑡
 > 34
 
-## 페이지 35
+### 페이지 35
 
 > Inductances in Series and Parallel
 >
@@ -577,7 +584,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 35
 
-## 페이지 36
+### 페이지 36
 
 > Equivalent Circuit of a Inductor
 >
@@ -586,7 +593,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 36
 
-## 페이지 37
+### 페이지 37
 
 > Current, Voltage, Power, and Energy in an Inductor
 >
@@ -595,7 +602,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 37
 
-## 페이지 38
+### 페이지 38
 
 > Example of Circuit with a Inductor
 >
@@ -604,7 +611,7 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 > 38
 
-## 페이지 39
+### 페이지 39
 
 > Questions
 >
@@ -622,10 +629,3 @@ image: assets/images/course-mo506/MO506_lecture_02_fundamentals_p004.png
 >
 >
 > 39
-
----
-
-## 학습 기록
-
-이번 장에서는 차량 전기 시스템의 기본 구성과 전기적 기초를 공부했다. 차량에서 전원·부하·배선이 어떻게 연결되는지 큰 흐름을 먼저 잡고, 뒤의 반도체·모터 주제를 이해할 바탕으로 정리했다.
-
