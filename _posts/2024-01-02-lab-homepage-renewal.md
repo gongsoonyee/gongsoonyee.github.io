@@ -82,8 +82,8 @@ image: assets/images/2019-05-10-git-vs-github/github-logo.png
 
 | A   | Title          | Authors                   | Journal              | Conference        | Patent | Year | Link        | Important |
 | --- | -------------- | ------------------------- | -------------------- | ----------------- | ------ | ---- | ----------- | --------- |
-|     | 저널 논문 제목 | Gildong Hong, Dongsoo Har | IEEE Sensors Journal |                   |        | 2023 | https://... | yes       |
-|     | 학회 논문 제목 | Gildong Hong, Dongsoo Har |                      | 2023 IEEE SENSORS |        | 2023 |             |           |
+|     | 저널 논문 제목 | Gildong Hong, A mu Gae | IEEE Sensors Journal |                   |        | 2023 | https://... | yes       |
+|     | 학회 논문 제목 | Gildong Hong, Jane doe |                      | 2023 IEEE SENSORS |        | 2023 |             |           |
 
 ### Gallery
 
