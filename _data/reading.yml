@@ -1,169 +1,3 @@
-- id: ai-development
-  title: 개발과 경험
-  description: AI·개발 도구, GitHub·블로그 운영, 대회·수상과 활동 후기
-  groups:
-    - id: coding-agents
-      title: "[AI·도구] AI·개발 도구"
-      posts:
-        - /knowledge-graph-indexing-methods
-        - /aiot-korea-exhibition
-        - /pickle-ai-agent-review
-        - /coding-agent-skills
-        - /browser-use-agent-aside
-        - /claude-md-folder-structure
-        - /shadcn-ui-vs-daangn-seed
-        - /design-md-ai-design-system
-        - /google-stitch-ui-design
-        - /orca-multi-agent-guide
-        - /visualization-animation-libraries
-        - /frontend-design-skill-vs-design-apps
-        - /maigret-osint
-        - /gpt-sovits-voice-cloning-tutorial
-        - /andrej-karpathy-skills
-        - /knowledge-graph-vs-embeddings
-        - /ollama-vs-vllm
-        - /graphify-code-knowledge-graph
-        - /claude-code-security-skills
-
-    - id: chrome-extension
-      title: "[크롬 확장 프로그램] 개발과 스토어 등록"
-      sequential: true
-      posts:
-        - /chrome-extension-development
-        - /chrome-extension-registration
-        - /boj-workbook-progress
-    - id: tips
-      title: "[팁·노트] 기술 노트·개발 도구·팁"
-      posts:
-        - /notion-basics
-        - /html-basics
-        - /software-testing-types
-        - /jupyter-notebook-install-guide
-        - /vscode-extension-recommendations
-        - /vscode-install-setup
-        - /gmail-address-alias-tips
-        - /csv-utf8-bom-excel
-        - /research-tools-for-masters
-        - /mac-terminal-alias
-        - /jpg-jpeg-png
-        - /windows-mac-key-remap
-        - /obsidian-install-sync
-        - /ppt-sites
-    - id: github
-      title: GitHub
-      posts:
-        - /git-vs-github
-        - /git-commands-git-flow
-        - /github-desktop-branch
-        - /git-commit-message
-        - /github-pr-template
-        - /github-actions-repo-sync
-        - /github-vs-gitlab
-        - /gitdiagram
-        - /hits-counter-badge
-        - /github-profile-readme
-        - /github-awesome-lists
-        - /github-achievements
-        - /baekjoonhub-github-integration
-        - /github-actions-queued-status
-        - /github-actions-failure-diagnosis
-        - /git-command-graphs
-        - /intro
-        - /github-pages-jekyll-blog
-        - /lab-homepage-renewal
-        - /github-pages-is-a-dev-domain
-        - /google-search-console-github-pages
-    - id: experiences
-      title: "[대회·수상] 대회·공모전·해커톤"
-      posts:
-        - /claude-customer-support-agent
-        - /lipcoding-contest
-        - /kaist-ccs-course-award
-        - /hf-krew-hackathon-2023-aibert
-        - /nextrise-2023-ai-soccer-education
-        - /bigcontest-2022-seafood-price
-        - /microsoft-ai4a-hackathon-2022
-        - /statistics-ai-contest-2022
-        - /barrier-free-app-contest
-        - /cleantopia-marketing-contest
-        - /hepc-2019-rookie-league
-    - id: activities
-      title: "[활동] 연구 연수와 교육·대외 활동"
-      posts:
-        - /kaist-ccs-pr-team-ta
-        - /ossca-2024-hugging-face
-        - /ai-education-one-day-class-2023
-        - /etri-summer-research-intern
-        - /abacus-smart-contract-demand-forecast
-        - /etri-winter-research-intern
-        - /kisti-paper-fulltext-data
-    - id: study-essays
-      title: BOJ 시리즈
-      posts:
-        - /baekjoonhub-github-integration
-        - /baekjoon-service-end
-        - /boj-is-back
-        - /boj-workbook-progress
-- id: certificates
-  title: 자격증
-  description: 자격증 취득과 수료 후기, 지도사 교재 정리
-  groups:
-    - id: sw-coding-instructor-lessons
-      title: "[SW코딩지도사] SW 교육과 블록 코딩"
-      sequential: true
-      posts:
-        - /sw-coding-instructor-certificate
-        - /sw-coding-instructor-lessons-01-ct-algorithm
-        - /sw-coding-instructor-lessons-02-unplugged
-        - /sw-coding-instructor-lessons-03-scratch
-        - /sw-coding-instructor-lessons-04-entry
-    - id: after-school-instructor
-      title: "[방과후학교지도사] 생활지도·스크래치·독서·미술 지도"
-      sequential: true
-      posts:
-        - /after-school-instructor-certificate
-        - /after-school-instructor-01-guidance-counseling
-        - /after-school-instructor-02-scratch
-        - /after-school-instructor-03-reading-guidance-1
-        - /after-school-instructor-04-reading-guidance-2
-        - /after-school-instructor-05-children-art
-    - id: nvidia-dli-anomaly-detection
-      title: "[NVIDIA] DLI Applications of AI for Anomaly Detection"
-      sequential: true
-      posts:
-        - /nvidia-dli-anomaly-detection
-        - /nvidia-dli-anomaly-detection-01-xgboost
-        - /nvidia-dli-anomaly-detection-02-autoencoder
-        - /nvidia-dli-anomaly-detection-03-gan
-    - id: aws-cloud-practitioner-essentials
-      title: "[AWS] Cloud Practitioner Essentials"
-      short_title: "AWS CPE"
-      sequential: true
-      posts:
-        - /aws-cloud-practitioner-essentials
-        - /aws-cpe-01-cloud-intro
-        - /aws-cpe-02-ec2
-        - /aws-cpe-03-serverless-containers
-        - /aws-cpe-04-global-infrastructure
-        - /aws-cpe-05-networking
-        - /aws-cpe-06-storage
-        - /aws-cpe-07-database
-        - /aws-cpe-08-ai-ml-analytics
-        - /aws-cpe-09-security
-        - /aws-cpe-10-monitoring-governance
-        - /aws-cpe-11-pricing-support
-        - /aws-cpe-12-migration
-        - /aws-cpe-13-well-architected
-    - id: adsp
-      title: "[ADsP] 데이터분석 준전문가"
-      short_title: "ADsP"
-      posts:
-        - /adsp-concept-summary
-        - /adsp-50-pass-review
-    - id: certificate-reviews
-      title: "[자격증] 자격증·수료 후기"
-      posts:
-        - /palantir-foundry-basics
 - id: ai-deep-learning
   title: AI·딥러닝
   description: 머신러닝과 딥러닝 강의와 스터디 정리
@@ -647,70 +481,6 @@
         - /music-programming-10-events
         - /music-programming-11-midi-osc-serial
         - /music-programming-chuck
-- id: languages
-  title: 언어 공부
-  description: C, Python, Fortran, Flutter처럼 언어를 익히며 남긴 글
-  groups:
-    - id: c-language
-      title: C
-      sequential: true
-      posts:
-        - /zero-one-c-basics-2019-1-01-io-operators
-        - /zero-one-c-basics-2019-1-02-conditionals-loops
-        - /zero-one-c-basics-2019-1-03-nested-loops
-        - /zero-one-c-basics-2019-1-04-arrays
-        - /zero-one-c-basics-2019-1-05-strings
-        - /zero-one-c-basics-2019-1-06-2d-arrays
-        - /zero-one-c-basics-2019-1
-        - /zero-one-c-coding-camp-2019-summer-01-c-basics
-        - /zero-one-c-coding-camp-2019-summer-02-stl-vector
-        - /zero-one-c-basics-2019-2-01-io-operators
-        - /zero-one-c-basics-2019-2-02-conditionals-loops
-        - /zero-one-c-basics-2019-2-03-arrays-sorting
-        - /zero-one-c-basics-2019-2-04-strings
-        - /zero-one-c-basics-2019-2-05-2d-arrays
-        - /zero-one-c-basics-2019-2-06-functions
-        - /zero-one-c-basics-2019-2
-    - id: programming-basics
-      title: Python
-      sequential: true
-      posts:
-        - /programming-basics-00-introduction
-        - /programming-basics-01-expressions-data-types
-        - /programming-basics-02-variables-functions
-        - /programming-basics-03-control-flow
-        - /programming-basics-04-recursion-natural-numbers
-        - /programming-basics-05-sorting
-        - /programming-basics-06-search
-        - /programming-basics-07-table-filling
-        - /programming-basics-08-sudoku-project
-        - /programming-basics-09-blackjack-project
-        - /programming-basics-10-exception-handling
-        - /python
-        - /programming-basics-hw1-functions-recursion-loops
-        - /programming-basics-hw2-sudoku
-        - /programming-basics-hw3-blackjack
-    - id: fortran
-      title: Fortran
-      sequential: true
-      posts:
-        - /numerical-analysis-fortran-syntax
-    - id: flutter-study
-      title: Flutter
-      posts:
-        - /flutter-study-why-and-start
-        - /flutter-study-widget
-        - /flutter-study-layout
-        - /flutter-study-navigation
-        - /flutter-study-file-structure
-        - /flutter-study-plugins
-        - /flutter-study-async-stream
-        - /flutter-study-lifecycle-errors
-        - /flutter-study-local-storage
-        - /flutter-study-state
-        - /flutter-study-debugging
-        - /flutter-study-retrospective
-      sequential: true
 - id: robotics
   title: 모빌리티
   description: 유한요소해석과 최적설계, 지능 로봇 실험 정리
@@ -824,7 +594,236 @@
         - /mo643-03-train-energy-power-traffic-control
         - /mo643-04-railway-signalling-system
         - /mo643-05-intelligent-railway-transportation
+- id: certificates
+  title: 자격증
+  description: 자격증 취득과 수료 후기, 지도사 교재 정리
+  groups:
+    - id: sw-coding-instructor-lessons
+      title: "[SW코딩지도사] SW 교육과 블록 코딩"
+      sequential: true
+      posts:
+        - /sw-coding-instructor-certificate
+        - /sw-coding-instructor-lessons-01-ct-algorithm
+        - /sw-coding-instructor-lessons-02-unplugged
+        - /sw-coding-instructor-lessons-03-scratch
+        - /sw-coding-instructor-lessons-04-entry
+    - id: after-school-instructor
+      title: "[방과후학교지도사] 생활지도·스크래치·독서·미술 지도"
+      sequential: true
+      posts:
+        - /after-school-instructor-certificate
+        - /after-school-instructor-01-guidance-counseling
+        - /after-school-instructor-02-scratch
+        - /after-school-instructor-03-reading-guidance-1
+        - /after-school-instructor-04-reading-guidance-2
+        - /after-school-instructor-05-children-art
+    - id: nvidia-dli-anomaly-detection
+      title: "[NVIDIA] DLI Applications of AI for Anomaly Detection"
+      sequential: true
+      posts:
+        - /nvidia-dli-anomaly-detection
+        - /nvidia-dli-anomaly-detection-01-xgboost
+        - /nvidia-dli-anomaly-detection-02-autoencoder
+        - /nvidia-dli-anomaly-detection-03-gan
+    - id: aws-cloud-practitioner-essentials
+      title: "[AWS] Cloud Practitioner Essentials"
+      short_title: "AWS CPE"
+      sequential: true
+      posts:
+        - /aws-cloud-practitioner-essentials
+        - /aws-cpe-01-cloud-intro
+        - /aws-cpe-02-ec2
+        - /aws-cpe-03-serverless-containers
+        - /aws-cpe-04-global-infrastructure
+        - /aws-cpe-05-networking
+        - /aws-cpe-06-storage
+        - /aws-cpe-07-database
+        - /aws-cpe-08-ai-ml-analytics
+        - /aws-cpe-09-security
+        - /aws-cpe-10-monitoring-governance
+        - /aws-cpe-11-pricing-support
+        - /aws-cpe-12-migration
+        - /aws-cpe-13-well-architected
+    - id: adsp
+      title: "[ADsP] 데이터분석 준전문가"
+      short_title: "ADsP"
+      posts:
+        - /adsp-concept-summary
+        - /adsp-50-pass-review
+    - id: certificate-reviews
+      title: "[자격증] 자격증·수료 후기"
+      posts:
+        - /palantir-foundry-basics
+- id: ai-development
+  title: 개발과 경험
+  description: AI·개발 도구, GitHub·블로그 운영, 대회·수상과 활동 후기
+  groups:
+    - id: coding-agents
+      title: "[AI·도구] AI·개발 도구"
+      posts:
+        - /knowledge-graph-indexing-methods
+        - /aiot-korea-exhibition
+        - /pickle-ai-agent-review
+        - /coding-agent-skills
+        - /browser-use-agent-aside
+        - /claude-md-folder-structure
+        - /shadcn-ui-vs-daangn-seed
+        - /design-md-ai-design-system
+        - /google-stitch-ui-design
+        - /orca-multi-agent-guide
+        - /visualization-animation-libraries
+        - /frontend-design-skill-vs-design-apps
+        - /maigret-osint
+        - /gpt-sovits-voice-cloning-tutorial
+        - /andrej-karpathy-skills
+        - /knowledge-graph-vs-embeddings
+        - /ollama-vs-vllm
+        - /graphify-code-knowledge-graph
+        - /claude-code-security-skills
 
+    - id: chrome-extension
+      title: "[크롬 확장 프로그램] 개발과 스토어 등록"
+      sequential: true
+      posts:
+        - /chrome-extension-development
+        - /chrome-extension-registration
+        - /boj-workbook-progress
+    - id: tips
+      title: "[팁·노트] 기술 노트·개발 도구·팁"
+      posts:
+        - /notion-basics
+        - /html-basics
+        - /software-testing-types
+        - /jupyter-notebook-install-guide
+        - /vscode-extension-recommendations
+        - /vscode-install-setup
+        - /gmail-address-alias-tips
+        - /csv-utf8-bom-excel
+        - /research-tools-for-masters
+        - /mac-terminal-alias
+        - /jpg-jpeg-png
+        - /windows-mac-key-remap
+        - /obsidian-install-sync
+        - /ppt-sites
+    - id: github
+      title: GitHub
+      posts:
+        - /git-vs-github
+        - /git-commands-git-flow
+        - /github-desktop-branch
+        - /git-commit-message
+        - /github-pr-template
+        - /github-actions-repo-sync
+        - /github-vs-gitlab
+        - /gitdiagram
+        - /hits-counter-badge
+        - /github-profile-readme
+        - /github-awesome-lists
+        - /github-achievements
+        - /baekjoonhub-github-integration
+        - /github-actions-queued-status
+        - /github-actions-failure-diagnosis
+        - /git-command-graphs
+        - /intro
+        - /github-pages-jekyll-blog
+        - /lab-homepage-renewal
+        - /github-pages-is-a-dev-domain
+        - /google-search-console-github-pages
+    - id: experiences
+      title: "[대회·수상] 대회·공모전·해커톤"
+      posts:
+        - /claude-customer-support-agent
+        - /lipcoding-contest
+        - /kaist-ccs-course-award
+        - /hf-krew-hackathon-2023-aibert
+        - /nextrise-2023-ai-soccer-education
+        - /bigcontest-2022-seafood-price
+        - /microsoft-ai4a-hackathon-2022
+        - /statistics-ai-contest-2022
+        - /barrier-free-app-contest
+        - /cleantopia-marketing-contest
+        - /hepc-2019-rookie-league
+    - id: activities
+      title: "[활동] 연구 연수와 교육·대외 활동"
+      posts:
+        - /kaist-ccs-pr-team-ta
+        - /ossca-2024-hugging-face
+        - /ai-education-one-day-class-2023
+        - /etri-summer-research-intern
+        - /abacus-smart-contract-demand-forecast
+        - /etri-winter-research-intern
+        - /kisti-paper-fulltext-data
+    - id: study-essays
+      title: BOJ 시리즈
+      posts:
+        - /baekjoonhub-github-integration
+        - /baekjoon-service-end
+        - /boj-is-back
+        - /boj-workbook-progress
+- id: languages
+  title: 언어 공부
+  description: C, Python, Fortran, Flutter처럼 언어를 익히며 남긴 글
+  groups:
+    - id: c-language
+      title: C
+      sequential: true
+      posts:
+        - /zero-one-c-basics-2019-1-01-io-operators
+        - /zero-one-c-basics-2019-1-02-conditionals-loops
+        - /zero-one-c-basics-2019-1-03-nested-loops
+        - /zero-one-c-basics-2019-1-04-arrays
+        - /zero-one-c-basics-2019-1-05-strings
+        - /zero-one-c-basics-2019-1-06-2d-arrays
+        - /zero-one-c-basics-2019-1
+        - /zero-one-c-coding-camp-2019-summer-01-c-basics
+        - /zero-one-c-coding-camp-2019-summer-02-stl-vector
+        - /zero-one-c-basics-2019-2-01-io-operators
+        - /zero-one-c-basics-2019-2-02-conditionals-loops
+        - /zero-one-c-basics-2019-2-03-arrays-sorting
+        - /zero-one-c-basics-2019-2-04-strings
+        - /zero-one-c-basics-2019-2-05-2d-arrays
+        - /zero-one-c-basics-2019-2-06-functions
+        - /zero-one-c-basics-2019-2
+    - id: programming-basics
+      title: Python
+      sequential: true
+      posts:
+        - /programming-basics-00-introduction
+        - /programming-basics-01-expressions-data-types
+        - /programming-basics-02-variables-functions
+        - /programming-basics-03-control-flow
+        - /programming-basics-04-recursion-natural-numbers
+        - /programming-basics-05-sorting
+        - /programming-basics-06-search
+        - /programming-basics-07-table-filling
+        - /programming-basics-08-sudoku-project
+        - /programming-basics-09-blackjack-project
+        - /programming-basics-10-exception-handling
+        - /python
+        - /programming-basics-hw1-functions-recursion-loops
+        - /programming-basics-hw2-sudoku
+        - /programming-basics-hw3-blackjack
+    - id: fortran
+      title: Fortran
+      sequential: true
+      posts:
+        - /numerical-analysis-fortran-syntax
+    - id: flutter-study
+      title: Flutter
+      posts:
+        - /flutter-study-why-and-start
+        - /flutter-study-widget
+        - /flutter-study-layout
+        - /flutter-study-navigation
+        - /flutter-study-file-structure
+        - /flutter-study-plugins
+        - /flutter-study-async-stream
+        - /flutter-study-lifecycle-errors
+        - /flutter-study-local-storage
+        - /flutter-study-state
+        - /flutter-study-debugging
+        - /flutter-study-retrospective
+      sequential: true
 - id: hobby
   title: 취미
   description: 직접 플레이한 게임 기록과 직접 만든 게임·도구
