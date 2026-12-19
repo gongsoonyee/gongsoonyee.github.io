@@ -1,11 +1,11 @@
 ---
 cover: "[자료구조론] 자료구조"
 layout: post
-title: "[자료구조론] 10차_Heaps"
+title: "[자료구조론] 10차 Heaps"
 date: 2020-04-23 12:00:00 +0900
 description: "자료구조론 10차. 힙 순서 속성과 완전 이진 트리 속성, 힙의 높이가 O(log n)인 이유, upheap·downheap으로 구현한 우선순위 큐, 배열 기반 힙과 제자리 힙 정렬, 두 힙의 병합과 상향식 힙 구성을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, Java ]
+categories: [Study]
+tags: [대학교, 알고리즘, Java]
 math: true
 ---
 
@@ -58,11 +58,11 @@ complete binary tree 모양은 그대로이고, 깨질 수 있는 힙 순서만 
 
 힙 기반 우선순위 큐의 성능을 정리하면 다음과 같습니다.
 
-| 연산 | 시간 |
-|---|---|
-| insert, removeMin | $$O(\log n)$$ |
-| size, isEmpty, min | $$O(1)$$ |
-| 공간 | $$O(n)$$ |
+| 연산               | 시간          |
+| ------------------ | ------------- |
+| insert, removeMin  | $$O(\log n)$$ |
+| size, isEmpty, min | $$O(1)$$      |
+| 공간               | $$O(n)$$      |
 
 9차의 PQ-Sort에 힙을 넣으면 n번 넣고 n번 빼는 데 $$O(n\log n)$$이 걸립니다. 선택·삽입 정렬의 $$O(n^2)$$보다 훨씬 빠릅니다. 이것이 **힙 정렬**입니다.
 

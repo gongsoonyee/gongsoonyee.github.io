@@ -1,11 +1,11 @@
 ---
 cover: "[멀티미디어정보처리] 영상 처리"
 layout: post
-title: "[멀티미디어정보처리] 2차_영상 인식 / 시각 지능"
+title: "[멀티미디어정보처리] 2차 영상 인식 / 시각 지능"
 date: 2021-03-09 11:00:00 +0900
 description: "멀티미디어정보처리 2차. 4차 산업혁명과 지능정보 사회 속에서 AI·기계 학습·딥러닝·시각 지능의 관계를 짚고, 흑백 영상 자동 채색, 이미지 캡션 생성 같은 영상 인식 사례를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 컴퓨터 비전 ]
+categories: [Study]
+tags: [대학교, 컴퓨터 비전]
 ---
 
 2021년 3월 9일
@@ -22,11 +22,11 @@ tags: [ 대학교, 컴퓨터 비전 ]
 
 ## 2. 영상 인식 기술의 최신 사례
 
-| 사례 | 내용 |
-|---|---|
-| Automatic Colorization | 흑백 영상을 자동으로 채색 |
-| Automatic Machine Translation | 자동 번역 |
-| Automatic Text Generation | 자동 텍스트 생성 |
+| 사례                               | 내용                                           |
+| ---------------------------------- | ---------------------------------------------- |
+| Automatic Colorization             | 흑백 영상을 자동으로 채색                      |
+| Automatic Machine Translation      | 자동 번역                                      |
+| Automatic Text Generation          | 자동 텍스트 생성                               |
 | Automatic Image Caption Generation | 영상 내용을 문장으로 설명하는 자동 주석 시스템 |
 
 이 밖에 실시간 객체 검출 모델 YOLO(2015)와 YOLO v3, AI 화가, 영상에 맞는 소리 삽입, AR 사례, 그리고 머신러닝과 AI가 사회에 미치는 영향을 다룬 TED 강연 등의 영상이 소개되었습니다. 영상 자체는 글로 옮길 수 없어 목록만 남깁니다.

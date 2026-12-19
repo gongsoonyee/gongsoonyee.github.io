@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[고급 컴퓨터활용] 7강_Excel 고급함수 II"
+title: "[고급 컴퓨터활용] 7강 Excel 고급함수 II"
 date: 2021-07-07 12:00:00 +0900
 description: "고급 컴퓨터활용 7강. 텍스트 함수(LEFT·RIGHT·MID·LEN·UPPER), 반올림 함수(ROUND·ROUNDUP·ROUNDDOWN), PRODUCT·SUMPRODUCT·CHOOSE·RANK를 정리하고, 여러 함수를 중첩하는 실습 11문제를 풀이했습니다."
-categories: [ Study ]
-tags: [ 대학교, Excel ]
+categories: [Study]
+tags: [대학교, Excel]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
@@ -14,37 +14,37 @@ image: assets/images/advanced-computer-excel/excel-series-header.png
 
 ## 1. 텍스트 함수
 
-| 함수 | 기능 | 예시 (A1 = "smart korea") |
-| --- | --- | --- |
-| `LEFT(텍스트, n)` | 왼쪽에서 n글자 | `=LEFT(A1,5)` → smart |
-| `RIGHT(텍스트, n)` | 오른쪽에서 n글자 | `=RIGHT(A1,5)` → korea |
-| `MID(텍스트, 시작, n)` | 시작 위치부터 n글자 | `=MID(A1,7,3)` → kor |
-| `LEN(텍스트)` | 글자 수 | `=LEN(A1)` → 11 (공백 포함) |
-| `UPPER(텍스트)` | 모두 대문자로 | `=UPPER(A1)` → SMART KOREA |
-| `LOWER(텍스트)` | 모두 소문자로 | `=LOWER("ABC")` → abc |
-| `PROPER(텍스트)` | 단어 첫 글자만 대문자 | `=PROPER(A1)` → Smart Korea |
+| 함수                   | 기능                  | 예시 (A1 = "smart korea")   |
+| ---------------------- | --------------------- | --------------------------- |
+| `LEFT(텍스트, n)`      | 왼쪽에서 n글자        | `=LEFT(A1,5)` → smart       |
+| `RIGHT(텍스트, n)`     | 오른쪽에서 n글자      | `=RIGHT(A1,5)` → korea      |
+| `MID(텍스트, 시작, n)` | 시작 위치부터 n글자   | `=MID(A1,7,3)` → kor        |
+| `LEN(텍스트)`          | 글자 수               | `=LEN(A1)` → 11 (공백 포함) |
+| `UPPER(텍스트)`        | 모두 대문자로         | `=UPPER(A1)` → SMART KOREA  |
+| `LOWER(텍스트)`        | 모두 소문자로         | `=LOWER("ABC")` → abc       |
+| `PROPER(텍스트)`       | 단어 첫 글자만 대문자 | `=PROPER(A1)` → Smart Korea |
 
 `LEN`과 `RIGHT`를 같이 쓰면 "첫 글자를 뺀 나머지"처럼 길이가 제각각인 문자열도 다룰 수 있습니다. `=RIGHT(A1, LEN(A1)-1)`이 대표적인 패턴입니다.
 
 ## 2. 반올림 함수
 
-| 함수 | 기능 | 예시 |
-| --- | --- | --- |
-| `ROUND(수, 자릿수)` | 반올림 | `=ROUND(12.345, 2)` → 12.35 |
-| `ROUNDUP(수, 자릿수)` | 올림 | `=ROUNDUP(12.34, 1)` → 12.4 |
-| `ROUNDDOWN(수, 자릿수)` | 내림 | `=ROUNDDOWN(12.345, 2)` → 12.34 |
+| 함수                    | 기능   | 예시                            |
+| ----------------------- | ------ | ------------------------------- |
+| `ROUND(수, 자릿수)`     | 반올림 | `=ROUND(12.345, 2)` → 12.35     |
+| `ROUNDUP(수, 자릿수)`   | 올림   | `=ROUNDUP(12.34, 1)` → 12.4     |
+| `ROUNDDOWN(수, 자릿수)` | 내림   | `=ROUNDDOWN(12.345, 2)` → 12.34 |
 
 자릿수가 양수면 소수점 아래, **0이면 정수, 음수면 소수점 위**를 기준으로 합니다. `-1`은 십의 자리, `-2`는 백의 자리까지 남깁니다. 예를 들어 `=ROUNDUP(1234, -2)`는 1300입니다.
 
 ## 3. 그 밖의 함수
 
-| 함수 | 기능 | 예시 |
-| --- | --- | --- |
-| `PRODUCT` | 인수들의 곱 | `=PRODUCT(2,3,4)` → 24 |
-| `SUMPRODUCT` | 같은 위치끼리 곱한 값의 합계 | `=SUMPRODUCT(A1:A3, B1:B3)` = A1*B1 + A2*B2 + A3*B3 |
-| `CHOOSE` | 번호에 해당하는 인수를 선택 | `=CHOOSE(2,"월","화","수")` → 화 |
-| `RANK` | 목록 안에서의 크기 순위 | `=RANK(B2, $B$2:$B$10, 0)` |
-| `LARGE` / `SMALL` | k번째로 큰 / 작은 값 | `=LARGE(B2:B10, 3)` |
+| 함수              | 기능                         | 예시                                                 |
+| ----------------- | ---------------------------- | ---------------------------------------------------- |
+| `PRODUCT`         | 인수들의 곱                  | `=PRODUCT(2,3,4)` → 24                               |
+| `SUMPRODUCT`      | 같은 위치끼리 곱한 값의 합계 | `=SUMPRODUCT(A1:A3, B1:B3)` = A1*B1 + A2*B2 + A3\*B3 |
+| `CHOOSE`          | 번호에 해당하는 인수를 선택  | `=CHOOSE(2,"월","화","수")` → 화                     |
+| `RANK`            | 목록 안에서의 크기 순위      | `=RANK(B2, $B$2:$B$10, 0)`                           |
+| `LARGE` / `SMALL` | k번째로 큰 / 작은 값         | `=LARGE(B2:B10, 3)`                                  |
 
 - `SUMPRODUCT`는 수량 × 단가의 총합처럼 **곱해서 더하는** 계산을 한 번에 해줍니다.
 - `RANK`의 세 번째 인수가 `0`(생략)이면 큰 값이 1등(내림차순), `1`이면 작은 값이 1등(오름차순)입니다.

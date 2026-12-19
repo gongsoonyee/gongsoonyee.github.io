@@ -1,27 +1,27 @@
 ---
 cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
-title: "[마이크로프로세서인터페이스] 과제1_Ripple Carry Counter"
+title: "[마이크로프로세서인터페이스] 과제1 Ripple Carry Counter"
 date: 2021-10-02 10:00:00 +0900
 description: "마이크로프로세서인터페이스 과제1. ModelSim 사용법(프로젝트 생성부터 파형 확인까지)을 정리하고, T 플립플롭을 D 플립플롭으로 구성해 4bit 리플 캐리 카운터를 Verilog로 설계·시뮬레이션했습니다."
-categories: [ Study ]
-tags: [ 대학교, Verilog ]
+categories: [Study]
+tags: [대학교, Verilog]
 image: assets/images/2021-10-02-microprocessor-interface-01-ripple-carry-counter/ripple-counter-waveform.png
 ---
 
 2021년 10월 2일
 
-| 과제 | 주제 | 내용 |
-|---|---|---|
-| 과제1 | Ripple Carry Counter | ModelSim 사용법, 4bit 리플 카운터 |
-| 과제2 | Verilog 기본 문법 | 숫자 표기, 변수 선언, 모듈·포트 |
-| 과제3 | SR latch · 4bit adder | 게이트/데이터플로우/구조적 모델링 |
-| 과제4 | ALU · mod-5 카운터 | 시프트 기능 추가, JK FF 동기 카운터 |
-| 과제5 | Vending Machine FSM | SR-FF, Level-to-pulse, Mealy 자판기 |
-| 과제6 | 절차적 할당 · task | 클럭 생성, 시각별 값 추적, function/task |
-| 과제7 | Blocking vs Non-blocking | 스와핑, begin-end 지연 |
-| 과제8 | Clock Divider | UART 보레이트 클럭 생성 |
-| 과제9 | UART 송수신기 | UART 설계 강의, 송신기·수신기·최상위 모듈 |
+| 과제  | 주제                     | 내용                                      |
+| ----- | ------------------------ | ----------------------------------------- |
+| 과제1 | Ripple Carry Counter     | ModelSim 사용법, 4bit 리플 카운터         |
+| 과제2 | Verilog 기본 문법        | 숫자 표기, 변수 선언, 모듈·포트           |
+| 과제3 | SR latch 4bit adder      | 게이트/데이터플로우/구조적 모델링         |
+| 과제4 | ALU mod-5 카운터         | 시프트 기능 추가, JK FF 동기 카운터       |
+| 과제5 | Vending Machine FSM      | SR-FF, Level-to-pulse, Mealy 자판기       |
+| 과제6 | 절차적 할당 task         | 클럭 생성, 시각별 값 추적, function/task  |
+| 과제7 | Blocking vs Non-blocking | 스와핑, begin-end 지연                    |
+| 과제8 | Clock Divider            | UART 보레이트 클럭 생성                   |
+| 과제9 | UART 송수신기            | UART 설계 강의, 송신기·수신기·최상위 모듈 |
 
 ## 1. ModelSim 사용법
 

@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 10차_Signal (1)"
+title: "[시스템프로그래밍] 10차 Signal (1)"
 date: 2021-05-10 13:00:00 +0900
 description: "시스템프로그래밍 10차. 가장 원시적인 IPC인 signal의 개념과 기본 동작, sigset_t 시그널 집합 함수, sigaction으로 핸들러를 등록하는 방법을 정리하고, kill과 sigaction으로 SIGINT를 처리한 실습 6을 담았습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 5월 10일
@@ -29,13 +29,13 @@ signal은 복잡한 정보를 담지 못하고, 이름이 곧 목적입니다(`<
 
 처리 방식은 (1) 기본 동작, (2) 무시하고 계속 진행, (3) 사용자 정의 동작 세 가지입니다. 처리할 signal 목록은 **signal set**(`sigset_t`)으로 표현하며, 보통 system call 인자로 넘깁니다.
 
-| 함수 | 기능 |
-|---|---|
-| `sigemptyset(&set)` | 빈 집합 |
-| `sigfillset(&set)` | 모든 signal 포함 |
-| `sigaddset(&set, signo)` | 추가 |
-| `sigdelset(&set, signo)` | 제거 |
-| `sigismember(&set, signo)` | 포함 여부 |
+| 함수                       | 기능             |
+| -------------------------- | ---------------- |
+| `sigemptyset(&set)`        | 빈 집합          |
+| `sigfillset(&set)`         | 모든 signal 포함 |
+| `sigaddset(&set, signo)`   | 추가             |
+| `sigdelset(&set, signo)`   | 제거             |
+| `sigismember(&set, signo)` | 포함 여부        |
 
 ## 4. sigaction
 
@@ -45,12 +45,12 @@ int sigaction(int signum, const struct sigaction *act, struct sigaction *oldact)
 
 signum에 대한 동작을 act로 바꾸고, 기존 동작을 oldact로 돌려줍니다. signal이 도착하기 **전에** 호출해야 효과가 있습니다.
 
-| 필드 | 의미 |
-|---|---|
-| `sa_handler` | `SIG_DFL`(기본), `SIG_IGN`(무시), 사용자 정의 함수 포인터 |
-| `sa_mask` | 핸들러 실행 중 블록할 signal 집합 |
-| `sa_flags` | 처리 방식을 바꾸는 플래그. 예: `SA_RESETHAND`(핸들러를 한 번 호출한 뒤 `SIG_DFL`로 복원) |
-| `sa_restorer` | 응용에서는 사용하지 않음 |
+| 필드          | 의미                                                                                     |
+| ------------- | ---------------------------------------------------------------------------------------- |
+| `sa_handler`  | `SIG_DFL`(기본), `SIG_IGN`(무시), 사용자 정의 함수 포인터                                |
+| `sa_mask`     | 핸들러 실행 중 블록할 signal 집합                                                        |
+| `sa_flags`    | 처리 방식을 바꾸는 플래그. 예: `SA_RESETHAND`(핸들러를 한 번 호출한 뒤 `SIG_DFL`로 복원) |
+| `sa_restorer` | 응용에서는 사용하지 않음                                                                 |
 
 ## 5. 예제
 

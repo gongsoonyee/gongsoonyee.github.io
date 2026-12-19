@@ -1,11 +1,11 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 7차_STK 악기"
+title: "[음악프로그래밍] 7차 STK 악기"
 date: 2020-11-05 12:00:00 +0900
 description: "음악프로그래밍 7차. ChucK에 내장된 Synthesis ToolKit(STK) 물리 모델링 악기를 정리했습니다. 클라리넷·금관·플루트 같은 관악기, StifKarp·Sitar·Mandolin·Bowed 현악기, ModalBar와 BandedWG 타악기, Shakers 입자 모델, Moog와 FM 악기, 포먼트 필터로 만든 목소리와 VoicForm까지 다룹니다."
-categories: [ Study ]
-tags: [ 대학교, ChucK ]
+categories: [Study]
+tags: [대학교, ChucK]
 ---
 
 2020년 11월 5일
@@ -18,11 +18,11 @@ STK는 Perry R. Cook이 1995년 스탠퍼드 CCRMA에서 만들기 시작한 C++
 
 STK 악기는 모두 `StkInstrument`를 상속하므로 사용법이 같습니다.
 
-| 메서드 | 역할 |
-|---|---|
-| `.noteOn(float)` | 음을 시작합니다. 값은 세기(velocity) |
-| `.noteOff(float)` | 음을 끝냅니다 |
-| `.freq(float)` | 주파수(Hz)를 정합니다 |
+| 메서드                       | 역할                                                   |
+| ---------------------------- | ------------------------------------------------------ |
+| `.noteOn(float)`             | 음을 시작합니다. 값은 세기(velocity)                   |
+| `.noteOff(float)`            | 음을 끝냅니다                                          |
+| `.freq(float)`               | 주파수(Hz)를 정합니다                                  |
 | `.controlChange(int, float)` | 악기마다 다른 파라미터를 번호로 조절합니다 (0.0~128.0) |
 
 그래서 악기 이름만 바꿔 끼워도 같은 코드로 연주할 수 있습니다. `Std.mtof()`로 MIDI 음 번호를 주파수로 바꿔 쓰는 패턴이 계속 나옵니다.
@@ -67,12 +67,12 @@ for (0 => int i; i < notes.cap(); i++)
 
 6차에서 만든 Karplus-Strong 모델을 발전시킨 악기들입니다.
 
-| 악기 | 특징 | 주요 파라미터 |
-|---|---|---|
+| 악기       | 특징                                      | 주요 파라미터                                   |
+| ---------- | ----------------------------------------- | ----------------------------------------------- |
 | `StifKarp` | 뻣뻣한 줄. 올패스 필터로 줄의 강성을 표현 | `.stretch`(강성), `.pickupPosition`, `.sustain` |
-| `Sitar` | 시타르의 비선형 브리지와 음 휘어짐 | `noteOn`, `freq`만 사용 |
-| `Mandolin` | 몸통 울림과 두 줄 한 쌍의 미세한 음 차이 | `.bodySize`, `.pluckPos`, `.stringDetune` |
-| `Bowed` | 활로 켜는 현 | `.bowPressure`, `.bowPosition`, `.vibratoGain` |
+| `Sitar`    | 시타르의 비선형 브리지와 음 휘어짐        | `noteOn`, `freq`만 사용                         |
+| `Mandolin` | 몸통 울림과 두 줄 한 쌍의 미세한 음 차이  | `.bodySize`, `.pluckPos`, `.stringDetune`       |
+| `Bowed`    | 활로 켜는 현                              | `.bowPressure`, `.bowPosition`, `.vibratoGain`  |
 
 `Sitar`로 인도 음계 **라가(raga)**를 연주하면 이국적인 소리가 납니다.
 

@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 2차_gcc, Makefile"
+title: "[시스템프로그래밍] 2차 gcc, Makefile"
 date: 2021-03-15 13:00:00 +0900
 description: "시스템프로그래밍 2차. gcc의 전처리·컴파일·어셈블·링크 4단계와 Makefile로 바뀐 파일만 다시 빌드하는 원리를 정리하고, vim·make·strace·sar를 써 보고 cat을 구현한 실습 2를 담았습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 3월 15일
@@ -26,12 +26,12 @@ gcc test.c -o exec  # 실행 파일 이름 지정
 
 ## 2. 컴파일 4단계
 
-| 단계 | 옵션 | 하는 일 |
-|---|---|---|
-| Preprocessing | `gcc -E` | 주석 제거, 헤더(.h) 코드 포함 |
-| Compiling | `gcc -S` | 중간 표현인 어셈블리 코드(.s) 생성 |
-| Assembling | `gcc -c` | 오브젝트 코드(.o, 바이너리) 생성 |
-| Linking | `gcc` | 모든 오브젝트와 라이브러리를 묶어 실행 파일 생성 |
+| 단계          | 옵션     | 하는 일                                          |
+| ------------- | -------- | ------------------------------------------------ |
+| Preprocessing | `gcc -E` | 주석 제거, 헤더(.h) 코드 포함                    |
+| Compiling     | `gcc -S` | 중간 표현인 어셈블리 코드(.s) 생성               |
+| Assembling    | `gcc -c` | 오브젝트 코드(.o, 바이너리) 생성                 |
+| Linking       | `gcc`    | 모든 오브젝트와 라이브러리를 묶어 실행 파일 생성 |
 
 옵션을 주면 각 단계에서 멈춰 중간 결과를 볼 수 있습니다.
 

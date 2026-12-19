@@ -1,11 +1,11 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 프로젝트2_Text Classification"
+title: "[딥러닝] 프로젝트2 Text Classification"
 date: 2022-05-29 12:00:00 +0900
 description: "딥러닝 텀 프로젝트 2. 영어 문장을 ICT, economy, education, mechanics 네 분야로 분류하는 RNN 모델을 만들면서, dropout 추가, epoch·학습률·배치 크기 실험, NLTK 토큰화와 불용어 제거, 어휘 크기 조정을 거쳐 테스트 정확도 0.84에 도달한 과정을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 딥러닝, Python ]
+categories: [Study]
+tags: [대학교, 딥러닝, Python]
 image: assets/images/2022-05-29-dl-2022-project2-text-classification/epoch-train-test-accuracy.png
 ---
 
@@ -18,14 +18,14 @@ image: assets/images/2022-05-29-dl-2022-project2-text-classification/epoch-train
 - 영어 문장을 **ICT, economy, education, mechanics** 네 클래스로 분류합니다(`train.csv`: text, label).
 - 스켈레톤 코드가 주어집니다.
 
-| 파일 | 역할 |
-|---|---|
-| `train.py` | 학습, 모델 저장 |
-| `model.py` | 모델 구조와 파라미터 |
-| `vocab.py` | 어휘 구축 |
-| `util.py` | 배치 패딩 |
-| `dataset.py` | 데이터 로더 |
-| `test.py` | 저장한 모델로 테스트 |
+| 파일         | 역할                 |
+| ------------ | -------------------- |
+| `train.py`   | 학습, 모델 저장      |
+| `model.py`   | 모델 구조와 파라미터 |
+| `vocab.py`   | 어휘 구축            |
+| `util.py`    | 배치 패딩            |
+| `dataset.py` | 데이터 로더          |
+| `test.py`    | 저장한 모델로 테스트 |
 
 - 제출물은 4쪽 이하 보고서, 실행 가능한 코드, `state_dict`(300MB 미만)입니다.
 - 채점은 성능 30점(순위에 따라 차등)과 보고서 70점(분석 50, 아이디어 20)이었습니다. 성능보다 **분석과 아이디어**의 비중이 컸습니다.
@@ -60,10 +60,10 @@ output = self.fc(self.dropout(outputs))
 
 **배치 크기** (epoch 5, 학습률 0.0001): 배치가 작을수록 정확도가 높았습니다.
 
-| 배치 | 1024 | 128 | 64 | 16 | 8 | 4 | 2 |
-|---|---|---|---|---|---|---|---|
+| 배치      | 1024 | 128  | 64   | 16   | 8    | 4    | 2    |
+| --------- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | Train acc | 28.4 | 40.4 | 40.7 | 44.3 | 60.5 | 69.4 | 75.8 |
-| Test acc | 21 | 34 | 40 | 38 | 59 | 77 | 73 |
+| Test acc  | 21   | 34   | 40   | 38   | 59   | 77   | 73   |
 
 배치가 클수록 가장 긴 문장에 맞춰 붙는 패딩이 많아져 학습을 방해한다고 분석했습니다. 17차에서 본 packed sequence가 필요한 이유이기도 합니다.
 

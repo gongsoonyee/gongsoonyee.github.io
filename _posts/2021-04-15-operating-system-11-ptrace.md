@@ -1,11 +1,11 @@
 ---
 cover: "[운영체제론] 운영체제"
 layout: post
-title: "[운영체제론] 11차_ptrace"
+title: "[운영체제론] 11차 ptrace"
 date: 2021-04-15 14:00:00 +0900
 description: "운영체제론 11차. ptrace의 주요 request와 다른 프로세스에 attach해 메모리를 읽고 쓰는 흐름을 정리하고, PTRACE_SYSCALL로 간단한 strace를 만든 과제8과, 실행 중인 프로세스의 명령어 즉시값을 POKEDATA로 바꾼 프로세스 해킹 과제9를 담았습니다."
-categories: [ Study ]
-tags: [ 대학교, 운영체제, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 운영체제, 리눅스, C]
 image: assets/images/2021-04-15-operating-system-11-ptrace/my-ptrace-syscall-trace.png
 ---
 
@@ -21,13 +21,13 @@ long ptrace(enum __ptrace_request request, pid_t pid, void *addr, void *data);
 
 추적하는 쪽을 tracer, 추적당하는 쪽을 tracee라고 합니다.
 
-| request | 설명 |
-|---|---|
-| `PTRACE_ATTACH` | pid 프로세스에 붙어 tracee로 만들고, tracee에 SIGSTOP 전송 |
-| `PTRACE_DETACH` | tracee에서 떨어지며 재개시킴(`sig`=0이면 시그널 없이) |
-| `PTRACE_PEEKDATA` | tracee 메모리 `addr`의 워드를 읽어 반환값으로 돌려줌 |
-| `PTRACE_POKEDATA` | 워드 `data`(long)를 tracee 메모리 `addr`에 기록 |
-| `PTRACE_SINGLESTEP` | 명령 1개를 실행한 뒤 다시 정지 |
+| request             | 설명                                                       |
+| ------------------- | ---------------------------------------------------------- |
+| `PTRACE_ATTACH`     | pid 프로세스에 붙어 tracee로 만들고, tracee에 SIGSTOP 전송 |
+| `PTRACE_DETACH`     | tracee에서 떨어지며 재개시킴(`sig`=0이면 시그널 없이)      |
+| `PTRACE_PEEKDATA`   | tracee 메모리 `addr`의 워드를 읽어 반환값으로 돌려줌       |
+| `PTRACE_POKEDATA`   | 워드 `data`(long)를 tracee 메모리 `addr`에 기록            |
+| `PTRACE_SINGLESTEP` | 명령 1개를 실행한 뒤 다시 정지                             |
 
 ## 2. 추적 흐름
 
@@ -51,10 +51,10 @@ long ptrace(enum __ptrace_request request, pid_t pid, void *addr, void *data);
 
 ### 4-1. 예제 1~3
 
-| 예제 | 결과 |
-|---|---|
-| `which_syscall` | 자식 프로세스의 시스템 콜 번호를 차례로 출력(`SYSCALL NO: 234, 14, 5, 12, 0, 1, 8, 231 ...`) |
-| `ptrace_regs` | `write` 호출 시 레지스터 인자 출력: `Write called with 1 94237458060560 82` → `ls` 출력 → `Write returned with 82` |
+| 예제              | 결과                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------ |
+| `which_syscall`   | 자식 프로세스의 시스템 콜 번호를 차례로 출력(`SYSCALL NO: 234, 14, 5, 12, 0, 1, 8, 231 ...`)                       |
+| `ptrace_regs`     | `write` 호출 시 레지스터 인자 출력: `Write called with 1 94237458060560 82` → `ls` 출력 → `Write returned with 82` |
 | `print_something` | `strace`로 `execve`, `brk`, `openat`, `mmap`, `mprotect`, `write(1, "A", 1)`, `exit_group(65)` 등의 호출 순서 확인 |
 
 ### 4-2. 예제 4: my_ptrace.c

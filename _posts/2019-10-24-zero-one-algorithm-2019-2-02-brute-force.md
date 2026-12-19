@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 알고리즘 2019-2] 2주차_완전탐색"
+title: "[0&1 알고리즘 2019-2] 2주차 완전탐색"
 date: 2019-10-24 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 2주차. 가능한 경우를 모두 확인하는 완전탐색의 시간 계산, 중첩 반복문과 격자 탐색 방향 배열을 정리하고 완전탐색 문제 8개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준 ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 
@@ -16,10 +16,10 @@ image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 
 완전탐색을 쓸지 말지는 후보가 몇 개인지로 정합니다. 대략 1초에 1억 번 연산을 기준으로 잡습니다.
 
-| 문제 | 후보 | 개수 |
-|---|---|---|
-| 2309 일곱 난쟁이 | 9명 중 빠질 2명 | 36 |
-| 10448 유레카 이론 | 삼각수 3개 조합 | 약 45³ |
+| 문제                    | 후보                              | 개수             |
+| ----------------------- | --------------------------------- | ---------------- |
+| 2309 일곱 난쟁이        | 9명 중 빠질 2명                   | 36               |
+| 10448 유레카 이론       | 삼각수 3개 조합                   | 약 45³           |
 | 1018 체스판 다시 칠하기 | 8×8 시작 위치 × 칠하는 방법 2가지 | 최대 43 × 43 × 2 |
 
 이 정도면 전부 확인해도 순식간입니다.
@@ -55,16 +55,16 @@ for (int d = 0; d < 8; d++) {
 
 문제는 백준 그룹 2019 2학기 0&1 알고리즘의 [문제집](https://acmicpc.net/group/workbook/6412)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 2309 | [일곱 난쟁이](https://www.acmicpc.net/problem/2309) |
-| 10448 | [유레카 이론](https://www.acmicpc.net/problem/10448) |
-| 1476 | [날짜 계산](https://www.acmicpc.net/problem/1476) |
-| 1065 | [한수](https://www.acmicpc.net/problem/1065) |
-| 1018 | [체스판 다시 칠하기](https://www.acmicpc.net/problem/1018) |
-| 6679 | [싱기한 네자리 숫자](https://www.acmicpc.net/problem/6679) |
-| 1213 | [팰린드롬 만들기](https://www.acmicpc.net/problem/1213) |
-| 4108 | [지뢰찾기](https://www.acmicpc.net/problem/4108) |
+| 번호  | 문제                                                       |
+| ----- | ---------------------------------------------------------- |
+| 2309  | [일곱 난쟁이](https://www.acmicpc.net/problem/2309)        |
+| 10448 | [유레카 이론](https://www.acmicpc.net/problem/10448)       |
+| 1476  | [날짜 계산](https://www.acmicpc.net/problem/1476)          |
+| 1065  | [한수](https://www.acmicpc.net/problem/1065)               |
+| 1018  | [체스판 다시 칠하기](https://www.acmicpc.net/problem/1018) |
+| 6679  | [싱기한 네자리 숫자](https://www.acmicpc.net/problem/6679) |
+| 1213  | [팰린드롬 만들기](https://www.acmicpc.net/problem/1213)    |
+| 4108  | [지뢰찾기](https://www.acmicpc.net/problem/4108)           |
 
 ## 풀이 포인트
 

@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 19차_Record Locking (2)"
+title: "[시스템프로그래밍] 19차 Record Locking (2)"
 date: 2021-06-14 13:00:00 +0900
 description: "시스템프로그래밍 19차. write lock과 read lock, fcntl과 struct flock으로 잠금을 걸고 푸는 방법, F_SETLKW와 F_SETLK의 차이와 예제에서 얻는 교훈을 정리하고, 고급 IPC 일정과 msgget을 소개했습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 6월 14일
@@ -16,10 +16,10 @@ tags: [ 대학교, 리눅스, C ]
 
 예약 시스템이나 은행 시스템처럼 여러 프로세스가 같은 record를 동시에 읽고 쓰면 잘못된 결과가 나옵니다(18차 참고). 이를 막는 잠금은 두 가지입니다.
 
-| 잠금 | 잠근 프로세스 | 다른 프로세스 |
-|---|---|---|
-| **Write lock** (exclusive) | 그 record를 읽고 쓸 수 있음 | 접근도, 어떤 잠금도 할 수 없음 |
-| **Read lock** (shared) | 읽기 | 읽기와 read lock은 가능, write lock은 불가 |
+| 잠금                       | 잠근 프로세스               | 다른 프로세스                              |
+| -------------------------- | --------------------------- | ------------------------------------------ |
+| **Write lock** (exclusive) | 그 record를 읽고 쓸 수 있음 | 접근도, 어떤 잠금도 할 수 없음             |
+| **Read lock** (shared)     | 읽기                        | 읽기와 read lock은 가능, write lock은 불가 |
 
 ## 2. fcntl로 잠금
 
@@ -30,10 +30,10 @@ int fcntl(int fd, int cmd, struct flock *ldata);
 - **fd**: write lock은 `O_WRONLY`/`O_RDWR`, read lock은 `O_RDONLY`/`O_RDWR`로 연 파일이어야 합니다.
 - **cmd**
 
-| cmd | 동작 |
-|---|---|
-| `F_GETLK` | 잠금 정보 조회 |
-| `F_SETLK` | 잠금 설정·해제. 불가능하면 바로 반환 |
+| cmd        | 동작                                 |
+| ---------- | ------------------------------------ |
+| `F_GETLK`  | 잠금 정보 조회                       |
+| `F_SETLK`  | 잠금 설정·해제. 불가능하면 바로 반환 |
 | `F_SETLKW` | 잠금 설정. 불가능하면 sleep하며 대기 |
 
 - **struct flock**

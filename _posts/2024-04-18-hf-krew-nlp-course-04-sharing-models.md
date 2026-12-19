@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[스터디] HF KREW NLP Course 4장_모델과 토크나이저 공유하기"
+title: "[스터디] HF KREW NLP Course 4장 모델과 토크나이저 공유하기"
 date: 2024-04-18 12:00:00 +0900
 description: "가짜연구소 Hugging Face KREW NLP Course 스터디 4주차. Hugging Face Hub의 모델 저장소 구조, 사전학습 모델을 고르고 불러오는 방법, push_to_hub·huggingface_hub·git으로 모델을 올리는 세 가지 방법, 좋은 모델 카드에 들어갈 내용을 정리했습니다."
-categories: [ AI ]
-tags: [ Hugging Face, 자연어 처리, Python ]
+categories: [AI]
+tags: [Hugging Face, 자연어 처리, Python]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
@@ -84,15 +84,15 @@ git add . && git commit -m "First model version" && git push
 
 모델 카드는 저장소의 `README.md`이고, 다른 사람이 모델을 **재현하고, 올바르게 쓰고, 한계를 알 수 있게** 하는 문서입니다. 코스가 권하는 항목은 다음과 같습니다.
 
-| 항목 | 내용 |
-|---|---|
-| 모델 설명 | 구조, 버전, 만든 사람, 라이선스 |
-| 사용 목적과 한계 | 어떤 용도로 만들었고, 어디에 쓰면 안 되는지 |
-| 사용 방법 | 불러오고 추론하는 코드 예시 |
-| 학습 데이터 | 어떤 데이터셋으로 학습했는지 |
-| 학습 절차 | 전처리, 하이퍼파라미터 등 재현에 필요한 정보 |
-| 평가 결과 | 지표와 평가 데이터 |
-| 변수와 지표 | 평가에 쓴 지표와 그 이유 |
+| 항목             | 내용                                         |
+| ---------------- | -------------------------------------------- |
+| 모델 설명        | 구조, 버전, 만든 사람, 라이선스              |
+| 사용 목적과 한계 | 어떤 용도로 만들었고, 어디에 쓰면 안 되는지  |
+| 사용 방법        | 불러오고 추론하는 코드 예시                  |
+| 학습 데이터      | 어떤 데이터셋으로 학습했는지                 |
+| 학습 절차        | 전처리, 하이퍼파라미터 등 재현에 필요한 정보 |
+| 평가 결과        | 지표와 평가 데이터                           |
+| 변수와 지표      | 평가에 쓴 지표와 그 이유                     |
 
 카드 맨 위의 YAML 메타데이터(`language`, `license`, `datasets`, `metrics`, `tags` 등)는 Hub에서 모델을 검색·필터링할 때 쓰입니다. 1주차에 본 편향 문제를 생각하면 "한계와 편향" 항목을 빼먹지 않는 것이 특히 중요합니다.
 

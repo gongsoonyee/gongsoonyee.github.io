@@ -1,11 +1,11 @@
 ---
 cover: "[데이터처리] 데이터 전처리"
 layout: post
-title: "[데이터처리] 3차_데이터 구조 전처리 (2)"
+title: "[데이터처리] 3차 데이터 구조 전처리 (2)"
 date: 2022-09-15 15:00:00 +0900
 description: "데이터처리 3차. 마스터 테이블 결합, 조건에 따라 결합 대상을 바꾸는 추천 후보 생성, lag/shift와 rolling으로 과거 데이터를 붙이는 방법, 키 없이 모든 조합을 만드는 상호결합(cross join)을 R과 파이썬으로 정리하고 실습3을 담았습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R, Python ]
+categories: [Study]
+tags: [대학교, 데이터 분석, R, Python]
 ---
 
 2022년 9월 15일
@@ -86,11 +86,11 @@ mutate(before_price = lag(total_price, n=2, order_by=reserve_datetime, default=N
 
 R의 `align`은 창의 위치를 정합니다.
 
-| align | 대상 |
-|---|---|
-| `right` | 대상 레코드를 포함한 **앞부분** |
-| `left` | 대상 레코드를 포함한 **뒷부분** |
-| `center` | 대상 레코드를 가운데로 앞뒤 |
+| align    | 대상                            |
+| -------- | ------------------------------- |
+| `right`  | 대상 레코드를 포함한 **앞부분** |
+| `left`   | 대상 레코드를 포함한 **뒷부분** |
+| `center` | 대상 레코드를 가운데로 앞뒤     |
 
 `roll_sum`은 건수가 n에 못 미치면 NA이고, `fill`로 다른 값을 채울 수 있습니다. 파이썬 `rolling`은 `min_periods` 이상일 때만 계산합니다.
 

@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 16차_Pipe (4)"
+title: "[시스템프로그래밍] 16차 Pipe (4)"
 date: 2021-05-31 13:00:00 +0900
 description: "시스템프로그래밍 16차. 파이프 크기와 블로킹, 디스크립터가 닫혔을 때의 read/write 동작과 SIGPIPE, O_NONBLOCK으로 하는 non-blocking 입출력, select로 여러 파이프를 동시에 감시하는 방법을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 5월 31일
@@ -26,10 +26,10 @@ int set  = fcntl(p[1], F_SETPIPE_SZ, new_size);
 
 디스크립터는 `close()`나 프로세스 종료로 닫힙니다.
 
-| 상황 | 결과 |
-|---|---|
-| **write 쪽이 모두 닫힘** | 블록된 `read()`가 0을 반환 |
-| **read 쪽이 모두 닫힘** | write하는 프로세스가 커널로부터 `SIGPIPE`를 받음 |
+| 상황                     | 결과                                             |
+| ------------------------ | ------------------------------------------------ |
+| **write 쪽이 모두 닫힘** | 블록된 `read()`가 0을 반환                       |
+| **read 쪽이 모두 닫힘**  | write하는 프로세스가 커널로부터 `SIGPIPE`를 받음 |
 
 첫 번째 예제는 부모가 `read`에서 기다리다가 자식이 `exit()`하면 `read`가 반환되는 모습입니다. 두 번째 예제는 4,096바이트 파이프를 'x'로 가득 채운 뒤 read 쪽을 닫습니다. `SIGPIPE`의 기본 동작은 종료이고, 사용자 함수로 처리하면 `write()`가 -1을 반환합니다.
 
@@ -61,11 +61,11 @@ int select(int nfds, fd_set *readfds, fd_set *writefds, fd_set *exceptfds, struc
 
 > 강의자료에는 nfds를 "디스크립터 수 + 3"으로 잡아도 된다고 되어 있는데, 이는 0/1/2(stdin/stdout/stderr) 다음부터 디스크립터가 빈틈없이 할당된 경우에만 맞습니다. 일반적으로는 가장 큰 번호 + 1을 씁니다.
 
-| 매크로 | 기능 |
-|---|---|
-| `FD_ZERO` | 집합 비우기 |
-| `FD_SET` | 추가 |
-| `FD_CLR` | 제거 |
-| `FD_ISSET` | 포함 여부 |
+| 매크로     | 기능        |
+| ---------- | ----------- |
+| `FD_ZERO`  | 집합 비우기 |
+| `FD_SET`   | 추가        |
+| `FD_CLR`   | 제거        |
+| `FD_ISSET` | 포함 여부   |
 
 예제는 자식 3개와 파이프 3개를 둡니다. 부모는 `pip[i][0]` 3개를 master 집합에 넣고 `select`로 기다리다가, 준비된 것만 `read`합니다. 끝난 자식은 `waitpid(-1, &status, WNOHANG)`으로 확인하며, -1이면 더 기다릴 자식이 없다는 뜻입니다.

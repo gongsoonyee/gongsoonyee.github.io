@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 24차_Socket (1)"
+title: "[시스템프로그래밍] 24차 Socket (1)"
 date: 2021-07-19 13:00:00 +0900
 description: "시스템프로그래밍 24차. IPC와 socket의 차이, 연결형(TCP)과 비연결형(UDP) socket, TCP 서버 쪽 설정 과정인 socket·bind·listen·accept와 sockaddr_in 주소 구조체를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 7월 19일
@@ -19,19 +19,19 @@ tags: [ 대학교, 리눅스, C ]
 
 ## 2. 두 종류의 socket
 
-| | Connection-oriented | Connectionless |
-|---|---|---|
-| 신뢰성 | 전달 보장 | 전달 실패 가능 |
-| 데이터 | 순서대로 오는 바이트 스트림 | 순서가 바뀔 수 있는 메시지 |
-| 프로토콜 | TCP | UDP |
-| 예 | 이메일, 웹 | VoIP, 음악 스트리밍 |
+|          | Connection-oriented         | Connectionless             |
+| -------- | --------------------------- | -------------------------- |
+| 신뢰성   | 전달 보장                   | 전달 실패 가능             |
+| 데이터   | 순서대로 오는 바이트 스트림 | 순서가 바뀔 수 있는 메시지 |
+| 프로토콜 | TCP                         | UDP                        |
+| 예       | 이메일, 웹                  | VoIP, 음악 스트리밍        |
 
 ## 3. TCP socket API 한눈에 보기
 
-| 단계 | 서버 | 클라이언트 |
-|---|---|---|
+| 단계      | 서버                                            | 클라이언트               |
+| --------- | ----------------------------------------------- | ------------------------ |
 | 연결 설정 | `socket()` → `bind()` → `listen()` → `accept()` | `socket()` → `connect()` |
-| 통신 | `read()/write()` 또는 `recv()/send()` | 같음 |
+| 통신      | `read()/write()` 또는 `recv()/send()`           | 같음                     |
 
 이번 차시는 서버 쪽 설정까지 다룹니다.
 

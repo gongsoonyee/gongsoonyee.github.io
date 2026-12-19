@@ -1,11 +1,11 @@
 ---
 cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-title: "[GT505] 2차_Review of Solid Mechanics I"
+title: "[GT505] 2차 Review of Solid Mechanics I"
 date: 2024-03-05 10:00:00 +0900
 description: "GT505 2차. 응력과 변형률의 정의, 응력-변형률 선도, 인장·전단·비틀림의 Hooke 법칙과 '하중 = 강성 × 변형' 구조, 포아송비가 0.5를 넘지 않는 이유, 변형에너지와 변형에너지 밀도, 응력집중과 안전계수를 복습했습니다."
-categories: [ Study ]
-tags: [ 대학원, 유한요소해석 ]
+categories: [Study]
+tags: [대학원, 유한요소해석]
 math: true
 ---
 
@@ -73,11 +73,11 @@ $$I_p = \int_A\rho^2dA = I_x + I_y$$는 극관성모멘트입니다. 내경 $$r_
 
 ### 인장과 비틀림은 같은 구조
 
-| | 인장 | 비틀림 |
-|---|---|---|
-| 하중 | $$P$$ | $$T$$ |
-| 강성 | $$EA/L$$ | $$GI_p/L$$ |
-| 변형 | $$\delta$$ | $$\phi$$ |
+|      | 인장       | 비틀림     |
+| ---- | ---------- | ---------- |
+| 하중 | $$P$$      | $$T$$      |
+| 강성 | $$EA/L$$   | $$GI_p/L$$ |
+| 변형 | $$\delta$$ | $$\phi$$   |
 
 둘 다 **하중 = 강성 × 변형**입니다. FEM의 $$\mathbf{KU} = \mathbf R$$는 이것을 자유도가 많은 경우로 일반화한 것입니다.
 
@@ -111,4 +111,4 @@ $$SF = \frac{\sigma_{yield}}{\sigma_{actual}} > 1$$
 
 안전계수가 1보다 커야 파손을 피할 수 있습니다.
 
-과제는 *Mechanics of Materials*(Gere & Timoshenko) 유인물을 읽는 것이었습니다.
+과제는 _Mechanics of Materials_(Gere & Timoshenko) 유인물을 읽는 것이었습니다.

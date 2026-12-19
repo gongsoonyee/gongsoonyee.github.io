@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 23차_SVM 2"
+title: "[인공지능] 23차 SVM 2"
 date: 2022-01-30 16:00:00 +0900
 description: "인공지능 23차. Hard margin SVM의 Lagrangian dual, slack 변수를 둔 soft margin SVM과 C의 역할, 고차원 매핑을 kernel로 대신하는 kernel trick과 대표 kernel, 다중 클래스 SVM, SVM과 신경망 비교를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+categories: [Study]
+tags: [대학교, 머신러닝]
 math: true
 ---
 
@@ -43,27 +43,27 @@ $$\min_{\mathbf{w}, b}\ \frac{1}{2}\lVert \mathbf{w} \rVert_2^2 + C\sum_{i=1}^{n
 
 dual의 $$\mathbf{x}_i^\top\mathbf{x}_j$$를 $$\phi(\mathbf{x}_i)^\top\phi(\mathbf{x}_j)$$로 바꾸고, 이를 다시 kernel 함수 $$K(\mathbf{x}_i, \mathbf{x}_j)$$로 대신합니다. 매핑 $$\phi$$를 직접 계산하지 않아도 됩니다.
 
-| Kernel | 식 |
-|---|---|
-| Linear | $$K = \mathbf{x}_i^\top\mathbf{x}_j$$ |
-| Polynomial (차수 p) | $$K = (\mathbf{x}_i^\top\mathbf{x}_j + 1)^p$$ |
-| Gaussian (RBF) | $$K = \exp\left(-\frac{\lVert \mathbf{x}_i - \mathbf{x}_j \rVert^2}{2\sigma^2}\right)$$ |
-| Sigmoid | $$K = \tanh(\kappa\mathbf{x}_i^\top\mathbf{x}_j - \delta)$$ |
+| Kernel              | 식                                                                                      |
+| ------------------- | --------------------------------------------------------------------------------------- |
+| Linear              | $$K = \mathbf{x}_i^\top\mathbf{x}_j$$                                                   |
+| Polynomial (차수 p) | $$K = (\mathbf{x}_i^\top\mathbf{x}_j + 1)^p$$                                           |
+| Gaussian (RBF)      | $$K = \exp\left(-\frac{\lVert \mathbf{x}_i - \mathbf{x}_j \rVert^2}{2\sigma^2}\right)$$ |
+| Sigmoid             | $$K = \tanh(\kappa\mathbf{x}_i^\top\mathbf{x}_j - \delta)$$                             |
 
 ## 5. Multi-class SVM
 
 SVM은 이진 분류기라 다중 클래스는 이진 문제 여러 개로 나눕니다.
 
-| 방식 | 모델 | 예측 |
-|---|---|---|
-| One-to-Rest | 클래스마다 "그 클래스 vs 나머지", 모델 수 = 클래스 수 | confidence가 가장 높은 모델 |
-| One-to-One | 클래스 쌍마다 하나, 모델 수 $$\frac{n(n-1)}{2}$$ (4클래스면 6개) | 투표 |
+| 방식        | 모델                                                             | 예측                        |
+| ----------- | ---------------------------------------------------------------- | --------------------------- |
+| One-to-Rest | 클래스마다 "그 클래스 vs 나머지", 모델 수 = 클래스 수            | confidence가 가장 높은 모델 |
+| One-to-One  | 클래스 쌍마다 하나, 모델 수 $$\frac{n(n-1)}{2}$$ (4클래스면 6개) | 투표                        |
 
 ## 6. SVM vs Neural Network
 
-| SVM | Neural Network |
-|---|---|
-| Deterministic | Nondeterministic |
-| 좋은 일반화 성질 | 일반화는 잘 되지만 수학적 기반이 약함 |
-| QP로 batch 학습, 학습이 어려움 | incremental 학습이 쉬움 |
-| kernel로 복잡한 함수 학습 | 복잡한 함수는 MLP로 |
+| SVM                            | Neural Network                        |
+| ------------------------------ | ------------------------------------- |
+| Deterministic                  | Nondeterministic                      |
+| 좋은 일반화 성질               | 일반화는 잘 되지만 수학적 기반이 약함 |
+| QP로 batch 학습, 학습이 어려움 | incremental 학습이 쉬움               |
+| kernel로 복잡한 함수 학습      | 복잡한 함수는 MLP로                   |

@@ -1,24 +1,24 @@
 ---
 layout: post
-title: "[스터디] HF KREW NLP Course 1장_Transformer 모델"
+title: "[스터디] HF KREW NLP Course 1장 Transformer 모델"
 date: 2024-03-28 12:00:00 +0900
 description: "가짜연구소 Hugging Face KREW NLP Course 스터디 1주차. pipeline()으로 해 보는 NLP 태스크, Transformer의 사전학습과 전이학습, 인코더·디코더·인코더-디코더 세 가지 구조와 대표 모델, 사전학습 데이터에서 오는 편향을 정리했습니다."
-categories: [ AI ]
-tags: [ Hugging Face, 자연어 처리, Python ]
+categories: [AI]
+tags: [Hugging Face, 자연어 처리, Python]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
 2024년 3월 28일
 
-| 주차 | 범위 | 주제 |
-|---|---|---|
-| 1주차 | 1장 | Transformer 모델 |
-| 2주차 | 2장 | Transformers 사용하기 |
-| 3주차 | 3장 | 사전학습 모델 파인튜닝 |
-| 4주차 | 4장 | 모델과 토크나이저 공유하기 |
-| 5주차 | 5장 | Datasets 라이브러리 |
-| 6주차 | 6장 | Tokenizers 라이브러리 |
-| 7주차 | 7장 | 주요 NLP 태스크 (Question Answering 발표) |
+| 주차  | 범위 | 주제                                      |
+| ----- | ---- | ----------------------------------------- |
+| 1주차 | 1장  | Transformer 모델                          |
+| 2주차 | 2장  | Transformers 사용하기                     |
+| 3주차 | 3장  | 사전학습 모델 파인튜닝                    |
+| 4주차 | 4장  | 모델과 토크나이저 공유하기                |
+| 5주차 | 5장  | Datasets 라이브러리                       |
+| 6주차 | 6장  | Tokenizers 라이브러리                     |
+| 7주차 | 7장  | 주요 NLP 태스크 (Question Answering 발표) |
 
 가짜연구소 Hugging Face KREW에서 [Hugging Face NLP Course](https://huggingface.co/learn/nlp-course)를 한 주에 한 장씩 읽는 스터디를 시작했습니다. 1장은 코드를 거의 쓰지 않고 Transformer가 무엇이고 어떻게 나뉘는지 큰 그림을 잡는 장입니다.
 
@@ -38,16 +38,16 @@ classifier("I've been waiting for a HuggingFace course my whole life.")
 
 1장에서 써 본 파이프라인은 다음과 같습니다.
 
-| 파이프라인 | 하는 일 |
-|---|---|
-| `sentiment-analysis` | 문장의 긍정·부정 분류 |
-| `zero-shot-classification` | 학습하지 않은 라벨 후보(`candidate_labels`) 중에서 분류 |
-| `text-generation` | 프롬프트 뒤를 이어서 생성 |
-| `fill-mask` | `<mask>` 자리에 들어갈 단어 예측 |
-| `ner` | 사람·조직·장소 같은 개체명 인식 (`grouped_entities=True`로 토큰 묶기) |
-| `question-answering` | 주어진 context에서 답이 되는 구간 추출 |
-| `summarization` | 긴 글 요약 |
-| `translation` | 번역 (예: `Helsinki-NLP/opus-mt-fr-en`) |
+| 파이프라인                 | 하는 일                                                               |
+| -------------------------- | --------------------------------------------------------------------- |
+| `sentiment-analysis`       | 문장의 긍정·부정 분류                                                 |
+| `zero-shot-classification` | 학습하지 않은 라벨 후보(`candidate_labels`) 중에서 분류               |
+| `text-generation`          | 프롬프트 뒤를 이어서 생성                                             |
+| `fill-mask`                | `<mask>` 자리에 들어갈 단어 예측                                      |
+| `ner`                      | 사람·조직·장소 같은 개체명 인식 (`grouped_entities=True`로 토큰 묶기) |
+| `question-answering`       | 주어진 context에서 답이 되는 구간 추출                                |
+| `summarization`            | 긴 글 요약                                                            |
+| `translation`              | 번역 (예: `Helsinki-NLP/opus-mt-fr-en`)                               |
 
 `model="distilgpt2"`처럼 Hub의 아무 모델이나 지정할 수 있습니다. 7주차에 발표할 QA도 여기서 처음 나옵니다.
 
@@ -73,11 +73,11 @@ GPT, BERT, BART, T5 같은 Transformer 모델은 모두 **언어 모델**로, �
 
 ## 3. 세 가지 모델 계열
 
-| 계열 | attention | 사전학습 방식 | 잘하는 태스크 | 대표 모델 |
-|---|---|---|---|---|
-| 인코더 (auto-encoding) | 양방향 | 마스킹된 단어 복원 | 문장 분류, 개체명 인식, 추출형 QA | BERT, ALBERT, DistilBERT, ELECTRA, RoBERTa |
-| 디코더 (auto-regressive) | 앞쪽만 | 다음 단어 예측 | 텍스트 생성 | GPT, GPT-2, CTRL, Transformer XL |
-| 인코더-디코더 (seq2seq) | 인코더 양방향 + 디코더 앞쪽 | 구간 마스킹 복원 등 | 요약, 번역, 생성형 QA | BART, mBART, Marian, T5 |
+| 계열                     | attention                   | 사전학습 방식       | 잘하는 태스크                     | 대표 모델                                  |
+| ------------------------ | --------------------------- | ------------------- | --------------------------------- | ------------------------------------------ |
+| 인코더 (auto-encoding)   | 양방향                      | 마스킹된 단어 복원  | 문장 분류, 개체명 인식, 추출형 QA | BERT, ALBERT, DistilBERT, ELECTRA, RoBERTa |
+| 디코더 (auto-regressive) | 앞쪽만                      | 다음 단어 예측      | 텍스트 생성                       | GPT, GPT-2, CTRL, Transformer XL           |
+| 인코더-디코더 (seq2seq)  | 인코더 양방향 + 디코더 앞쪽 | 구간 마스킹 복원 등 | 요약, 번역, 생성형 QA             | BART, mBART, Marian, T5                    |
 
 예를 들어 T5는 텍스트의 임의 구간을 하나의 마스크 토큰으로 바꾸고, 그 구간을 생성하도록 사전학습합니다. 이 표가 이후 장에서 태스크마다 어떤 모델을 쓸지 고르는 기준이 됩니다. 7장의 추출형 QA에 BERT 계열을 쓰는 이유도 여기에 있습니다.
 

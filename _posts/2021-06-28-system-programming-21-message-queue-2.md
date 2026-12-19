@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 21차_Message Queue (2)"
+title: "[시스템프로그래밍] 21차 Message Queue (2)"
 date: 2021-06-28 13:00:00 +0900
 description: "시스템프로그래밍 21차. msgtyp이 양수·0·음수일 때 수신 결과를 실험으로 비교하고, msgctl의 IPC_STAT으로 큐 상태를 조회하고 IPC_RMID로 큐를 삭제하는 방법을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 math: true
 ---
 
@@ -24,12 +24,12 @@ math: true
 
 수정된 recv.c(`argv[1]`로 msgtyp 지정, "exit" 메시지로 종료)를 백그라운드로 띄우고, type별 3개씩 9개 메시지를 보냈습니다.
 
-| msgtyp | 결과 |
-|---|---|
-| 양수(2, 3, 1) | 해당 type만 받음 |
-| 0 | type과 상관없이 들어온 순서대로 받고, 다른 type을 보내도 받음 |
-| -2 | type 1, 2만 받음 |
-| -1 | type 1만 받음 |
+| msgtyp        | 결과                                                          |
+| ------------- | ------------------------------------------------------------- |
+| 양수(2, 3, 1) | 해당 type만 받음                                              |
+| 0             | type과 상관없이 들어온 순서대로 받고, 다른 type을 보내도 받음 |
+| -2            | type 1, 2만 받음                                              |
+| -1            | type 1만 받음                                                 |
 
 ## 3. msgctl
 
@@ -37,11 +37,11 @@ math: true
 int msgctl(int msqid, int cmd, struct msqid_ds *buf);
 ```
 
-| cmd | 동작 |
-|---|---|
+| cmd        | 동작         |
+| ---------- | ------------ |
 | `IPC_STAT` | 큐 정보 조회 |
-| `IPC_SET` | 설정 변경 |
-| `IPC_RMID` | 큐 삭제 |
+| `IPC_SET`  | 설정 변경    |
+| `IPC_RMID` | 큐 삭제      |
 
 `struct msqid_ds`(`<sys/msg.h>`)에는 소유권·권한, 시간 정보, 프로세스 정보, 큐 상태가 담깁니다. 자주 보는 필드는 다음과 같습니다.
 
@@ -52,4 +52,3 @@ int msgctl(int msqid, int cmd, struct msqid_ds *buf);
 실험은 9개 전송 → `IPC_STAT` → 9개 모두 수신 → 다시 `IPC_STAT` 순서로, 메시지 수가 줄어드는 것을 확인했습니다.
 
 **IPC_RMID.** key=100 큐를 `IPC_CREAT` 없이 열어서 삭제하면, 그 큐에서 블록되어 있던 `msgrcv()`가 반환됩니다.
-

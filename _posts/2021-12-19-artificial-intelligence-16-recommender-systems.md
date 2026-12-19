@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 16차_Recommender Systems"
+title: "[인공지능] 16차 Recommender Systems"
 date: 2021-12-19 16:00:00 +0900
 description: "인공지능 16차. 추천 시스템과 Collaborative Filtering, 평점 행렬을 사용자·아이템 latent vector로 분해하는 Matrix Factorization의 목적함수와 gradient descent 업데이트, Hybrid 추천 시스템을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+categories: [Study]
+tags: [대학교, 머신러닝]
 math: true
 ---
 
@@ -49,9 +49,9 @@ MovieLens 데이터셋(100k, 1M, 10M, 20M, 25M 평점 버전)을 쓰고, 데이�
 
 ## 6. Hybrid 추천 시스템
 
-| 방식 | 한계 |
-|---|---|
+| 방식                    | 한계                                   |
+| ----------------------- | -------------------------------------- |
 | Collaborative Filtering | cold start(새 사용자·아이템), sparsity |
-| Content-based Filtering | 이미 쓰던 것과 같은 종류만 추천 |
+| Content-based Filtering | 이미 쓰던 것과 같은 종류만 추천        |
 
 둘을 합친 것이 **Hybrid** 추천 시스템입니다. 인구통계, 태그, 소셜, 설명, 리뷰, affinity network, context 정보 같은 부가 정보를 활용하고, 비정형 데이터에서 딥러닝으로 특징을 뽑아 $$r_{ij} \approx u_i^\top v_j$$ 분해에 결합합니다.

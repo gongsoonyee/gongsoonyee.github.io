@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-1] 4주차_배열"
+title: "[0&1 C언어 기초 2019-1] 4주차 배열"
 date: 2019-05-05 20:00:00 +0900
 description: "0&1 C언어 기초 2019-1 4주차. 배열 선언과 0부터 시작하는 인덱스, 값을 인덱스로 쓰는 개수 세기 배열을 정리하고 문제 6개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
@@ -43,14 +43,14 @@ for (int i = 1; i <= 30; i++)
 
 문제는 백준 그룹 [2019 0&1 C언어 기초](https://acmicpc.net/group/4804)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 10039 | [평균 점수](https://www.acmicpc.net/problem/10039) |
-| 10807 | [개수 세기](https://www.acmicpc.net/problem/10807) |
-| 5597 | [과제 안 내신 분..?](https://www.acmicpc.net/problem/5597) |
-| 1453 | [피시방 알바](https://www.acmicpc.net/problem/1453) |
-| 3052 | [나머지](https://www.acmicpc.net/problem/3052) |
-| 2920 | [음계](https://www.acmicpc.net/problem/2920) |
+| 번호  | 문제                                                       |
+| ----- | ---------------------------------------------------------- |
+| 10039 | [평균 점수](https://www.acmicpc.net/problem/10039)         |
+| 10807 | [개수 세기](https://www.acmicpc.net/problem/10807)         |
+| 5597  | [과제 안 내신 분..?](https://www.acmicpc.net/problem/5597) |
+| 1453  | [피시방 알바](https://www.acmicpc.net/problem/1453)        |
+| 3052  | [나머지](https://www.acmicpc.net/problem/3052)             |
+| 2920  | [음계](https://www.acmicpc.net/problem/2920)               |
 
 ## 풀이 포인트
 

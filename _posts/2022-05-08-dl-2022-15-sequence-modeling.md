@@ -1,11 +1,11 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 15차_Sequence Modeling"
+title: "[딥러닝] 15차 Sequence Modeling"
 date: 2022-05-08 12:00:00 +0900
 description: "딥러닝 15차. 순차 데이터와 그 응용, 시퀀스 표기법과 one-hot·word embedding 단어 표현, 일반 신경망 대신 RNN을 쓰는 이유와 RNN의 순전파·손실, 입출력 길이에 따른 RNN 구조, RNN 언어모델과 샘플링, vanishing gradient와 이를 해결하는 LSTM·GRU, 양방향·심층 RNN을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 딥러닝 ]
+categories: [Study]
+tags: [대학교, 딥러닝]
 math: true
 ---
 
@@ -54,12 +54,12 @@ $$L=\sum_{t=1}^{T_Y}L^{\langle t\rangle},\qquad L^{\langle t\rangle}=-y^{\langle
 
 ## 4. RNN 구조의 종류
 
-| 구조 | 예 |
-|---|---|
-| Many-to-many ($$T_X=T_Y$$) | 개체명 인식 |
-| Many-to-one | 감성 분석 |
-| One-to-many | 음악 생성 |
-| Many-to-many, 인코더-디코더 ($$T_X\ne T_Y$$) | 기계 번역 |
+| 구조                                         | 예          |
+| -------------------------------------------- | ----------- |
+| Many-to-many ($$T_X=T_Y$$)                   | 개체명 인식 |
+| Many-to-one                                  | 감성 분석   |
+| One-to-many                                  | 음악 생성   |
+| Many-to-many, 인코더-디코더 ($$T_X\ne T_Y$$) | 기계 번역   |
 
 ## 5. 언어 모델
 

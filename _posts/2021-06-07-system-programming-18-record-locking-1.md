@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 18차_Record Locking (1)"
+title: "[시스템프로그래밍] 18차 Record Locking (1)"
 date: 2021-06-07 13:00:00 +0900
 description: "시스템프로그래밍 18차. Mini Shell 과제의 조건과 구현(strtok 파싱, cd·exit, fork·execvp·wait), mkfifo로 만드는 named pipe(FIFO)와 open 블로킹, 익명 파이프 단원 요약, 그리고 record locking이 필요한 이유를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 6월 7일
@@ -64,13 +64,13 @@ receiver.c / sender.c 예제로 서로 관계없는 두 프로그램이 FIFO로 
 
 ## 3. 익명 파이프 단원 요약
 
-| 주제 | 핵심 |
-|---|---|
-| 생성 | 부모-자식 사이. `pipe()`로 read/write 디스크립터 생성, `fork()`로 상속(안 쓰는 쪽은 닫는 것이 좋음) |
-| 크기 | 고정. `F_GETPIPE_SZ`/`F_SETPIPE_SZ`. 비면 read, 가득 차면 write가 블록 |
-| 반대쪽이 닫힘 | read는 0 반환 / write는 -1 + `SIGPIPE`(기본 동작 종료) |
-| Non-blocking | `fcntl(fd, F_SETFL, O_NONBLOCK)` → -1, `errno = EAGAIN` |
-| 여러 파이프 | `select()`와 `fd_set` 매크로(준비된 디스크립터만 남음) |
+| 주제          | 핵심                                                                                                |
+| ------------- | --------------------------------------------------------------------------------------------------- |
+| 생성          | 부모-자식 사이. `pipe()`로 read/write 디스크립터 생성, `fork()`로 상속(안 쓰는 쪽은 닫는 것이 좋음) |
+| 크기          | 고정. `F_GETPIPE_SZ`/`F_SETPIPE_SZ`. 비면 read, 가득 차면 write가 블록                              |
+| 반대쪽이 닫힘 | read는 0 반환 / write는 -1 + `SIGPIPE`(기본 동작 종료)                                              |
+| Non-blocking  | `fcntl(fd, F_SETFL, O_NONBLOCK)` → -1, `errno = EAGAIN`                                             |
+| 여러 파이프   | `select()`와 `fd_set` 매크로(준비된 디스크립터만 남음)                                              |
 
 ## 4. Record Locking 도입
 

@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 7차_Clustering 2"
+title: "[인공지능] 7차 Clustering 2"
 date: 2021-10-17 16:00:00 +0900
 description: "인공지능 7차. 계층적 클러스터링과 군집 간 거리 정의, single-link 예제, 밀도 기반 클러스터링 DBSCAN의 core·border·outlier 개념과 알고리즘을 정리하고, 같은 데이터에 K-means와 DBSCAN을 비교한 과제2를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+categories: [Study]
+tags: [대학교, 머신러닝, Python]
 image: assets/images/2021-10-17-artificial-intelligence-07-clustering-2/kmeans-result.png
 math: true
 ---
@@ -27,13 +27,13 @@ k가 주어졌을 때의 기본 절차는 다음과 같습니다.
 
 ## 2. 군집 사이의 거리
 
-| 방식 | 정의 |
-|---|---|
-| Single link | 두 군집 원소 쌍 중 **가장 가까운** 거리 |
-| Complete link | 원소 쌍 중 **가장 먼** 거리 |
-| Average | 원소 쌍 거리의 평균 |
-| Centroid | 두 군집 중심(centroid) 사이 거리 |
-| Medoid | 두 군집 medoid(군집 안에서 중심에 있는 실제 객체) 사이 거리 |
+| 방식          | 정의                                                        |
+| ------------- | ----------------------------------------------------------- |
+| Single link   | 두 군집 원소 쌍 중 **가장 가까운** 거리                     |
+| Complete link | 원소 쌍 중 **가장 먼** 거리                                 |
+| Average       | 원소 쌍 거리의 평균                                         |
+| Centroid      | 두 군집 중심(centroid) 사이 거리                            |
+| Medoid        | 두 군집 medoid(군집 안에서 중심에 있는 실제 객체) 사이 거리 |
 
 수치 데이터 군집의 크기를 나타내는 값도 함께 정의합니다. $$N$$은 군집 원소 수입니다.
 
@@ -75,14 +75,14 @@ k가 주어졌을 때의 기본 절차는 다음과 같습니다.
 - **Eps**: 이웃의 최대 반경
 - **MinPts**: Eps-이웃 안에 있어야 할 최소 점 수
 
-| 개념 | 정의 |
-|---|---|
-| Eps-이웃 | $$N_{Eps}(p) = \{q \in D \mid dist(p, q) \le Eps\}$$ |
-| Core point | $$\lvert N_{Eps}(q) \rvert \ge MinPts$$인 점 |
-| Border point | core는 아니지만 어떤 core의 이웃인 점 |
-| Directly density-reachable | p가 core point q의 Eps-이웃 안에 있음 |
-| Density-reachable | q에서 p까지 directly density-reachable한 점들의 사슬이 있음 |
-| Density-connected | 어떤 점 o에서 p와 q가 모두 density-reachable |
+| 개념                       | 정의                                                        |
+| -------------------------- | ----------------------------------------------------------- |
+| Eps-이웃                   | $$N_{Eps}(p) = \{q \in D \mid dist(p, q) \le Eps\}$$        |
+| Core point                 | $$\lvert N_{Eps}(q) \rvert \ge MinPts$$인 점                |
+| Border point               | core는 아니지만 어떤 core의 이웃인 점                       |
+| Directly density-reachable | p가 core point q의 Eps-이웃 안에 있음                       |
+| Density-reachable          | q에서 p까지 directly density-reachable한 점들의 사슬이 있음 |
+| Density-connected          | 어떤 점 o에서 p와 q가 모두 density-reachable                |
 
 **밀도 기반 군집** C는 두 조건을 만족합니다.
 
@@ -101,13 +101,13 @@ k가 주어졌을 때의 기본 절차는 다음과 같습니다.
 
 ## 7. DBSCAN 예제 (Eps = 1, MinPts = 3)
 
-| 시작점 | Eps-이웃 (자기 포함) | 판정 | 결과 |
-|---|---|---|---|
-| (1,1) | (1,1), (1,2), (2,1) | core | 군집 A = {(1,1), (1,2), (2,1)} |
-| (2,1), (1,2) | 각 2개 | border | A에 그대로 |
-| (5,5) | (5,5), (5,6), (6,5) | core | 군집 B = {(5,5), (5,6), (6,5)} |
-| (6,5), (5,6) | 각 2개 | border | B에 그대로 |
-| (7,7) | 자기 자신뿐 | — | outlier |
+| 시작점       | Eps-이웃 (자기 포함) | 판정   | 결과                           |
+| ------------ | -------------------- | ------ | ------------------------------ |
+| (1,1)        | (1,1), (1,2), (2,1)  | core   | 군집 A = {(1,1), (1,2), (2,1)} |
+| (2,1), (1,2) | 각 2개               | border | A에 그대로                     |
+| (5,5)        | (5,5), (5,6), (6,5)  | core   | 군집 B = {(5,5), (5,6), (6,5)} |
+| (6,5), (5,6) | 각 2개               | border | B에 그대로                     |
+| (7,7)        | 자기 자신뿐          | —      | outlier                        |
 
 K-means와 달리 군집 수를 정하지 않았는데도 두 군집이 나오고, 멀리 떨어진 (7,7)은 노이즈로 빠집니다.
 
@@ -151,11 +151,11 @@ eps = 0.06, min_samples = 6에서 아령, 작은 원, 큰 원 세 군집이 가�
 
 ### 비교
 
-| | K-means | DBSCAN |
-|---|---|---|
-| 입력 | 군집 수 k | 최대 반경 Eps, 최소 개체 수 MinPts |
+|      | K-means                                                        | DBSCAN                                                  |
+| ---- | -------------------------------------------------------------- | ------------------------------------------------------- |
+| 입력 | 군집 수 k                                                      | 최대 반경 Eps, 최소 개체 수 MinPts                      |
 | 원리 | 중심과 점 사이 비용 최소화. k와 초기 중심에 따라 결과가 달라짐 | Eps 안의 점들을 군집으로, 이웃이 MinPts 미만이면 노이즈 |
-| 장점 | 단순하고 빠름, 대용량에 적합, 사전 정보 불필요 | 다양한 모양의 군집, 노이즈가 있는 데이터에 적합 |
-| 단점 | 노이즈와 비구형 군집에 약함 | 고차원 데이터, 밀도가 서로 다른 군집에 약함 |
+| 장점 | 단순하고 빠름, 대용량에 적합, 사전 정보 불필요                 | 다양한 모양의 군집, 노이즈가 있는 데이터에 적합         |
+| 단점 | 노이즈와 비구형 군집에 약함                                    | 고차원 데이터, 밀도가 서로 다른 군집에 약함             |
 
 모양이 제각각이고 노이즈가 섞인 데이터에서는 DBSCAN이 더 적합하지만, 그만큼 Eps와 MinPts를 잘 조정해야 한다는 것을 실험으로 확인했습니다.

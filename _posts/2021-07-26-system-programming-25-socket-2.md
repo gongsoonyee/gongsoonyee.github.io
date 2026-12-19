@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 25차_Socket (2)"
+title: "[시스템프로그래밍] 25차 Socket (2)"
 date: 2021-07-26 13:00:00 +0900
 description: "시스템프로그래밍 25차. TCP 클라이언트 쪽 설정인 connect, 연결 후 데이터를 주고받는 send/recv를 정리하고, 서버가 받은 문자를 대문자로 바꿔 돌려주는 TCP 통신 예제를 살펴봤습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 7월 26일
@@ -24,10 +24,10 @@ IPC와 socket의 차이, 연결형(TCP)과 비연결형(UDP), TCP 서버 설정(
 
 ## 3. send / recv
 
-| 함수 | 설명 |
-|---|---|
+| 함수                            | 설명                                                                              |
+| ------------------------------- | --------------------------------------------------------------------------------- |
 | `send(sockfd, buf, len, flags)` | `write`에 flags만 추가된 형태(`MSG_OOB`, `MSG_DONTROUTE` 등). 보낸 바이트 수 / -1 |
-| `recv(sockfd, buf, len, flags)` | `read`에 flags만 추가된 형태(`MSG_OOB`, `MSG_WAITALL` 등). 받은 바이트 수 / -1 |
+| `recv(sockfd, buf, len, flags)` | `read`에 flags만 추가된 형태(`MSG_OOB`, `MSG_WAITALL` 등). 받은 바이트 수 / -1    |
 
 수업에서는 flags를 0으로 씁니다. 어떤 디스크립터를 쓰는지가 중요한데, 서버는 `accept`가 반환한 fd, 클라이언트는 `socket()`이 반환한 fd를 씁니다.
 

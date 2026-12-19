@@ -1,11 +1,11 @@
 ---
-cover: "[전산통계학] SAS · R"
+cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 12차_R 확률분포 1"
+title: "[전산통계학] 12차 R 확률분포 1"
 date: 2020-11-22 12:00:00 +0900
 description: "전산통계학 12차. 확률분포의 분류, 경우의 수와 난수 함수, R의 d·p·q·r 함수 체계, 이항·기하·포아송 분포 계산과 dgeom이 실패 횟수를 받는다는 점, 포아송·이항 확률을 비교한 실습을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R ]
+categories: [Study]
+tags: [대학교, 데이터 분석, R]
 image: assets/images/2020-11-22-computational-statistics-12-r-discrete-distributions/dpois-dbinom-console.png
 math: true
 ---
@@ -33,12 +33,12 @@ sample(vector, size, replace=T/F)
 
 R의 분포 함수는 접두어와 분포 이름의 조합입니다.
 
-| 접두어 | 의미 | 값 |
-|---|---|---|
-| `d` (Density) | 확률(밀도) | $$P[X=x]$$ |
-| `p` (Probability) | 누적확률 | $$P[X\le q]$$ (`lower.tail=FALSE`면 $$P[X>q]$$) |
-| `q` (Quantile) | 누적확률 $$p$$에 해당하는 분위값 | $$P[X\le\,?]=p$$ |
-| `r` (Random) | 분포를 따르는 난수 n개 | |
+| 접두어            | 의미                             | 값                                              |
+| ----------------- | -------------------------------- | ----------------------------------------------- |
+| `d` (Density)     | 확률(밀도)                       | $$P[X=x]$$                                      |
+| `p` (Probability) | 누적확률                         | $$P[X\le q]$$ (`lower.tail=FALSE`면 $$P[X>q]$$) |
+| `q` (Quantile)    | 누적확률 $$p$$에 해당하는 분위값 | $$P[X\le\,?]=p$$                                |
+| `r` (Random)      | 분포를 따르는 난수 n개           |                                                 |
 
 ## 4. 이항분포
 

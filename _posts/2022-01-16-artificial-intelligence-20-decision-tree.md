@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 20차_Decision Tree"
+title: "[인공지능] 20차 Decision Tree"
 date: 2022-01-16 16:00:00 +0900
 description: "인공지능 20차. Self-information과 entropy, information gain 계산, Decision Tree의 building·pruning 단계, buys_computer 예제의 속성 선택, reduced-error pruning과 연속 속성의 split point를 다시 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+categories: [Study]
+tags: [대학교, 머신러닝]
 math: true
 ---
 
@@ -43,11 +43,11 @@ D(O 4, X 4)를 $$D_1$$(O 4, X 1)과 $$D_2$$(O 0, X 3)로 나누는 예입니다.
 
 $$\text{Info}(D) = I(9, 5) = -\frac{9}{14}\log_2\frac{9}{14} - \frac{5}{14}\log_2\frac{5}{14} = 0.940$$
 
-| age | yes | no | I |
-|---|---|---|---|
-| ≤ 30 | 2 | 3 | 0.971 |
-| 31…40 | 4 | 0 | 0 |
-| > 40 | 3 | 2 | 0.971 |
+| age   | yes | no  | I     |
+| ----- | --- | --- | ----- |
+| ≤ 30  | 2   | 3   | 0.971 |
+| 31…40 | 4   | 0   | 0     |
+| > 40  | 3   | 2   | 0.971 |
 
 $$\text{Info}_{age}(D) = \frac{5}{14}I(2, 3) + \frac{4}{14}I(4, 0) + \frac{5}{14}I(3, 2) = 0.694$$
 

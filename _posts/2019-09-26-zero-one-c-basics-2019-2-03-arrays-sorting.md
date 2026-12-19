@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-2] 3주차_배열, 정렬"
+title: "[0&1 C언어 기초 2019-2] 3주차 배열, 정렬"
 date: 2019-09-26 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 3주차. 배열과 개수 세기, 버블 정렬과 선택 정렬, 값의 범위가 작을 때 쓰는 계수 정렬을 정리하고 문제 6개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
@@ -51,14 +51,14 @@ for (int v = 1; v <= 10000; v++)
 
 문제는 백준 그룹 [2019-2 0&1 C언어 기초](https://acmicpc.net/group/6363)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 5597 | [과제 안 내신 분..?](https://www.acmicpc.net/problem/5597) |
-| 10807 | [개수 세기](https://www.acmicpc.net/problem/10807) |
-| 2750 | [수 정렬하기](https://www.acmicpc.net/problem/2750) |
-| 2920 | [음계](https://www.acmicpc.net/problem/2920) |
-| 2847 | [게임을 만든 동준이](https://www.acmicpc.net/problem/2847) |
-| 10989 | [수 정렬하기 3](https://www.acmicpc.net/problem/10989) |
+| 번호  | 문제                                                       |
+| ----- | ---------------------------------------------------------- |
+| 5597  | [과제 안 내신 분..?](https://www.acmicpc.net/problem/5597) |
+| 10807 | [개수 세기](https://www.acmicpc.net/problem/10807)         |
+| 2750  | [수 정렬하기](https://www.acmicpc.net/problem/2750)        |
+| 2920  | [음계](https://www.acmicpc.net/problem/2920)               |
+| 2847  | [게임을 만든 동준이](https://www.acmicpc.net/problem/2847) |
+| 10989 | [수 정렬하기 3](https://www.acmicpc.net/problem/10989)     |
 
 ## 풀이 포인트
 

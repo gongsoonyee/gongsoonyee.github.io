@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 5차_Other I/O Primitives"
+title: "[시스템프로그래밍] 5차 Other I/O Primitives"
 date: 2021-04-05 13:00:00 +0900
 description: "시스템프로그래밍 5차. lseek로 read/write 포인터를 옮기는 법, 파일 끝에 쓰는 두 가지 방법(SEEK_END, O_APPEND), unlink/remove로 파일 삭제, fcntl로 파일 상태 플래그를 읽고 쓰는 법을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 4월 5일
@@ -28,8 +28,8 @@ off_t lseek(int fd, off_t offset, int whence);
 
 11바이트 파일 `a b c d e f g h i j 0`에서 같은 위치를 두 가지로 가리킬 수 있습니다.
 
-| SEEK_SET 기준 | SEEK_END 기준 |
-|---|---|
+| SEEK_SET 기준                   | SEEK_END 기준                    |
+| ------------------------------- | -------------------------------- |
 | `lseek(fd, (off_t)3, SEEK_SET)` | `lseek(fd, (off_t)-8, SEEK_END)` |
 | `lseek(fd, (off_t)9, SEEK_SET)` | `lseek(fd, (off_t)-2, SEEK_END)` |
 

@@ -1,11 +1,11 @@
 ---
 cover: "확률 및 통계학"
 layout: post
-title: "[CC511 확률 및 통계학] 6차_기술통계"
+title: "[CC511 확률 및 통계학] 6차 기술통계"
 date: 2023-04-06 12:00:00 +0900
 description: "CC511 6차. 파이썬으로 히스토그램·커널 밀도·상자그림을 그리고 평균·중앙값·절사평균과 IQR 이상치를 비교했습니다."
-categories: [ Study ]
-tags: [ 대학원, 확률·통계, 데이터 분석, Python ]
+categories: [Study]
+tags: [대학원, 확률·통계, 데이터 분석, Python]
 image: assets/images/2023-04-06-cc511-06-descriptive-statistics/service-times-histogram-kde.png
 math: true
 ---
@@ -39,4 +39,3 @@ outliers = temp[(temp < q1 - iqr) | (temp > q3 + iqr)]
 ![서비스 시간, 훈련 코스 완주 시간, 보도블록 무게의 상자그림]({{ '/assets/images/2023-04-06-cc511-06-descriptive-statistics/boxplots-outliers.png' | relative_url }})
 
 다음 글에서는 표본통계량 자체의 분포와 모수 추정법을 다룹니다.
-

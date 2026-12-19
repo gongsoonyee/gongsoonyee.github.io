@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 8차_Process System Calls"
+title: "[시스템프로그래밍] 8차 Process System Calls"
 date: 2021-04-26 13:00:00 +0900
 description: "시스템프로그래밍 8차. fork/wait 복습과 exec 계열(execl, execv, execlp, execvp)이 프로세스의 프로그램을 교체하는 방식, fork + exec 조합을 정리하고, mkdir -p 구현과 fork·execvp·waitpid를 다룬 실습 5를 담았습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 4월 26일
@@ -22,11 +22,11 @@ tags: [ 대학교, 리눅스, C ]
 
 같은 코드를 복사하는 것만으로는 쓸모가 적어서 Unix는 exec 계열을 제공합니다. exec는 새 프로세스를 만들지 않고, **호출한 프로세스의 프로그램을 새 프로그램으로 교체**합니다.
 
-| 함수 | 형태 |
-|---|---|
-| `execl` | `execl(char *path, char *arg0, ..., char *argn, (char *)0)` |
-| `execv` | `execv(char *path, char *argv[])` |
-| `execlp`, `execvp` | 경로 대신 프로그램 이름을 받아 `PATH`에서 찾음 |
+| 함수               | 형태                                                        |
+| ------------------ | ----------------------------------------------------------- |
+| `execl`            | `execl(char *path, char *arg0, ..., char *argn, (char *)0)` |
+| `execv`            | `execv(char *path, char *argv[])`                           |
+| `execlp`, `execvp` | 경로 대신 프로그램 이름을 받아 `PATH`에서 찾음              |
 
 ```c
 execl("/bin/ls", "ls", "-l", (char *)0);
@@ -57,12 +57,12 @@ else                { wait(NULL); /* 부모는 ls 종료 대기 */ }
 
 **exec 이름의 규칙.** 함수 이름에 붙은 글자로 인자 전달 방식을 알 수 있습니다.
 
-| 글자 | 의미 |
-|---|---|
-| `l` | argv를 `char *`로 하나씩 나열 |
-| `v` | `char *[]` 배열로 한 번에 |
-| `e` | 환경변수를 함께 전달 |
-| `p` | `PATH`를 참조하므로 절대경로가 필요 없음 |
+| 글자 | 의미                                     |
+| ---- | ---------------------------------------- |
+| `l`  | argv를 `char *`로 하나씩 나열            |
+| `v`  | `char *[]` 배열로 한 번에                |
+| `e`  | 환경변수를 함께 전달                     |
+| `p`  | `PATH`를 참조하므로 절대경로가 필요 없음 |
 
 `execve`를 제외한 나머지는 `execve`를 감싼 함수입니다. 실패하면 -1을 반환하지만, 보통은 부모가 status와 `WIFEXITED`, `WIFSIGNALED` 같은 매크로로 오류를 처리합니다.
 

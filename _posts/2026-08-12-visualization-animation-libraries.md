@@ -1,8 +1,10 @@
 ---
 layout: post
 title: "[AI·도구] 웹을 움직이게 만드는 시각화 라이브러리 3종"
-categories: [ AI, Development ]
-tags: [ 프론트엔드, JavaScript, UI 디자인 ]
+
+description: "요즘 잘 만든 서비스를 보면 공통점이 하나 있습니다. 움직임이 자연스럽다는 거죠. 대시보드의 차트는 데이터가 바뀔 때 부드럽게 흐르고, 버튼은 누르는 순간 살짝 눌리는 느낌을 주고, 랜딩 페이지는 첫 화면부터 시선을 확 끌어당깁니다."
+categories: [AI, Development]
+tags: [프론트엔드, JavaScript, UI 디자인]
 cover: "차트는 bklit UI, 인터랙션은 Motion, 연출은 anime.js"
 image: assets/images/2026-08-12-visualization-animation-libraries/bklit-ui.png
 ---
@@ -35,7 +37,7 @@ bklit UI는 React용 오픈소스 차트 라이브러리입니다. 처음 보면
 
 ![bklit UI 공식 소개 이미지]({{ '/assets/images/2026-08-12-visualization-animation-libraries/bklit-ui.png' | relative_url }})
 
-*출처: bklit/bklit-ui 저장소, MIT License*
+_출처: bklit/bklit-ui 저장소, MIT License_
 
 ### 세팅하기
 
@@ -54,7 +56,13 @@ npx shadcn@latest add @bklit/line-chart
 
 ```tsx
 "use client";
-import { LineChart, Line, Grid, XAxis, ChartTooltip } from "@/components/charts"; // 생성된 경로에 맞게
+import {
+  LineChart,
+  Line,
+  Grid,
+  XAxis,
+  ChartTooltip,
+} from "@/components/charts"; // 생성된 경로에 맞게
 
 const data = [
   { date: new Date("2026-11-01"), users: 1200 },
@@ -94,7 +102,7 @@ Motion의 핵심은 **스프링 물리**입니다. 애니메이션 시간이나 
 
 ![Motion 공식 사이트 대표 이미지]({{ '/assets/images/2026-08-12-visualization-animation-libraries/motion.png' | relative_url }})
 
-*출처: motion.dev*
+_출처: motion.dev_
 
 ### 세팅하기
 
@@ -135,7 +143,11 @@ import { motion } from "motion/react";
 개인적으로 Motion의 진짜 매력은 `layoutId`라고 생각합니다. 탭 메뉴에서 선택된 탭 밑줄이 스르륵 따라다니는 효과, 많이 보셨죠?
 
 ```tsx
-{active === tab && <motion.div layoutId="underline" className="h-0.5 bg-black" />}
+{
+  active === tab && (
+    <motion.div layoutId="underline" className="h-0.5 bg-black" />
+  );
+}
 ```
 
 같은 `layoutId`를 가진 요소끼리는 Motion이 위치를 자동으로 이어서 움직여 줍니다. 직접 구현하면 위치 계산하느라 한참 걸릴 걸 한 줄로 끝내는 거죠.
@@ -156,7 +168,7 @@ CSS, SVG, DOM 속성, 심지어 일반 JS 객체 값까지 움직일 수 있고,
 
 ![anime.js 공식 사이트 대표 이미지]({{ '/assets/images/2026-08-12-visualization-animation-libraries/animejs.png' | relative_url }})
 
-*출처: animejs.com*
+_출처: animejs.com_
 
 ### 세팅하기
 
@@ -189,7 +201,11 @@ animate(".dot", {
 ```js
 createTimeline({ defaults: { duration: 700, ease: "outExpo" } })
   .add(".logo", { opacity: [0, 1], scale: [0.6, 1] })
-  .add(".title span", { y: [40, 0], opacity: [0, 1], delay: stagger(40) }, "-=300")
+  .add(
+    ".title span",
+    { y: [40, 0], opacity: [0, 1], delay: stagger(40) },
+    "-=300",
+  )
   .add(".cta", { opacity: [0, 1] });
 ```
 
@@ -211,6 +227,6 @@ createTimeline({ defaults: { duration: 700, ease: "outExpo" } })
 
 ### 참고 링크
 
-- bklit UI — [GitHub](https://github.com/bklit/bklit-ui) · [문서](https://ui.bklit.com/docs)
-- Motion — [GitHub](https://github.com/motiondivision/motion) · [문서](https://motion.dev)
-- anime.js — [GitHub](https://github.com/juliangarnier/anime) · [문서](https://animejs.com)
+- bklit UI — [GitHub](https://github.com/bklit/bklit-ui) [문서](https://ui.bklit.com/docs)
+- Motion — [GitHub](https://github.com/motiondivision/motion) [문서](https://motion.dev)
+- anime.js — [GitHub](https://github.com/juliangarnier/anime) [문서](https://animejs.com)

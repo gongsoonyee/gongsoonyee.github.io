@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 14차_Review 1 Regression"
+title: "[인공지능] 14차 Review 1 Regression"
 date: 2021-12-05 16:00:00 +0900
 description: "인공지능 14차. 기말 대비 복습 1로, 학습의 기본 개념과 Linear Regression(홈런 가치 예제 포함), Gradient Descent, Logistic Regression의 손실과 gradient, Programming Assignment 1 풀이 흐름을 다시 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+categories: [Study]
+tags: [대학교, 머신러닝]
 math: true
 ---
 
@@ -58,11 +58,11 @@ for e in 1..n_epoch:
 - BCE 손실 $$L(\hat{y}, y) = -y\log\hat{y} - (1 - y)\log(1 - \hat{y})$$
 - Chain rule로 구한 gradient: $$\frac{\partial L}{\partial w_i} = (a - y)x_i$$, $$\frac{\partial L}{\partial b} = a - y$$
 
-| | Linear Regression | Logistic Regression |
-|---|---|---|
-| 문제 | Regression | Classification |
+|      | Linear Regression                 | Logistic Regression                       |
+| ---- | --------------------------------- | ----------------------------------------- |
+| 문제 | Regression                        | Classification                            |
 | 모델 | $$\mathbf{w}^\top\mathbf{x} + b$$ | $$\sigma(\mathbf{w}^\top\mathbf{x} + b)$$ |
-| 손실 | Squared Error | BCE |
+| 손실 | Squared Error                     | BCE                                       |
 
 두 모델의 gradient가 $$(a - y)x_i$$ 꼴로 같은 모양이라는 점을 다시 강조했습니다(Linear는 상수배 2가 붙음).
 

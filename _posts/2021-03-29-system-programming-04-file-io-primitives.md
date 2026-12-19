@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 4차_File I/O Primitives"
+title: "[시스템프로그래밍] 4차 File I/O Primitives"
 date: 2021-03-29 13:00:00 +0900
 description: "시스템프로그래밍 4차. 파일 접근 system call인 open, creat, close, read, write의 원형과 반환값, 파일 디스크립터의 의미를 정리하고, 버퍼 없는 cat과 ls, cp를 직접 구현한 실습 3과 lseek으로 고정 길이 레코드를 다루는 과제 #1 Hotel Frontdesk 구현을 담았습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 3월 29일
@@ -86,11 +86,11 @@ ssize_t write(int fd, void *buf, size_t count);
 
 뼈대 코드에는 `print_guests()`만 들어 있고, 세 함수를 직접 채웠습니다.
 
-| 함수 | 동작 | 반환 |
-|---|---|---|
-| `check_vacancies()` | 1–10호실을 차례로 읽어 첫 글자가 공백인 방을 셈 | 가장 작은 빈 방 번호, 빈 방이 없으면 0 |
+| 함수                        | 동작                                                     | 반환                                      |
+| --------------------------- | -------------------------------------------------------- | ----------------------------------------- |
+| `check_vacancies()`         | 1–10호실을 차례로 읽어 첫 글자가 공백인 방을 셈          | 가장 작은 빈 방 번호, 빈 방이 없으면 0    |
 | `checkin_guest(name, room)` | 해당 방이 비어 있으면 이름을 20자까지 공백으로 채워 기록 | 성공 0, 이미 투숙 중이거나 없는 방이면 -1 |
-| `checkout_guest(name)` | 이름이 같은 줄을 찾아 공백 줄로 바꿈 | 비워진 방 번호, 없으면 -1 |
+| `checkout_guest(name)`      | 이름이 같은 줄을 찾아 공백 줄로 바꿈                     | 비워진 방 번호, 없으면 -1                 |
 
 `check_vacancies()`의 핵심은 다음과 같습니다.
 

@@ -1,11 +1,11 @@
 ---
 cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
-title: "[RE510 지능 로봇 설계 공학 실험] 3차_Gazebo 시뮬레이터"
+title: "[RE510 지능 로봇 설계 공학 실험] 3차 Gazebo 시뮬레이터"
 date: 2024-04-01 12:00:00 +0900
 description: "RE510 지능 로봇 설계 공학 실험 3차. URDF/xacro와 Gazebo Model Editor로 로봇을 만들고 ROS control, LiDAR·카메라 센서, skid steer 플러그인을 붙이는 방법과 URDF·SDF 차이를 정리하고, 나만의 모바일 로봇을 만든 과제를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학원, 로보틱스, ROS ]
+categories: [Study]
+tags: [대학원, 로보틱스, ROS]
 image: assets/images/2024-04-01-re510-03-gazebo-mobile-robot/class2-vehicle-lidar.png
 ---
 

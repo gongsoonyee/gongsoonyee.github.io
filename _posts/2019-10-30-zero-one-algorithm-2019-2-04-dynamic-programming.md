@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 알고리즘 2019-2] 4주차_동적계획법"
+title: "[0&1 알고리즘 2019-2] 4주차 동적계획법"
 date: 2019-10-30 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 4주차. 같은 부분 문제를 다시 풀지 않도록 저장하는 동적계획법, 점화식 세우기와 메모이제이션·바텀업을 정리하고 DP 입문 문제 8개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준 ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 
@@ -43,27 +43,27 @@ int fibo(int n) {
 
 ## 이번 주차 점화식 모음
 
-| 문제 | dp[n] 정의 | 점화식 |
-|---|---|---|
-| 11726 2×n 타일링 | 2×n을 채우는 방법 수 | dp[n-1] + dp[n-2] |
-| 11727 2×n 타일링 2 | 같음 (2×2 타일 추가) | dp[n-1] + 2·dp[n-2] |
-| 2193 이친수 | n자리 이친수 개수 | dp[n-1] + dp[n-2] |
-| 1149 RGB거리 | i번 집을 색 c로 칠할 때 최소 비용 | cost[i][c] + min(나머지 두 색의 dp[i-1]) |
+| 문제               | dp[n] 정의                        | 점화식                                   |
+| ------------------ | --------------------------------- | ---------------------------------------- |
+| 11726 2×n 타일링   | 2×n을 채우는 방법 수              | dp[n-1] + dp[n-2]                        |
+| 11727 2×n 타일링 2 | 같음 (2×2 타일 추가)              | dp[n-1] + 2·dp[n-2]                      |
+| 2193 이친수        | n자리 이친수 개수                 | dp[n-1] + dp[n-2]                        |
+| 1149 RGB거리       | i번 집을 색 c로 칠할 때 최소 비용 | cost[i][c] + min(나머지 두 색의 dp[i-1]) |
 
 ## 문제
 
 문제는 백준 그룹 2019 2학기 0&1 알고리즘의 [문제집](https://acmicpc.net/group/workbook/6412)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 1003 | [피보나치 함수](https://www.acmicpc.net/problem/1003) |
+| 번호  | 문제                                                                                                                                        |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1003  | [피보나치 함수](https://www.acmicpc.net/problem/1003)                                                                                       |
 | 17212 | [달나라 토끼를 위한 구매대금 지불 도우미](https://www.acmicpc.net/problem/17212) ([HEPC 2019 Rookie League C번](/hepc-2019-rookie-league/)) |
-| 1463 | [1로 만들기](https://www.acmicpc.net/problem/1463) |
-| 11726 | [2×n 타일링](https://www.acmicpc.net/problem/11726) |
-| 11727 | [2×n 타일링 2](https://www.acmicpc.net/problem/11727) |
-| 2193 | [이친수](https://www.acmicpc.net/problem/2193) |
-| 1149 | [RGB거리](https://www.acmicpc.net/problem/1149) |
-| 2156 | [포도주 시식](https://www.acmicpc.net/problem/2156) |
+| 1463  | [1로 만들기](https://www.acmicpc.net/problem/1463)                                                                                          |
+| 11726 | [2×n 타일링](https://www.acmicpc.net/problem/11726)                                                                                         |
+| 11727 | [2×n 타일링 2](https://www.acmicpc.net/problem/11727)                                                                                       |
+| 2193  | [이친수](https://www.acmicpc.net/problem/2193)                                                                                              |
+| 1149  | [RGB거리](https://www.acmicpc.net/problem/1149)                                                                                             |
+| 2156  | [포도주 시식](https://www.acmicpc.net/problem/2156)                                                                                         |
 
 ## 풀이 포인트
 

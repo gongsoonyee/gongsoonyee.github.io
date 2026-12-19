@@ -1,39 +1,39 @@
 ---
 cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-title: "[GT505] 1차_Introduction"
+title: "[GT505] 1차 Introduction"
 date: 2024-02-27 10:00:00 +0900
 description: "GT505 1차. 과목 구성(FEM 기반 전산해석과 설계 최적화 기반 구조설계)을 소개하고, 위치·속도·가속도, 뉴턴 법칙, 평형, 일과 에너지, 운동량, 회전운동과 토크까지 대학물리를 복습한 뒤 원운동 입자의 속도·가속도를 유도한 과제를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학원, 유한요소해석 ]
+categories: [Study]
+tags: [대학원, 유한요소해석]
 math: true
 ---
 
 2024년 2월 27일
 
-| 차시 | 주제 | 과제 · 실습 |
-|---|---|---|
-| 1차 | Introduction | 과제: 원운동 속도·가속도 |
-| 2차 | Review of Solid Mechanics I | |
-| 3차 | Review of Solid Mechanics II | |
-| 4차 | Review of Solid Mechanics III | |
-| 5차 | 트러스 요소 | 과제: 1D 봉 요소 FEM |
-| 6차 | 보 요소 | 과제: 보 요소 강성행렬 · 실습1: Design Modeler Part I |
-| 7차 | 보 요소 손계산 FEA | |
-| 8차 | 쌍선형 사각형 요소 | 과제: Q4 요소 강성행렬 · 실습2: Design Modeler Part II |
-| 9차 | 3차원 고체 요소 | 과제: 육면체 요소 강성행렬 |
-| 10차 | Gauss Quadrature | 실습3: Design Modeler Part III |
-| 11차 | Isoparametric Elements (1) | |
-| 12차 | Isoparametric Elements (2) | 과제: 등매개변수 요소 · 실습4: Design Modeler Part IV |
-| 13차 | Topics on Stiffness Matrices | |
-| 14차 | Load and Stress Calculation | 과제: 등가 절점력 · 실습M1: Mechanical Part I |
-| 텀프로젝트 | 기계식 주차장 설계 | |
-| 18차 | Q4 질량행렬 | 과제: Q4 질량행렬 |
-| 19차 | Modal Analysis | 과제: ANSYS 모달 해석 |
-| 21차 | Introduction (Part II) | 과제: 자전거 형태학적 분해 |
-| 22차 | Concept Evaluation in Design | 과제: Decision Matrix 설계 |
-| 23차 | Basics of Optimization | 과제: 의자 설계 정식화 |
-| 24차 | 최급강하법 | 과제: 최급강하법 |
+| 차시       | 주제                          | 과제 실습                                            |
+| ---------- | ----------------------------- | ---------------------------------------------------- |
+| 1차        | Introduction                  | 과제: 원운동 속도·가속도                             |
+| 2차        | Review of Solid Mechanics I   |                                                      |
+| 3차        | Review of Solid Mechanics II  |                                                      |
+| 4차        | Review of Solid Mechanics III |                                                      |
+| 5차        | 트러스 요소                   | 과제: 1D 봉 요소 FEM                                 |
+| 6차        | 보 요소                       | 과제: 보 요소 강성행렬 실습1: Design Modeler Part I  |
+| 7차        | 보 요소 손계산 FEA            |                                                      |
+| 8차        | 쌍선형 사각형 요소            | 과제: Q4 요소 강성행렬 실습2: Design Modeler Part II |
+| 9차        | 3차원 고체 요소               | 과제: 육면체 요소 강성행렬                           |
+| 10차       | Gauss Quadrature              | 실습3: Design Modeler Part III                       |
+| 11차       | Isoparametric Elements (1)    |                                                      |
+| 12차       | Isoparametric Elements (2)    | 과제: 등매개변수 요소 실습4: Design Modeler Part IV  |
+| 13차       | Topics on Stiffness Matrices  |                                                      |
+| 14차       | Load and Stress Calculation   | 과제: 등가 절점력 실습M1: Mechanical Part I          |
+| 텀프로젝트 | 기계식 주차장 설계            |                                                      |
+| 18차       | Q4 질량행렬                   | 과제: Q4 질량행렬                                    |
+| 19차       | Modal Analysis                | 과제: ANSYS 모달 해석                                |
+| 21차       | Introduction (Part II)        | 과제: 자전거 형태학적 분해                           |
+| 22차       | Concept Evaluation in Design  | 과제: Decision Matrix 설계                           |
+| 23차       | Basics of Optimization        | 과제: 의자 설계 정식화                               |
+| 24차       | 최급강하법                    | 과제: 최급강하법                                     |
 
 1차는 과목 소개와 함께, 앞으로 FEM으로 이어질 대학물리를 복습합니다. 핵심은 결국 **평형**($$\sum\mathbf F = 0$$, $$\sum\boldsymbol\tau = 0$$)과 **일·에너지**입니다.
 
@@ -50,12 +50,12 @@ math: true
 
 처음 네 번은 복습 강의입니다.
 
-| 회차 | 내용 |
-|---|---|
-| 1 | 대학물리 |
-| 2 | 고체역학 I: 응력·변형률, Hooke 법칙, 변형에너지 |
-| 3 | 고체역학 II: 선형대수, 3차원 응력·변형률 |
-| 4 | 고체역학 III: 보의 굽힘, FEM 미리보기 |
+| 회차 | 내용                                            |
+| ---- | ----------------------------------------------- |
+| 1    | 대학물리                                        |
+| 2    | 고체역학 I: 응력·변형률, Hooke 법칙, 변형에너지 |
+| 3    | 고체역학 II: 선형대수, 3차원 응력·변형률        |
+| 4    | 고체역학 III: 보의 굽힘, FEM 미리보기           |
 
 ## 2. 위치·속도·가속도
 
@@ -133,10 +133,10 @@ $$\mathbf a = -r(\alpha\sin\theta + \omega^2\cos\theta)\,\mathbf i + r(\alpha\co
 
 α가 붙은 항은 ω가 변해서, $$\omega^2$$ 항은 방향이 돌아서 생긴 것입니다. 이를 나누면
 
-| 양 | 벡터 | 크기 | 방향 |
-|---|---|---|---|
-| $$\mathbf v$$ | $$r\omega(-\sin\theta,\ \cos\theta)$$ | $$r\omega$$ | 접선 |
-| $$\mathbf a_{tan}$$ | $$r\alpha(-\sin\theta,\ \cos\theta)$$ | $$r\alpha$$ | 접선 (속도와 평행) |
-| $$\mathbf a_{rad}$$ | $$-r\omega^2(\cos\theta,\ \sin\theta)$$ | $$r\omega^2$$ | 중심 방향 |
+| 양                  | 벡터                                    | 크기          | 방향               |
+| ------------------- | --------------------------------------- | ------------- | ------------------ |
+| $$\mathbf v$$       | $$r\omega(-\sin\theta,\ \cos\theta)$$   | $$r\omega$$   | 접선               |
+| $$\mathbf a_{tan}$$ | $$r\alpha(-\sin\theta,\ \cos\theta)$$   | $$r\alpha$$   | 접선 (속도와 평행) |
+| $$\mathbf a_{rad}$$ | $$-r\omega^2(\cos\theta,\ \sin\theta)$$ | $$r\omega^2$$ | 중심 방향          |
 
 두 성분이 수직인지는 내적 $$(-\sin\theta)(\cos\theta) + (\cos\theta)(\sin\theta) = 0$$으로 바로 확인됩니다. 두 번째 미분에서 ω를 상수로 취급하면 α 항이 통째로 빠져 $$\mathbf a_{tan}$$이 사라지니 곱의 미분을 꼭 해야 합니다. 등속 원운동($$\alpha = 0$$)이면 $$\vert\mathbf a\vert = r\omega^2 = v^2/r$$만 남습니다.

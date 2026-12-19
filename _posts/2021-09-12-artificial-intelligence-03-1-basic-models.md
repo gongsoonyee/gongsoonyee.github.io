@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 3-1차_Basic Models"
+title: "[인공지능] 3-1차 Basic Models"
 date: 2021-09-12 16:00:00 +0900
 description: "인공지능 3-1차. 학습 유형, Linear Regression과 Gradient Descent, Logistic Regression의 모델·BCE 손실·계산 그래프 기반 미분을 정리하고, AND/OR/XOR을 Logistic Regression으로 학습한 과제1을 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+categories: [Study]
+tags: [대학교, 머신러닝, Python]
 image: assets/images/2021-09-12-artificial-intelligence-03-1-basic-models/logic-gate-loss-curves.png
 math: true
 ---
@@ -16,11 +16,11 @@ math: true
 
 ## 1. 학습 유형
 
-| 유형 | 내용 |
-|---|---|
-| Supervised Learning | 정답(label)이 있는 데이터로 학습. 범주를 맞히는 **Classification**과 수치를 맞히는 **Regression**으로 나뉨 |
-| Unsupervised Learning | 정답 없이 데이터의 구조를 찾음 |
-| Reinforcement Learning | 환경과 상호작용하며 보상을 최대화 |
+| 유형                   | 내용                                                                                                       |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------- |
+| Supervised Learning    | 정답(label)이 있는 데이터로 학습. 범주를 맞히는 **Classification**과 수치를 맞히는 **Regression**으로 나뉨 |
+| Unsupervised Learning  | 정답 없이 데이터의 구조를 찾음                                                                             |
+| Reinforcement Learning | 환경과 상호작용하며 보상을 최대화                                                                          |
 
 ## 2. Linear Regression
 
@@ -69,11 +69,11 @@ $$J(a, b, c) = 3(a + bc)$$를 $$u = bc$$, $$v = a + u$$, $$J = 3v$$로 쪼갠 �
 
 뒤에서부터 chain rule로 미분을 전달합니다.
 
-| 미분 | 계산 | 값 |
-|---|---|---|
-| $$dJ/da$$ | $$\frac{dJ}{dv}\frac{dv}{da} = 3 \cdot 1$$ | 3 |
-| $$dJ/db$$ | $$\frac{dJ}{du}\frac{du}{db} = 3 \cdot c$$ | 6 |
-| $$dJ/dc$$ | $$\frac{dJ}{du}\frac{du}{dc} = 3 \cdot b$$ | 9 |
+| 미분      | 계산                                       | 값  |
+| --------- | ------------------------------------------ | --- |
+| $$dJ/da$$ | $$\frac{dJ}{dv}\frac{dv}{da} = 3 \cdot 1$$ | 3   |
+| $$dJ/db$$ | $$\frac{dJ}{du}\frac{du}{db} = 3 \cdot c$$ | 6   |
+| $$dJ/dc$$ | $$\frac{dJ}{du}\frac{du}{dc} = 3 \cdot b$$ | 9   |
 
 ## 6. Logistic Regression의 미분
 
@@ -141,11 +141,11 @@ model.w[0] -= lr*dw0/m; model.w[1] -= lr*dw1/m; model.b -= lr*db/m
 
 ### 결과
 
-| 연산자 | 결과 |
-|---|---|
-| AND | learning rate가 클수록 cost가 빨리 0에 수렴. lr=10에서 (1,1) 예측 ≈ 0.9997, 나머지 ≈ 0 |
-| OR | 마찬가지로 빠르게 수렴. lr=10에서 (0,0) ≈ 0.0002, 나머지 ≈ 0.9999 |
-| XOR | lr 0.01~1은 cost가 약 0.69에서 멈추고 예측이 모두 ≈ 0.5. lr=10은 cost ≈ 1.8에서 정체 |
+| 연산자 | 결과                                                                                   |
+| ------ | -------------------------------------------------------------------------------------- |
+| AND    | learning rate가 클수록 cost가 빨리 0에 수렴. lr=10에서 (1,1) 예측 ≈ 0.9997, 나머지 ≈ 0 |
+| OR     | 마찬가지로 빠르게 수렴. lr=10에서 (0,0) ≈ 0.0002, 나머지 ≈ 0.9999                      |
+| XOR    | lr 0.01~1은 cost가 약 0.69에서 멈추고 예측이 모두 ≈ 0.5. lr=10은 cost ≈ 1.8에서 정체   |
 
 ![AND(그래프 제목은 Add로 잘못 씀), OR, XOR의 learning rate별 cost 곡선]({{ '/assets/images/2021-09-12-artificial-intelligence-03-1-basic-models/logic-gate-loss-curves.png' | relative_url }})
 

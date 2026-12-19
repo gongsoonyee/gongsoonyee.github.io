@@ -1,11 +1,11 @@
 ---
 cover: "[확률론] 확률론"
 layout: post
-title: "[확률론] 6차_연속분포"
+title: "[확률론] 6차 연속분포"
 date: 2020-04-12 12:00:00 +0900
 description: "확률론 6차. 연속 확률변수의 확률밀도함수와 누적분포함수, 연속형 기댓값과 분산, 비음 확률변수의 기댓값 보조정리와 약속 시간 벌금 최소화 예제, 적률생성함수, 감마 함수와 감마 분포, Poisson process의 n번째 도착 시간(Erlang)과 지수분포를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 확률·통계 ]
+categories: [Study]
+tags: [대학교, 확률·통계]
 math: true
 ---
 
@@ -94,11 +94,11 @@ $$\int_0^\infty \frac{1}{54}x^2e^{-x/3}\,dx$$는 $$z=x/3$$으로 치환하면 $$
 
 $$f_X(x)=\frac{1}{\Gamma(\alpha)\beta^\alpha}x^{\alpha-1}e^{-x/\beta},\quad x>0$$
 
-| | 값 |
-|---|---|
-| MGF | $$(1-\beta t)^{-\alpha}\quad(t<1/\beta)$$ |
-| 평균 | $$\alpha\beta$$ |
-| 분산 | $$\alpha\beta^2$$ |
+|      | 값                                        |
+| ---- | ----------------------------------------- |
+| MGF  | $$(1-\beta t)^{-\alpha}\quad(t<1/\beta)$$ |
+| 평균 | $$\alpha\beta$$                           |
+| 분산 | $$\alpha\beta^2$$                         |
 
 MGF는 $$z=(\tfrac1\beta-t)x$$로 치환하면 감마 함수로 정리됩니다. 비대칭 분포이고, $$\alpha>1$$이면 $$x=(\alpha-1)\beta$$에서 최대입니다.
 

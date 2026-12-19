@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 3-2차_Linear Regression"
+title: "[인공지능] 3-2차 Linear Regression"
 date: 2021-09-19 16:00:00 +0900
 description: "인공지능 3-2차. Linear Regression과 Logistic Regression의 모델·손실을 비교하고, 계산 그래프로 Linear Regression의 gradient를 유도해 Gradient Descent 학습 의사코드로 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+categories: [Study]
+tags: [대학교, 머신러닝]
 math: true
 ---
 
@@ -15,12 +15,12 @@ math: true
 
 ## 1. 두 모델 비교
 
-| | Linear Regression | Logistic Regression |
-|---|---|---|
-| 문제 | Regression | Classification |
-| 모델 | $$\hat{y} = \mathbf{w}^\top\mathbf{x} + b$$ | $$\hat{y} = \sigma(\mathbf{w}^\top\mathbf{x} + b)$$ |
-| 파라미터 | $$\mathbf{w} \in \mathbb{R}^n, b \in \mathbb{R}$$ | 동일 |
-| 손실 | Squared error $$L = (y - \hat{y})^2$$ | BCE $$L = -y\log\hat{y} - (1 - y)\log(1 - \hat{y})$$ |
+|          | Linear Regression                                 | Logistic Regression                                  |
+| -------- | ------------------------------------------------- | ---------------------------------------------------- |
+| 문제     | Regression                                        | Classification                                       |
+| 모델     | $$\hat{y} = \mathbf{w}^\top\mathbf{x} + b$$       | $$\hat{y} = \sigma(\mathbf{w}^\top\mathbf{x} + b)$$  |
+| 파라미터 | $$\mathbf{w} \in \mathbb{R}^n, b \in \mathbb{R}$$ | 동일                                                 |
+| 손실     | Squared error $$L = (y - \hat{y})^2$$             | BCE $$L = -y\log\hat{y} - (1 - y)\log(1 - \hat{y})$$ |
 
 비용 함수는 둘 다 손실의 평균 $$J(\mathbf{w}, b) = \frac{1}{m}\sum_{i=1}^{m} L(\hat{y}^{(i)}, y^{(i)})$$입니다.
 

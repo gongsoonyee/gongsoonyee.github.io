@@ -1,11 +1,11 @@
 ---
 cover: "[확률론] 확률론"
 layout: post
-title: "[확률론] 9차_결합분포"
+title: "[확률론] 9차 결합분포"
 date: 2020-05-03 12:00:00 +0900
 description: "확률론 9차. 이산·연속 결합밀도와 주변밀도, 독립의 정의와 결합 누적분포함수, 두 변수 함수의 기댓값과 공분산, 독립이면 공분산이 0이지만 그 역은 성립하지 않는 반례, Pearson 상관계수와 −1 ≤ ρ ≤ 1의 증명을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 확률·통계 ]
+categories: [Study]
+tags: [대학교, 확률·통계]
 image: assets/images/2020-05-03-probability-09-joint-distributions/hw9-triangle-region.jpg
 math: true
 ---
@@ -22,11 +22,11 @@ $$f_{XY}(x,y)=P[X=x,\ Y=y]$$
 
 **성별 × 혈액형**
 
-| | A | B | AB | O | $$f_X$$ |
-|---|---|---|---|---|---|
-| 남 | 0.1 | 0.2 | 0.2 | 0.1 | 0.6 |
-| 여 | 0.05 | 0.15 | 0.1 | 0.1 | 0.4 |
-| $$f_Y$$ | 0.15 | 0.35 | 0.3 | 0.2 | 1 |
+|         | A    | B    | AB  | O   | $$f_X$$ |
+| ------- | ---- | ---- | --- | --- | ------- |
+| 남      | 0.1  | 0.2  | 0.2 | 0.1 | 0.6     |
+| 여      | 0.05 | 0.15 | 0.1 | 0.1 | 0.4     |
+| $$f_Y$$ | 0.15 | 0.35 | 0.3 | 0.2 | 1       |
 
 B형 여자일 확률은 0.15이고, 성별과 상관없이 B형일 확률은 $$0.2+0.15=0.35$$입니다.
 
@@ -138,7 +138,7 @@ $$f_Y(y)=\frac{1}{2\sqrt{\pi(y+1)}}\,e^{-(y+1)/4},\quad y>-1$$
 ### Q5. 이산 결합밀도 $$f_{XY}(x,y)=\frac{2}{n(n+1)}\ (1\le y\le x\le n)$$
 
 - 밀도 조건: 값이 모두 양수이고, $$\sum_{x=1}^n\sum_{y=1}^x\frac{2}{n(n+1)}=\frac{2}{n(n+1)}\cdot\frac{n(n+1)}{2}=1$$
-![Q5 손풀이: 1≤y≤x≤n 영역을 칠한 그림]({{ '/assets/images/2020-05-03-probability-09-joint-distributions/hw9-triangle-region.jpg' | relative_url }})
+  ![Q5 손풀이: 1≤y≤x≤n 영역을 칠한 그림]({{ '/assets/images/2020-05-03-probability-09-joint-distributions/hw9-triangle-region.jpg' | relative_url }})
 
 - 주변밀도: $$f_X(x)=\frac{2x}{n(n+1)}$$, $$f_Y(y)=\frac{2(n-y+1)}{n(n+1)}$$
 - $$f_X(x)f_Y(y)\ne f_{XY}(x,y)$$이므로 독립이 아닙니다.

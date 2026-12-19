@@ -1,11 +1,11 @@
 ---
 cover: "[컴퓨터 네트워크] 컴퓨터 네트워크"
 layout: post
-title: "[컴퓨터 네트워크] 5차_Network Layer Control Plane"
+title: "[컴퓨터 네트워크] 5차 Network Layer Control Plane"
 date: 2021-05-05 20:00:00 +0900
 description: "컴퓨터 네트워크 5차. Dijkstra 링크 상태 알고리즘과 Bellman-Ford 기반 거리 벡터 알고리즘(count-to-infinity, poisoned reverse), AS 내부 라우팅 OSPF와 AS 간 라우팅 BGP, SDN 컨트롤러와 OpenFlow, ICMP와 traceroute, SNMP·NETCONF/YANG 네트워크 관리를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 네트워크 ]
+categories: [Study]
+tags: [대학교, 네트워크]
 math: true
 ---
 
@@ -24,10 +24,10 @@ math: true
 
 알고리즘은 두 기준으로 나눕니다.
 
-| 기준 | 분류 |
-|---|---|
+| 기준      | 분류                                                                                                                                                                           |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 정보 범위 | **global**: 모든 라우터가 전체 토폴로지와 링크 비용을 앎 → link state / **decentralized**: 처음엔 이웃까지의 비용만 알고, 이웃과 정보를 주고받으며 반복 계산 → distance vector |
-| 변화 속도 | **static**: 경로가 천천히 바뀜 / **dynamic**: 주기적으로, 또는 링크 비용 변화에 따라 빠르게 바뀜 |
+| 변화 속도 | **static**: 경로가 천천히 바뀜 / **dynamic**: 주기적으로, 또는 링크 비용 변화에 따라 빠르게 바뀜                                                                               |
 
 ### 2.1 Link state: Dijkstra 알고리즘
 
@@ -48,14 +48,14 @@ math: true
 
 u, v, w, x, y, z 6개 노드 예제의 진행은 다음과 같습니다(값은 "D, p").
 
-| Step | N' | v | w | x | y | z |
-|---|---|---|---|---|---|---|
-| 0 | u | 2,u | 5,u | 1,u | ∞ | ∞ |
-| 1 | ux | 2,u | 4,x | | 2,x | ∞ |
-| 2 | uxy | 2,u | 3,y | | | 4,y |
-| 3 | uxyv | | 3,y | | | 4,y |
-| 4 | uxyvw | | | | | 4,y |
-| 5 | uxyvwz | | | | | |
+| Step | N'     | v   | w   | x   | y   | z   |
+| ---- | ------ | --- | --- | --- | --- | --- |
+| 0    | u      | 2,u | 5,u | 1,u | ∞   | ∞   |
+| 1    | ux     | 2,u | 4,x |     | 2,x | ∞   |
+| 2    | uxy    | 2,u | 3,y |     |     | 4,y |
+| 3    | uxyv   |     | 3,y |     |     | 4,y |
+| 4    | uxyvw  |     |     |     |     | 4,y |
+| 5    | uxyvwz |     |     |     |     |     |
 
 결과로 u의 forwarding table은 "v로는 (u,v) 링크로 직접, 나머지 x, y, w, z로는 모두 (u,x) 링크로"가 됩니다. predecessor를 거꾸로 따라가면 최소 비용 경로 트리가 나오고, 비용이 같은 경우는 아무렇게나 골라도 됩니다.
 
@@ -116,11 +116,11 @@ $$D_x(y)=\min\{2+0,\;7+1\}=2,\qquad D_x(z)=\min\{2+1,\;7+0\}=3$$
 
 ### 2.4 LS와 DV 비교
 
-| | Link State | Distance Vector |
-|---|---|---|
-| 메시지 복잡도 | n개 라우터, O(n²) 메시지 | 이웃끼리만 교환, 수렴 시간에 따라 다름 |
-| 수렴 속도 | O(n²) 알고리즘·메시지, 진동 가능 | 수렴 시간이 들쭉날쭉, 라우팅 루프와 count-to-infinity 가능 |
-| 견고성 | 라우터가 틀린 링크 비용을 광고할 수 있지만, 각자 자기 테이블만 계산 | 틀린 경로 비용("모든 곳에 싸게 갈 수 있다")을 광고하면 black-holing. 남의 테이블을 쓰므로 오류가 망 전체로 퍼짐 |
+|               | Link State                                                          | Distance Vector                                                                                                 |
+| ------------- | ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| 메시지 복잡도 | n개 라우터, O(n²) 메시지                                            | 이웃끼리만 교환, 수렴 시간에 따라 다름                                                                          |
+| 수렴 속도     | O(n²) 알고리즘·메시지, 진동 가능                                    | 수렴 시간이 들쭉날쭉, 라우팅 루프와 count-to-infinity 가능                                                      |
+| 견고성        | 라우터가 틀린 링크 비용을 광고할 수 있지만, 각자 자기 테이블만 계산 | 틀린 경로 비용("모든 곳에 싸게 갈 수 있다")을 광고하면 black-holing. 남의 테이블을 쓰므로 오류가 망 전체로 퍼짐 |
 
 ## 3. 확장 가능한 라우팅: AS, OSPF
 
@@ -133,11 +133,11 @@ forwarding table은 두 라우팅이 함께 채웁니다. AS 내부 목적지는
 
 대표적인 intra-AS 프로토콜은 다음과 같습니다.
 
-| 프로토콜 | 특징 |
-|---|---|
-| RIP (RFC 1723) | 고전적인 DV, 30초마다 DV 교환. 지금은 잘 쓰지 않음 |
-| EIGRP | DV 기반. 수십 년간 Cisco 독점이었다가 2013년 공개(RFC 7868) |
-| OSPF (RFC 2328) | 링크 상태 방식. IS-IS(ISO 표준)는 사실상 같은 방식 |
+| 프로토콜        | 특징                                                        |
+| --------------- | ----------------------------------------------------------- |
+| RIP (RFC 1723)  | 고전적인 DV, 30초마다 DV 교환. 지금은 잘 쓰지 않음          |
+| EIGRP           | DV 기반. 수십 년간 Cisco 독점이었다가 2013년 공개(RFC 7868) |
+| OSPF (RFC 2328) | 링크 상태 방식. IS-IS(ISO 표준)는 사실상 같은 방식          |
 
 **OSPF**(Open Shortest Path First)의 "open"은 공개되어 있다는 뜻입니다. 각 라우터가 링크 상태 광고를 AS 전체에 flooding하고(TCP/UDP가 아니라 IP 위에 직접), 전체 토폴로지를 가진 뒤 Dijkstra로 forwarding table을 계산합니다. 대역폭, 지연 등 비용 척도를 여러 개 쓸 수 있고, 모든 OSPF 메시지는 인증됩니다.
 
@@ -162,12 +162,12 @@ gateway는 **import policy**로 경로를 받거나 거절하고(예: "AS Y는 �
 
 BGP 메시지는 네 종류입니다.
 
-| 메시지 | 역할 |
-|---|---|
-| OPEN | 원격 peer와 TCP 연결을 열고 송신 peer를 인증 |
-| UPDATE | 새 경로 광고(또는 기존 경로 철회) |
-| KEEPALIVE | UPDATE가 없을 때 연결 유지, OPEN에 대한 ACK |
-| NOTIFICATION | 이전 메시지의 오류 보고, 연결 종료에도 사용 |
+| 메시지       | 역할                                         |
+| ------------ | -------------------------------------------- |
+| OPEN         | 원격 peer와 TCP 연결을 열고 송신 peer를 인증 |
+| UPDATE       | 새 경로 광고(또는 기존 경로 철회)            |
+| KEEPALIVE    | UPDATE가 없을 때 연결 유지, OPEN에 대한 ACK  |
+| NOTIFICATION | 이전 메시지의 오류 보고, 연결 종료에도 사용  |
 
 ### 정책과 경로 선택
 
@@ -197,11 +197,11 @@ intra-AS와 inter-AS를 따로 두는 이유는 정책(AS 간에는 누가 내 �
 
 SDN의 네 요소는 ① 일반화된 flow 기반 forwarding(OpenFlow), ② control plane과 data plane의 분리, ③ data plane 스위치 밖에 있는 control 기능, ④ 프로그래밍 가능한 제어 앱입니다.
 
-| 계층 | 역할 |
-|---|---|
-| data plane 스위치 | 일반화된 forwarding을 하드웨어로 구현하는 빠르고 단순한 범용 스위치. flow table은 컨트롤러가 계산·설치 |
+| 계층                      | 역할                                                                                                                                                          |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| data plane 스위치         | 일반화된 forwarding을 하드웨어로 구현하는 빠르고 단순한 범용 스위치. flow table은 컨트롤러가 계산·설치                                                        |
 | SDN 컨트롤러 (network OS) | 망 상태 정보 유지. 위로는 northbound API로 제어 앱과, 아래로는 southbound API(예: OpenFlow)로 스위치와 통신. 성능·확장성·내결함성을 위해 분산 시스템으로 구현 |
-| 제어 앱 | 라우팅, 접근 제어, 로드 밸런싱 등 제어의 "두뇌". 라우터 벤더나 컨트롤러와 무관한 제3자가 제공할 수 있음 |
+| 제어 앱                   | 라우팅, 접근 제어, 로드 밸런싱 등 제어의 "두뇌". 라우터 벤더나 컨트롤러와 무관한 제3자가 제공할 수 있음                                                       |
 
 컨트롤러 내부는 제어 앱용 인터페이스·추상화 계층(network graph, RESTful API, intent), 망 전체 상태 관리(링크, 호스트, 스위치 정보를 담은 분산 DB), 장치와의 통신 계층(OpenFlow, SNMP)으로 나뉩니다.
 
@@ -225,21 +225,21 @@ SDN의 네 요소는 ① 일반화된 flow 기반 forwarding(OpenFlow), ② cont
 
 **ICMP**는 호스트와 라우터가 네트워크 수준 정보를 주고받는 프로토콜입니다. 오류 보고(호스트·망·포트·프로토콜 도달 불가)와 echo request/reply(ping)에 쓰입니다. IP "위"의 네트워크 계층으로, ICMP 메시지는 IP 데이터그램에 실려 갑니다. 메시지는 type, code, 그리고 오류를 일으킨 IP 데이터그램의 앞 8바이트로 이루어집니다.
 
-| Type | Code | 설명 |
-|---|---|---|
-| 0 | 0 | echo reply (ping) |
-| 3 | 0 | dest. network unreachable |
-| 3 | 1 | dest host unreachable |
-| 3 | 2 | dest protocol unreachable |
-| 3 | 3 | dest port unreachable |
-| 3 | 6 | dest network unknown |
-| 3 | 7 | dest host unknown |
-| 4 | 0 | source quench (혼잡 제어용, 사용 안 함) |
-| 8 | 0 | echo request (ping) |
-| 9 | 0 | route advertisement |
-| 10 | 0 | router discovery |
-| 11 | 0 | TTL expired |
-| 12 | 0 | bad IP header |
+| Type | Code | 설명                                    |
+| ---- | ---- | --------------------------------------- |
+| 0    | 0    | echo reply (ping)                       |
+| 3    | 0    | dest. network unreachable               |
+| 3    | 1    | dest host unreachable                   |
+| 3    | 2    | dest protocol unreachable               |
+| 3    | 3    | dest port unreachable                   |
+| 3    | 6    | dest network unknown                    |
+| 3    | 7    | dest host unknown                       |
+| 4    | 0    | source quench (혼잡 제어용, 사용 안 함) |
+| 8    | 0    | echo request (ping)                     |
+| 9    | 0    | route advertisement                     |
+| 10   | 0    | router discovery                        |
+| 11   | 0    | TTL expired                             |
+| 12   | 0    | bad IP header                           |
 
 **traceroute**는 ICMP를 영리하게 씁니다. 출발지가 목적지로 UDP 세그먼트를 묶음(보통 3개)으로 보내는데, 첫 묶음은 TTL = 1, 둘째는 TTL = 2, … 로 늘립니다. n번째 묶음은 n번째 라우터에서 TTL이 0이 되어 버려지고, 그 라우터가 ICMP type 11, code 0(TTL expired)을 돌려줍니다. 이 메시지에 라우터 이름과 IP가 들어 있을 수 있고, 출발지는 RTT를 기록합니다. 세그먼트가 마침내 목적지에 닿으면 목적지는 ICMP "port unreachable"(type 3, code 3)을 돌려주고, 출발지는 거기서 멈춥니다.
 
@@ -257,12 +257,12 @@ SDN의 네 요소는 ① 일반화된 flow 기반 forwarding(OpenFlow), ② cont
 
 SNMP는 요청/응답 모드와, 장치가 먼저 알리는 trap 모드로 동작합니다.
 
-| 메시지 | 방향과 기능 |
-|---|---|
+| 메시지                                     | 방향과 기능                                                   |
+| ------------------------------------------ | ------------------------------------------------------------- |
 | GetRequest, GetNextRequest, GetBulkRequest | 관리자 → 에이전트: 데이터 요청(값 하나, 목록의 다음 값, 블록) |
-| SetRequest | 관리자 → 에이전트: MIB 값 설정 |
-| Response | 에이전트 → 관리자: 요청에 대한 값 응답 |
-| Trap | 에이전트 → 관리자: 예외 이벤트 알림 |
+| SetRequest                                 | 관리자 → 에이전트: MIB 값 설정                                |
+| Response                                   | 에이전트 → 관리자: 요청에 대한 값 응답                        |
+| Trap                                       | 에이전트 → 관리자: 예외 이벤트 알림                           |
 
 **MIB**는 장치의 운영(일부 설정) 데이터를 모은 모듈입니다. RFC에 정의된 것만 400개가 넘고 벤더별 MIB도 많으며, 데이터 정의 언어는 SMI입니다. 예를 들어 UDP MIB에는 `1.3.6.1.2.1.7.1` UDPInDatagrams(전달된 데이터그램 수), `.7.2` UDPNoPorts(포트에 앱이 없어 전달 못 한 수), `.7.3` UDPInErrors(기타 이유로 전달 못 한 수), `.7.4` UDPOutDatagrams(보낸 수), `.7.5` udpTable(사용 중인 포트별 항목) 같은 32비트 카운터가 있습니다.
 
@@ -270,13 +270,13 @@ SNMP는 요청/응답 모드와, 장치가 먼저 알리는 trap 모드로 동�
 
 **NETCONF**는 망 전체의 장치를 능동적으로 관리·설정하는 프로토콜입니다. 설정을 조회·변경·활성화하고, 여러 장치에 걸쳐 원자적 커밋을 하며, 운영 데이터를 조회하고 장치 알림을 구독할 수 있습니다. RPC 방식이며 메시지는 XML로 인코딩해 TLS 같은 안전하고 신뢰성 있는 전송 위로 주고받습니다. 세션은 `<hello>`로 능력을 교환하며 시작해 `<rpc>`/`<rpc-reply>`, `<notification>`을 주고받고 `<close-session>`으로 끝납니다.
 
-| 연산 | 설명 |
-|---|---|
-| `<get-config>` | 설정의 전부나 일부 조회(장치는 설정을 여러 개 가질 수 있음) |
-| `<get>` | 설정 상태와 운영 상태 데이터 조회 |
-| `<edit-config>` | 지정한 설정(실행 중인 설정 포함) 변경. 응답은 `<ok>` 또는 롤백이 포함된 `<rpc-error>` |
-| `<lock>`, `<unlock>` | 다른 NETCONF, SNMP, CLI 명령이 끼어들지 못하게 설정 저장소 잠금/해제 |
-| `<create-subscription>`, `<notification>` | 장치 이벤트 알림 구독 |
+| 연산                                      | 설명                                                                                  |
+| ----------------------------------------- | ------------------------------------------------------------------------------------- |
+| `<get-config>`                            | 설정의 전부나 일부 조회(장치는 설정을 여러 개 가질 수 있음)                           |
+| `<get>`                                   | 설정 상태와 운영 상태 데이터 조회                                                     |
+| `<edit-config>`                           | 지정한 설정(실행 중인 설정 포함) 변경. 응답은 `<ok>` 또는 롤백이 포함된 `<rpc-error>` |
+| `<lock>`, `<unlock>`                      | 다른 NETCONF, SNMP, CLI 명령이 끼어들지 못하게 설정 저장소 잠금/해제                  |
+| `<create-subscription>`, `<notification>` | 장치 이벤트 알림 구독                                                                 |
 
 슬라이드의 RPC 예시는 Ethernet 0/0 인터페이스의 MTU를 1500으로 바꾸는 `<edit-config>` 메시지입니다.
 

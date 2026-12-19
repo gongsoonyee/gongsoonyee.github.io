@@ -1,11 +1,11 @@
 ---
-cover: "[전산통계학] SAS · R"
+cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 10차_R 프로그래밍 (수학 함수와 시뮬레이션)"
+title: "[전산통계학] 10차 R 프로그래밍 (수학 함수와 시뮬레이션)"
 date: 2020-11-08 12:00:00 +0900
 description: "전산통계학 10차. R 내장 수학 함수, 정확히 하나만 일어날 확률·nlm 최소화·미분과 적분·선형대수 예제, 몬테카를로로 원주율을 추정하고 공장 생산을 시뮬레이션하는 방법, 주사위 게임 승률 시뮬레이션 실습을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R ]
+categories: [Study]
+tags: [대학교, 데이터 분석, R]
 image: assets/images/2020-11-08-computational-statistics-10-r-math-simulation/repgame-output.png
 math: true
 ---
@@ -16,14 +16,14 @@ math: true
 
 ## 1. 내장 수학 함수
 
-| 함수 | 설명 |
-|---|---|
-| `exp`, `log`, `log2`, `log10`, `sqrt`, `abs`, `sin/cos/tan` | 기본 수학 |
-| `min(v)`, `max(v)` / `which.min`, `which.max` | 최솟값 · 최댓값 / 그 index |
-| `pmin(v, ...)`, `pmax(v, ...)` | 여러 벡터의 index별 최솟값 · 최댓값 |
-| `sum`, `prod`, `cumsum`, `cumprod` | 합 · 곱 · 누적합 · 누적곱 |
-| `round`, `floor`, `ceiling` | 반올림 · 내림 · 올림 |
-| `factorial` | 팩토리얼 |
+| 함수                                                        | 설명                              |
+| ----------------------------------------------------------- | --------------------------------- |
+| `exp`, `log`, `log2`, `log10`, `sqrt`, `abs`, `sin/cos/tan` | 기본 수학                         |
+| `min(v)`, `max(v)` / `which.min`, `which.max`               | 최솟값 최댓값 / 그 index          |
+| `pmin(v, ...)`, `pmax(v, ...)`                              | 여러 벡터의 index별 최솟값 최댓값 |
+| `sum`, `prod`, `cumsum`, `cumprod`                          | 합 곱 누적합 누적곱               |
+| `round`, `floor`, `ceiling`                                 | 반올림 내림 올림                  |
+| `factorial`                                                 | 팩토리얼                          |
 
 `min`/`max`는 한 벡터(행렬도 벡터로 봄) 전체에서, `pmin`/`pmax`는 같은 길이 벡터들의 index별로 값을 구합니다.
 
@@ -42,7 +42,7 @@ exactlyone <- function(p) {
 }
 ```
 
-## 3. 예제: 최소화 · 미분 · 적분
+## 3. 예제: 최소화 미분 적분
 
 - `nlm(f, 초기값)`으로 $$f(x)=x^2-\sin x$$를 최소화하면 $$x\approx0.45$$에서 최솟값 약 $$-0.23$$을 얻습니다.
 - `D(expression(x^2), "x")`는 $$2x$$를 돌려줍니다.
@@ -113,9 +113,9 @@ if(A <= 0 | B <= 0) break
 
 ![repgame(100000) 실행 결과 R 콘솔 출력]({{ '/assets/images/2020-11-08-computational-statistics-10-r-math-simulation/repgame-output.png' | relative_url }})
 
-| 규칙 | 평균 승률 |
-|---|---|
-| A (6의 약수, 500원) | 0.00078 |
-| B (직전 눈과 홀짝 같음, 1,000원) | 0.99922 |
+| 규칙                             | 평균 승률 |
+| -------------------------------- | --------- |
+| A (6의 약수, 500원)              | 0.00078   |
+| B (직전 눈과 홀짝 같음, 1,000원) | 0.99922   |
 
 두 값의 합이 1이므로 10만 판이 모두 한쪽의 파산으로 끝났고, 규칙 B의 평균 승률이 압도적으로 높았습니다.

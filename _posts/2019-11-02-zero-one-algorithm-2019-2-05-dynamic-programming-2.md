@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 알고리즘 2019-2] 5주차_동적계획법2"
+title: "[0&1 알고리즘 2019-2] 5주차 동적계획법2"
 date: 2019-11-02 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 5주차. 가장 긴 증가하는 부분 수열(LIS)과 변형, LCS 2차원 DP, 마지막 상태를 차원에 넣는 DP, 구간 DP를 정리하고 문제 8개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준 ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 
@@ -56,16 +56,16 @@ dp[i][j] = i부터 j까지 구간의 답. 짧은 구간부터 채웁니다.
 
 문제는 백준 그룹 2019 2학기 0&1 알고리즘의 [문제집](https://acmicpc.net/group/workbook/6412)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
+| 번호  | 문제                                                                |
+| ----- | ------------------------------------------------------------------- |
 | 11053 | [가장 긴 증가하는 부분 수열](https://www.acmicpc.net/problem/11053) |
 | 11722 | [가장 긴 감소하는 부분 수열](https://www.acmicpc.net/problem/11722) |
 | 11055 | [가장 큰 증가하는 부분 수열](https://www.acmicpc.net/problem/11055) |
-| 9251 | [LCS](https://www.acmicpc.net/problem/9251) |
-| 2688 | [줄어들지 않아](https://www.acmicpc.net/problem/2688) |
-| 2698 | [인접한 비트의 개수](https://www.acmicpc.net/problem/2698) |
-| 11049 | [행렬 곱셈 순서](https://www.acmicpc.net/problem/11049) |
-| 10942 | [팰린드롬?](https://www.acmicpc.net/problem/10942) |
+| 9251  | [LCS](https://www.acmicpc.net/problem/9251)                         |
+| 2688  | [줄어들지 않아](https://www.acmicpc.net/problem/2688)               |
+| 2698  | [인접한 비트의 개수](https://www.acmicpc.net/problem/2698)          |
+| 11049 | [행렬 곱셈 순서](https://www.acmicpc.net/problem/11049)             |
+| 10942 | [팰린드롬?](https://www.acmicpc.net/problem/10942)                  |
 
 ## 풀이 포인트
 

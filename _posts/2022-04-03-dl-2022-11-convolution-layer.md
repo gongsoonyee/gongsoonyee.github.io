@@ -1,11 +1,11 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 11차_Convolution Layer"
+title: "[딥러닝] 11차 Convolution Layer"
 date: 2022-04-03 12:00:00 +0900
 description: "딥러닝 11차. 완전연결층 대신 합성곱을 쓰는 이유, 수직·수평 edge detection 필터로 보는 합성곱 연산, padding과 stride에 따른 출력 크기, RGB 같은 볼륨에 대한 합성곱과 여러 필터, 층 l의 표기법과 파라미터 수를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 딥러닝 ]
+categories: [Study]
+tags: [대학교, 딥러닝]
 math: true
 ---
 
@@ -59,12 +59,12 @@ RGB 이미지는 6×6×3처럼 채널이 있습니다. 이때 필터도 3×3×3�
 
 ## 5. 층 l의 표기법
 
-| 기호 | 뜻 |
-|---|---|
-| $$f^{[l]}$$ | 필터 크기 |
-| $$p^{[l]}$$ | padding |
-| $$s^{[l]}$$ | stride |
-| $$n_c^{[l]}$$ | 필터 수 |
+| 기호          | 뜻        |
+| ------------- | --------- |
+| $$f^{[l]}$$   | 필터 크기 |
+| $$p^{[l]}$$   | padding   |
+| $$s^{[l]}$$   | stride    |
+| $$n_c^{[l]}$$ | 필터 수   |
 
 입력이 $$n_H^{[l-1]}\times n_W^{[l-1]}\times n_c^{[l-1]}$$이면 출력은 $$n_H^{[l]}\times n_W^{[l]}\times n_c^{[l]}$$이고
 

@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-2] 5주차_이중배열"
+title: "[0&1 C언어 기초 2019-2] 5주차 이중배열"
 date: 2019-10-02 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 5주차. 2차원 배열의 행·열 순회와 방향 바꾸기, 행·열·대각선 합 검사, 두 격자를 칸마다 비교하는 방법을 정리하고 문제 5개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
@@ -43,13 +43,13 @@ for (int i = 0; i < n; i++) d2 += a[i][n - 1 - i];   // 반대 대각선
 
 문제는 백준 그룹 [2019-2 0&1 C언어 기초](https://acmicpc.net/group/6363)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 2738 | [행렬 덧셈](https://www.acmicpc.net/problem/2738) |
-| 10798 | [세로읽기](https://www.acmicpc.net/problem/10798) |
-| 9626 | [크로스워드 퍼즐](https://www.acmicpc.net/problem/9626) |
-| 15739 | [매직스퀘어](https://www.acmicpc.net/problem/15739) |
-| 2160 | [그림 비교](https://www.acmicpc.net/problem/2160) |
+| 번호  | 문제                                                    |
+| ----- | ------------------------------------------------------- |
+| 2738  | [행렬 덧셈](https://www.acmicpc.net/problem/2738)       |
+| 10798 | [세로읽기](https://www.acmicpc.net/problem/10798)       |
+| 9626  | [크로스워드 퍼즐](https://www.acmicpc.net/problem/9626) |
+| 15739 | [매직스퀘어](https://www.acmicpc.net/problem/15739)     |
+| 2160  | [그림 비교](https://www.acmicpc.net/problem/2160)       |
 
 ## 풀이 포인트
 

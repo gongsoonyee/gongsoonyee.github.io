@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[boj] 백준 서비스 종료"
+description: "처음 백준에 가입했던 날이 생각난다. 파이썬을 처음 배우면서 \"A+B\" 하나 제출해 놓고 '맞았습니다!'라는 결과에 괜히 뿌듯해하던 날. 어처구니가 없는 문법 오류로 '틀렸습니다', '시간 초과', '런타임 에러'를 수없이 보면서 밤을 새웠었습니다."
 categories: [ Essay ]
 tags: [ 백준, 알고리즘, 회고 ]
 image: assets/images/baekjoon/baekjoon-logo.png

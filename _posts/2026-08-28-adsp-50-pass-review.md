@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "[ADsP] 50회 합격 후기"
+
+description: "요즘 통계 관련 공부를 거의 하지 않다 보니 오랜만에 보면 개념이 점점 헷갈리기 시작했습니다. 정리도 할 겸 자격증을 하나 따두자는 생각으로 ADsP 준비를 시작했습니다. 단기 합격 후기를 많이 봐서 주말에 짬짬이 공부하면 되겠다고 가볍게 생각했는데, 자세히 알아보지 않고 시작해보니 생각보다 우당탕탕 흘러갔습니다."
 categories: [ Study ]
 tags: [ 자격증, 데이터 분석, 후기 ]
 image: assets/images/2026-08-05-adsp-concept-summary/adsp-logo.png

@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 19차_Review 4 Non-neural Classification"
+title: "[인공지능] 19차 Review 4 Non-neural Classification"
 date: 2022-01-09 16:00:00 +0900
 description: "인공지능 19차. 기말 대비 복습 4로, k-NN의 거리 metric과 단점, Naive Bayes의 가정과 Air Traffic 예제 계산, 연속 속성을 위한 이산화·Gaussian 가정, 확률 0 문제를 푸는 additive smoothing을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+categories: [Study]
+tags: [대학교, 머신러닝]
 math: true
 ---
 
@@ -48,12 +48,12 @@ $$P(\mathbf{X})$$는 모든 클래스에 공통이라 무시합니다.
 
 속성 [Day, Season, Fog, Rain], 튜플 20개, 클래스 [On Time, Late, Very Late, Cancelled]입니다. Prior는 On Time 0.70, Late 0.10, Very Late 0.15, Cancelled 0.05입니다. 입력 (Weekday, Winter, High, Heavy)에 대해 클래스별 점수를 구합니다.
 
-| 클래스 | 계산 | 점수 |
-|---|---|---|
-| On Time | $$0.70 \times 0.64 \times 0.14 \times 0.29 \times 0.07$$ | 0.0013 |
-| Late | $$0.10 \times 0.50 \times 1.0 \times 0.50 \times 0.50$$ | 0.0125 |
-| Very Late | $$0.15 \times 1.0 \times 0.67 \times 0.33 \times 0.67$$ | **0.0222** |
-| Cancelled | | 0 |
+| 클래스    | 계산                                                     | 점수       |
+| --------- | -------------------------------------------------------- | ---------- |
+| On Time   | $$0.70 \times 0.64 \times 0.14 \times 0.29 \times 0.07$$ | 0.0013     |
+| Late      | $$0.10 \times 0.50 \times 1.0 \times 0.50 \times 0.50$$  | 0.0125     |
+| Very Late | $$0.15 \times 1.0 \times 0.67 \times 0.33 \times 0.67$$  | **0.0222** |
+| Cancelled |                                                          | 0          |
 
 가장 큰 **Very Late**로 분류합니다.
 

@@ -1,11 +1,11 @@
 ---
 cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
-title: "[RE510 지능 로봇 설계 공학 실험] 1차_Manipulator Teleoperation"
+title: "[RE510 지능 로봇 설계 공학 실험] 1차 Manipulator Teleoperation"
 date: 2024-03-15 12:00:00 +0900
 description: "RE510 지능 로봇 설계 공학 실험 1차. Rate control과 Position-to-Position 원격조작, scaling·indexing, EIH/ETH 카메라 좌표 매핑을 정리하고, ROS·Gazebo에서 7-DoF Franka Panda 원격조작 시스템을 구현한 과제를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학원, 로보틱스, ROS, C++ ]
+categories: [Study]
+tags: [대학원, 로보틱스, ROS, C++]
 image: assets/images/2024-03-15-re510-01-manipulator-teleoperation/rviz-teleoperation.png
 math: true
 ---
@@ -71,12 +71,12 @@ virtual_master_device → master_controller → slave_controller
   → franka_kinematics_solver (IK) → franka_joint_command → Gazebo
 ```
 
-| 패키지 | 역할 |
-|---|---|
-| `virtual_master_device` | Rviz interactive marker로 만든 6-DoF 가상 master. 자세와 clutch 버튼 상태를 `master_device/state`로 publish |
-| `teleoperation` | master 노드(장치 상태 → `master_command`)와 slave 노드(명령 → 카메라 기준 좌표 변환 → `ee_target_pose`) |
-| `franka_controller` | KDL로 IK를 풀어 원하는 관절값을 각 관절 position controller에 분배 |
-| `franka_gazebo`, `kinect`, `gazebo_launch` | Panda 모델, 카메라, 테이블과 캔이 있는 world |
+| 패키지                                     | 역할                                                                                                        |
+| ------------------------------------------ | ----------------------------------------------------------------------------------------------------------- |
+| `virtual_master_device`                    | Rviz interactive marker로 만든 6-DoF 가상 master. 자세와 clutch 버튼 상태를 `master_device/state`로 publish |
+| `teleoperation`                            | master 노드(장치 상태 → `master_command`)와 slave 노드(명령 → 카메라 기준 좌표 변환 → `ee_target_pose`)     |
+| `franka_controller`                        | KDL로 IK를 풀어 원하는 관절값을 각 관절 position controller에 분배                                          |
+| `franka_gazebo`, `kinect`, `gazebo_launch` | Panda 모델, 카메라, 테이블과 캔이 있는 world                                                                |
 
 학생이 채우는 부분은 세 곳입니다. master 노드의 `MasterDevStateCallback`, slave 노드의 `MasterCommandCallback`, kinematics solver의 IK 부분입니다.
 

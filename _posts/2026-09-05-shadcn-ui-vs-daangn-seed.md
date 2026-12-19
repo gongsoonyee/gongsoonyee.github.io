@@ -1,6 +1,8 @@
 ---
 layout: post
 title: '[AI·도구] shadcn/ui vs 당근 SEED: "해줘"로 만든 밋밋한 화면을 예쁘게 바꾸는 디자인 세팅'
+
+description: "AI에게 \"대시보드 만들어줘\"라고만 하면 기능은 돌아가는데 화면은 어딘가 밋밋합니다. 회색 카드, 파란 버튼, 제각각인 여백과 글자 크기. 모델이 디자인을 못해서라기보다, 기준이 없으니 매번 평균값으로 그리기 때문입니다."
 categories: [ Design, AI ]
 tags: [ 프론트엔드, UI 디자인, AI 에이전트 ]
 image: assets/images/2026-09-05-shadcn-ui-vs-daangn-seed/shadcn-ui-superbig.png

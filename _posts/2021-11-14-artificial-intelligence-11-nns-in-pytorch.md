@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 11차_NNs in PyTorch"
+title: "[인공지능] 11차 NNs in PyTorch"
 date: 2021-11-14 16:00:00 +0900
 description: "인공지능 11차. PyTorch의 Tensor 생성과 연산(슬라이싱, sum·mean·max, view·squeeze, broadcasting), autograd와 in-place 연산 주의점, nn.Module과 optimizer로 Shallow NN을 학습하는 흐름을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+categories: [Study]
+tags: [대학교, 머신러닝, Python]
 math: true
 ---
 
@@ -31,15 +31,15 @@ math: true
 
 ## 3. Tensor 연산
 
-| 기능 | 내용 |
-|---|---|
-| 원소 접근 | NumPy와 같지만 결과가 항상 Tensor. Python 숫자가 필요하면 `item()` |
-| 슬라이싱 | `[start:end]`, start 포함·end 제외, 기본값 0과 길이. 음수 인덱스는 뒤에서부터(-1이 마지막) |
-| 모양·전치 | `X.shape`(차원 튜플), `X.T`(2차원 전치) |
-| `torch.sum` | `X.sum()`과 같음. `dim`으로 줄일 차원, `keepdim`으로 차원 유지 여부, `dtype`으로 연산 전 형변환 |
-| `torch.mean` | `dim`, `keepdim` |
-| `torch.max` | `dim`을 주면 (max, max_indices)를 반환. 인덱스만 필요하면 `torch.argmax` |
-| 이항 연산 | 덧셈 $$z_{ij} = x_{ij} + y_{ij}$$, 원소별 곱 $$z_{ij} = x_{ij} * y_{ij}$$, 행렬 곱, 내적 |
+| 기능         | 내용                                                                                            |
+| ------------ | ----------------------------------------------------------------------------------------------- |
+| 원소 접근    | NumPy와 같지만 결과가 항상 Tensor. Python 숫자가 필요하면 `item()`                              |
+| 슬라이싱     | `[start:end]`, start 포함·end 제외, 기본값 0과 길이. 음수 인덱스는 뒤에서부터(-1이 마지막)      |
+| 모양·전치    | `X.shape`(차원 튜플), `X.T`(2차원 전치)                                                         |
+| `torch.sum`  | `X.sum()`과 같음. `dim`으로 줄일 차원, `keepdim`으로 차원 유지 여부, `dtype`으로 연산 전 형변환 |
+| `torch.mean` | `dim`, `keepdim`                                                                                |
+| `torch.max`  | `dim`을 주면 (max, max_indices)를 반환. 인덱스만 필요하면 `torch.argmax`                        |
+| 이항 연산    | 덧셈 $$z_{ij} = x_{ij} + y_{ij}$$, 원소별 곱 $$z_{ij} = x_{ij} * y_{ij}$$, 행렬 곱, 내적        |
 
 ### 차원 다루기
 

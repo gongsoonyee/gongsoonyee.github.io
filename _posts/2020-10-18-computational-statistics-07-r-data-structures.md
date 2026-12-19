@@ -1,11 +1,11 @@
 ---
-cover: "[전산통계학] SAS · R"
+cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 7차_R 데이터구조"
+title: "[전산통계학] 7차 R 데이터구조"
 date: 2020-10-18 12:00:00 +0900
 description: "전산통계학 7차. R 벡터의 생성·접근·함수·연산과 재사용 규칙, 집합 연산과 필터링, 행렬의 생성과 행렬곱·전치·solve 같은 행렬 함수, Cars93 벡터와 음주·흡연 행렬 실습을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R ]
+categories: [Study]
+tags: [대학교, 데이터 분석, R]
 image: assets/images/2020-10-18-computational-statistics-07-r-data-structures/cars93-price-results.png
 math: true
 ---
@@ -42,17 +42,17 @@ v <- v[2:(length(v)-1)]  # 범위 추출로 앞/뒤 제거
 
 `x <- c(1,2,3,4,5)`일 때의 결과입니다.
 
-| 함수 | 결과 | 의미 |
-|---|---|---|
-| `sum(x)` | 15 | 합 |
-| `cumsum(x)` | 1 3 6 10 15 | 누적합 |
-| `length(x)` | 5 | 원소 개수 |
-| `max(x)` / `min(x)` | 5 / 1 | 최대 / 최소 |
-| `prod(x)` | 120 | 곱 |
-| `range(x)` | 1 5 | 범위 |
-| `rev(x)` | 5 4 3 2 1 | 역순 |
-| `unique(x)` | 1 2 3 4 5 | 중복 제거 |
-| `summary(x)` | Min, Median, Mean ... | 요약 통계량 |
+| 함수                | 결과                  | 의미        |
+| ------------------- | --------------------- | ----------- |
+| `sum(x)`            | 15                    | 합          |
+| `cumsum(x)`         | 1 3 6 10 15           | 누적합      |
+| `length(x)`         | 5                     | 원소 개수   |
+| `max(x)` / `min(x)` | 5 / 1                 | 최대 / 최소 |
+| `prod(x)`           | 120                   | 곱          |
+| `range(x)`          | 1 5                   | 범위        |
+| `rev(x)`            | 5 4 3 2 1             | 역순        |
+| `unique(x)`         | 1 2 3 4 5             | 중복 제거   |
+| `summary(x)`        | Min, Median, Mean ... | 요약 통계량 |
 
 > 자료에는 역순 함수가 `sev`로 적혀 있지만 R의 함수 이름은 `rev`입니다.
 
@@ -63,16 +63,16 @@ v <- v[2:(length(v)-1)]  # 범위 추출로 앞/뒤 제거
 
 ## 5. 집합 연산과 비교
 
-| 함수 | 뜻 |
-|---|---|
-| `union(x,y)` | 합집합 |
-| `intersect(x,y)` | 교집합 |
-| `setdiff(x,y)` | 차집합 |
-| `identical(x,y)` | 두 벡터가 같은지 |
-| `e %in% v` | 원소가 벡터에 있는지 |
-| `v1 == v2` | 원소별 비교 |
-| `all(...)` | 모두 만족하면 TRUE |
-| `any(...)` | 하나라도 만족하면 TRUE |
+| 함수             | 뜻                     |
+| ---------------- | ---------------------- |
+| `union(x,y)`     | 합집합                 |
+| `intersect(x,y)` | 교집합                 |
+| `setdiff(x,y)`   | 차집합                 |
+| `identical(x,y)` | 두 벡터가 같은지       |
+| `e %in% v`       | 원소가 벡터에 있는지   |
+| `v1 == v2`       | 원소별 비교            |
+| `all(...)`       | 모두 만족하면 TRUE     |
+| `any(...)`       | 하나라도 만족하면 TRUE |
 
 ## 6. 벡터의 필터링
 
@@ -101,15 +101,15 @@ m <- cbind(m, c(0,0,0))   # 열 추가
 
 벡터의 길이는 nrow × ncol입니다. 한쪽만 지정하면 나머지는 자동으로 계산됩니다. 행이나 열을 지우려면 index 범위로 추출해 다시 저장합니다.
 
-| 함수 | 의미 |
-|---|---|
-| `M + x`, `M1 + M2` | 원소별 연산 |
-| `M1 %*% M2` | 행렬곱 |
-| `t(M)` | 전치 |
-| `solve(M1, M2)` | $$M_1X=M_2$$의 해 $$X$$ |
-| `row(M)`, `col(M)` | 원소별 행 / 열 index 행렬 |
-| `nrow`, `ncol` | 행 / 열 수 |
-| `rowSums`, `colSums` | 행 / 열 합 |
+| 함수                 | 의미                      |
+| -------------------- | ------------------------- |
+| `M + x`, `M1 + M2`   | 원소별 연산               |
+| `M1 %*% M2`          | 행렬곱                    |
+| `t(M)`               | 전치                      |
+| `solve(M1, M2)`      | $$M_1X=M_2$$의 해 $$X$$   |
+| `row(M)`, `col(M)`   | 원소별 행 / 열 index 행렬 |
+| `nrow`, `ncol`       | 행 / 열 수                |
+| `rowSums`, `colSums` | 행 / 열 합                |
 
 ## 8. 실습
 
@@ -142,11 +142,11 @@ rownames(m2) <- c("smoke","non-smoke","sum")
 colnames(m2) <- c("drink","non-drink","sum")
 ```
 
-|  | drink | non-drink | sum |
-|---|---|---|---|
-| smoke | 25 | 17 | 42 |
-| non-smoke | 15 | 23 | 38 |
-| sum | 40 | 40 | 80 |
+|           | drink | non-drink | sum |
+| --------- | ----- | --------- | --- |
+| smoke     | 25    | 17        | 42  |
+| non-smoke | 15    | 23        | 38  |
+| sum       | 40    | 40        | 80  |
 
 ![합계 행·열을 붙인 음주·흡연 행렬 R 출력]({{ '/assets/images/2020-10-18-computational-statistics-07-r-data-structures/smoke-drink-matrix-sum.png' | relative_url }})
 

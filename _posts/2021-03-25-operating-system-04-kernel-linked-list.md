@@ -1,11 +1,11 @@
 ---
 cover: "[운영체제론] 운영체제"
 layout: post
-title: "[운영체제론] 4차_커널 연결 리스트"
+title: "[운영체제론] 4차 커널 연결 리스트"
 date: 2021-03-25 14:00:00 +0900
 description: "운영체제론 4차. 연결 리스트의 종류와 장단점, 사용자 구조체 안에 list_head를 넣는 리눅스 커널의 이중 원형 연결 리스트와 list.h 매크로, kmalloc/kfree를 정리하고, 생일 목록을 커널 리스트로 출력하는 모듈 과제4를 소개했습니다."
-categories: [ Study ]
-tags: [ 대학교, 운영체제, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 운영체제, 리눅스, C]
 image: assets/images/2021-03-25-operating-system-04-kernel-linked-list/bdlist-dmesg.png
 math: true
 ---
@@ -21,10 +21,10 @@ math: true
 - 장점: 동적 자료구조, 생성·삭제가 쉬움, 메모리 낭비가 적음, 다른 자료구조 구현에 활용
 - 단점: 포인터용 추가 메모리, 탐색 $$O(n)$$
 
-| 종류 | 구조 |
-|---|---|
-| 단순 연결 리스트 | next만 가짐 |
-| 이중 연결 리스트 | prev/next |
+| 종류                  | 구조                                       |
+| --------------------- | ------------------------------------------ |
+| 단순 연결 리스트      | next만 가짐                                |
+| 이중 연결 리스트      | prev/next                                  |
 | 이중 원형 연결 리스트 | 이중 연결 + 처음과 마지막 노드가 서로 연결 |
 
 ## 2. 커널의 리스트 구현
@@ -41,15 +41,15 @@ struct list_head {
 
 ## 3. list.h 주요 함수와 매크로
 
-| 이름 | 역할 |
-|---|---|
-| `LIST_HEAD(ptr)` | `ptr`이라는 list_head 정의 및 초기화 |
-| `list_add(new, head)` | 맨 앞에 추가 |
-| `list_add_tail(new, head)` | 맨 뒤에 추가 |
-| `list_del(entry)` | entry 삭제 |
-| `list_empty(head)` | 비어 있으면 참 |
-| `list_for_each_entry(pos, head, member)` | 순회하며 각 노드를 포함한 구조체 포인터를 얻음 |
-| `list_for_each_safe(pos, n, head)` | 다음 노드를 임시 변수에 저장해 두어 순회 중 삭제해도 안전 |
+| 이름                                     | 역할                                                      |
+| ---------------------------------------- | --------------------------------------------------------- |
+| `LIST_HEAD(ptr)`                         | `ptr`이라는 list_head 정의 및 초기화                      |
+| `list_add(new, head)`                    | 맨 앞에 추가                                              |
+| `list_add_tail(new, head)`               | 맨 뒤에 추가                                              |
+| `list_del(entry)`                        | entry 삭제                                                |
+| `list_empty(head)`                       | 비어 있으면 참                                            |
+| `list_for_each_entry(pos, head, member)` | 순회하며 각 노드를 포함한 구조체 포인터를 얻음            |
+| `list_for_each_safe(pos, n, head)`       | 다음 노드를 임시 변수에 저장해 두어 순회 중 삭제해도 안전 |
 
 ## 4. 데이터 생성·삽입·출력·삭제
 

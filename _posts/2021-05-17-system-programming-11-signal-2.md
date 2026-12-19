@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 11차_Signal (2)"
+title: "[시스템프로그래밍] 11차 Signal (2)"
 date: 2021-05-17 13:00:00 +0900
 description: "시스템프로그래밍 11차. sigaction의 oldact로 동작을 바꿨다 되돌리는 법, 정리 작업을 하는 핸들러, sigsetjmp/siglongjmp로 특정 지점에 되돌아가는 법, sigprocmask로 signal을 블록하고 sigpending으로 확인하는 법을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 5월 17일
@@ -50,11 +50,11 @@ sigaction(SIGINT, &oldact, NULL); // 이전 동작 복원
 int sigprocmask(int how, const sigset_t *set, sigset_t *oldset);
 ```
 
-| how | 동작 |
-|---|---|
+| how           | 동작                          |
+| ------------- | ----------------------------- |
 | `SIG_SETMASK` | 현재 블록 집합을 set으로 교체 |
-| `SIG_BLOCK` | set을 추가 |
-| `SIG_UNBLOCK` | set을 제거 |
+| `SIG_BLOCK`   | set을 추가                    |
+| `SIG_UNBLOCK` | set을 제거                    |
 
 oldset에는 기존 블록 집합이 돌아옵니다. 예제에서는 `SIGINT`를 블록한 채 첫 번째 `sleep`을 하는데, 그동안 누른 Ctrl+C는 보류되었다가 블록을 풀 때 처리됩니다. 두 번째 `sleep` 중의 `SIGINT`는 바로 처리됩니다.
 

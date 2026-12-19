@@ -1,11 +1,11 @@
 ---
 cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
-title: "[컴퓨터 구조] 12차_Instruction Sets Characteristics and Functions"
+title: "[컴퓨터 구조] 12차 Instruction Sets Characteristics and Functions"
 date: 2021-04-27 19:00:00 +0900
 description: "컴퓨터 구조 12차. 기계 명령어의 구성 요소와 주소 개수에 따른 명령어 형식, 피연산자 데이터 타입(수·문자·논리 데이터), 데이터 전송·산술·논리·변환·I/O·시스템 제어·제어 이동 연산, 그리고 x86과 ARM의 데이터 타입과 연산 종류를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 컴퓨터 구조 ]
+categories: [Study]
+tags: [대학교, 컴퓨터 구조]
 ---
 
 2021년 4월 27일
@@ -18,11 +18,11 @@ tags: [ 대학교, 컴퓨터 구조 ]
 
 ### 1.1 명령어의 구성 요소
 
-| 요소 | 의미 |
-|---|---|
-| Operation code (opcode) | 수행할 연산(ADD, I/O 등)을 이진 코드로 지정 |
-| Source operand reference | 연산의 입력이 되는 피연산자(하나 이상) |
-| Result operand reference | 연산 결과를 저장할 위치 |
+| 요소                       | 의미                                            |
+| -------------------------- | ----------------------------------------------- |
+| Operation code (opcode)    | 수행할 연산(ADD, I/O 등)을 이진 코드로 지정     |
+| Source operand reference   | 연산의 입력이 되는 피연산자(하나 이상)          |
+| Result operand reference   | 연산 결과를 저장할 위치                         |
 | Next instruction reference | 이 명령어 실행 후 다음 명령어를 어디서 가져올지 |
 
 대부분 다음 명령어는 현재 명령어 바로 뒤에 있으므로 명시적으로 지정하지 않습니다. 분기처럼 명시가 필요할 때만 메모리(실주소 또는 가상주소)를 지정합니다.
@@ -40,12 +40,12 @@ tags: [ 대학교, 컴퓨터 구조 ]
 
 이진 표현은 사람이 다루기 어려우므로 **니모닉(mnemonic)**이라는 약어로 opcode를 나타냅니다.
 
-| 니모닉 | 의미 |
-|---|---|
-| ADD / SUB | 덧셈 / 뺄셈 |
-| MUL / DIV | 곱셈 / 나눗셈 |
-| LOAD | 메모리에서 데이터 읽기 |
-| STOR | 메모리에 데이터 저장 |
+| 니모닉    | 의미                   |
+| --------- | ---------------------- |
+| ADD / SUB | 덧셈 / 뺄셈            |
+| MUL / DIV | 곱셈 / 나눗셈          |
+| LOAD      | 메모리에서 데이터 읽기 |
+| STOR      | 메모리에 데이터 저장   |
 
 피연산자도 기호로 씁니다. 예를 들어 `ADD R, Y`는 메모리 위치 Y의 **내용**을 레지스터 R의 내용에 더한다는 뜻입니다(주소가 아니라 내용에 대해 연산). 기호 opcode마다 고정된 이진 표현이 있으므로, `X = 513`, `Y = 514`처럼 기호를 정의해 두면 간단한 프로그램이 이를 이진 기계어로 바꿀 수 있습니다.
 
@@ -64,12 +64,12 @@ tags: [ 대학교, 컴퓨터 구조 ]
 
 교재는 `Y = (A - B) / [C + (D * E)]`를 계산하는 예로 형식별 명령어 수를 비교합니다.
 
-| 주소 수 | 해석 | 예제의 명령어 수 |
-|---|---|---|
-| 3-address | 소스 2개 + 목적지 1개를 모두 명시. 임시 위치 T 사용 | 4개 |
-| 2-address | 한 주소가 피연산자 겸 결과(`SUB Y, B` → Y ← Y − B). 값 보존을 위해 MOVE 필요 | 6개 |
-| 1-address | 두 번째 주소는 암시적인 **누산기(AC)** | 8개 |
-| 0-address | **스택**의 top 두 원소를 암시적으로 참조 | - |
+| 주소 수   | 해석                                                                         | 예제의 명령어 수 |
+| --------- | ---------------------------------------------------------------------------- | ---------------- |
+| 3-address | 소스 2개 + 목적지 1개를 모두 명시. 임시 위치 T 사용                          | 4개              |
+| 2-address | 한 주소가 피연산자 겸 결과(`SUB Y, B` → Y ← Y − B). 값 보존을 위해 MOVE 필요 | 6개              |
+| 1-address | 두 번째 주소는 암시적인 **누산기(AC)**                                       | 8개              |
+| 0-address | **스택**의 top 두 원소를 암시적으로 참조                                     | -                |
 
 설계 trade-off는 다음과 같습니다.
 
@@ -128,13 +128,13 @@ n비트 단위를 0 또는 1 값을 갖는 n개의 1비트 항목으로 보는 �
 
 **SIMD 데이터 타입**은 멀티미디어 성능을 위한 확장(MMX, SSE)으로 도입되었습니다. 여러 피연산자를 하나의 메모리 항목에 묶어(packed) 병렬로 처리하는 것이 핵심입니다.
 
-| 타입 | 구성 |
-|---|---|
-| Packed byte (integer) | 바이트들을 64비트 quadword 또는 128비트 double quadword에 패킹 |
-| Packed word (integer) | 16비트 word들을 64/128비트에 패킹 |
-| Packed doubleword (integer) | 32비트 doubleword들을 64/128비트에 패킹 |
-| Packed quadword (integer) | 64비트 quadword 2개를 128비트에 패킹 |
-| Packed single/double-precision FP | 32비트 FP 4개 또는 64비트 FP 2개를 128비트에 패킹 |
+| 타입                              | 구성                                                           |
+| --------------------------------- | -------------------------------------------------------------- |
+| Packed byte (integer)             | 바이트들을 64비트 quadword 또는 128비트 double quadword에 패킹 |
+| Packed word (integer)             | 16비트 word들을 64/128비트에 패킹                              |
+| Packed doubleword (integer)       | 32비트 doubleword들을 64/128비트에 패킹                        |
+| Packed quadword (integer)         | 64비트 quadword 2개를 128비트에 패킹                           |
+| Packed single/double-precision FP | 32비트 FP 4개 또는 64비트 FP 2개를 128비트에 패킹              |
 
 ### 2.5 ARM 데이터 타입
 
@@ -150,14 +150,14 @@ n비트 단위를 0 또는 1 값을 갖는 n개의 1비트 항목으로 보는 �
 
 opcode 수는 기계마다 크게 다르지만 연산의 일반적인 유형은 비슷합니다. 교재(Table 12.3)는 다음 일곱 가지로 분류합니다.
 
-| 유형 | 내용 |
-|---|---|
-| Data transfer | 위치 사이 데이터 이동 |
-| Arithmetic | 사칙연산 등 |
-| Logical | 비트 단위 Boolean 연산, shift/rotate |
-| Conversion | 데이터 형식 변환 |
-| I/O | 입출력 |
-| System control | 특권 상태에서만 실행 가능한 명령 |
+| 유형                | 내용                                      |
+| ------------------- | ----------------------------------------- |
+| Data transfer       | 위치 사이 데이터 이동                     |
+| Arithmetic          | 사칙연산 등                               |
+| Logical             | 비트 단위 Boolean 연산, shift/rotate      |
+| Conversion          | 데이터 형식 변환                          |
+| I/O                 | 입출력                                    |
+| System control      | 특권 상태에서만 실행 가능한 명령          |
 | Transfer of control | 실행 순서 변경(분기, skip, 프로시저 호출) |
 
 ### 3.1 Data Transfer
@@ -179,11 +179,11 @@ opcode 수는 기계마다 크게 다르지만 연산의 일반적인 유형은 
 
 shift와 rotate도 제공됩니다.
 
-| 연산 | 동작 | 용도 |
-|---|---|---|
-| Logical shift | 비트를 좌/우로 이동, 밀려난 비트는 버리고 반대쪽에 0 삽입 | 워드 안의 필드 분리 |
-| Arithmetic shift | 데이터를 부호 있는 정수로 보고 부호 비트는 유지. 오른쪽 shift는 부호 비트를 복제 | 우측 shift = 2로 나누기(홀수는 절삭), 좌측 shift = overflow 없으면 2 곱하기 |
-| Rotate (cyclic shift) | 밀려난 비트를 반대쪽에 다시 넣어 모든 비트 보존 | 각 비트를 차례로 최상위에 가져와 부호로 검사 |
+| 연산                  | 동작                                                                             | 용도                                                                        |
+| --------------------- | -------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| Logical shift         | 비트를 좌/우로 이동, 밀려난 비트는 버리고 반대쪽에 0 삽입                        | 워드 안의 필드 분리                                                         |
+| Arithmetic shift      | 데이터를 부호 있는 정수로 보고 부호 비트는 유지. 오른쪽 shift는 부호 비트를 복제 | 우측 shift = 2로 나누기(홀수는 절삭), 좌측 shift = overflow 없으면 2 곱하기 |
+| Rotate (cyclic shift) | 밀려난 비트를 반대쪽에 다시 넣어 모든 비트 보존                                  | 각 비트를 차례로 최상위에 가져와 부호로 검사                                |
 
 logical shift의 예로, 16비트 워드에 문자 2개가 들어 있을 때 하나씩 I/O 장치로 보내는 방법이 있습니다.
 
@@ -275,15 +275,15 @@ SUB  ESP, space_for_locals
 
 ## 5. ARM 연산 종류
 
-| 범주 | 특징 |
-|---|---|
-| Load/store | **load/store만 메모리에 접근**하고 산술·논리는 레지스터와 즉치값으로만 수행(RISC의 특징) |
-| Branch | 앞뒤 32MB까지 조건 분기. PC가 범용 레지스터(R15)라 R15에 쓰는 것으로도 분기. **BL(Branch with Link)**은 리턴 주소를 LR(R14)에 저장 |
-| Data processing | AND/OR/XOR, add/subtract, test/compare |
-| Multiply | word/halfword 피연산자, 예: 32비트 × 32비트 → 64비트 결과 |
-| Parallel add/sub | 피연산자 일부를 병렬 연산(예: ADD16은 상·하위 halfword를 각각 덧셈). MMX와 비슷한 용도 |
-| Extend | 바이트→halfword/word, halfword→word로 부호/0 확장 |
-| Status register access | 상태 레지스터 일부 읽기/쓰기 |
+| 범주                   | 특징                                                                                                                               |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Load/store             | **load/store만 메모리에 접근**하고 산술·논리는 레지스터와 즉치값으로만 수행(RISC의 특징)                                           |
+| Branch                 | 앞뒤 32MB까지 조건 분기. PC가 범용 레지스터(R15)라 R15에 쓰는 것으로도 분기. **BL(Branch with Link)**은 리턴 주소를 LR(R14)에 저장 |
+| Data processing        | AND/OR/XOR, add/subtract, test/compare                                                                                             |
+| Multiply               | word/halfword 피연산자, 예: 32비트 × 32비트 → 64비트 결과                                                                          |
+| Parallel add/sub       | 피연산자 일부를 병렬 연산(예: ADD16은 상·하위 halfword를 각각 덧셈). MMX와 비슷한 용도                                             |
+| Extend                 | 바이트→halfword/word, halfword→word로 부호/0 확장                                                                                  |
+| Status register access | 상태 레지스터 일부 읽기/쓰기                                                                                                       |
 
 ARM은 프로그램 상태 레지스터에 **N, Z, C, V**(Negative, Zero, Carry, Overflow) 네 플래그를 두며 x86의 S, Z, C, V와 의미가 거의 같습니다. ARM condition code 사용의 특이한 점은 두 가지입니다.
 

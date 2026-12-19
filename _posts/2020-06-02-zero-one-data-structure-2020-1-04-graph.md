@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 자료구조 2020-1] 4주차_그래프"
+title: "[0&1 자료구조 2020-1] 4주차 그래프"
 date: 2020-06-02 20:00:00 +0900
 description: "0&1 자료구조 2020-1 4주차. 그래프 용어, 인접 행렬과 인접 리스트, DFS와 BFS, 상태를 정점으로 보는 BFS를 정리하고 그래프 탐색 문제 18개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C++ ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C++]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
@@ -23,9 +23,9 @@ image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 
 ## 그래프 구현
 
-| 방법 | 공간 | 설명 |
-|---|---|---|
-| 인접 행렬 | O(V²) | `adj[i][j] = 1`이면 i와 j가 연결 |
+| 방법        | 공간     | 설명                             |
+| ----------- | -------- | -------------------------------- |
+| 인접 행렬   | O(V²)    | `adj[i][j] = 1`이면 i와 j가 연결 |
 | 인접 리스트 | O(V + E) | 정점마다 연결된 정점 목록을 저장 |
 
 정점은 많고 간선이 적은 그래프에서는 인접 리스트가 훨씬 가볍습니다.
@@ -59,26 +59,26 @@ BFS는 시작점에서 거리가 1씩 늘어날 때마다 갈 수 있는 모든 
 
 문제는 백준 그룹 [2020 0&1 자료구조](https://acmicpc.net/group/7628)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 1260 | [DFS와 BFS](https://www.acmicpc.net/problem/1260) |
-| 11724 | [연결 요소의 개수](https://www.acmicpc.net/problem/11724) |
-| 18243 | [Small World Network](https://www.acmicpc.net/problem/18243) |
-| 5014 | [스타트링크](https://www.acmicpc.net/problem/5014) |
-| 17220 | [마약수사대](https://www.acmicpc.net/problem/17220) |
-| 14267 | [회사 문화 1](https://www.acmicpc.net/problem/14267) |
-| 16928 | [뱀과 사다리 게임](https://www.acmicpc.net/problem/16928) |
-| 10026 | [적록색약](https://www.acmicpc.net/problem/10026) |
-| 2589 | [보물섬](https://www.acmicpc.net/problem/2589) |
-| 14226 | [이모티콘](https://www.acmicpc.net/problem/14226) |
-| 9019 | [DSLR](https://www.acmicpc.net/problem/9019) |
-| 17141 | [연구소 2](https://www.acmicpc.net/problem/17141) |
-| 3055 | [탈출](https://www.acmicpc.net/problem/3055) |
+| 번호  | 문제                                                          |
+| ----- | ------------------------------------------------------------- |
+| 1260  | [DFS와 BFS](https://www.acmicpc.net/problem/1260)             |
+| 11724 | [연결 요소의 개수](https://www.acmicpc.net/problem/11724)     |
+| 18243 | [Small World Network](https://www.acmicpc.net/problem/18243)  |
+| 5014  | [스타트링크](https://www.acmicpc.net/problem/5014)            |
+| 17220 | [마약수사대](https://www.acmicpc.net/problem/17220)           |
+| 14267 | [회사 문화 1](https://www.acmicpc.net/problem/14267)          |
+| 16928 | [뱀과 사다리 게임](https://www.acmicpc.net/problem/16928)     |
+| 10026 | [적록색약](https://www.acmicpc.net/problem/10026)             |
+| 2589  | [보물섬](https://www.acmicpc.net/problem/2589)                |
+| 14226 | [이모티콘](https://www.acmicpc.net/problem/14226)             |
+| 9019  | [DSLR](https://www.acmicpc.net/problem/9019)                  |
+| 17141 | [연구소 2](https://www.acmicpc.net/problem/17141)             |
+| 3055  | [탈출](https://www.acmicpc.net/problem/3055)                  |
 | 16946 | [벽 부수고 이동하기 4](https://www.acmicpc.net/problem/16946) |
-| 1039 | [교환](https://www.acmicpc.net/problem/1039) |
-| 11967 | [불켜기](https://www.acmicpc.net/problem/11967) |
-| 1939 | [중량제한](https://www.acmicpc.net/problem/1939) |
-| 9328 | [열쇠](https://www.acmicpc.net/problem/9328) |
+| 1039  | [교환](https://www.acmicpc.net/problem/1039)                  |
+| 11967 | [불켜기](https://www.acmicpc.net/problem/11967)               |
+| 1939  | [중량제한](https://www.acmicpc.net/problem/1939)              |
+| 9328  | [열쇠](https://www.acmicpc.net/problem/9328)                  |
 
 ## 풀이 포인트
 

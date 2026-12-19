@@ -1,11 +1,11 @@
 ---
 cover: "[데이터베이스] 데이터베이스"
 layout: post
-title: "[데이터베이스] 4차_중급 SQL"
+title: "[데이터베이스] 4차 중급 SQL"
 date: 2020-09-22 12:00:00 +0900
 description: "데이터베이스 4차. 내부 조인과 외부 조인, 조인 조건과 조인 종류의 구분, 뷰와 실체화 뷰, 뷰 갱신의 한계, 트랜잭션의 ACID 성질, 무결성 제약조건과 참조 무결성, 날짜·시간 타입, grant·revoke와 역할을 정리하고 Oracle 계정 실습과 조인·서브쿼리 퀴즈를 함께 적었습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터베이스 ]
+categories: [Study]
+tags: [대학교, 데이터베이스]
 image: assets/images/2020-09-22-database-04-intermediate-sql/quiz3-q2-natural-join.png
 ---
 
@@ -23,11 +23,11 @@ image: assets/images/2020-09-22-database-04-intermediate-sql/quiz3-q2-natural-jo
 
 **외부 조인**은 짝이 없어 빠지는 튜플을 null로 채워 보존합니다.
 
-| 조인 | 보존하는 쪽 |
-|---|---|
-| `course natural left outer join prereq` | 왼쪽(course): CS-315가 prereq_id = null로 남음 |
+| 조인                                     | 보존하는 쪽                                     |
+| ---------------------------------------- | ----------------------------------------------- |
+| `course natural left outer join prereq`  | 왼쪽(course): CS-315가 prereq_id = null로 남음  |
 | `course natural right outer join prereq` | 오른쪽(prereq): CS-347이 title 등 = null로 남음 |
-| `course natural full outer join prereq` | 양쪽 모두 |
+| `course natural full outer join prereq`  | 양쪽 모두                                       |
 
 ### 조인 조건과 조인 종류
 
@@ -75,12 +75,12 @@ faculty 뷰에 삽입하면 instructor에 `('30765', 'Green', 'Music', null)`이
 
 트랜잭션은 데이터베이스에서 일의 단위이고, 네 가지 성질(ACID)을 가집니다.
 
-| 성질 | 뜻 |
-|---|---|
-| 원자성(Atomicity) | 전부 수행되거나 전혀 수행되지 않음. `commit work` / `rollback work` |
-| 일관성(Consistency) | 수행 후에도 데이터베이스의 일관성이 유지됨 |
-| 고립성(Isolation) | 동시에 수행되어도 서로의 존재를 모르는 것처럼 동작 |
-| 지속성(Durability) | 성공한 변경은 영구히 반영됨 |
+| 성질                | 뜻                                                                  |
+| ------------------- | ------------------------------------------------------------------- |
+| 원자성(Atomicity)   | 전부 수행되거나 전혀 수행되지 않음. `commit work` / `rollback work` |
+| 일관성(Consistency) | 수행 후에도 데이터베이스의 일관성이 유지됨                          |
+| 고립성(Isolation)   | 동시에 수행되어도 서로의 존재를 모르는 것처럼 동작                  |
+| 지속성(Durability)  | 성공한 변경은 영구히 반영됨                                         |
 
 ## 4. 무결성 제약조건
 
@@ -112,12 +112,12 @@ foreign key (dept_name) references department
 
 ## 5. 날짜와 시간 타입
 
-| 타입 | 예 |
-|---|---|
-| `date` | `date '2005-7-27'` |
-| `time` | `time '09:00:30.75'` |
+| 타입        | 예                                  |
+| ----------- | ----------------------------------- |
+| `date`      | `date '2005-7-27'`                  |
+| `time`      | `time '09:00:30.75'`                |
 | `timestamp` | `timestamp '2005-7-27 09:00:30.75'` |
-| `interval` | `interval '1' day` |
+| `interval`  | `interval '1' day`                  |
 
 날짜·시간 값에 interval을 더하거나 빼서 계산할 수 있습니다.
 
@@ -167,7 +167,7 @@ DBA 계정에서 일반 사용자 계정을 만들고 권한을 주는 실습입
 3. 부여된 권한과 사용자 계정 목록 확인
 4. 새 계정으로 접속을 전환한 뒤 현재 사용자 확인
 
-6절의 `grant` 문을 실제로 써 보는 실습입니다. SQL*Plus에서 실행한 명령은 다음과 같습니다(아이디와 비밀번호는 가렸습니다).
+6절의 `grant` 문을 실제로 써 보는 실습입니다. SQL\*Plus에서 실행한 명령은 다음과 같습니다(아이디와 비밀번호는 가렸습니다).
 
 ```sql
 SHOW USER;                                    -- USER is "SYS"
@@ -187,22 +187,22 @@ SHOW USER;                                    -- USER is "<이니셜>"
 
 3차 실습의 사무용 기기 스키마(PRODUCT, PC, LAPTOP, PRINTER)로 푼 12문제입니다. 문제와 힌트를 정리하고, 몇 문제는 실행 결과를 함께 붙였습니다.
 
-| # | 문제 | 힌트 |
-|---|---|---|
-| 1 | HD 1GB 이상 Laptop의 속도와 제조업체 | 카티션 곱/조인, 조건 2개 |
-| 2 | 유형이 PC이고 속도 > 170인 제조업체와 모델 번호, 모델 번호 내림차순 | natural join, order by |
-| 3 | 제조업체 'D'이고 모델 번호 < 2003인 Laptop의 모델 번호, 화면, 가격 | natural join |
-| 4 | 속도 ≥ 140인 PC와 Laptop의 제조업체와 모델 번호 | natural join + union |
-| 5 | 유형 laptop, 속도 > 130인 제조업체 수와 최대 속도 | count, max |
-| 6 | PC 1005와 Printer 3003의 가격 합계 | union, sum |
-| 7 | PC 제조업체별 평균 속도와 최저 가격 | group by, avg, min |
-| 8 | RAM ≤ 16, 속도 > 120인 Laptop의 RAM, 속도, 제조업체 수 | group by, count |
-| 9 | 속도 160 이상 PC의 제조업체 | 다중 행 서브쿼리, in |
-| 10 | Printer와 PC를 모두 만드는 제조업체 (중복 없이) | in 또는 exists, distinct |
-| 11 | 화면 ≥ 11이고 어떤 PC보다 빠른 Laptop의 모델 번호와 가격 | any |
-| 12 | 어떤 Laptop보다 RAM이 크고 CD가 '8x'인 PC의 모델 번호, HD, 평균 가격 (평균 가격 > 2000달러만) | any, having |
+| #   | 문제                                                                                          | 힌트                     |
+| --- | --------------------------------------------------------------------------------------------- | ------------------------ |
+| 1   | HD 1GB 이상 Laptop의 속도와 제조업체                                                          | 카티션 곱/조인, 조건 2개 |
+| 2   | 유형이 PC이고 속도 > 170인 제조업체와 모델 번호, 모델 번호 내림차순                           | natural join, order by   |
+| 3   | 제조업체 'D'이고 모델 번호 < 2003인 Laptop의 모델 번호, 화면, 가격                            | natural join             |
+| 4   | 속도 ≥ 140인 PC와 Laptop의 제조업체와 모델 번호                                               | natural join + union     |
+| 5   | 유형 laptop, 속도 > 130인 제조업체 수와 최대 속도                                             | count, max               |
+| 6   | PC 1005와 Printer 3003의 가격 합계                                                            | union, sum               |
+| 7   | PC 제조업체별 평균 속도와 최저 가격                                                           | group by, avg, min       |
+| 8   | RAM ≤ 16, 속도 > 120인 Laptop의 RAM, 속도, 제조업체 수                                        | group by, count          |
+| 9   | 속도 160 이상 PC의 제조업체                                                                   | 다중 행 서브쿼리, in     |
+| 10  | Printer와 PC를 모두 만드는 제조업체 (중복 없이)                                               | in 또는 exists, distinct |
+| 11  | 화면 ≥ 11이고 어떤 PC보다 빠른 Laptop의 모델 번호와 가격                                      | any                      |
+| 12  | 어떤 Laptop보다 RAM이 크고 CD가 '8x'인 PC의 모델 번호, HD, 평균 가격 (평균 가격 > 2000달러만) | any, having              |
 
-그중 2번(natural join), 10번(IN 서브쿼리), 12번(ANY·HAVING)을 SQL*Plus에서 실행한 결과입니다.
+그중 2번(natural join), 10번(IN 서브쿼리), 12번(ANY·HAVING)을 SQL\*Plus에서 실행한 결과입니다.
 
 ![2번: natural join과 order by로 속도 170 초과 PC의 제조업체와 모델 번호 조회]({{ '/assets/images/2020-09-22-database-04-intermediate-sql/quiz3-q2-natural-join.png' | relative_url }})
 

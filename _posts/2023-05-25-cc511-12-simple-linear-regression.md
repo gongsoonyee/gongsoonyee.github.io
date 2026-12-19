@@ -1,11 +1,11 @@
 ---
 cover: "확률 및 통계학"
 layout: post
-title: "[CC511 확률 및 통계학] 12차_단순선형회귀와 회귀 진단"
+title: "[CC511 확률 및 통계학] 12차 단순선형회귀와 회귀 진단"
 date: 2023-05-25 12:00:00 +0900
 description: "CC511 12차. 최소제곱 회귀, 분산분석표, 잔차도와 Q-Q plot을 이용한 회귀 진단, 역수·로그 변수변환을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학원, 확률·통계, 데이터 분석, Python ]
+categories: [Study]
+tags: [대학원, 확률·통계, 데이터 분석, Python]
 image: assets/images/2023-05-25-cc511-12-simple-linear-regression/truck-regression-residuals.png
 math: true
 ---
@@ -20,11 +20,11 @@ math: true
 
 $$\hat\beta_1 = \frac{n\sum x_iy_i - \sum x_i\sum y_i}{n\sum x_i^2 - (\sum x_i)^2} = \frac{12\cdot46734 - 845\cdot659}{12\cdot60741 - 845^2} = 0.2659, \qquad \hat\beta_0 = 36.1929$$
 
-| Source | df | SS | MS | F | p-value |
-|---|---|---|---|---|---|
-| Regression | 1 | 87.59 | 87.59 | 1.245 | 0.2905 |
-| Error | 10 | 703.33 | 70.33 | | |
-| Total | 11 | 790.92 | | | |
+| Source     | df  | SS     | MS    | F     | p-value |
+| ---------- | --- | ------ | ----- | ----- | ------- |
+| Regression | 1   | 87.59  | 87.59 | 1.245 | 0.2905  |
+| Error      | 10  | 703.33 | 70.33 |       |         |
+| Total      | 11  | 790.92 |       |       |         |
 
 p-value가 0.29라 기울기가 0이라는 귀무가설을 기각할 수 없고, $$R^2 = 0.111$$로 기온이 하역 시간 변동의 11%만 설명합니다. 기울기 t-검정의 통계량은 1.116이고 $$t^2 = 1.245 = F$$로, 단순선형회귀에서는 기울기 t-검정과 분산분석 F-검정이 같은 검정임을 확인했습니다.
 
@@ -57,4 +57,3 @@ $$\ln y = 2.5181 + 2.1979\ln x \quad\Longrightarrow\quad y = e^{2.5181}x^{2.1979
 ## 4. 정리
 
 학부 확률론에서 배운 t, 카이제곱, F 분포가 후반부에서는 검정통계량의 분포로 다시 등장했습니다. 회귀분석에서 분산분석표·t-검정·잔차 분석이 한 문제 안에서 이어지는 것이 이 과목 전체의 정리처럼 느껴졌습니다.
-

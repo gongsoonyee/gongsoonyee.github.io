@@ -1,11 +1,11 @@
 ---
 cover: "[멀티미디어정보처리] 영상 처리"
 layout: post
-title: "[멀티미디어정보처리] 8-2차_Image Classification"
+title: "[멀티미디어정보처리] 8-2차 Image Classification"
 date: 2021-05-11 11:00:00 +0900
 description: "멀티미디어정보처리 8-2차. CNN 구조를 복습하고 LeNet으로 MNIST를 분류하는 과정과 3×3 convolution만 쌓는 VGGNet의 특징을 정리한 뒤, VGG 구현 과제와 Shape·Natural 데이터로 LeNet 구조를 바꿔 보는 실습을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 컴퓨터 비전, Python ]
+categories: [Study]
+tags: [대학교, 컴퓨터 비전, Python]
 ---
 
 2021년 5월 11일
@@ -16,13 +16,13 @@ tags: [ 대학교, 컴퓨터 비전, Python ]
 
 CNN은 **Feature learning**(Convolution + ReLU + Pooling)과 **Classification**(Fully connected)으로 이루어집니다.
 
-| 모델 | 연도 | 특징 |
-|---|---|---|
-| LeNet | 1998 | 필기체 인식, 입력 32×32 |
-| AlexNet | 2012 | 입력 224×224, 가중치 6천만 개, ReLU 사용 |
-| VGG | 2014 | 3×3 convolution만 사용 |
-| GoogLeNet | 2014 | 2014 ImageNet 대회 우승 |
-| ResNet | 2015 | |
+| 모델      | 연도 | 특징                                     |
+| --------- | ---- | ---------------------------------------- |
+| LeNet     | 1998 | 필기체 인식, 입력 32×32                  |
+| AlexNet   | 2012 | 입력 224×224, 가중치 6천만 개, ReLU 사용 |
+| VGG       | 2014 | 3×3 convolution만 사용                   |
+| GoogLeNet | 2014 | 2014 ImageNet 대회 우승                  |
+| ResNet    | 2015 |                                          |
 
 숫자 인식 예처럼 5×5×4, 5×5×3, 4×4×10 필터를 쓰면 학습할 계수는 335개뿐이라는 점, 학습은 데이터 로드 → 모델·학습률 정의 → (반복) 예측·loss 계산 → 가중치 갱신 → 평가 → 가중치 저장 순서라는 점도 다시 짚었습니다.
 

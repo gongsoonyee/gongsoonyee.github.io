@@ -1,11 +1,11 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 11차_MIDI·OSC·시리얼로 외부와 연결하기"
+title: "[음악프로그래밍] 11차 MIDI·OSC·시리얼로 외부와 연결하기"
 date: 2020-12-03 12:00:00 +0900
 description: "음악프로그래밍 11차. ChucK을 바깥 세상과 연결하는 방법을 정리했습니다. MIDI 메시지 구조와 MidiOut으로 신시사이저 연주하기, MidiIn으로 MIDI 키보드와 드럼 패드 받기, 가상 MIDI 포트, OSC로 네트워크 너머 다른 컴퓨터와 합주하기, SerialIO로 아두이노 값 읽기까지 다룹니다."
-categories: [ Study ]
-tags: [ 대학교, ChucK ]
+categories: [Study]
+tags: [대학교, ChucK]
 ---
 
 2020년 12월 3일
@@ -18,21 +18,21 @@ tags: [ 대학교, ChucK ]
 
 MIDI 메시지는 정수 3바이트로 이루어집니다. ChucK에서는 `MidiMsg`의 `data1`, `data2`, `data3`로 다룹니다.
 
-| 바이트 | 범위 | 의미 |
-|---|---|---|
-| `data1` (status) | 128~255 | 메시지 종류와 채널 |
-| `data2` (data) | 0~127 | 보통 음 번호 |
-| `data3` (data) | 0~127 | 보통 세기(velocity) |
+| 바이트           | 범위    | 의미                |
+| ---------------- | ------- | ------------------- |
+| `data1` (status) | 128~255 | 메시지 종류와 채널  |
+| `data2` (data)   | 0~127   | 보통 음 번호        |
+| `data3` (data)   | 0~127   | 보통 세기(velocity) |
 
 status 바이트는 맨 앞 비트가 1이고, data 바이트는 0이라서 둘을 구분할 수 있습니다. 채널 1 기준으로 자주 쓰는 값은 다음과 같습니다.
 
-| 메시지 | status 값 (채널 1~16) |
-|---|---|
-| NoteOff | 128 (128~143) |
-| NoteOn | 144 (144~159) |
-| Control Change | 176 (176~191) |
-| AfterTouch | 208 (208~223) |
-| PitchBend | 224 (224~239) |
+| 메시지         | status 값 (채널 1~16) |
+| -------------- | --------------------- |
+| NoteOff        | 128 (128~143)         |
+| NoteOn         | 144 (144~159)         |
+| Control Change | 176 (176~191)         |
+| AfterTouch     | 208 (208~223)         |
+| PitchBend      | 224 (224~239)         |
 
 ## 2. MIDI 출력: ChucK으로 신시사이저 연주하기
 

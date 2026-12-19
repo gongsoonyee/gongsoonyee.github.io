@@ -1,11 +1,11 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 2차_Linear Algebra & Probability"
+title: "[딥러닝] 2차 Linear Algebra & Probability"
 date: 2022-03-13 12:00:00 +0900
 description: "딥러닝 2차. 딥러닝에 필요한 만큼의 선형대수(스칼라·벡터·행렬·텐서, 행렬곱의 shape, Lp norm)와 확률론(PMF·PDF, chain rule, 기댓값·분산, Bernoulli·Categorical·Gaussian 분포, Bayes' rule)을 복습하고, L2 거리 최소화가 가우시안 가정의 최대우도와 같은 이유를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 딥러닝 ]
+categories: [Study]
+tags: [대학교, 딥러닝]
 math: true
 ---
 
@@ -24,12 +24,12 @@ math: true
 
 ## 2. 선형대수
 
-| 이름 | 표기 | 설명 |
-|---|---|---|
-| 스칼라 | $$x\in\mathbb{R}$$ | 숫자 하나 |
-| 벡터 | $$\boldsymbol{x}\in\mathbb{R}^n$$ | 숫자의 1차원 배열 |
-| 행렬 | $$\boldsymbol{A}\in\mathbb{R}^{m\times n}$$ | 2차원 배열 |
-| 텐서 | | 다차원 배열 (0차원 = 스칼라, 1차원 = 벡터, 2차원 = 행렬) |
+| 이름   | 표기                                        | 설명                                                     |
+| ------ | ------------------------------------------- | -------------------------------------------------------- |
+| 스칼라 | $$x\in\mathbb{R}$$                          | 숫자 하나                                                |
+| 벡터   | $$\boldsymbol{x}\in\mathbb{R}^n$$           | 숫자의 1차원 배열                                        |
+| 행렬   | $$\boldsymbol{A}\in\mathbb{R}^{m\times n}$$ | 2차원 배열                                               |
+| 텐서   |                                             | 다차원 배열 (0차원 = 스칼라, 1차원 = 벡터, 2차원 = 행렬) |
 
 전치, 원소별 덧셈·뺄셈과 함께, 행렬곱의 **결과 shape**을 따지는 습관이 중요합니다.
 
@@ -63,11 +63,11 @@ $$P(X_1,\dots,X_4)=P(X_1)\,P(X_2\mid X_1)\,P(X_3\mid X_1,X_2)\,P(X_4\mid X_1,X_2
 
 ## 4. 주요 분포
 
-| 분포 | 정의 | 비고 |
-|---|---|---|
-| Bernoulli | $$P(X=1)=\phi$$ | $$E[X]=\phi$$, $$\mathrm{Var}[X]=\phi(1-\phi)$$ |
-| Categorical | $$P(X=k)=p_k$$ | multinoulli라고도 함 |
-| Gaussian | $$\mathcal{N}(x;\mu,\sigma^2)$$ | precision $$\beta=1/\sigma^2$$로도 표현 |
+| 분포        | 정의                            | 비고                                            |
+| ----------- | ------------------------------- | ----------------------------------------------- |
+| Bernoulli   | $$P(X=1)=\phi$$                 | $$E[X]=\phi$$, $$\mathrm{Var}[X]=\phi(1-\phi)$$ |
+| Categorical | $$P(X=k)=p_k$$                  | multinoulli라고도 함                            |
+| Gaussian    | $$\mathcal{N}(x;\mu,\sigma^2)$$ | precision $$\beta=1/\sigma^2$$로도 표현         |
 
 **중심극한정리**에 따르면 독립인 확률변수를 많이 더하면 근사적으로 정규분포가 됩니다. 그래서 사전 지식이 없을 때 가우시안을 가정하는 것이 합리적인 선택입니다.
 

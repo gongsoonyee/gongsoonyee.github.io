@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[대회·수상] 천하제일 입코딩 대회 후기: 키보드 없이 말로만 코딩하기"
+description: "천하제일 입코딩 대회 with GitHub Copilot에 다녀왔습니다. 키보드를 쓰지 않고 음성과 마우스만으로 AI에게 코딩을 시키는 해커톤입니다. 한국마이크로소프트 사옥에서 약 100명 규모로 3시간 남짓 열렸고, VS Code와 GitHub Copilot의 음성 기능으로 앱을 만들었습니다."
 categories: [AI, Development]
 tags: [AI 에이전트, 대회·행사, 후기]
 image: assets/images/2026-06-20-lipcoding-contest/group-photo.jpg

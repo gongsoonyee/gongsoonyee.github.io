@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[스터디] HF KREW NLP Course 2장_Transformers 사용하기"
+title: "[스터디] HF KREW NLP Course 2장 Transformers 사용하기"
 date: 2024-04-04 12:00:00 +0900
 description: "가짜연구소 Hugging Face KREW NLP Course 스터디 2주차. pipeline() 내부를 토크나이저·모델·후처리 세 단계로 나눠 보고, AutoModel과 from_pretrained, 토큰화와 input ID, 여러 문장을 패딩·attention mask·truncation으로 묶는 방법을 정리했습니다."
-categories: [ AI ]
-tags: [ Hugging Face, 자연어 처리, Python ]
+categories: [AI]
+tags: [Hugging Face, 자연어 처리, Python]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
@@ -69,11 +69,11 @@ model.save_pretrained("my-model")               # config.json + 가중치 파일
 
 ## 3. 토크나이저 자세히 보기
 
-| 방식 | 장점 | 단점 |
-|---|---|---|
-| 단어 단위 | 직관적 | 어휘가 거대해지고, 처음 보는 단어는 `[UNK]` |
-| 문자 단위 | 어휘가 작고 `[UNK]`가 거의 없음 | 시퀀스가 길어지고 글자 하나의 의미가 약함 |
-| 서브워드 단위 | 자주 쓰는 단어는 통째로, 드문 단어는 쪼갬 | — (대부분의 모델이 사용) |
+| 방식          | 장점                                      | 단점                                        |
+| ------------- | ----------------------------------------- | ------------------------------------------- |
+| 단어 단위     | 직관적                                    | 어휘가 거대해지고, 처음 보는 단어는 `[UNK]` |
+| 문자 단위     | 어휘가 작고 `[UNK]`가 거의 없음           | 시퀀스가 길어지고 글자 하나의 의미가 약함   |
+| 서브워드 단위 | 자주 쓰는 단어는 통째로, 드문 단어는 쪼갬 | — (대부분의 모델이 사용)                    |
 
 `bert-base-cased`의 토크나이저는 "Using a Transformer network is simple"을 `['Using', 'a', 'Trans', '##former', 'network', 'is', 'simple']`로 나눕니다. `##`은 앞 토큰에 이어지는 조각이라는 표시입니다.
 

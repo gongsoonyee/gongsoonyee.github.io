@@ -1,11 +1,11 @@
 ---
 cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
-title: "[마이크로프로세서인터페이스] 과제9_UART 송수신기"
+title: "[마이크로프로세서인터페이스] 과제9 UART 송수신기"
 date: 2021-11-27 10:00:00 +0900
 description: "마이크로프로세서인터페이스 과제9. RS-232C·비동기 통신과 UART 구조(송신기, 수신기, 보레이트 생성기, 레지스터)를 정리하고, Verilog로 UART 송수신 FSM과 최상위 모듈을 완성해 송신 시프트와 수신 데이터 복원을 시뮬레이션했습니다."
-categories: [ Study ]
-tags: [ 대학교, Verilog ]
+categories: [Study]
+tags: [대학교, Verilog]
 image: assets/images/2021-11-27-microprocessor-interface-09-uart/uart-transmitter-waveform.png
 ---
 
@@ -19,20 +19,20 @@ image: assets/images/2021-11-27-microprocessor-interface-09-uart/uart-transmitte
 
 RS-232C는 모뎀 동작을 제어하기 위한 25핀 인터페이스입니다. 컴퓨터와 모뎀을 연결하는 데 쓰였습니다.
 
-| 신호 | 뜻 |
-|---|---|
-| `TxD` / `RxD` | 송신 / 수신 데이터 |
+| 신호          | 뜻                              |
+| ------------- | ------------------------------- |
+| `TxD` / `RxD` | 송신 / 수신 데이터              |
 | `RTS` / `CTS` | Request To Send / Clear To Send |
-| `DSR` | Data Set Ready |
-| `DCD` | Data Carrier Detect |
-| `DTR` | Data Terminal Ready |
+| `DSR`         | Data Set Ready                  |
+| `DCD`         | Data Carrier Detect             |
+| `DTR`         | Data Terminal Ready             |
 
 ### 1.2 비동기 vs 동기 통신
 
-| 구분 | 특징 |
-|---|---|
+| 구분   | 특징                                                                                                                                                                                        |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 비동기 | 키보드처럼 데이터가 불규칙하게 발생해 선로가 오래 IDLE 상태로 있음. 수신기가 문자마다 다시 동기화해야 하므로 데이터를 START/STOP 비트로 감쌈. 110, 300, 1200, 4800, 9600, 19200 bps 등 저속 |
-| 동기 | 큰 블록을 8비트 요소 사이의 지연 없이 고속으로 전송. synch, start frame, end frame 문자가 필요 |
+| 동기   | 큰 블록을 8비트 요소 사이의 지연 없이 고속으로 전송. synch, start frame, end frame 문자가 필요                                                                                              |
 
 **USART**(Universal Synchronous/Asynchronous Receiver Transmitter)는 UART나 USRT로 프로그래밍할 수 있는 장치로, Intel 8251A가 예입니다.
 
@@ -40,12 +40,12 @@ RS-232C는 모뎀 동작을 제어하기 위한 25핀 인터페이스입니다. 
 
 UART는 송신기, 수신기, 보레이트 생성기, 레지스터/버스 인터페이스로 이루어집니다. 예를 들어 문자 U(`1010101`)를 even parity(1의 개수가 짝수)로 보내는 직렬 전송 흐름이 소개되었습니다.
 
-| 레지스터 | 뜻 |
-|---|---|
+| 레지스터      | 뜻                                               |
+| ------------- | ------------------------------------------------ |
 | `TDR` / `TSR` | Transmit Data Register / Transmit Shift Register |
-| `RDR` / `RSR` | Receive Data Register / Receive Shift Register |
-| `SCCR` | Serial Communications Control Register |
-| `SCSR` | Serial Communications Status Register |
+| `RDR` / `RSR` | Receive Data Register / Receive Shift Register   |
+| `SCCR`        | Serial Communications Control Register           |
+| `SCSR`        | Serial Communications Status Register            |
 
 RDR, TDR, SCCR, SCSR는 메모리 맵 방식으로 접근합니다. RDR·SCSR·SCCR는 데이터 버스로 읽혀 나가고, TDR·SCCR은 버스에서 값을 받아 로드합니다.
 
@@ -83,10 +83,10 @@ assign DBUS = (sci_read == 1'b0) ? 8'bz :
 
 FSM은 3상태입니다.
 
-| 상태 | 동작 |
-|---|---|
-| `IDLE` | `TDRE==0`(보낼 데이터 있음)이면 `loadTSR` 후 SYNCH |
-| `SYNCH` | bclk 상승 에지에서 `start`(TSR[0]=0, 스타트 비트) 후 TDATA |
+| 상태    | 동작                                                                 |
+| ------- | -------------------------------------------------------------------- |
+| `IDLE`  | `TDRE==0`(보낼 데이터 있음)이면 `loadTSR` 후 SYNCH                   |
+| `SYNCH` | bclk 상승 에지에서 `start`(TSR[0]=0, 스타트 비트) 후 TDATA           |
 | `TDATA` | bclk 상승마다 `shiftTSR`, 비트 카운터 `bct`가 9가 되면 `clr` 후 IDLE |
 
 FSM은 sysclk로 돌아가므로, 비트 클럭의 상승 에지는 `bclk_rising = bclk & ~bclk_delayed`로 검출합니다. TSR은 9bit이며 순차 블록의 핵심은 다음과 같습니다.
@@ -102,11 +102,11 @@ TxD = TSR[0];
 
 수신기는 보레이트의 8배인 `BclkX8`로 RxD를 샘플링합니다. start bit를 검출하면 나머지 비트를 RSR로 시프트해 넣고, 데이터와 stop bit 수신이 끝나면 RSR을 RDR로 옮기고 SCSR의 `RDRF`를 세트합니다. MCU는 RDRF를 확인하고 RDR을 읽은 뒤 플래그를 지웁니다.
 
-| 상태 | 동작 |
-|---|---|
-| `IDLE` | RxD=0이 되면 Start_Detected |
+| 상태             | 동작                                                                                                                      |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| `IDLE`           | RxD=0이 되면 Start_Detected                                                                                               |
 | `Start_Detected` | RxD=0이 4번 샘플(`ct1==3`, 반 비트)될 때까지 유지되면 비트 중앙으로 보고 Receive_Data. 중간에 1이 되면 잡음으로 보고 IDLE |
-| `Receive_Data` | 8샘플마다(`ct1==7`, 비트 중앙) `RSR = {RxD, RSR[7:1]}`로 시프트. `ct2==8`(8비트 수신 완료)이면 stop bit 판정 |
+| `Receive_Data`   | 8샘플마다(`ct1==7`, 비트 중앙) `RSR = {RxD, RSR[7:1]}`로 시프트. `ct2==8`(8비트 수신 완료)이면 stop bit 판정              |
 
 stop bit 시점에는 세 경우를 구분합니다.
 
@@ -130,9 +130,9 @@ always #1 sysclk = ~sysclk;
 
 **수신기 `Receiver_tb`**는 RDRF=0, RxD=1(idle)로 초기화한 뒤 `always @(posedge bclk)`에서 `case (count)`로 RxD에 한 비트씩 내보냅니다.
 
-| count | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | default |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RxD | 0 | 1 | 0 | 0 | 1 | 1 | 1 | 1 | 0 | 1 | 1 (count=0으로 리셋) |
+| count | 0   | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | default              |
+| ----- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | -------------------- |
+| RxD   | 0   | 1   | 0   | 0   | 1   | 1   | 1   | 1   | 0   | 1   | 1 (count=0으로 리셋) |
 
 0은 start bit, 1~8은 데이터(LSB부터 `1,0,0,1,1,1,1,0`), 9는 stop bit입니다. 따라서 RSR에는 `8'b01111001`이 들어가야 합니다.
 

@@ -1,11 +1,11 @@
 ---
 cover: "[데이터베이스] 데이터베이스"
 layout: post
-title: "[데이터베이스] 3차_SQL 소개"
+title: "[데이터베이스] 3차 SQL 소개"
 date: 2020-09-15 12:00:00 +0900
 description: "데이터베이스 3차. SQL 데이터 정의(create·drop·alter table), select-from-where 기본 구조와 자연조인의 함정, 재명명·문자열·정렬, 집합 연산, 널 값과 3값 논리, 집계 함수와 group by·having, 중첩 하위 질의, 삽입·삭제·갱신을 정리하고 SQL 기초 실습 세 가지를 함께 적었습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터베이스 ]
+categories: [Study]
+tags: [대학교, 데이터베이스]
 ---
 
 2020년 9월 15일
@@ -24,14 +24,14 @@ DDL로는 릴레이션의 스키마, 각 속성의 도메인, 무결성 제약�
 
 ### 기본 타입
 
-| 타입 | 뜻 |
-|---|---|
-| `char(n)` | 길이 n인 고정 길이 문자열 |
-| `varchar(n)` | 최대 길이 n인 가변 길이 문자열 |
-| `int`, `smallint` | 정수, 작은 정수 (기계 종속) |
-| `numeric(p,d)` | 전체 p자리, 소수점 아래 d자리인 고정 소수점 수 |
-| `real`, `double precision` | 부동 소수점, 배정도 부동 소수점 |
-| `float(n)` | 최소 n자리 정밀도의 부동 소수점 |
+| 타입                       | 뜻                                             |
+| -------------------------- | ---------------------------------------------- |
+| `char(n)`                  | 길이 n인 고정 길이 문자열                      |
+| `varchar(n)`               | 최대 길이 n인 가변 길이 문자열                 |
+| `int`, `smallint`          | 정수, 작은 정수 (기계 종속)                    |
+| `numeric(p,d)`             | 전체 p자리, 소수점 아래 d자리인 고정 소수점 수 |
+| `real`, `double precision` | 부동 소수점, 배정도 부동 소수점                |
+| `float(n)`                 | 최소 n자리 정밀도의 부동 소수점                |
 
 `numeric(3,1)`이면 44.5는 들어가지만 444.5는 자릿수를 넘어 들어가지 않습니다.
 
@@ -70,12 +70,12 @@ create table takes (
 
 ### 삭제와 변경
 
-| 명령 | 효과 |
-|---|---|
-| `drop table student` | 테이블과 내용을 모두 삭제 |
-| `delete from student` | 내용만 삭제, 테이블은 유지 |
+| 명령                    | 효과                                           |
+| ----------------------- | ---------------------------------------------- |
+| `drop table student`    | 테이블과 내용을 모두 삭제                      |
+| `delete from student`   | 내용만 삭제, 테이블은 유지                     |
 | `alter table r add A D` | 속성 A(도메인 D)를 추가. 기존 튜플의 값은 null |
-| `alter table r drop A` | 속성 A를 삭제. 지원하지 않는 DBMS가 많음 |
+| `alter table r drop A`  | 속성 A를 삭제. 지원하지 않는 DBMS가 많음       |
 
 ## 3. 질의의 기본 구조
 
@@ -149,12 +149,12 @@ where T.salary > S.salary and S.dept_name = 'Comp. Sci.';
 
 **문자열 매칭**: `like`와 두 특수 문자를 씁니다. `%`는 임의의 부분 문자열, `_`는 문자 하나입니다. 패턴은 대소문자를 구분합니다.
 
-| 패턴 | 매칭 |
-|---|---|
+| 패턴       | 매칭         |
+| ---------- | ------------ |
 | `'Intro%'` | Intro로 시작 |
-| `'%Comp%'` | Comp를 포함 |
-| `'___'` | 정확히 3글자 |
-| `'___%'` | 3글자 이상 |
+| `'%Comp%'` | Comp를 포함  |
+| `'___'`    | 정확히 3글자 |
+| `'___%'`   | 3글자 이상   |
 
 `%` 자체를 찾으려면 이스케이프 문자를 지정합니다: `like '100 \%' escape '\'`. 그 밖에 `||`로 문자열 합치기, 대소문자 변환, 길이, 부분 문자열 추출도 있습니다.
 
@@ -187,13 +187,13 @@ null은 "알 수 없음" 또는 "존재하지 않음"을 뜻합니다.
 
 그래서 SQL은 true, false, unknown의 3값 논리를 씁니다.
 
-| 연산 | 결과 |
-|---|---|
-| unknown or true | true |
-| unknown or false / unknown or unknown | unknown |
+| 연산                                   | 결과    |
+| -------------------------------------- | ------- |
+| unknown or true                        | true    |
+| unknown or false / unknown or unknown  | unknown |
 | true and unknown / unknown and unknown | unknown |
-| false and unknown | false |
-| not unknown | unknown |
+| false and unknown                      | false   |
+| not unknown                            | unknown |
 
 where 절의 조건이 unknown이면 false처럼 처리되어 결과에서 빠집니다.
 

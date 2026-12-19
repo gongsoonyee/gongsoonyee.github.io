@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 5차_Pattern Mining"
+title: "[인공지능] 5차 Pattern Mining"
 date: 2021-10-03 16:00:00 +0900
 description: "인공지능 5차. 연관 규칙의 support·confidence, frequent itemset을 찾는 Apriori 알고리즘의 downward closure와 후보 생성, confidence의 anti-monotonicity를 이용한 규칙 생성을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+categories: [Study]
+tags: [대학교, 머신러닝]
 math: true
 ---
 
@@ -15,9 +15,9 @@ math: true
 
 ## 1. Frequent Pattern Mining 개요
 
-| 문제 | 대표 알고리즘 |
-|---|---|
-| Association rules | Apriori, FP-tree |
+| 문제                | 대표 알고리즘       |
+| ------------------- | ------------------- |
+| Association rules   | Apriori, FP-tree    |
 | Sequential patterns | Apriori, PrefixSpan |
 
 ## 2. 연관 규칙

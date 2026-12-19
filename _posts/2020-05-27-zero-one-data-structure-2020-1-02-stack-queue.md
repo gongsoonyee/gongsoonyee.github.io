@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 자료구조 2020-1] 2주차_스택, 큐"
+title: "[0&1 자료구조 2020-1] 2주차 스택, 큐"
 date: 2020-05-27 20:00:00 +0900
 description: "0&1 자료구조 2020-1 2주차. 스택(LIFO)과 큐(FIFO)의 동작, 괄호 검사, 후위 표기식 계산, 단조 스택, 덱을 쓰는 시뮬레이션을 정리하고 문제 11개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C++ ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C++]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
@@ -53,19 +53,19 @@ bool valid(const string& s) {
 
 문제는 백준 그룹 [2020 0&1 자료구조](https://acmicpc.net/group/7628)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 10828 | [스택](https://www.acmicpc.net/problem/10828) |
-| 9012 | [괄호](https://www.acmicpc.net/problem/9012) |
-| 5397 | [키로거](https://www.acmicpc.net/problem/5397) |
-| 1935 | [후위 표기식2](https://www.acmicpc.net/problem/1935) |
-| 10845 | [큐](https://www.acmicpc.net/problem/10845) |
-| 15828 | [Router](https://www.acmicpc.net/problem/15828) |
-| 1158 | [요세푸스 문제](https://www.acmicpc.net/problem/1158) |
-| 1966 | [프린터 큐](https://www.acmicpc.net/problem/1966) |
-| 1863 | [스카이라인 쉬운거](https://www.acmicpc.net/problem/1863) |
-| 3190 | [뱀](https://www.acmicpc.net/problem/3190) |
-| 22866 | [탑 보기](https://www.acmicpc.net/problem/22866) |
+| 번호  | 문제                                                      |
+| ----- | --------------------------------------------------------- |
+| 10828 | [스택](https://www.acmicpc.net/problem/10828)             |
+| 9012  | [괄호](https://www.acmicpc.net/problem/9012)              |
+| 5397  | [키로거](https://www.acmicpc.net/problem/5397)            |
+| 1935  | [후위 표기식2](https://www.acmicpc.net/problem/1935)      |
+| 10845 | [큐](https://www.acmicpc.net/problem/10845)               |
+| 15828 | [Router](https://www.acmicpc.net/problem/15828)           |
+| 1158  | [요세푸스 문제](https://www.acmicpc.net/problem/1158)     |
+| 1966  | [프린터 큐](https://www.acmicpc.net/problem/1966)         |
+| 1863  | [스카이라인 쉬운거](https://www.acmicpc.net/problem/1863) |
+| 3190  | [뱀](https://www.acmicpc.net/problem/3190)                |
+| 22866 | [탑 보기](https://www.acmicpc.net/problem/22866)          |
 
 ## 풀이 포인트
 

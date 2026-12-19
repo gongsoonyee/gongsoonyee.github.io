@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 12차_Signal (3)"
+title: "[시스템프로그래밍] 12차 Signal (3)"
 date: 2021-05-24 13:00:00 +0900
 description: "시스템프로그래밍 12차. signal을 보내는 kill, raise, alarm과 alarm이 sleep과 다른 점을 정리하고, 중간고사 형식·범위와 예제 문제 풀이, 전반부 단원 요약을 담았습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 math: true
 ---
 
@@ -32,11 +32,11 @@ math: true
 
 ## 4. 중간고사 형식과 범위
 
-| 유형 | 배점 |
-|---|---|
-| True/False | 2점 × 15 = 30점 |
-| 단순 객관식 | 5점 × 6 = 30점 |
-| 복합 객관식 | 8점 × 5 = 40점 |
+| 유형        | 배점            |
+| ----------- | --------------- |
+| True/False  | 2점 × 15 = 30점 |
+| 단순 객관식 | 5점 × 6 = 30점  |
+| 복합 객관식 | 8점 × 5 = 40점  |
 
 범위는 준비 단원(셸, 명령어, gcc, vi), File I/O(open/read/write/lseek/unlink/fcntl, 권한, 링크), Process(fork/wait/execl/exit, 프로세스 간 변수·파일), Signal(sigaction, sigprocmask, kill/raise/alarm)입니다.
 
@@ -56,9 +56,9 @@ for (i = 0; i < 3; i++) fork();
 
 ## 6. 전반부 단원 요약
 
-| 단원 | 핵심 |
-|---|---|
-| 준비 | 셸(사용자↔커널 인터페이스이자 하나의 프로세스), vi(두 모드), gcc(4단계), Makefile(파일 의존성) |
-| 파일 | creat/unlink/stat, open/close/fcntl, 접근 모드, read/write, lseek(offset), 권한(0XXX)과 umask, 하드/심볼릭 링크 |
-| 프로세스 | pid/ppid, fork/exit, wait, execl, fork+execl, 변수는 공유 안 함, 파일은 공유 |
-| 시그널 | 한 방향 알림, sigaction(SIG_DFL/SIG_IGN/사용자 함수), sigprocmask, kill/raise/alarm |
+| 단원     | 핵심                                                                                                            |
+| -------- | --------------------------------------------------------------------------------------------------------------- |
+| 준비     | 셸(사용자↔커널 인터페이스이자 하나의 프로세스), vi(두 모드), gcc(4단계), Makefile(파일 의존성)                  |
+| 파일     | creat/unlink/stat, open/close/fcntl, 접근 모드, read/write, lseek(offset), 권한(0XXX)과 umask, 하드/심볼릭 링크 |
+| 프로세스 | pid/ppid, fork/exit, wait, execl, fork+execl, 변수는 공유 안 함, 파일은 공유                                    |
+| 시그널   | 한 방향 알림, sigaction(SIG_DFL/SIG_IGN/사용자 함수), sigprocmask, kill/raise/alarm                             |

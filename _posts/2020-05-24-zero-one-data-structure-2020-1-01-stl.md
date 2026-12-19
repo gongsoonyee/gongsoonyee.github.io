@@ -1,23 +1,23 @@
 ---
 layout: post
-title: "[0&1 자료구조 2020-1] 1주차_STL"
+title: "[0&1 자료구조 2020-1] 1주차 STL"
 date: 2020-05-24 20:00:00 +0900
 description: "0&1 자료구조 2020-1 1주차. C++ STL의 vector, string, pair와 sort·stable_sort, 비교 함수, set과 binary_search를 정리하고 정렬·문자열 문제 11개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C++ ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C++]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
 2020년 5월 24일
 
-| 주차 | 주제 | 문제 수 |
-|---|---|---|
-| 1주차 | STL | 11 |
-| 2주차 | 스택, 큐 | 11 |
-| 3주차 | Flood fill | 8 |
-| 4주차 | 그래프 | 18 |
-| 5주차 | 트리 | 7 |
-| 6주차 | 맵, 덱, 힙 | 8 |
+| 주차  | 주제       | 문제 수 |
+| ----- | ---------- | ------- |
+| 1주차 | STL        | 11      |
+| 2주차 | 스택, 큐   | 11      |
+| 3주차 | Flood fill | 8       |
+| 4주차 | 그래프     | 18      |
+| 5주차 | 트리       | 7       |
+| 6주차 | 맵, 덱, 힙 | 8       |
 
 1주차는 C++ STL입니다. 앞으로 스택, 큐, 그래프를 다룰 때 직접 구현하지 않고 STL 컨테이너를 쓰기 때문에, 자주 쓰는 것부터 손에 익힙니다.
 
@@ -69,19 +69,19 @@ binary_search(v.begin(), v.end(), x);   // 정렬된 vector에서 O(log N)
 
 문제는 백준 그룹 [2020 0&1 자료구조](https://acmicpc.net/group/7628)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 2743 | [단어 길이 재기](https://www.acmicpc.net/problem/2743) |
-| 9086 | [문자열](https://www.acmicpc.net/problem/9086) |
-| 2751 | [수 정렬하기 2](https://www.acmicpc.net/problem/2751) |
-| 11931 | [수 정렬하기 4](https://www.acmicpc.net/problem/11931) |
-| 11656 | [접미사 배열](https://www.acmicpc.net/problem/11656) |
+| 번호  | 문제                                                     |
+| ----- | -------------------------------------------------------- |
+| 2743  | [단어 길이 재기](https://www.acmicpc.net/problem/2743)   |
+| 9086  | [문자열](https://www.acmicpc.net/problem/9086)           |
+| 2751  | [수 정렬하기 2](https://www.acmicpc.net/problem/2751)    |
+| 11931 | [수 정렬하기 4](https://www.acmicpc.net/problem/11931)   |
+| 11656 | [접미사 배열](https://www.acmicpc.net/problem/11656)     |
 | 11651 | [좌표 정렬하기 2](https://www.acmicpc.net/problem/11651) |
-| 10814 | [나이순 정렬](https://www.acmicpc.net/problem/10814) |
-| 1431 | [시리얼 번호](https://www.acmicpc.net/problem/1431) |
-| 10825 | [국영수](https://www.acmicpc.net/problem/10825) |
-| 1764 | [듣보잡](https://www.acmicpc.net/problem/1764) |
-| 1251 | [단어 나누기](https://www.acmicpc.net/problem/1251) |
+| 10814 | [나이순 정렬](https://www.acmicpc.net/problem/10814)     |
+| 1431  | [시리얼 번호](https://www.acmicpc.net/problem/1431)      |
+| 10825 | [국영수](https://www.acmicpc.net/problem/10825)          |
+| 1764  | [듣보잡](https://www.acmicpc.net/problem/1764)           |
+| 1251  | [단어 나누기](https://www.acmicpc.net/problem/1251)      |
 
 ## 풀이 포인트
 

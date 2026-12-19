@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 알고리즘 2019-2] 6주차_이분탐색"
+title: "[0&1 알고리즘 2019-2] 6주차 이분탐색"
 date: 2019-11-05 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 6주차. 정렬된 배열에서 범위를 반씩 줄이는 이분탐색, 답을 정해 놓고 가능한지 확인하는 매개변수 탐색을 정리하고 문제 5개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준 ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 
@@ -44,13 +44,13 @@ while (lo <= hi) {
 
 문제는 백준 그룹 2019 2학기 0&1 알고리즘의 [문제집](https://acmicpc.net/group/workbook/6412)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 10815 | [숫자 카드](https://www.acmicpc.net/problem/10815) |
-| 1920 | [수 찾기](https://www.acmicpc.net/problem/1920) |
-| 2805 | [나무 자르기](https://www.acmicpc.net/problem/2805) |
-| 2512 | [예산](https://www.acmicpc.net/problem/2512) |
-| 2343 | [기타 레슨](https://www.acmicpc.net/problem/2343) |
+| 번호  | 문제                                                |
+| ----- | --------------------------------------------------- |
+| 10815 | [숫자 카드](https://www.acmicpc.net/problem/10815)  |
+| 1920  | [수 찾기](https://www.acmicpc.net/problem/1920)     |
+| 2805  | [나무 자르기](https://www.acmicpc.net/problem/2805) |
+| 2512  | [예산](https://www.acmicpc.net/problem/2512)        |
+| 2343  | [기타 레슨](https://www.acmicpc.net/problem/2343)   |
 
 ## 풀이 포인트
 

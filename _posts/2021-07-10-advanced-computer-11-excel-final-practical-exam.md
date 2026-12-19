@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[고급 컴퓨터활용] 기말 실기시험_Excel 함수 문제"
+title: "[고급 컴퓨터활용] 기말 실기시험 Excel 함수 문제"
 date: 2021-07-10 12:30:00 +0900
 description: "고급 컴퓨터활용 기말 실기시험. 도서 대출 현황표에서 IF, AVERAGEIF, COUNTIF, INDEX·MATCH·MAX, VLOOKUP으로 다섯 문제를 푼 수식과 결과를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, Excel ]
+categories: [Study]
+tags: [대학교, Excel]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
 
@@ -16,8 +16,8 @@ image: assets/images/advanced-computer-excel/excel-series-header.png
 
 도서 8권의 대출 현황표가 주어졌습니다. 열은 도서번호, 도서명, 저자, 이용형태, 대출자, 대출일자, 대출횟수(누적), 분류, 반납일자 순서이고, 데이터는 5~12행에 있습니다.
 
-| 열 | B | D | E | G | H |
-| --- | --- | --- | --- | --- | --- |
+| 열   | B      | D        | E      | G              | H    |
+| ---- | ------ | -------- | ------ | -------------- | ---- |
 | 내용 | 도서명 | 이용형태 | 대출자 | 대출횟수(누적) | 분류 |
 
 이용형태는 '도서관 방문', '차량 도서관', '도우미 대출' 세 가지이고, 표 아래 13~14행에 답을 쓸 칸이 있습니다.
@@ -78,13 +78,13 @@ G14의 도서명이 '여울물 소리'이므로 결과는 **김민선**입니다
 
 ## 정리
 
-| 문제 | 셀 | 함수 | 결과 |
-| --- | --- | --- | --- |
-| 1 | H5:H12 | IF | 소장도서 / 구입도서 |
-| 2 | D13 | AVERAGEIF | 9 |
-| 3 | D14 | COUNTIF | 3 |
-| 4 | I13 | INDEX, MATCH, MAX | 사랑외전 |
-| 5 | I14 | VLOOKUP | 김민선 |
+| 문제 | 셀     | 함수              | 결과                |
+| ---- | ------ | ----------------- | ------------------- |
+| 1    | H5:H12 | IF                | 소장도서 / 구입도서 |
+| 2    | D13    | AVERAGEIF         | 9                   |
+| 3    | D14    | COUNTIF           | 3                   |
+| 4    | I13    | INDEX, MATCH, MAX | 사랑외전            |
+| 5    | I14    | VLOOKUP           | 김민선              |
 
 - 조건이 하나인 집계는 `AVERAGEIF`, `COUNTIF`로 바로 구합니다.
 - '가장 큰 값의 항목'은 `INDEX(항목 범위, MATCH(MAX(값 범위), 값 범위, 0))` 패턴으로 찾습니다.

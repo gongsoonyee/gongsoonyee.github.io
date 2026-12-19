@@ -1,11 +1,11 @@
 ---
-cover: "[전산통계학] SAS · R"
+cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 9차_R 프로그래밍 구조"
+title: "[전산통계학] 9차 R 프로그래밍 구조"
 date: 2020-11-01 12:00:00 +0900
 description: "전산통계학 9차. R 함수 정의와 가변 길이 파라미터, 조건문과 반복문, 전역변수 수정과 교체함수, 사용자 정의 이항 연산자와 부울 연산, 입출력·문자열 함수, 카드 뒤집기 게임 시뮬레이션 실습을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R ]
+categories: [Study]
+tags: [대학교, 데이터 분석, R]
 image: assets/images/2020-11-01-computational-statistics-09-r-programming-structures/cardgame-code-and-output.png
 ---
 
@@ -56,14 +56,14 @@ repeat { ...; if (cond) break }   # 무한 반복
 - **교체함수**: `names(x) <- ...`처럼 함수 호출 결과에 대입하는 함수로, `value` 파라미터를 가집니다.
 - `edit(function)`: 콘솔에서 에디터를 열어 함수를 수정하고, 결과를 변수에 저장합니다.
 
-## 5. 산술 · 부울 연산
+## 5. 산술 부울 연산
 
-| 연산 | 설명 |
-|---|---|
-| `+ - * /`, `x^y` | 사칙연산, 거듭제곱 |
-| `x %% y` | 나머지 |
-| `x %/% y` | 정수 나눗셈 |
-| `log(x, base)`, `log2`, `log10`, `exp`, `sin/cos/tan` | 수학 함수 |
+| 연산                                                  | 설명               |
+| ----------------------------------------------------- | ------------------ |
+| `+ - * /`, `x^y`                                      | 사칙연산, 거듭제곱 |
+| `x %% y`                                              | 나머지             |
+| `x %/% y`                                             | 정수 나눗셈        |
+| `log(x, base)`, `log2`, `log10`, `exp`, `sin/cos/tan` | 수학 함수          |
 
 자신만의 이항 연산자도 만들 수 있습니다.
 
@@ -79,12 +79,12 @@ repeat { ...; if (cond) break }   # 무한 반복
 - `readline("comment")`: 키보드로 한 줄을 입력받아 character로 저장합니다.
 - `print(...)`: 출력합니다. `source`로 실행할 때 필요합니다.
 
-| 함수 | 설명 |
-|---|---|
-| `nchar(x)` | 길이 |
-| `paste(..., sep=" ", collapse=" ")` | 이어 붙이기 |
-| `substr(x, start, end)` | 부분 문자열 |
-| `strsplit(x, split="")` | 분할, 리스트 반환 |
+| 함수                                | 설명              |
+| ----------------------------------- | ----------------- |
+| `nchar(x)`                          | 길이              |
+| `paste(..., sep=" ", collapse=" ")` | 이어 붙이기       |
+| `substr(x, start, end)`             | 부분 문자열       |
+| `strsplit(x, split="")`             | 분할, 리스트 반환 |
 
 ## 7. 예시 데이터셋 class_data 만들기
 

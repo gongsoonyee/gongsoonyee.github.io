@@ -1,11 +1,11 @@
 ---
 cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
-title: "[마이크로프로세서인터페이스] 과제8_Clock Divider"
+title: "[마이크로프로세서인터페이스] 과제8 Clock Divider"
 date: 2021-11-20 10:00:00 +0900
 description: "마이크로프로세서인터페이스 과제8. 시스템 클럭을 13분주, 선택 가능한 2의 거듭제곱 분주, 8분주의 3단으로 나눠 UART용 보레이트 클럭(bclkX8, bclk)을 만드는 Clock Divider를 설계하고 시뮬레이션했습니다."
-categories: [ Study ]
-tags: [ 대학교, Verilog ]
+categories: [Study]
+tags: [대학교, Verilog]
 image: assets/images/2021-11-20-microprocessor-interface-08-clock-divider/clock-divider-waveform.png
 math: true
 ---
@@ -19,11 +19,11 @@ math: true
 - 입력: 시스템 클럭 `sysclk`, 비동기 active-low 리셋 `rst_b`, 보레이트 선택 `sel[2:0]`
 - 출력: `bclkX8`(보레이트의 8배), `bclk`(보레이트)
 
-| 카운터 | 분주 | 동작 |
-|---|---|---|
-| `ctr1` | ÷13 | `sysclk` 상승 에지마다 0~12(`4'b1100`)를 순환, `clkdiv13 = ctr1[3]` |
+| 카운터 | 분주      | 동작                                                                                    |
+| ------ | --------- | --------------------------------------------------------------------------------------- |
+| `ctr1` | ÷13       | `sysclk` 상승 에지마다 0~12(`4'b1100`)를 순환, `clkdiv13 = ctr1[3]`                     |
 | `ctr2` | ÷2 ~ ÷256 | `clkdiv13` 에지마다 증가. `sel`로 `ctr2[0]`~`ctr2[7]` 중 한 비트를 골라 `bclkX8`로 사용 |
-| `ctr3` | ÷8 | `bclkX8` 에지마다 증가, `bclk = ctr3[2]` |
+| `ctr3` | ÷8        | `bclkX8` 에지마다 증가, `bclk = ctr3[2]`                                                |
 
 카운터의 n번째 비트는 카운터 클럭을 $$2^{n+1}$$분주한 신호라는 점을 이용합니다. `ctr2` 부분은 다음과 같습니다.
 

@@ -1,11 +1,11 @@
 ---
 cover: "[멀티미디어정보처리] 영상 처리"
 layout: post
-title: "[멀티미디어정보처리] 8-1차_Image Segmentation (U-Net)"
+title: "[멀티미디어정보처리] 8-1차 Image Segmentation (U-Net)"
 date: 2021-05-04 11:00:00 +0900
 description: "멀티미디어정보처리 8-1차. 데이터 클리닝·랭글링, 의미론적·인스턴스·파놉틱 분할, FCN의 1×1 convolution·transposed convolution·skip connection, U-Net 구조, Recall·Precision·F1·IoU 평가 지표를 정리하고, Colab에서 U-Net을 학습한 실습을 함께 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 컴퓨터 비전, Python ]
+categories: [Study]
+tags: [대학교, 컴퓨터 비전, Python]
 math: true
 ---
 
@@ -24,11 +24,11 @@ math: true
 
 전통적 방법은 필터링·gradient·색상 정보를 이용한 임계화, 군집화, 그래프 기반 방법입니다. 딥러닝에서는 목표에 따라 세 가지로 나눕니다.
 
-| 종류 | 내용 |
-|---|---|
-| 의미론적 분할 (Semantic) | 각 픽셀이 어떤 class에 속하는지 판단 |
-| 인스턴스 분할 (Instance) | 같은 class 안에서도 개별 객체를 구분 |
-| 파놉틱 분할 (Panoptic) | 셀 수 있는 객체는 인스턴스로, 하늘·도로처럼 셀 수 없는 영역은 의미론적으로 분할 |
+| 종류                     | 내용                                                                            |
+| ------------------------ | ------------------------------------------------------------------------------- |
+| 의미론적 분할 (Semantic) | 각 픽셀이 어떤 class에 속하는지 판단                                            |
+| 인스턴스 분할 (Instance) | 같은 class 안에서도 개별 객체를 구분                                            |
+| 파놉틱 분할 (Panoptic)   | 셀 수 있는 객체는 인스턴스로, 하늘·도로처럼 셀 수 없는 영역은 의미론적으로 분할 |
 
 ## 3. FCN (Fully Convolutional Networks)
 
@@ -57,11 +57,11 @@ De_5 = Up_sample(En_5); De_5_c = Concat(En_5, De_5); De_5 = Block(De_5_c) ...
 
 혼동행렬의 TP, FP, FN, TN으로 지표를 계산합니다.
 
-| 지표 | 식 | 의미 |
-|---|---|---|
-| Recall | $$\dfrac{TP}{TP + FN}$$ | 실제 True 중 모델이 True로 예측한 비율 |
-| Precision | $$\dfrac{TP}{TP + FP}$$ | 모델이 True로 예측한 것 중 실제 True의 비율 |
-| IoU | $$\dfrac{\text{Target} \cap \text{Prediction}}{\text{Target} \cup \text{Prediction}}$$ (넓이 기준) | 정답 영역과 예측 영역이 겹치는 정도 |
+| 지표      | 식                                                                                                 | 의미                                        |
+| --------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Recall    | $$\dfrac{TP}{TP + FN}$$                                                                            | 실제 True 중 모델이 True로 예측한 비율      |
+| Precision | $$\dfrac{TP}{TP + FP}$$                                                                            | 모델이 True로 예측한 것 중 실제 True의 비율 |
+| IoU       | $$\dfrac{\text{Target} \cap \text{Prediction}}{\text{Target} \cup \text{Prediction}}$$ (넓이 기준) | 정답 영역과 예측 영역이 겹치는 정도         |
 
 > 강의자료에는 Recall의 분모가 TP+FP, Precision의 분모가 TP+FN으로 적혀 있지만, 함께 적힌 정의(실제 True 중 / 예측 True 중)와 맞추면 위 표처럼 서로 바뀌어야 합니다.
 

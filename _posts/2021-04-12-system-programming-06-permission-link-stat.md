@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 6차_Permission, Link, stat"
+title: "[시스템프로그래밍] 6차 Permission, Link, stat"
 date: 2021-04-12 13:00:00 +0900
 description: "시스템프로그래밍 6차. 9비트 파일 권한과 8진수 표기, umask가 실제 권한을 거르는 방식, chmod/chown, 하드 링크와 심볼릭 링크, stat 계열 함수를 정리하고, umask·rename·chmod·mkdir을 다룬 실습 4를 담았습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 math: true
 ---
 
@@ -17,8 +17,8 @@ math: true
 
 대상 3가지(owner, group, others) × 권한 3가지(read, write, execute) = 9비트이고, 8진수로 표현합니다. C에서 8진수 리터럴은 `0`으로 시작합니다.
 
-| 값 | 의미 | 값 | 의미 | 값 | 의미 |
-|---|---|---|---|---|---|
+| 값   | 의미    | 값   | 의미    | 값   | 의미     |
+| ---- | ------- | ---- | ------- | ---- | -------- |
 | 0400 | owner r | 0040 | group r | 0004 | others r |
 | 0200 | owner w | 0020 | group w | 0002 | others w |
 | 0100 | owner x | 0010 | group x | 0001 | others x |
@@ -42,12 +42,12 @@ umask가 `0077`이면 group·others가 r/w/x할 수 있는 파일은 만들어�
 
 실제 파일 사본은 하나인데 여러 이름으로 부르는 방법입니다. 여러 사용자가 한 파일을 공유할 때 유용합니다.
 
-| | Hard link | Soft(symbolic) link |
-|---|---|---|
-| 정체 | 파일 데이터 자체를 가리키는 또 하나의 이름 | 바로가기 |
-| 원래 이름을 지우면 | 하드 링크로 여전히 접근 가능 | dangling pointer가 되어 접근 불가 |
-| i-node | 만들 때마다 link count 증가 | |
-| 생성 | `link(old, new)` | `symlink(old, new)` |
+|                    | Hard link                                  | Soft(symbolic) link               |
+| ------------------ | ------------------------------------------ | --------------------------------- |
+| 정체               | 파일 데이터 자체를 가리키는 또 하나의 이름 | 바로가기                          |
+| 원래 이름을 지우면 | 하드 링크로 여전히 접근 가능               | dangling pointer가 되어 접근 불가 |
+| i-node             | 만들 때마다 link count 증가                |                                   |
+| 생성               | `link(old, new)`                           | `symlink(old, new)`               |
 
 둘 다 성공 0, 실패 -1이고, 링크 삭제는 `unlink()`입니다.
 

@@ -1,11 +1,11 @@
 ---
 cover: "[딥러닝의기초및응용] 딥러닝"
 layout: post
-title: "[딥러닝의기초및응용] 12차_합성곱 신경망 (3)"
+title: "[딥러닝의기초및응용] 12차 합성곱 신경망 (3)"
 date: 2022-11-24 12:00:00 +0900
 description: "딥러닝의기초및응용 12차. 케라스로 잔차 유닛과 ResNet-34 구현, 사전훈련된 ResNet-50으로 이미지 분류, 바운딩 박스 회귀와 IoU를 이용한 분류·위치 추정, 비최대 억제와 YOLO를 이용한 객체 탐지, 시맨틱·인스턴스 분할과 FCN·전치 합성곱·U-Net을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 딥러닝, Python ]
+categories: [Study]
+tags: [대학교, 딥러닝, Python]
 math: true
 ---
 
@@ -80,10 +80,10 @@ top_K = keras.applications.resnet50.decode_predictions(Y_proba, top=3)
 
 ResNet-50은 224×224 입력을 기대하므로 크기를 맞추고, 모델마다 다른 전처리 함수(`preprocess_input`)를 거칩니다. 이 함수는 픽셀 값이 0~255라고 가정해서 255를 곱해 넣습니다.
 
-| 이미지 | 1위 | 2위 | 3위 |
-|---|---|---|---|
+| 이미지    | 1위           | 2위              | 3위              |
+| --------- | ------------- | ---------------- | ---------------- |
 | 중국 사원 | palace 43.39% | bell_cote 43.07% | monastery 11.70% |
-| 꽃 | vase 53.96% | cup 9.52% | daisy 4.97% |
+| 꽃        | vase 53.96%   | cup 9.52%        | daisy 4.97%      |
 
 두 정답(monastery, daisy) 모두 상위 3개 안에 들었습니다.
 

@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "[AI·도구] 닉네임 하나로 수천 개 사이트를 뒤지는 OSINT 도구, Maigret 사용기"
+
+description: "인터넷을 오래 쓴 사람이라면 대부분 몇 개의 닉네임을 돌려 쓴다. 깃허브, 커뮤니티, 게임, 쇼핑몰까지 같은 아이디를 쓰는 경우가 흔하다. 편리하지만, 보안 관점에서 보면 이 습관은 하나의 \"지문\"이 됩니다. 닉네임 하나만 알면 그 사람이 활동하는 여러 플랫폼을 이어 붙일 수 있기 때문입니다."
 categories: [ Development ]
 tags: [ 보안, 개인정보, 오픈소스 ]
 image: assets/images/2026-05-03-maigret-osint/maigret-logo.png

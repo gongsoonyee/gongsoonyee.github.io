@@ -1,11 +1,11 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 10차_Batch Normalization"
+title: "[딥러닝] 10차 Batch Normalization"
 date: 2022-03-27 12:00:00 +0900
 description: "딥러닝 10차. 은닉층 활성값을 배치 단위로 정규화하는 Batch Normalization과 학습·테스트 시의 차이, 하이퍼파라미터 튜닝(grid search와 random search), TensorBoard 사용법을 정리하고, PyTorch로 층 수가 다른 MLP를 MNIST에 학습해 비교한 과제 3-2를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 딥러닝, Python ]
+categories: [Study]
+tags: [대학교, 딥러닝, Python]
 image: assets/images/2022-03-27-dl-2022-10-batch-normalization/mlp-depth-accuracy-loss.png
 math: true
 ---
@@ -75,11 +75,11 @@ PyTorch로 MNIST를 분류하는 MLP를 만들고, 층 수를 바꿔 loss와 정
 
 **모델**: 은닉층은 ReLU, 출력은 logit 그대로 두고 손실은 `nn.CrossEntropyLoss`로 계산했습니다.
 
-| 모델 | 구조 |
-|---|---|
-| MLP2 | 784 → 512 → 10 |
-| MLP3 | 784 → 512 → 256 → 10 |
-| MLP4 | 784 → 512 → 256 → 128 → 10 |
+| 모델 | 구조                            |
+| ---- | ------------------------------- |
+| MLP2 | 784 → 512 → 10                  |
+| MLP3 | 784 → 512 → 256 → 10            |
+| MLP4 | 784 → 512 → 256 → 128 → 10      |
 | MLP5 | 784 → 512 → 256 → 128 → 64 → 10 |
 
 **학습**: 조건을 SGD, 학습률 0.01, 10 epoch로 통일하고 2000 미니배치마다 평균 loss를 출력했습니다.
@@ -93,10 +93,10 @@ optimizer.step()
 
 **결과**
 
-| 층 수 | 2 | 3 | 4 | 5 |
-|---|---|---|---|---|
+| 층 수           | 2     | 3     | 4     | 5     |
+| --------------- | ----- | ----- | ----- | ----- |
 | 최종 train loss | 0.089 | 0.052 | 0.035 | 0.025 |
-| Test accuracy | 0.971 | 0.977 | 0.978 | 0.978 |
+| Test accuracy   | 0.971 | 0.977 | 0.978 | 0.978 |
 
 ![층 수에 따른 테스트 정확도(왼쪽)와 최종 train loss(오른쪽)]({{ '/assets/images/2022-03-27-dl-2022-10-batch-normalization/mlp-depth-accuracy-loss.png' | relative_url }})
 

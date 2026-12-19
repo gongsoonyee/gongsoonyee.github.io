@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[스터디] HF KREW NLP Course 6장_Tokenizers 라이브러리"
+title: "[스터디] HF KREW NLP Course 6장 Tokenizers 라이브러리"
 date: 2024-05-02 12:00:00 +0900
 description: "가짜연구소 Hugging Face KREW NLP Course 스터디 6주차. 기존 토크나이저로 새 토크나이저 학습하기, fast 토크나이저의 offset mapping과 word_ids, 정규화와 사전 토큰화, BPE·WordPiece·Unigram 알고리즘 비교, 블록 단위로 토크나이저 조립하기를 정리했습니다."
-categories: [ AI ]
-tags: [ Hugging Face, 자연어 처리, Python ]
+categories: [AI]
+tags: [Hugging Face, 자연어 처리, Python]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
@@ -56,24 +56,24 @@ QA 파이프라인 절에서는 이를 이용해 긴 context를 `stride`로 겹�
 
 토크나이저는 다음 단계를 거칩니다.
 
-| 단계 | 하는 일 | 예 |
-|---|---|---|
-| 정규화(normalization) | 공백 정리, 소문자화, 악센트 제거, 유니코드 정규화 | `bert-base-uncased`: "Héllò" → "hello" |
-| 사전 토큰화(pre-tokenization) | 공백·구두점 기준으로 단어 단위로 나누기 | BERT는 공백·구두점, GPT-2는 공백을 `Ġ`로 남김 |
-| 모델 | 단어를 서브워드 토큰으로 나누기 | BPE, WordPiece, Unigram |
-| 후처리(post-processing) | 특수 토큰 추가, attention mask·token type ID 생성 | `[CLS] ... [SEP]` |
+| 단계                          | 하는 일                                           | 예                                            |
+| ----------------------------- | ------------------------------------------------- | --------------------------------------------- |
+| 정규화(normalization)         | 공백 정리, 소문자화, 악센트 제거, 유니코드 정규화 | `bert-base-uncased`: "Héllò" → "hello"        |
+| 사전 토큰화(pre-tokenization) | 공백·구두점 기준으로 단어 단위로 나누기           | BERT는 공백·구두점, GPT-2는 공백을 `Ġ`로 남김 |
+| 모델                          | 단어를 서브워드 토큰으로 나누기                   | BPE, WordPiece, Unigram                       |
+| 후처리(post-processing)       | 특수 토큰 추가, attention mask·token type ID 생성 | `[CLS] ... [SEP]`                             |
 
 SentencePiece는 사전 토큰화 없이 원문 전체를 유니코드 문자열로 보고 공백을 `▁`로 바꿔 다루기 때문에, 띄어쓰기가 없는 언어에도 그대로 쓸 수 있습니다.
 
 ## 4. 세 가지 서브워드 알고리즘
 
-| | BPE | WordPiece | Unigram |
-|---|---|---|---|
-| 쓰는 모델 | GPT, GPT-2, RoBERTa, BART | BERT, DistilBERT, ELECTRA | ALBERT, T5, mBART, XLNet (SentencePiece와 함께) |
-| 학습 방향 | 작은 어휘(문자)에서 병합하며 키움 | 작은 어휘에서 병합하며 키움 | 큰 어휘에서 시작해 줄여 나감 |
-| 병합/제거 기준 | 가장 **자주** 나오는 쌍을 병합 | 점수 = 쌍 빈도 / (앞 빈도 × 뒤 빈도)가 큰 쌍을 병합 | 지웠을 때 말뭉치 전체 loss가 가장 적게 늘어나는 토큰을 제거 |
-| 토큰화 방법 | 학습한 병합 규칙을 순서대로 적용 | 앞에서부터 어휘에 있는 **가장 긴** 서브워드를 찾음 | 가능한 분할 중 확률이 가장 높은 것(Viterbi) |
-| 저장하는 것 | 어휘 + 병합 규칙 | 어휘만 | 어휘 + 토큰별 확률 |
+|                | BPE                               | WordPiece                                           | Unigram                                                     |
+| -------------- | --------------------------------- | --------------------------------------------------- | ----------------------------------------------------------- |
+| 쓰는 모델      | GPT, GPT-2, RoBERTa, BART         | BERT, DistilBERT, ELECTRA                           | ALBERT, T5, mBART, XLNet (SentencePiece와 함께)             |
+| 학습 방향      | 작은 어휘(문자)에서 병합하며 키움 | 작은 어휘에서 병합하며 키움                         | 큰 어휘에서 시작해 줄여 나감                                |
+| 병합/제거 기준 | 가장 **자주** 나오는 쌍을 병합    | 점수 = 쌍 빈도 / (앞 빈도 × 뒤 빈도)가 큰 쌍을 병합 | 지웠을 때 말뭉치 전체 loss가 가장 적게 늘어나는 토큰을 제거 |
+| 토큰화 방법    | 학습한 병합 규칙을 순서대로 적용  | 앞에서부터 어휘에 있는 **가장 긴** 서브워드를 찾음  | 가능한 분할 중 확률이 가장 높은 것(Viterbi)                 |
+| 저장하는 것    | 어휘 + 병합 규칙                  | 어휘만                                              | 어휘 + 토큰별 확률                                          |
 
 - **BPE**: GPT-2는 문자 대신 **바이트** 단위에서 시작(byte-level BPE)해서, 기본 어휘 256개만으로 어떤 문자도 `[UNK]` 없이 표현합니다.
 - **WordPiece**: 단순 빈도 대신 "따로 나올 때보다 붙어서 나오는 경향"이 강한 쌍을 우선 병합합니다. 단어 안에서 어휘에 없는 조각을 만나면 단어 전체가 `[UNK]`가 됩니다.

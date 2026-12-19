@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-1] 3주차_반복문 조건문 심화"
+title: "[0&1 C언어 기초 2019-1] 3주차 반복문 조건문 심화"
 date: 2019-05-02 20:00:00 +0900
 description: "0&1 C언어 기초 2019-1 3주차. 최댓값과 그 위치 찾기, 이중 반복문으로 별 찍기를 할 때 줄 번호로 공백과 별 개수를 세는 방법을 정리하고 문제 7개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
@@ -29,11 +29,11 @@ for (int i = 1; i <= 9; i++) {
 
 바깥 반복은 **줄**, 안쪽 반복은 그 줄에 찍을 **문자**를 담당합니다. 줄 번호 i(1부터)에 대해 공백과 별이 몇 개인지만 세면 됩니다.
 
-| 문제 | i번째 줄 공백 | i번째 줄 별 |
-|---|---|---|
-| 2438 별 찍기 - 1 | 0 | i |
-| 2439 별 찍기 - 2 | n - i | i |
-| 2442 별 찍기 - 5 | n - i | 2i - 1 |
+| 문제             | i번째 줄 공백 | i번째 줄 별 |
+| ---------------- | ------------- | ----------- |
+| 2438 별 찍기 - 1 | 0             | i           |
+| 2439 별 찍기 - 2 | n - i         | i           |
+| 2442 별 찍기 - 5 | n - i         | 2i - 1      |
 
 ```c
 for (int i = 1; i <= n; i++) {
@@ -49,15 +49,15 @@ for (int i = 1; i <= n; i++) {
 
 문제는 백준 그룹 [2019 0&1 C언어 기초](https://acmicpc.net/group/4804)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 2562 | [최댓값](https://www.acmicpc.net/problem/2562) |
+| 번호  | 문제                                                             |
+| ----- | ---------------------------------------------------------------- |
+| 2562  | [최댓값](https://www.acmicpc.net/problem/2562)                   |
 | 10886 | [0 = not cute / 1 = cute](https://www.acmicpc.net/problem/10886) |
-| 2438 | [별 찍기 - 1](https://www.acmicpc.net/problem/2438) |
-| 2439 | [별 찍기 - 2](https://www.acmicpc.net/problem/2439) |
-| 2442 | [별 찍기 - 5](https://www.acmicpc.net/problem/2442) |
-| 10990 | [별 찍기 - 15](https://www.acmicpc.net/problem/10990) |
-| 2446 | [별 찍기 - 9](https://www.acmicpc.net/problem/2446) |
+| 2438  | [별 찍기 - 1](https://www.acmicpc.net/problem/2438)              |
+| 2439  | [별 찍기 - 2](https://www.acmicpc.net/problem/2439)              |
+| 2442  | [별 찍기 - 5](https://www.acmicpc.net/problem/2442)              |
+| 10990 | [별 찍기 - 15](https://www.acmicpc.net/problem/10990)            |
+| 2446  | [별 찍기 - 9](https://www.acmicpc.net/problem/2446)              |
 
 ## 풀이 포인트
 

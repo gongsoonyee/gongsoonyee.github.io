@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 알고리즘 2019-2] 3주차_재귀, 분할정복"
+title: "[0&1 알고리즘 2019-2] 3주차 재귀, 분할정복"
 date: 2019-10-27 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 3주차. 재귀 함수의 기저 조건, 거듭제곱을 반으로 나누는 분할정복과 모듈러 연산, 색종이·쿼드트리처럼 영역을 4등분하는 재귀를 정리하고 문제 8개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준 ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 
@@ -58,16 +58,16 @@ void solve(int y, int x, int n) {
 
 문제는 백준 그룹 2019 2학기 0&1 알고리즘의 [문제집](https://acmicpc.net/group/workbook/6412)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 10872 | [팩토리얼](https://www.acmicpc.net/problem/10872) |
-| 10870 | [피보나치 수 5](https://www.acmicpc.net/problem/10870) |
+| 번호  | 문제                                                        |
+| ----- | ----------------------------------------------------------- |
+| 10872 | [팩토리얼](https://www.acmicpc.net/problem/10872)           |
+| 10870 | [피보나치 수 5](https://www.acmicpc.net/problem/10870)      |
 | 17478 | [재귀함수가 뭔가요?](https://www.acmicpc.net/problem/17478) |
-| 1769 | [3의 배수](https://www.acmicpc.net/problem/1769) |
-| 1629 | [곱셈](https://www.acmicpc.net/problem/1629) |
-| 2630 | [색종이 만들기](https://www.acmicpc.net/problem/2630) |
-| 1780 | [종이의 개수](https://www.acmicpc.net/problem/1780) |
-| 1992 | [쿼드트리](https://www.acmicpc.net/problem/1992) |
+| 1769  | [3의 배수](https://www.acmicpc.net/problem/1769)            |
+| 1629  | [곱셈](https://www.acmicpc.net/problem/1629)                |
+| 2630  | [색종이 만들기](https://www.acmicpc.net/problem/2630)       |
+| 1780  | [종이의 개수](https://www.acmicpc.net/problem/1780)         |
+| 1992  | [쿼드트리](https://www.acmicpc.net/problem/1992)            |
 
 ## 풀이 포인트
 

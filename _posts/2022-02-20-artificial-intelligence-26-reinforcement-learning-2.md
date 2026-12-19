@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 26차_Reinforcement Learning 2"
+title: "[인공지능] 26차 Reinforcement Learning 2"
 date: 2022-02-20 16:00:00 +0900
 description: "인공지능 26차. Q-learning의 재귀식·discounted reward·temporal difference와 learning rate α의 의미를 복습하고, OpenAI Gym Taxi-v3 환경에서 brute force와 Q-learning을 Python으로 구현해 비교하는 실습을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+categories: [Study]
+tags: [대학교, 머신러닝, Python]
 math: true
 ---
 
@@ -24,10 +24,10 @@ math: true
 
 $$Q(s, a) \leftarrow Q(s, a) + \alpha\left[r + \gamma\max_{a'} Q(s', a') - Q(s, a)\right], \quad 0 < \alpha < 1$$
 
-| α | 의미 |
-|---|---|
-| 1 | $$Q(s, a) \leftarrow r + \gamma\max_{a'} Q(s', a')$$, 새 추정값으로 완전히 교체 |
-| 0 | $$Q(s, a) \leftarrow Q(s, a)$$, 전혀 갱신하지 않음 |
+| α   | 의미                                                                            |
+| --- | ------------------------------------------------------------------------------- |
+| 1   | $$Q(s, a) \leftarrow r + \gamma\max_{a'} Q(s', a')$$, 새 추정값으로 완전히 교체 |
+| 0   | $$Q(s, a) \leftarrow Q(s, a)$$, 전혀 갱신하지 않음                              |
 
 정리하면 Q-learning은 반복 갱신 + discounted reward + temporal difference + ε-greedy의 조합입니다.
 

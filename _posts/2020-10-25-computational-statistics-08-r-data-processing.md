@@ -1,11 +1,11 @@
 ---
-cover: "[전산통계학] SAS · R"
+cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 8차_R 데이터처리"
+title: "[전산통계학] 8차 R 데이터처리"
 date: 2020-10-25 12:00:00 +0900
 description: "전산통계학 8차. R 리스트의 생성과 [ ]·[[ ]]·$의 차이, 데이터프레임의 접근·함수·merge, apply 계열과 split·subset·sort·order·table 같은 데이터 처리 함수, tapply로 약물별 평균을 구한 실습을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R ]
+categories: [Study]
+tags: [대학교, 데이터 분석, R]
 image: assets/images/2020-10-25-computational-statistics-08-r-data-processing/results-table.png
 ---
 
@@ -48,26 +48,26 @@ df[1, 2]      # 행, 열 index
 df[, "score"]
 ```
 
-| 함수 | 설명 |
-|---|---|
-| `dim`, `nrow`, `ncol` | 차원, 행 / 열 수 |
-| `head(x, n)`, `tail(x, n)` | 앞 / 뒤 n행 (기본 6) |
-| `colnames`, `rownames` | 열 / 행 이름 |
-| `class`, `is.data.frame`, `as.data.frame` | 타입 확인 · 변환 |
-| `str(x)` | 구조, 자료형, 자료 수 등 구성 확인 |
-| `summary(x)` | 변수별 요약 통계량 (문자 / Factor는 빈도) |
+| 함수                                      | 설명                                      |
+| ----------------------------------------- | ----------------------------------------- |
+| `dim`, `nrow`, `ncol`                     | 차원, 행 / 열 수                          |
+| `head(x, n)`, `tail(x, n)`                | 앞 / 뒤 n행 (기본 6)                      |
+| `colnames`, `rownames`                    | 열 / 행 이름                              |
+| `class`, `is.data.frame`, `as.data.frame` | 타입 확인 변환                            |
+| `str(x)`                                  | 구조, 자료형, 자료 수 등 구성 확인        |
+| `summary(x)`                              | 변수별 요약 통계량 (문자 / Factor는 빈도) |
 
 - 행·열 추가는 `rbind`/`cbind`, 제거는 부분 추출 후 다시 저장합니다.
 - `merge(df1, df2)`는 공통 열의 같은 값끼리 병합합니다. 공통 열이 없으면 **카테시안 곱**이 됩니다.
 
 ## 3. 데이터 처리 함수
 
-| 함수 | 설명 |
-|---|---|
-| `apply(data, margin, f)` | margin=1이면 각 행, margin=2이면 각 열에 f 적용 |
-| `lapply(data, f)` | 각 열 / 원소에 f 적용, **리스트** 반환 |
-| `sapply(data, f)` | lapply와 같지만 결과를 효율적인 자료형(보통 벡터)으로 반환. 결과 길이가 다르면 리스트 |
-| `tapply(data, factor, f)` | factor 그룹별로 f 적용 |
+| 함수                      | 설명                                                                                  |
+| ------------------------- | ------------------------------------------------------------------------------------- |
+| `apply(data, margin, f)`  | margin=1이면 각 행, margin=2이면 각 열에 f 적용                                       |
+| `lapply(data, f)`         | 각 열 / 원소에 f 적용, **리스트** 반환                                                |
+| `sapply(data, f)`         | lapply와 같지만 결과를 효율적인 자료형(보통 벡터)으로 반환. 결과 길이가 다르면 리스트 |
+| `tapply(data, factor, f)` | factor 그룹별로 f 적용                                                                |
 
 f에는 함수 이름을 넣거나 `function(...) { }`로 직접 정의해 넣습니다.
 
@@ -97,10 +97,10 @@ sort(tapply(Results_Table$PROBLEM, Results_Table$MEDICIN, mean), decreasing = TR
 출력 결과는 다음과 같습니다.
 
 | 약물 | 평균 효과 발생률 | 평균 문제 발생률 |
-|---|---|---|
-| M1 | 0.566 | 0.396 |
-| M2 | 0.274 | 0.286 |
-| M3 | 0.390 | 0.454 |
+| ---- | ---------------- | ---------------- |
+| M1   | 0.566            | 0.396            |
+| M2   | 0.274            | 0.286            |
+| M3   | 0.390            | 0.454            |
 
 `sort(..., decreasing = TRUE)`의 출력은 M3 0.454, M1 0.396, M2 0.286으로, 평균 문제 발생률이 높은 순서는 M3 > M1 > M2입니다.
 

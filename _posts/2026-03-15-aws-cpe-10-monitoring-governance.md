@@ -1,46 +1,46 @@
 ---
 layout: post
-title: "[AWS] 10_모니터링·규정 준수·거버넌스"
+title: "[AWS] 10 모니터링·규정 준수·거버넌스"
 date: 2026-03-15 12:00:00 +0900
 description: "AWS Cloud Practitioner Essentials 10편. CloudWatch와 CloudTrail로 하는 모니터링과 감사, AWS Config·Audit Manager·Artifact를 이용한 규정 준수, Organizations·Health·Trusted Advisor를 이용한 거버넌스를 정리했습니다."
-categories: [ Study ]
-tags: [ AWS, 클라우드, 자격증 ]
+categories: [Study]
+tags: [AWS, 클라우드, 자격증]
 image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
 
 2026년 3월 15일
 
-| 글 | 내용 |
-|---|---|
-| 0 | [과정 개요]({{ '/aws-cloud-practitioner-essentials/' | relative_url }}) |
-| 1 | [클라우드 소개]({{ '/aws-cpe-01-cloud-intro/' | relative_url }}) |
-| 2 | [클라우드 컴퓨팅과 Amazon EC2]({{ '/aws-cpe-02-ec2/' | relative_url }}) |
-| 3 | [서버리스와 컨테이너]({{ '/aws-cpe-03-serverless-containers/' | relative_url }}) |
-| 4 | [글로벌 인프라]({{ '/aws-cpe-04-global-infrastructure/' | relative_url }}) |
-| 5 | [네트워킹]({{ '/aws-cpe-05-networking/' | relative_url }}) |
-| 6 | [스토리지]({{ '/aws-cpe-06-storage/' | relative_url }}) |
-| 7 | [데이터베이스]({{ '/aws-cpe-07-database/' | relative_url }}) |
-| 8 | [AI/ML과 데이터 분석]({{ '/aws-cpe-08-ai-ml-analytics/' | relative_url }}) |
-| 9 | [보안]({{ '/aws-cpe-09-security/' | relative_url }}) |
-| 10 | 모니터링·규정 준수·거버넌스 |
-| 11 | [요금과 지원]({{ '/aws-cpe-11-pricing-support/' | relative_url }}) |
-| 12 | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/' | relative_url }}) |
-| 13 | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/' | relative_url }}) |
+| 글  | 내용                                                          |
+| --- | ------------------------------------------------------------- | ---------------- |
+| 0   | [과정 개요]({{ '/aws-cloud-practitioner-essentials/'          | relative_url }}) |
+| 1   | [클라우드 소개]({{ '/aws-cpe-01-cloud-intro/'                 | relative_url }}) |
+| 2   | [클라우드 컴퓨팅과 Amazon EC2]({{ '/aws-cpe-02-ec2/'          | relative_url }}) |
+| 3   | [서버리스와 컨테이너]({{ '/aws-cpe-03-serverless-containers/' | relative_url }}) |
+| 4   | [글로벌 인프라]({{ '/aws-cpe-04-global-infrastructure/'       | relative_url }}) |
+| 5   | [네트워킹]({{ '/aws-cpe-05-networking/'                       | relative_url }}) |
+| 6   | [스토리지]({{ '/aws-cpe-06-storage/'                          | relative_url }}) |
+| 7   | [데이터베이스]({{ '/aws-cpe-07-database/'                     | relative_url }}) |
+| 8   | [AI/ML과 데이터 분석]({{ '/aws-cpe-08-ai-ml-analytics/'       | relative_url }}) |
+| 9   | [보안]({{ '/aws-cpe-09-security/'                             | relative_url }}) |
+| 10  | 모니터링·규정 준수·거버넌스                                   |
+| 11  | [요금과 지원]({{ '/aws-cpe-11-pricing-support/'               | relative_url }}) |
+| 12  | [AWS 클라우드로 마이그레이션]({{ '/aws-cpe-12-migration/'     | relative_url }}) |
+| 13  | [Well-Architected 솔루션]({{ '/aws-cpe-13-well-architected/'  | relative_url }}) |
 
 10편은 "잘 돌아가고 있는지, 규칙을 지키고 있는지, 누가 무엇을 했는지"를 확인하는 서비스들입니다. 비슷해 보이는 서비스가 많아 **질문별로** 정리했습니다.
 
 ## 1. 질문으로 구분하기
 
-| 알고 싶은 것 | 서비스 |
-|---|---|
-| 리소스와 애플리케이션이 정상인가, 성능은 어떤가 | Amazon CloudWatch |
-| 누가, 언제, 어디서, 어떤 API를 호출했나 | AWS CloudTrail |
-| 리소스 설정이 규칙에 맞는가, 언제 바뀌었나 | AWS Config |
-| 감사에 필요한 증거를 어떻게 모으나 | AWS Audit Manager |
-| AWS가 어떤 인증을 받았나 | AWS Artifact |
-| 여러 계정을 어떻게 한꺼번에 관리하나 | AWS Organizations |
-| AWS 쪽에 장애나 예정된 변경이 있나 | AWS Health |
-| 비용, 보안, 성능을 개선할 곳이 있나 | AWS Trusted Advisor |
+| 알고 싶은 것                                    | 서비스              |
+| ----------------------------------------------- | ------------------- |
+| 리소스와 애플리케이션이 정상인가, 성능은 어떤가 | Amazon CloudWatch   |
+| 누가, 언제, 어디서, 어떤 API를 호출했나         | AWS CloudTrail      |
+| 리소스 설정이 규칙에 맞는가, 언제 바뀌었나      | AWS Config          |
+| 감사에 필요한 증거를 어떻게 모으나              | AWS Audit Manager   |
+| AWS가 어떤 인증을 받았나                        | AWS Artifact        |
+| 여러 계정을 어떻게 한꺼번에 관리하나            | AWS Organizations   |
+| AWS 쪽에 장애나 예정된 변경이 있나              | AWS Health          |
+| 비용, 보안, 성능을 개선할 곳이 있나             | AWS Trusted Advisor |
 
 ## 2. 모니터링
 
@@ -74,14 +74,14 @@ image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 
 **AWS Trusted Advisor**: 계정을 점검해 권장 사항을 줍니다.
 
-| 범주 | 예 |
-|---|---|
-| 비용 최적화 | 사용률 낮은 인스턴스 |
-| 성능 | 과도하게 사용되는 볼륨 |
-| 보안 | 루트 MFA 미설정, 너무 열린 보안 그룹 |
-| 내결함성 | 단일 AZ 배포, 스냅샷 없음 |
-| 서비스 한도 | 할당량에 가까워진 리소스 |
-| 운영 우수성 | 운영 모범 사례 위반 |
+| 범주        | 예                                   |
+| ----------- | ------------------------------------ |
+| 비용 최적화 | 사용률 낮은 인스턴스                 |
+| 성능        | 과도하게 사용되는 볼륨               |
+| 보안        | 루트 MFA 미설정, 너무 열린 보안 그룹 |
+| 내결함성    | 단일 AZ 배포, 스냅샷 없음            |
+| 서비스 한도 | 할당량에 가까워진 리소스             |
+| 운영 우수성 | 운영 모범 사례 위반                  |
 
 ## 정리
 

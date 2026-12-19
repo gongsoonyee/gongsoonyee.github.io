@@ -1,11 +1,11 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 프로젝트1_MNIST 숫자 분류"
+title: "[딥러닝] 프로젝트1 MNIST 숫자 분류"
 date: 2022-04-24 12:00:00 +0900
 description: "딥러닝 텀 프로젝트 1. 다양한 폰트와 실사 숫자로 된 테스트 이미지에서도 잘 맞히는 숫자 분류 모델을 목표로, MNIST에 SVHN을 더해 학습 데이터를 늘리고, CNN 모델과 epoch·학습률 실험, 추론 전처리(가우시안 블러, 대비 조정)를 거친 과정을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 딥러닝, Python ]
+categories: [Study]
+tags: [대학교, 딥러닝, Python]
 image: assets/images/2022-04-24-dl-2022-project1-mnist/mnist-vs-test-examples.png
 ---
 
@@ -20,6 +20,7 @@ image: assets/images/2022-04-24-dl-2022-project1-mnist/mnist-vs-test-examples.pn
 - 테스트 이미지는 MNIST 같은 손글씨가 아니라 **다양한 폰트와 실사 숫자**로 이루어져 있습니다. MNIST만으로 학습하면 잘 안 맞을 수밖에 없는 구성입니다.
 
 ![MNIST 손글씨 5(왼쪽)와 테스트 이미지의 5 예시(오른쪽)]({{ '/assets/images/2022-04-24-dl-2022-project1-mnist/mnist-vs-test-examples.png' | relative_url }})
+
 - 조건: 모델 파일 5MB 이하, 추론 시간 이미지당 1초 이하.
 
 ## 2. 학습 데이터: MNIST + SVHN
@@ -53,10 +54,10 @@ self.fc5 = nn.Linear(80, 10)
 
 **학습률**: batch 16, epoch 20에서
 
-| 학습률 | 0.1 | 0.01 | 0.001 | 0.0001 |
-|---|---|---|---|---|
-| 최종 cost | 2.297 | 2.281 | 0.348 | 0.384 |
-| 정확도 | 0.0815 | 0.1730 | 0.8878 | 0.8908 |
+| 학습률    | 0.1    | 0.01   | 0.001  | 0.0001 |
+| --------- | ------ | ------ | ------ | ------ |
+| 최종 cost | 2.297  | 2.281  | 0.348  | 0.384  |
+| 정확도    | 0.0815 | 0.1730 | 0.8878 | 0.8908 |
 
 ![epoch별 정확도(왼쪽, 가로축 0이 epoch 1)와 학습률별 cost 곡선(오른쪽)]({{ '/assets/images/2022-04-24-dl-2022-project1-mnist/epoch-accuracy-and-lr-cost.png' | relative_url }})
 

@@ -1,11 +1,11 @@
 ---
-cover: "[전산통계학] SAS · R"
+cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 4차_SAS 그래프"
+title: "[전산통계학] 4차 SAS 그래프"
 date: 2020-09-27 12:00:00 +0900
 description: "전산통계학 4차. 히스토그램·바 차트·파이 차트의 차이, PROC UNIVARIATE HISTOGRAM과 PROC SGPLOT VBAR, PROC TEMPLATE·SGRENDER로 그리는 파이 차트, HOLIDAY·SHOES 막대그래프 실습을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터 분석, SAS ]
+categories: [Study]
+tags: [대학교, 데이터 분석, SAS]
 image: assets/images/2020-09-27-computational-statistics-04-sas-graphs/holidays-by-month-bar.png
 ---
 
@@ -15,11 +15,11 @@ image: assets/images/2020-09-27-computational-statistics-04-sas-graphs/holidays-
 
 ## 1. 그래프의 종류
 
-| 그래프 | 변수 | 가로축 | 비교하는 것 |
-|---|---|---|---|
-| 히스토그램 | 연속 변수 | 계급 | 막대가 붙어 있고 **면적**을 비교 |
-| 바 차트 | 불연속 변수 | 분류 항목 | 막대 폭이 같고 **높이**를 비교 |
-| 파이 차트 | 범주 | - | 부채꼴의 중심각 = 비율 |
+| 그래프     | 변수        | 가로축    | 비교하는 것                      |
+| ---------- | ----------- | --------- | -------------------------------- |
+| 히스토그램 | 연속 변수   | 계급      | 막대가 붙어 있고 **면적**을 비교 |
+| 바 차트    | 불연속 변수 | 분류 항목 | 막대 폭이 같고 **높이**를 비교   |
+| 파이 차트  | 범주        | -         | 부채꼴의 중심각 = 비율           |
 
 예를 들어 장르별 영화 편수는 바 차트로, 제작연도별 영화 편수는 히스토그램으로 나타냅니다.
 

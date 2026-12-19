@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 8차_Classification 2"
+title: "[인공지능] 8차 Classification 2"
 date: 2021-10-24 16:00:00 +0900
 description: "인공지능 8차. 분류의 학습·평가 절차와 10-fold cross-validation, K-Nearest Neighbor와 scikit-learn 실습, Decision Tree의 information gain 기반 속성 선택, 수치 속성 분할, pruning을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+categories: [Study]
+tags: [대학교, 머신러닝, Python]
 math: true
 ---
 
@@ -71,12 +71,12 @@ $$\text{Info}(D) = -\sum_{i=1}^{m} p_i\log_2 p_i, \quad \text{Info}_A(D) = \sum_
 - $$\text{Info}(D) = I(9, 5) = 0.940$$
 - $$\text{Info}_{age}(D) = \frac{5}{14}I(2, 3) + \frac{4}{14}I(4, 0) + \frac{5}{14}I(3, 2) = 0.694$$
 
-| 속성 | Gain |
-|---|---|
-| age | 0.246 |
-| student | 0.151 |
+| 속성          | Gain  |
+| ------------- | ----- |
+| age           | 0.246 |
+| student       | 0.151 |
 | credit_rating | 0.048 |
-| income | 0.029 |
+| income        | 0.029 |
 
 Gain이 가장 큰 age를 루트로 고릅니다.
 

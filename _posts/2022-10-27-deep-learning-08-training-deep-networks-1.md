@@ -1,11 +1,11 @@
 ---
 cover: "[딥러닝의기초및응용] 딥러닝"
 layout: post
-title: "[딥러닝의기초및응용] 8차_심층 신경망 훈련 (1)"
+title: "[딥러닝의기초및응용] 8차 심층 신경망 훈련 (1)"
 date: 2022-10-27 12:00:00 +0900
 description: "딥러닝의기초및응용 8차. 깊은 신경망 훈련의 문제점, 그래디언트 소실과 폭주가 생기는 이유, Glorot·He·LeCun 가중치 초기화, ReLU·LeakyReLU·ELU·SELU 등 수렴하지 않는 활성화 함수, 배치 정규화의 훈련·예측 단계 동작과 장단점, 그래디언트 클리핑을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 딥러닝, Python ]
+categories: [Study]
+tags: [대학교, 딥러닝, Python]
 math: true
 ---
 
@@ -46,11 +46,11 @@ Glorot 초기화는 앞으로 갈 때 출력 분산이 입력 분산과 같고, 
 
 ReLU에 Glorot 초기화를 쓰면 음수 쪽 절반이 0이 되어 깊어질수록 출력이 0으로 쏠립니다. 그래서 분산을 2배로 키운 **He 초기화**를 씁니다.
 
-| 초기화 | 활성화 함수 | 분산 (정규분포) |
-|---|---|---|
+| 초기화 | 활성화 함수                      | 분산 (정규분포)        |
+| ------ | -------------------------------- | ---------------------- |
 | Glorot | 없음, 로지스틱, tanh, 소프트맥스 | $$1/\text{fan}_{avg}$$ |
-| He | ReLU와 그 변종 | $$2/\text{fan}_{in}$$ |
-| LeCun | SELU | $$1/\text{fan}_{in}$$ |
+| He     | ReLU와 그 변종                   | $$2/\text{fan}_{in}$$  |
+| LeCun  | SELU                             | $$1/\text{fan}_{in}$$  |
 
 ```python
 keras.layers.Dense(10, activation="relu", kernel_initializer="he_normal")

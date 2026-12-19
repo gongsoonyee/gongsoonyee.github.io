@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-1] 2주차_조건문과 반복문"
+title: "[0&1 C언어 기초 2019-1] 2주차 조건문과 반복문"
 date: 2019-04-29 20:00:00 +0900
 description: "0&1 C언어 기초 2019-1 2주차. if·else if 조건문과 for·while 반복문, 반복문 안에서 조건으로 거르는 패턴을 정리하고 문제 6개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
@@ -56,14 +56,14 @@ for (int i = 0; i < n; i++) {
 
 문제는 백준 그룹 [2019 0&1 C언어 기초](https://acmicpc.net/group/4804)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 9498 | [시험 성적](https://www.acmicpc.net/problem/9498) |
-| 2480 | [주사위 세개](https://www.acmicpc.net/problem/2480) |
-| 2741 | [N 찍기](https://www.acmicpc.net/problem/2741) |
-| 2742 | [기찍 N](https://www.acmicpc.net/problem/2742) |
+| 번호  | 문제                                                   |
+| ----- | ------------------------------------------------------ |
+| 9498  | [시험 성적](https://www.acmicpc.net/problem/9498)      |
+| 2480  | [주사위 세개](https://www.acmicpc.net/problem/2480)    |
+| 2741  | [N 찍기](https://www.acmicpc.net/problem/2741)         |
+| 2742  | [기찍 N](https://www.acmicpc.net/problem/2742)         |
 | 10871 | [X보다 작은 수](https://www.acmicpc.net/problem/10871) |
-| 2576 | [홀수](https://www.acmicpc.net/problem/2576) |
+| 2576  | [홀수](https://www.acmicpc.net/problem/2576)           |
 
 ## 풀이 포인트
 

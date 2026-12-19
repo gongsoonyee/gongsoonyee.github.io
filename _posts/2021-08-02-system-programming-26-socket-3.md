@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 26차_Socket (3)"
+title: "[시스템프로그래밍] 26차 Socket (3)"
 date: 2021-08-02 13:00:00 +0900
 description: "시스템프로그래밍 26차. listen의 backlog와 send 블로킹에 대한 Q&A, TCP socket API 복습, 연결 없이 주소를 지정해 주고받는 UDP의 sendto/recvfrom과 UDP 에코 예제를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 8월 2일
@@ -25,9 +25,9 @@ tags: [ 대학교, 리눅스, C ]
 
 UDP는 연결 과정 없이 바로 통신합니다. 그래서 매번 주소를 함께 넘깁니다.
 
-| 함수 | 설명 |
-|---|---|
-| `sendto(sockfd, buf, len, flags, dest_addr, addrlen)` | `send`에 목적지 주소(5·6번째 인자)를 추가한 형태 |
+| 함수                                                    | 설명                                                |
+| ------------------------------------------------------- | --------------------------------------------------- |
+| `sendto(sockfd, buf, len, flags, dest_addr, addrlen)`   | `send`에 목적지 주소(5·6번째 인자)를 추가한 형태    |
 | `recvfrom(sockfd, buf, len, flags, src_addr, &addrlen)` | `recv`에 보낸 쪽 주소(호출 후 채워짐)를 추가한 형태 |
 
 ## 4. UDP 예제

@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 알고리즘 2019-2] 7주차_그리디"
+title: "[0&1 알고리즘 2019-2] 7주차 그리디"
 date: 2019-11-08 20:00:00 +0900
 description: "0&1 알고리즘 2019-2 7주차. 매 순간 가장 좋아 보이는 선택을 하는 그리디 알고리즘과 그 선택이 옳은지 확인하는 방법을 정리하고 그리디 문제 6개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준 ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준]
 image: assets/images/2019-11-08-zero-one-algorithm-2019-2/zerone-logo.png
 ---
 
@@ -41,14 +41,14 @@ for (int i = n - 1; i >= 0; i--) {   // 큰 동전부터
 
 문제는 백준 그룹 2019 2학기 0&1 알고리즘의 [문제집](https://acmicpc.net/group/workbook/6412)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 13417 | [카드 문자열](https://www.acmicpc.net/problem/13417) |
+| 번호  | 문제                                                               |
+| ----- | ------------------------------------------------------------------ |
+| 13417 | [카드 문자열](https://www.acmicpc.net/problem/13417)               |
 | 13411 | [하늘에서 정의가 빗발친다!](https://www.acmicpc.net/problem/13411) |
-| 10610 | [30](https://www.acmicpc.net/problem/10610) |
-| 1049 | [기타줄](https://www.acmicpc.net/problem/1049) |
-| 15729 | [방탈출](https://www.acmicpc.net/problem/15729) |
-| 11047 | [동전 0](https://www.acmicpc.net/problem/11047) |
+| 10610 | [30](https://www.acmicpc.net/problem/10610)                        |
+| 1049  | [기타줄](https://www.acmicpc.net/problem/1049)                     |
+| 15729 | [방탈출](https://www.acmicpc.net/problem/15729)                    |
+| 11047 | [동전 0](https://www.acmicpc.net/problem/11047)                    |
 
 ## 풀이 포인트
 

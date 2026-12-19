@@ -1,19 +1,19 @@
 ---
 layout: post
-title: "[0&1 여름방학 C언어 기초문제풀이반] 2일차_C++ STL과 Vector"
+title: "[0&1 여름방학 C언어 기초문제풀이반] 2일차 C++ STL과 Vector"
 date: 2019-08-29 20:00:00 +0900
 description: "0&1 여름방학 코딩캠프 C언어 기초문제풀이반 2일차. C++ 헤더별 함수, string과 cin·cout, vector와 pair의 선언·삽입·정렬을 정리하고 Vector + Pair 문제를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C++ ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C++]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
 2019년 8월 29일
 
-| 일차 | 주제 | 문제 수 |
-|---|---|---|
-| 1일차 | C언어 기초, C++ STL | 3 |
-| 2일차 | C++ STL, Vector와 Pair | 1 |
+| 일차  | 주제                   | 문제 수 |
+| ----- | ---------------------- | ------- |
+| 1일차 | C언어 기초, C++ STL    | 3       |
+| 2일차 | C++ STL, Vector와 Pair | 1       |
 
 2일차는 C++입니다. C 문법은 그대로 두고, 문제 풀 때 손이 덜 가게 해 주는 라이브러리를 익히는 것이 목표입니다.
 
@@ -125,8 +125,8 @@ sort(v.begin(), v.end());    // (1,3) (1,5) (2,1)
 
 문제는 백준 그룹 [0&1 여름방학 C언어 기초문제풀이반](https://acmicpc.net/group/6080)에 있습니다.
 
-| 번호 | 문제 |
-|---|---|
+| 번호  | 문제          |
+| ----- | ------------- |
 | 16813 | Vector + Pair |
 
 ## 풀이 포인트

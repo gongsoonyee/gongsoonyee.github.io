@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "[AI·도구] AI 에이전트 '피클' 후기"
+
+description: "피클(Pickle)은 한국인 창업자들이 실리콘밸리에 세운 Pickle, Inc.의 AI 에이전트 앱입니다. 10월 14일 대표가 스레드에 한국판 베타 공개를 알린 뒤 입소문이 났고, 10월 말 한국 앱스토어 생산성 2위에 올랐다."
 categories: [ AI ]
 tags: [ AI 에이전트, 개인정보, 후기 ]
 image: assets/images/2026-11-01-pickle-ai-agent-review/pickle-logo.png

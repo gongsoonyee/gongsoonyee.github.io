@@ -3,8 +3,8 @@ layout: post
 title: "[GitHub] 연구실 홈페이지 리뉴얼하기"
 date: 2024-01-02 12:00:00 +0900
 description: "외부 업체가 운영하던 연구실 홈페이지를 Jekyll과 GitHub Pages로 옮겼습니다. 플랫폼 선택 이유, 멤버·논문·갤러리 페이지 구성, 학교 도메인 연결, 관리용 코드 구조를 정리했습니다."
-categories: [ Development ]
-tags: [ GitHub Pages, Jekyll, GitHub, 대학원 ]
+categories: [Development]
+tags: [GitHub Pages, Jekyll, GitHub, 대학원]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 
@@ -57,7 +57,7 @@ image: assets/images/2019-05-10-git-vs-github/github-logo.png
 
 ## 1. 페이지 기획
 
-메뉴는 Info · Research · Members · Publications · Gallery 다섯 개로 구성했습니다. 내용은 대부분 `_data` 폴더의 YAML/CSV 파일에서 읽어 오도록 해서, 디자인을 건드리지 않고 내용만 추가할 때 편하도록 준비했습니다.
+메뉴는 Info Research Members Publications Gallery 다섯 개로 구성했습니다. 내용은 대부분 `_data` 폴더의 YAML/CSV 파일에서 읽어 오도록 해서, 디자인을 건드리지 않고 내용만 추가할 때 편하도록 준비했습니다.
 
 ### Info
 
@@ -80,11 +80,10 @@ image: assets/images/2019-05-10-git-vs-github/github-logo.png
 
 논문 목록을 CSV로 정리해 두면 바로 반영되도록 세팅해 두었습니다. 논문 하나가 한 줄이고, `Journal`, `Conference`, `Patent` 중 값을 넣은 열에 따라 저널·학회·특허로 자동 분류됩니다. `Important`를 `yes`로 두면 대표 논문으로 메인 화면에도 보입니다.
 
-| A | Title | Authors | Journal | Conference | Patent | Year | Link | Important |
-|---|---|---|---|---|---|---|---|---|
-| | 저널 논문 제목 | Gildong Hong, Dongsoo Har | IEEE Sensors Journal | | | 2023 | https://... | yes |
-| | 학회 논문 제목 | Gildong Hong, Dongsoo Har | | 2023 IEEE SENSORS | | 2023 | | |
-
+| A   | Title          | Authors                   | Journal              | Conference        | Patent | Year | Link        | Important |
+| --- | -------------- | ------------------------- | -------------------- | ----------------- | ------ | ---- | ----------- | --------- |
+|     | 저널 논문 제목 | Gildong Hong, Dongsoo Har | IEEE Sensors Journal |                   |        | 2023 | https://... | yes       |
+|     | 학회 논문 제목 | Gildong Hong, Dongsoo Har |                      | 2023 IEEE SENSORS |        | 2023 |             |           |
 
 ### Gallery
 
@@ -132,11 +131,12 @@ DNS가 반영되면 **Settings → Pages**에서 DNS check가 통과되고, 그�
 ### 환경 세팅
 
 - **로컬**: [RubyInstaller](https://rubyinstaller.org/downloads/)에서 **Ruby+Devkit**을 설치하고(설치 중 **"Add Ruby executables to your PATH"** 체크)
+
 ```bash
 gem install jekyll bundler
 ```
 
-- 의존성 패키지(Gem) 설치 : 처음 세팅하는 경우 
+- 의존성 패키지(Gem) 설치 : 처음 세팅하는 경우
 
 ```bash
 bundle install #처음 세팅하는 경우만
@@ -145,26 +145,24 @@ bundle exec jekyll server
 
 ### 내용 추가/수정의 경우
 
-
-| 고칠 것 | 파일 |
-|---|---|
-| 메인 슬라이드 사진, 연구실 소개 | `_data/info.yml` (+ `img/info/`) |
-| 메인 공지 팝업 | `_data/notice.yml` |
-| 연구 주제 (AI · Energy) 설명과 그림 | `_data/research.yml` (+ `img/research/`) |
-| 멤버 목록 / 멤버 정보 | `_data/members.yml` (+ 사진 `img/ppl/`) |
-| 논문 · 학회 · 특허 | `_data/publications.csv` |
-| Gallery 사진 | `img/photos/<연도>/` (연도 탭은 `_pages/4.photos.md`) |
-| 사이트 제목 · 설명 | `_config.yml` |
-| 도메인 | `CNAME` |
-
+| 고칠 것                           | 파일                                                  |
+| --------------------------------- | ----------------------------------------------------- |
+| 메인 슬라이드 사진, 연구실 소개   | `_data/info.yml` (+ `img/info/`)                      |
+| 메인 공지 팝업                    | `_data/notice.yml`                                    |
+| 연구 주제 (AI Energy) 설명과 그림 | `_data/research.yml` (+ `img/research/`)              |
+| 멤버 목록 / 멤버 정보             | `_data/members.yml` (+ 사진 `img/ppl/`)               |
+| 논문 학회 특허                    | `_data/publications.csv`                              |
+| Gallery 사진                      | `img/photos/<연도>/` (연도 탭은 `_pages/4.photos.md`) |
+| 사이트 제목 설명                  | `_config.yml`                                         |
+| 도메인                            | `CNAME`                                               |
 
 ### 기능이나 디자인을 수정하는 경우
 
 이 부분은 HTML과 CSS에 대한 기본 지식이 필요합니다. 각 탭 페이지는 대부분 Markdown으로 만들어져 있습니다.
 
-| 폴더 | 역할 |
-|---|---|
-| `_includes/` | `head.html`, `header.html`, `footer.html` 같은 공통 구성 요소 |
-| `_layouts/` | `default.html`(메인 페이지), `page.html`(Info·Research·Members·Publications 탭) |
-| `_pages/` | 각 탭의 Markdown 파일 (`0.info.md`, `1.research.md`, `2.members.md`, `3.publications.md`, `4.photos.md` 등) |
-| `_sass/` | `_base.scss`(전역 기본 스타일), `_colors.scss`(색상), `_header.scss`·`_headerColor.scss`(헤더), `_layout.scss`(전체 레이아웃) |
+| 폴더         | 역할                                                                                                                          |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| `_includes/` | `head.html`, `header.html`, `footer.html` 같은 공통 구성 요소                                                                 |
+| `_layouts/`  | `default.html`(메인 페이지), `page.html`(Info·Research·Members·Publications 탭)                                               |
+| `_pages/`    | 각 탭의 Markdown 파일 (`0.info.md`, `1.research.md`, `2.members.md`, `3.publications.md`, `4.photos.md` 등)                   |
+| `_sass/`     | `_base.scss`(전역 기본 스타일), `_colors.scss`(색상), `_header.scss`·`_headerColor.scss`(헤더), `_layout.scss`(전체 레이아웃) |

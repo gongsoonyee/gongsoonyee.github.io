@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 자료구조 2020-1] 3주차_Flood fill"
+title: "[0&1 자료구조 2020-1] 3주차 Flood fill"
 date: 2020-05-30 20:00:00 +0900
 description: "0&1 자료구조 2020-1 3주차. 격자를 그래프로 보고 DFS·BFS로 영역을 칠하는 flood fill, 영역 세기와 BFS 최단 거리, 여러 시작점 BFS를 정리하고 문제 8개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C++ ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C++]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
@@ -46,15 +46,15 @@ while (!q.empty()) {
 
 문제는 백준 그룹 [2020 0&1 자료구조](https://acmicpc.net/group/7628)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 1926 | [그림](https://www.acmicpc.net/problem/1926) |
-| 2178 | [미로 탐색](https://www.acmicpc.net/problem/2178) |
-| 2667 | [단지번호붙이기](https://www.acmicpc.net/problem/2667) |
-| 7576 | [토마토](https://www.acmicpc.net/problem/7576) |
+| 번호  | 문제                                                   |
+| ----- | ------------------------------------------------------ |
+| 1926  | [그림](https://www.acmicpc.net/problem/1926)           |
+| 2178  | [미로 탐색](https://www.acmicpc.net/problem/2178)      |
+| 2667  | [단지번호붙이기](https://www.acmicpc.net/problem/2667) |
+| 7576  | [토마토](https://www.acmicpc.net/problem/7576)         |
 | 14940 | [쉬운 최단거리](https://www.acmicpc.net/problem/14940) |
-| 2573 | [빙산](https://www.acmicpc.net/problem/2573) |
-| 1113 | [수영장 만들기](https://www.acmicpc.net/problem/1113) |
+| 2573  | [빙산](https://www.acmicpc.net/problem/2573)           |
+| 1113  | [수영장 만들기](https://www.acmicpc.net/problem/1113)  |
 | 15730 | [수영장 사장님](https://www.acmicpc.net/problem/15730) |
 
 ## 풀이 포인트

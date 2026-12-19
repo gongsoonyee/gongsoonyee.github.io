@@ -1,11 +1,11 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 8차_동시성과 shred"
+title: "[음악프로그래밍] 8차 동시성과 shred"
 date: 2020-11-12 12:00:00 +0900
 description: "음악프로그래밍 8차. ChucK의 동시성(concurrency)을 정리했습니다. spork로 함수를 shred로 띄우는 방법, 동시에 도는 드럼 머신, 소리와 제어를 다른 shred로 나누는 패턴, Machine.add·remove·replace로 파일 단위 shred를 관리하고 initialize.ck와 score.ck로 재즈 4중주를 구성하는 방법까지 다룹니다."
-categories: [ Study ]
-tags: [ 대학교, ChucK ]
+categories: [Study]
+tags: [대학교, ChucK]
 ---
 
 2020년 11월 12일
@@ -18,10 +18,10 @@ tags: [ 대학교, ChucK ]
 
 ChucK에서 동시에 도는 코드 한 줄기를 **shred**라고 부릅니다. 다른 언어의 스레드(thread)에 해당하고, 함수 앞에 `spork ~`를 붙여 만듭니다. shred들의 실행 순서는 **shreduler**가 관리합니다.
 
-| ChucK | 다른 언어 |
-|---|---|
-| shred | thread |
-| spork | fork |
+| ChucK     | 다른 언어 |
+| --------- | --------- |
+| shred     | thread    |
+| spork     | fork      |
 | shreduler | scheduler |
 
 일반적인 스레드와 다른 점은 shred가 **결정적(deterministic)**이라는 것입니다. 각 shred는 `=> now`로 시간을 흘려보낼 때만 다른 shred에게 차례를 넘기기 때문에, 몇 번을 실행해도 같은 순서로 돌아갑니다.
@@ -127,11 +127,11 @@ while (true)
 
 함수뿐 아니라 **ChucK 파일 하나를 통째로 shred로** 띄울 수도 있습니다.
 
-| 함수 | 역할 |
-|---|---|
-| `Machine.add(string path)` | 파일을 새 shred로 실행하고 고유 ID를 반환합니다. 실패하면 0 |
-| `Machine.remove(int id)` | 그 ID의 shred를 멈춥니다 |
-| `Machine.replace(int id, string path)` | 그 ID의 shred를 멈추고 다른 파일로 바꿔 실행합니다 |
+| 함수                                   | 역할                                                        |
+| -------------------------------------- | ----------------------------------------------------------- |
+| `Machine.add(string path)`             | 파일을 새 shred로 실행하고 고유 ID를 반환합니다. 실패하면 0 |
+| `Machine.remove(int id)`               | 그 ID의 shred를 멈춥니다                                    |
+| `Machine.replace(int id, string path)` | 그 ID의 shred를 멈추고 다른 파일로 바꿔 실행합니다          |
 
 ```chuck
 Machine.add(me.dir() + "/foobar.ck") => int foobar;
@@ -147,14 +147,14 @@ Machine.remove(modalbend);
 
 파일 단위 shred를 이용해 악기마다 파일을 나눈 재즈 밴드를 만들었습니다.
 
-| 파일 | 역할 |
-|---|---|
-| `piano.ck` | `Rhodey` 네 대로 4음 코드 두 개를 번갈아 연주. 왼쪽, 가운데, 오른쪽으로 나눠 출력 |
-| `bass.ck` | `Mandolin`의 몸통을 키우고 한 옥타브 내려 베이스로 사용. 재즈 음계에서 한 칸씩 오르내리는 워킹 베이스 |
-| `drums.ck` | 하이햇 샘플을 세기와 속도를 무작위로 바꿔 0.2초 또는 0.4초 간격으로 재생 |
-| `flute.ck` | `Flute`에 리버브와 딜레이를 건 즉흥 솔로. 절반 확률로 새 음을 고르고 아니면 쉼 |
-| `score.ck` | 위 파일들을 시간 순서대로 `Machine.add`/`remove` |
-| `initialize.ck` | `score.ck`를 실행하는 시작점 |
+| 파일            | 역할                                                                                                  |
+| --------------- | ----------------------------------------------------------------------------------------------------- |
+| `piano.ck`      | `Rhodey` 네 대로 4음 코드 두 개를 번갈아 연주. 왼쪽, 가운데, 오른쪽으로 나눠 출력                     |
+| `bass.ck`       | `Mandolin`의 몸통을 키우고 한 옥타브 내려 베이스로 사용. 재즈 음계에서 한 칸씩 오르내리는 워킹 베이스 |
+| `drums.ck`      | 하이햇 샘플을 세기와 속도를 무작위로 바꿔 0.2초 또는 0.4초 간격으로 재생                              |
+| `flute.ck`      | `Flute`에 리버브와 딜레이를 건 즉흥 솔로. 절반 확률로 새 음을 고르고 아니면 쉼                        |
+| `score.ck`      | 위 파일들을 시간 순서대로 `Machine.add`/`remove`                                                      |
+| `initialize.ck` | `score.ck`를 실행하는 시작점                                                                          |
 
 `score.ck`는 악보처럼 동작합니다. 피아노로 시작해서 4.8초마다 드럼, 베이스, 플루트를 차례로 더하고, 잠깐 드럼을 뺐다가 다시 넣습니다.
 

@@ -1,11 +1,11 @@
 ---
 cover: "[자료구조론] 자료구조"
 layout: post
-title: "[자료구조론] 5차_Recursion"
+title: "[자료구조론] 5차 Recursion"
 date: 2020-04-02 12:00:00 +0900
 description: "자료구조론 5차. base case와 recursive call, 선형·꼬리·이진·다중 재귀, 지수 시간 피보나치를 선형 재귀로 바꾸는 방법, English ruler와 이진 탐색을 정리하고, 회문·꼬리재귀 피보나치·미로 탐색을 재귀로 푼 HW4를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, Java ]
+categories: [Study]
+tags: [대학교, 알고리즘, Java]
 math: true
 ---
 
@@ -28,12 +28,12 @@ $$f(n)=\begin{cases}1 & n=0\\ n\cdot f(n-1) & \text{otherwise}\end{cases}$$
 
 ## 2. 재귀의 종류
 
-| 종류 | 재귀 호출 횟수 |
-|---|---|
-| Linear recursion | 최대 1번 |
-| └ Tail recursion | 재귀 호출이 메서드의 **마지막 연산**인 선형 재귀 |
-| Binary recursion | 2번 |
-| Multiple recursion | 3번 이상 |
+| 종류               | 재귀 호출 횟수                                   |
+| ------------------ | ------------------------------------------------ |
+| Linear recursion   | 최대 1번                                         |
+| └ Tail recursion   | 재귀 호출이 메서드의 **마지막 연산**인 선형 재귀 |
+| Binary recursion   | 2번                                              |
+| Multiple recursion | 3번 이상                                         |
 
 ### 선형 재귀
 
@@ -80,9 +80,9 @@ Algorithm BinaryFib(k)
 
 `BinaryFib(k)`의 호출 수를 $$n_k$$라 하면 $$n_k = n_{k-1}+n_{k-2}+1$$입니다.
 
-| k | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-|---|---|---|---|---|---|---|---|---|---|
-| $$n_k$$ | 1 | 1 | 3 | 5 | 9 | 15 | 25 | 41 | 67 |
+| k       | 0   | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   |
+| ------- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| $$n_k$$ | 1   | 1   | 3   | 5   | 9   | 15  | 25  | 41  | 67  |
 
 두 단계마다 최소 두 배가 되므로 $$n_k > 2^{k/2}$$, **지수적으로** 늘어납니다. 같은 값을 계속 다시 계산하기 때문입니다.
 

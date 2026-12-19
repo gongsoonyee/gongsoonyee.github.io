@@ -1,32 +1,30 @@
 ---
 cover: "[자료구조론] 자료구조"
 layout: post
-title: "[자료구조론] 1차_Overview"
+title: "[자료구조론] 1차 Overview"
 date: 2020-03-05 12:00:00 +0900
 description: "자료구조론 1차. 알고리즘의 정의와 5가지 조건, 의사코드 표기법, 데이터 타입과 Collection, 그리고 명세와 구현을 분리하는 ADT(추상 데이터 타입)를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, Java ]
+categories: [Study]
+tags: [대학교, 알고리즘, Java]
 math: true
 ---
 
 2020년 3월 5일
 
-
-| 차시 | 주제 | 과제 |
-|---|---|---|
-| 1차 | Overview | |
-| 2차 | Arrays | HW1 희소 행렬 |
-| 3차 | Linked Lists | HW2 이중 연결 리스트 다항식 |
-| 4차 | Analysis of Algorithms | HW3 알고리즘 분석 |
-| 5차 | Recursion | HW4 재귀 |
-| 8차 | Trees | |
-| 9차 | Priority Queues | |
-| 10차 | Heaps | |
-| 11차 | Maps · Hash Tables | |
-| 12차 | Binary Search Trees | |
-| 13차 | AVL Trees | |
-| 14차 | Sorting | |
-
+| 차시 | 주제                   | 과제                        |
+| ---- | ---------------------- | --------------------------- |
+| 1차  | Overview               |                             |
+| 2차  | Arrays                 | HW1 희소 행렬               |
+| 3차  | Linked Lists           | HW2 이중 연결 리스트 다항식 |
+| 4차  | Analysis of Algorithms | HW3 알고리즘 분석           |
+| 5차  | Recursion              | HW4 재귀                    |
+| 8차  | Trees                  |                             |
+| 9차  | Priority Queues        |                             |
+| 10차 | Heaps                  |                             |
+| 11차 | Maps Hash Tables       |                             |
+| 12차 | Binary Search Trees    |                             |
+| 13차 | AVL Trees              |                             |
+| 14차 | Sorting                |                             |
 
 1차는 수업 전체의 바탕이 되는 개념, 즉 **알고리즘**, **데이터 타입**, **ADT**를 다룹니다.
 
@@ -34,12 +32,12 @@ math: true
 
 알고리즘은 따르면 특정 작업을 완수하는 **유한한 명령의 나열**입니다. 다음 5가지 조건을 만족해야 합니다.
 
-| 조건 | 뜻 |
-|---|---|
-| Input | 외부에서 주어지는 값이 0개 이상 |
-| Output | 결과를 최소 1개 생성 |
-| Definiteness (명확성) | 각 명령이 분명하고 모호하지 않음 |
-| Finiteness (유한성) | 모든 경우에 유한한 단계 뒤 종료 |
+| 조건                   | 뜻                                                 |
+| ---------------------- | -------------------------------------------------- |
+| Input                  | 외부에서 주어지는 값이 0개 이상                    |
+| Output                 | 결과를 최소 1개 생성                               |
+| Definiteness (명확성)  | 각 명령이 분명하고 모호하지 않음                   |
+| Finiteness (유한성)    | 모든 경우에 유한한 단계 뒤 종료                    |
 | Effectiveness (효용성) | 각 명령이 종이와 연필로 수행할 수 있을 만큼 기본적 |
 
 ## 2. 알고리즘을 적는 방법

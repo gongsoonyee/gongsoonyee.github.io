@@ -1,11 +1,11 @@
 ---
 cover: "[데이터처리] 데이터 전처리"
 layout: post
-title: "[데이터처리] HW_문자열 형태소 분석"
+title: "[데이터처리] HW 문자열 형태소 분석"
 date: 2022-11-03 15:00:00 +0900
 description: "데이터처리 과제. 잡플래닛 기업 리뷰를 파이썬 requests·BeautifulSoup으로 수집하고, R KoNLP로 장점·단점 텍스트의 명사를 추출해 빈도 막대그래프와 워드클라우드를 그린 뒤, 장단점의 특징어를 해석한 형태소 분석 과제를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R, Python ]
+categories: [Study]
+tags: [대학교, 데이터 분석, R, Python]
 image: assets/images/2022-11-03-data-processing-10-hw-morphological-analysis/lab-speech-noun-comparison.png
 ---
 
@@ -70,8 +70,8 @@ top20 <- frequency %>% group_by(Type) %>% slice_max(n, n = 20, with_ties = F)
 
 **고빈도어(100회 이상)**
 
-| 장점 | 단점 |
-|---|---|
+| 장점                                                         | 단점                                   |
+| ------------------------------------------------------------ | -------------------------------------- |
 | 복지 201, 분위기 131, 회사 122, 자유 119, 문화 112, 연차 107 | 업무 154, 회사 145, 사람 119, 야근 104 |
 
 ![장점과 단점 텍스트의 상위 명사 빈도 막대그래프]({{ '/assets/images/2022-11-03-data-processing-10-hw-morphological-analysis/noun-frequency-bar.png' | relative_url }})

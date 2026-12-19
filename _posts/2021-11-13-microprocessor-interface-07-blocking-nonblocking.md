@@ -1,11 +1,11 @@
 ---
 cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
-title: "[마이크로프로세서인터페이스] 과제7_Blocking vs Non-blocking"
+title: "[마이크로프로세서인터페이스] 과제7 Blocking vs Non-blocking"
 date: 2021-11-13 10:00:00 +0900
 description: "마이크로프로세서인터페이스 과제7. blocking과 non-blocking 할당으로 두 레지스터를 스와핑해 결과를 비교하고, begin-end 블록에서 blocking 할당의 지연이 누적되는 것을 시뮬레이션으로 확인했습니다."
-categories: [ Study ]
-tags: [ 대학교, Verilog ]
+categories: [Study]
+tags: [대학교, Verilog]
 image: assets/images/2021-11-13-microprocessor-interface-07-blocking-nonblocking/blocking-waveform.png
 ---
 
@@ -26,10 +26,10 @@ always @(posedge clock) b = a;      always @(posedge clock) b <= a;
 
 테스트벤치는 주기 10의 클럭(`#5 clock=0; #5 clock=1;`)을 만들고, `negedge`마다 `active_cycle`을 늘려 25사이클 뒤 `$stop`했습니다. `$monitor`로 a, b를 출력했습니다.
 
-| 할당 | 결과 | 이유 |
-|---|---|---|
-| Blocking | 첫 에지 이후 a, b가 같은 값(파형상 둘 다 1)으로 고정 → 스와핑 실패 | 두 always 블록이 같은 에지에서 차례로 실행되어, 뒤에 실행되는 쪽이 이미 바뀐 값을 읽음 |
-| Non-blocking | 매 상승 에지마다 a와 b가 값을 맞바꾸며 토글 → 스와핑 성공 | 우변을 먼저 모두 읽어 두고 갱신은 동시에 일어남 |
+| 할당         | 결과                                                               | 이유                                                                                   |
+| ------------ | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
+| Blocking     | 첫 에지 이후 a, b가 같은 값(파형상 둘 다 1)으로 고정 → 스와핑 실패 | 두 always 블록이 같은 에지에서 차례로 실행되어, 뒤에 실행되는 쪽이 이미 바뀐 값을 읽음 |
+| Non-blocking | 매 상승 에지마다 a와 b가 값을 맞바꾸며 토글 → 스와핑 성공          | 우변을 먼저 모두 읽어 두고 갱신은 동시에 일어남                                        |
 
 ![Blocking 스와핑 파형: 첫 에지 이후 a와 b가 모두 1로 고정]({{ '/assets/images/2021-11-13-microprocessor-interface-07-blocking-nonblocking/blocking-waveform.png' | relative_url }})
 

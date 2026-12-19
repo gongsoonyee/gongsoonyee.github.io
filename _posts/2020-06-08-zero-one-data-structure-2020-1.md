@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 자료구조 2020-1] 6주차_맵, 덱, 힙"
+title: "[0&1 자료구조 2020-1] 6주차 맵, 덱, 힙"
 date: 2020-06-08 20:00:00 +0900
 description: "0&1 자료구조 2020-1 6주차. 키로 값을 찾는 map, 양쪽 끝을 쓰는 deque, 우선순위 큐와 힙의 삽입·삭제, 두 개의 힙으로 중앙값 구하기를 정리하고 문제 8개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C++ ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C++]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
@@ -49,16 +49,16 @@ priority_queue<int, vector<int>, greater<int>> minh;   // 최소 힙
 
 문제는 백준 그룹 [2020 0&1 자료구조](https://acmicpc.net/group/7628)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 10866 | [덱](https://www.acmicpc.net/problem/10866) |
-| 11279 | [최대 힙](https://www.acmicpc.net/problem/11279) |
-| 1927 | [최소 힙](https://www.acmicpc.net/problem/1927) |
-| 17219 | [비밀번호 찾기](https://www.acmicpc.net/problem/17219) |
-| 5430 | [AC](https://www.acmicpc.net/problem/5430) |
-| 11286 | [절댓값 힙](https://www.acmicpc.net/problem/11286) |
-| 13414 | [수강신청](https://www.acmicpc.net/problem/13414) |
-| 1655 | [가운데를 말해요](https://www.acmicpc.net/problem/1655) |
+| 번호  | 문제                                                    |
+| ----- | ------------------------------------------------------- |
+| 10866 | [덱](https://www.acmicpc.net/problem/10866)             |
+| 11279 | [최대 힙](https://www.acmicpc.net/problem/11279)        |
+| 1927  | [최소 힙](https://www.acmicpc.net/problem/1927)         |
+| 17219 | [비밀번호 찾기](https://www.acmicpc.net/problem/17219)  |
+| 5430  | [AC](https://www.acmicpc.net/problem/5430)              |
+| 11286 | [절댓값 힙](https://www.acmicpc.net/problem/11286)      |
+| 13414 | [수강신청](https://www.acmicpc.net/problem/13414)       |
+| 1655  | [가운데를 말해요](https://www.acmicpc.net/problem/1655) |
 
 ## 풀이 포인트
 

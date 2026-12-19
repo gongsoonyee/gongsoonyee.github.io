@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 4-1차_Classification 1"
+title: "[인공지능] 4-1차 Classification 1"
 date: 2021-09-26 16:00:00 +0900
 description: "인공지능 4-1차. 날씨 데이터 예제로 ZeroR·OneR 베이스라인을 살펴보고, 조건부확률·Bayes 정리를 복습한 뒤 Naive Bayes 분류기의 가정과 장점을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+categories: [Study]
+tags: [대학교, 머신러닝]
 math: true
 ---
 
@@ -15,13 +15,13 @@ math: true
 
 ## 1. 예제 문제: 날씨와 경기 여부
 
-| 속성 | 값 |
-|---|---|
-| Outlook | Sunny, Overcast, Rainy |
-| Temperature | Hot, Mild, Cool |
-| Humidity | High, Normal |
-| Wind | True, False |
-| **Play (정답)** | Yes, No |
+| 속성            | 값                     |
+| --------------- | ---------------------- |
+| Outlook         | Sunny, Overcast, Rainy |
+| Temperature     | Hot, Mild, Cool        |
+| Humidity        | High, Normal           |
+| Wind            | True, False            |
+| **Play (정답)** | Yes, No                |
 
 ## 2. 베이스라인: ZeroR과 OneR
 
@@ -30,13 +30,13 @@ math: true
 
 ## 3. 확률론 복습
 
-| 개념 | 식 |
-|---|---|
-| 조건부확률 | $$P(V_i \mid V_j) = \frac{P(V_i, V_j)}{P(V_j)}$$ |
-| Chain rule | $$P(V_1, \dots, V_k) = \prod_i P(V_i \mid V_{i-1}, \dots, V_1)$$, 예: $$P(abc) = P(a)P(b \mid a)P(c \mid ab)$$ |
-| Bayes 정리 | $$P(a \mid b) = \frac{P(b \mid a)P(a)}{P(b)}$$ |
-| 독립 | $$P(a, b) = P(a)P(b)$$ |
-| 조건부 독립 | $$P(ab \mid c) = P(a \mid c)P(b \mid c)$$ |
+| 개념        | 식                                                                                                             |
+| ----------- | -------------------------------------------------------------------------------------------------------------- |
+| 조건부확률  | $$P(V_i \mid V_j) = \frac{P(V_i, V_j)}{P(V_j)}$$                                                               |
+| Chain rule  | $$P(V_1, \dots, V_k) = \prod_i P(V_i \mid V_{i-1}, \dots, V_1)$$, 예: $$P(abc) = P(a)P(b \mid a)P(c \mid ab)$$ |
+| Bayes 정리  | $$P(a \mid b) = \frac{P(b \mid a)P(a)}{P(b)}$$                                                                 |
+| 독립        | $$P(a, b) = P(a)P(b)$$                                                                                         |
+| 조건부 독립 | $$P(ab \mid c) = P(a \mid c)P(b \mid c)$$                                                                      |
 
 ## 4. Naive Bayes
 

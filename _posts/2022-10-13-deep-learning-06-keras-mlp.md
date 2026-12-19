@@ -1,12 +1,13 @@
 ---
 cover: "[딥러닝의기초및응용] 딥러닝"
 layout: post
-title: "[딥러닝의기초및응용] 6차_다층 인공 신경망 (2)"
+title: "[딥러닝의기초및응용] 6차 다층 인공 신경망 (2)"
 date: 2022-10-13 12:00:00 +0900
 description: "딥러닝의기초및응용 6차. 케라스 시퀀셜 API로 Fashion MNIST 이미지 분류기를 만들며 데이터 적재와 전처리, 모델 구성과 파라미터 수, compile·fit·evaluate·predict, 학습 곡선 해석까지 MLP 구현의 기본 흐름을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 딥러닝, Python ]
+categories: [Study]
+tags: [대학교, 딥러닝, Python]
 math: true
+image: assets/images/2022-10-13-deep-learning-06-keras-mlp/fashion-mnist-sample-coat.png
 ---
 
 2022년 10월 13일
@@ -56,13 +57,13 @@ model = keras.models.Sequential([
 
 `model.summary()`로 구조를 보면 다음과 같습니다.
 
-| 층 | 출력 형태 | 파라미터 |
-|---|---|---|
-| Flatten | (None, 784) | 0 |
-| Dense | (None, 300) | 235,500 |
-| Dense | (None, 100) | 30,100 |
-| Dense | (None, 10) | 1,010 |
-| 합계 | | 266,610 |
+| 층      | 출력 형태   | 파라미터 |
+| ------- | ----------- | -------- |
+| Flatten | (None, 784) | 0        |
+| Dense   | (None, 300) | 235,500  |
+| Dense   | (None, 100) | 30,100   |
+| Dense   | (None, 10)  | 1,010    |
+| 합계    |             | 266,610  |
 
 첫 은닉층은 가중치 $$784\times300$$에 편향 300을 더해 235,500개입니다. 층 하나에 이렇게 파라미터가 많아서 모델이 유연한 대신 과대적합 위험도 있습니다.
 
@@ -92,9 +93,9 @@ history = model.fit(X_train, y_train, epochs=30,
 55,000장으로 훈련하고 5,000장으로 검증합니다.
 
 | 에포크 | 훈련 손실 | 훈련 정확도 | 검증 손실 | 검증 정확도 |
-|---|---|---|---|---|
-| 1 | 0.7237 | 0.7644 | | 0.8234 |
-| 30 | 0.2253 | 0.9190 | 0.3041 | 0.8932 |
+| ------ | --------- | ----------- | --------- | ----------- |
+| 1      | 0.7237    | 0.7644      |           | 0.8234      |
+| 30     | 0.2253    | 0.9190      | 0.3041    | 0.8932      |
 
 `fit()`이 돌려주는 `History` 객체의 `history.history`에 에포크별 손실과 정확도가 들어 있어, `pd.DataFrame(history.history).plot()`으로 학습 곡선을 그릴 수 있습니다.
 

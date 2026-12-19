@@ -1,11 +1,11 @@
 ---
 cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-title: "[GT505] 21차_Concept Generation in Design"
+title: "[GT505] 21차 Concept Generation in Design"
 date: 2024-06-25 10:00:00 +0900
 description: "GT505 21차. 체계적인 설계 프로세스가 필요한 이유와 비용·품질·시간 척도, 학습으로서의 설계, 개념설계 기법인 기능 분해와 기능별 개념 생성·조합(morphology)을 자전거 흙받이 예제로 정리하고, 과제로 작성한 자전거 morphology를 돌아봤습니다."
-categories: [ Study ]
-tags: [ 대학원, 최적설계 ]
+categories: [Study]
+tags: [대학원, 최적설계]
 image: assets/images/2024-06-25-gt505-21-concept-generation/design-learning-freedom.png
 math: true
 ---
@@ -40,19 +40,19 @@ math: true
 
 ![설계가 진행될수록 늘어나는 지식과 줄어드는 설계 자유도]({{ site.baseurl }}/assets/images/2024-06-25-gt505-21-concept-generation/design-learning-freedom.png)
 
-*설계 초반에는 자유도가 크지만 지식이 부족하고, 후반에는 지식이 늘어도 변경 여지가 작다.*
+_설계 초반에는 자유도가 크지만 지식이 부족하고, 후반에는 지식이 늘어도 변경 여지가 작다._
 
 설계가 진행될수록 문제에 대한 지식은 0에서 100%로 올라가고, **설계 자유도**는 100에서 0 근처로 떨어집니다. 두 곡선이 X자로 교차합니다. 가장 많이 바꿀 수 있을 때 가장 모르고, 알게 되었을 때는 이미 바꿀 수 없다는 딜레마입니다. 그래서 초반에 문제 이해를 빨리 끌어올리는 체계적 방법이 중요합니다.
 
 ### 설계 단계와 행위
 
-| 설계 단계 | 설계 행위 |
-|---|---|
-| 사양 개발/계획 | 요구 확립 |
-| 개념설계 | 문제 이해 |
-| 제품설계 | 아이디어 생성 |
-| | 설계 평가 |
-| | 문서화 |
+| 설계 단계      | 설계 행위     |
+| -------------- | ------------- |
+| 사양 개발/계획 | 요구 확립     |
+| 개념설계       | 문제 이해     |
+| 제품설계       | 아이디어 생성 |
+|                | 설계 평가     |
+|                | 문서화        |
 
 요구 확립과 문제 이해는 사양 개발 단계에서 거의 끝나고, 개념 생성은 개념설계 단계에서, 제품 생성·평가·문서화는 제품설계 단계까지 계속됩니다. 행위들이 단계별로 겹쳐서 진행됩니다.
 
@@ -70,16 +70,16 @@ math: true
 
 ## 3. 기능 분해
 
-- **기능(function)**: 제품이 *무엇을* 해야 하는가
-- **형태(form, structure)**: 제품이 그것을 *어떻게* 할 것인가
+- **기능(function)**: 제품이 _무엇을_ 해야 하는가
+- **형태(form, structure)**: 제품이 그것을 _어떻게_ 할 것인가
 
 기능은 **에너지, 물질, 정보**의 논리적 흐름으로 기술합니다.
 
-| 흐름 | 세부 |
-|---|---|
-| 에너지 | 에너지의 종류와 그 작용 |
-| 물질 | 통과 흐름(위치 이동 등), 분기 흐름(나눔), 합류 흐름(조립) |
-| 정보 | 기계적 신호, 전기 신호, 소프트웨어 |
+| 흐름   | 세부                                                      |
+| ------ | --------------------------------------------------------- |
+| 에너지 | 에너지의 종류와 그 작용                                   |
+| 물질   | 통과 흐름(위치 이동 등), 분기 흐름(나눔), 합류 흐름(조립) |
+| 정보   | 기계적 신호, 전기 신호, 소프트웨어                        |
 
 **절차**: Step 1에서 달성할 전체 기능을 간결한 한 문장으로 찾고, Step 2에서 하위 기능으로 가능한 한 잘게 분해합니다. 분해 결과가 해 탐색의 방향을 정하고, 잘게 나눌수록 문제를 더 잘 이해하게 됩니다.
 
@@ -93,16 +93,16 @@ math: true
 
 기계설계의 대표 기능 동사로 블록 이름을 붙이면 "what" 표현이 자연스러워집니다.
 
-| | | |
-|---|---|---|
-| Change | Supply | Transform |
-| Increase/decrease | Position | Translate |
-| Couple/interrupt | Release | Rotate |
-| Join/separate | Dissipate | Start/stop |
-| Assemble/disassemble | Orient | Lift |
-| Guide | Collect | Hold |
-| Absorb/remove | Secure | Clear |
-| Store | Convert | Support |
+|                      |           |            |
+| -------------------- | --------- | ---------- |
+| Change               | Supply    | Transform  |
+| Increase/decrease    | Position  | Translate  |
+| Couple/interrupt     | Release   | Rotate     |
+| Join/separate        | Dissipate | Start/stop |
+| Assemble/disassemble | Orient    | Lift       |
+| Guide                | Collect   | Hold       |
+| Absorb/remove        | Secure    | Clear      |
+| Store                | Convert   | Support    |
 
 ### 예제: 자전거 흙받이 "Splashgard"
 
@@ -120,22 +120,22 @@ math: true
 
 각 기능마다 **가능한 한 많은** 개념을 만듭니다. 개념이 하나밖에 떠오르지 않는 기능이 있다면, 기능을 너무 구체적으로("how"로) 적었을 가능성이 있으니 정의 자체를 다시 봐야 합니다. 개념은 최대한 추상적으로, 최소한 같은 추상화 수준을 유지합니다.
 
-| 기능 | 하위 기능 | 개념들 |
-|---|---|---|
-| Grasp 1.1 | Contact 1.1.1 | 한 손가락 / 엄지와 검지 / 주먹 / 양손 |
-| | Hold 1.1.2 | 구멍 / 마찰 / 포스트 / 장치 감싸쥐기 |
-| Position 1.2 | Move 1.2.1 | 모두 사용자 손으로 한다고 가정 |
-| | Orient 1.2.2 | 핀 / 벽 / 홈 |
-| | Guide 1.2.3 | 핀 / 벽 / 레일 / 슬롯 / 구멍 |
-| | Stop 1.2.4 | 간섭 / 바닥닿음 / 끼임 |
-| Secure 1.3 | | 나사 / 흡착 / 스냅 / 스프링 클립 / 벨크로 |
-| Verify 1.4 | | 당김 저항 / 소리 / 색 / 시각적 간극 |
+| 기능         | 하위 기능     | 개념들                                    |
+| ------------ | ------------- | ----------------------------------------- |
+| Grasp 1.1    | Contact 1.1.1 | 한 손가락 / 엄지와 검지 / 주먹 / 양손     |
+|              | Hold 1.1.2    | 구멍 / 마찰 / 포스트 / 장치 감싸쥐기      |
+| Position 1.2 | Move 1.2.1    | 모두 사용자 손으로 한다고 가정            |
+|              | Orient 1.2.2  | 핀 / 벽 / 홈                              |
+|              | Guide 1.2.3   | 핀 / 벽 / 레일 / 슬롯 / 구멍              |
+|              | Stop 1.2.4    | 간섭 / 바닥닿음 / 끼임                    |
+| Secure 1.3   |               | 나사 / 흡착 / 스냅 / 스프링 클립 / 벨크로 |
+| Verify 1.4   |               | 당김 저항 / 소리 / 색 / 시각적 간극       |
 
 ### Step 2: 개념 조합
 
 ![기능별 개념을 조합할 때 확인할 주의점]({{ site.baseurl }}/assets/images/2024-06-25-gt505-21-concept-generation/concept-morphology.png)
 
-*기능별 대안을 조합하면 전체 개념을 빠르게 늘릴 수 있지만, 기능 간 의존성과 현실성도 함께 확인해야 한다.*
+_기능별 대안을 조합하면 전체 개념을 빠르게 늘릴 수 있지만, 기능 간 의존성과 현실성도 함께 확인해야 한다._
 
 기능마다 개념을 하나씩 골라 하나의 설계로 결합하고, 전체 개념 설계안을 스케치해 봅니다. 주의할 점은 다음과 같습니다.
 
@@ -158,57 +158,57 @@ math: true
 
 **Handlebar 1.0**: 잡고, 위치를 잡고, 고정하고, 확인하는 흐름이라 Splashgard의 Attach 표와 구조가 거의 같습니다.
 
-| 기능 | 하위 기능 | 옵션 |
-|---|---|---|
-| Grasp 1.1 | Contact 1.1.1 | Thumb & Finger, Two hands |
-| | Hold 1.1.2 | Grip around device, Friction |
-| Position 1.2 | Move 1.2.1 | Rotate, Adjust height |
-| | Orient 1.2.2 | Fixed, Adjustable angle |
-| | Guide 1.2.3 | Pin, Wall, Rail |
-| | Stop 1.2.4 | Bottom out, Jam |
-| Secure 1.3 | | Bolt, Screw, Snap, Clamp |
-| Verify 1.4 | | Angle check, Tightness check |
+| 기능         | 하위 기능     | 옵션                         |
+| ------------ | ------------- | ---------------------------- |
+| Grasp 1.1    | Contact 1.1.1 | Thumb & Finger, Two hands    |
+|              | Hold 1.1.2    | Grip around device, Friction |
+| Position 1.2 | Move 1.2.1    | Rotate, Adjust height        |
+|              | Orient 1.2.2  | Fixed, Adjustable angle      |
+|              | Guide 1.2.3   | Pin, Wall, Rail              |
+|              | Stop 1.2.4    | Bottom out, Jam              |
+| Secure 1.3   |               | Bolt, Screw, Snap, Clamp     |
+| Verify 1.4   |               | Angle check, Tightness check |
 
 **Wheel 2.0**: 회전하면서 정렬되어야 하고 멈출 수 있어야 해서 Stop에 브레이크 방식이 들어갑니다.
 
-| 기능 | 하위 기능 | 옵션 |
-|---|---|---|
-| Position 2.1 | Move 2.1.1 | Pin, Bearing, Torque |
-| | Orient 2.1.2 | Position on axle, Spoke alignment, Rim centering |
-| | Stop 2.1.3 | Interfere, Friction, Lever, Pad, Disc brake |
-| Secure 2.3 | | Bolt, Quick release lever, Axle nut, Locking skewer |
-| Verify 2.4 | | Spin test, Visual gap, Wheel truing, Alignment check |
+| 기능         | 하위 기능    | 옵션                                                 |
+| ------------ | ------------ | ---------------------------------------------------- |
+| Position 2.1 | Move 2.1.1   | Pin, Bearing, Torque                                 |
+|              | Orient 2.1.2 | Position on axle, Spoke alignment, Rim centering     |
+|              | Stop 2.1.3   | Interfere, Friction, Lever, Pad, Disc brake          |
+| Secure 2.3   |              | Bolt, Quick release lever, Axle nut, Locking skewer  |
+| Verify 2.4   |              | Spin test, Visual gap, Wheel truing, Alignment check |
 
 **Saddle 3.0**: 다른 부품과 달리 **Absorb**(충격 흡수)가 추가됩니다.
 
-| 기능 | 하위 기능 | 옵션 |
-|---|---|---|
-| Position 3.1 | Couple 3.1.1 | Frame, Position, Clip |
-| | Move 3.1.2 | Adjust height, Tilt |
-| Absorb 3.2 | | Cushion, Spring, Gel padding, Shock absorber |
-| Secure 3.3 | | Bolt, Clamp, Spring clip |
-| Verify 3.4 | | Height check, Tightness check |
+| 기능         | 하위 기능    | 옵션                                         |
+| ------------ | ------------ | -------------------------------------------- |
+| Position 3.1 | Couple 3.1.1 | Frame, Position, Clip                        |
+|              | Move 3.1.2   | Adjust height, Tilt                          |
+| Absorb 3.2   |              | Cushion, Spring, Gel padding, Shock absorber |
+| Secure 3.3   |              | Bolt, Clamp, Spring clip                     |
+| Verify 3.4   |              | Height check, Tightness check                |
 
 **Frame 4.0**: 움직이지 않는 뼈대라 하위 기능 없이 단순합니다.
 
-| 기능 | 옵션 |
-|---|---|
-| Position 4.1 | Fixed |
-| Secure 4.2 | Weld, Bolt, Rivet, Adhesive |
-| Verify 4.3 | Visual inspection, Noise check |
+| 기능         | 옵션                           |
+| ------------ | ------------------------------ |
+| Position 4.1 | Fixed                          |
+| Secure 4.2   | Weld, Bolt, Rivet, Adhesive    |
+| Verify 4.3   | Visual inspection, Noise check |
 
 **Pedal 5.0**과 **Chain 6.0**
 
-| 부품 | 기능 | 하위 기능 | 옵션 |
-|---|---|---|---|
-| Pedal | Position 5.1 | Attach 5.1.1 | Hold crank, Clipless, Platform, Toe clip |
-| | | Rotate 5.1.2 | Screw, Bearing, Bushings |
-| | Secure 5.3 | | Screw, Bolt, Locknut |
-| | Verify 5.4 | | Spin test, Noise check, Bearing smoothness |
-| Chain | Position 6.1 | Attach 6.1.1 | Grip links |
-| | | Rotate 6.1.2 | Crank rotation |
-| | Secure 6.3 | | Chain tensioner, Locking pin |
-| | Verify 6.4 | | Tension check, Noise check, Lubrication status |
+| 부품  | 기능         | 하위 기능    | 옵션                                           |
+| ----- | ------------ | ------------ | ---------------------------------------------- |
+| Pedal | Position 5.1 | Attach 5.1.1 | Hold crank, Clipless, Platform, Toe clip       |
+|       |              | Rotate 5.1.2 | Screw, Bearing, Bushings                       |
+|       | Secure 5.3   |              | Screw, Bolt, Locknut                           |
+|       | Verify 5.4   |              | Spin test, Noise check, Bearing smoothness     |
+| Chain | Position 6.1 | Attach 6.1.1 | Grip links                                     |
+|       |              | Rotate 6.1.2 | Crank rotation                                 |
+|       | Secure 6.3   |              | Chain tensioner, Locking pin                   |
+|       | Verify 6.4   |              | Tension check, Noise check, Lubrication status |
 
 > Wheel·Pedal·Chain은 번호가 x.1 → x.3으로 x.2가 비어 있습니다. Handlebar·Saddle의 틀을 복사하면서 Grasp 자리의 번호를 지우지 않은 것으로 보입니다.
 

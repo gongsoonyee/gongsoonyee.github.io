@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 12차_Deep Neural Networks"
+title: "[인공지능] 12차 Deep Neural Networks"
 date: 2021-11-21 16:00:00 +0900
 description: "인공지능 12차. Shallow NN gradient의 벡터화 해설, 여러 은닉층을 쌓은 DNN의 순전파와 출력 유형별 활성화·손실(sigmoid/BCE, softmax/CE), parameter와 hyperparameter, SGD·mini-batch·batch GD 비교, PyTorch로 MNIST DNN을 만드는 흐름을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+categories: [Study]
+tags: [대학교, 머신러닝, Python]
 math: true
 ---
 
@@ -35,11 +35,11 @@ $$\hat{y} = \mathbf{a}^{[5]} = \sigma(\mathbf{W}^{[5]}\mathbf{a}^{[4]} + \mathbf
 
 ## 3. 출력 유형
 
-| | Binary classification | n-ary classification |
-|---|---|---|
-| 출력 | 0 / 1 | 1, …, n |
+|        | Binary classification                | n-ary classification                                                    |
+| ------ | ------------------------------------ | ----------------------------------------------------------------------- |
+| 출력   | 0 / 1                                | 1, …, n                                                                 |
 | 활성화 | $$\sigma(x) = \frac{1}{1 + e^{-x}}$$ | $$\text{softmax}(\mathbf{x})_i = \frac{e^{x_i}}{\sum_{i'} e^{x_{i'}}}$$ |
-| 손실 | BCE | Cross entropy $$-\sum_i y_i\log\hat{y}_i$$ |
+| 손실   | BCE                                  | Cross entropy $$-\sum_i y_i\log\hat{y}_i$$                              |
 
 Softmax 출력은 모든 원소가 0 이상이고 합이 1이므로 categorical(multinoulli) 분포로 볼 수 있습니다.
 
@@ -47,11 +47,11 @@ Softmax 출력은 모든 원소가 0 이상이고 합이 1이므로 categorical(
 
 ## 4. Parameter와 Hyperparameter
 
-| | Parameter | Hyperparameter |
-|---|---|---|
-| 위치 | 모델 내부 | 모델 외부 |
-| 정하는 방법 | 데이터로 추정 | 데이터로 추정할 수 없음 |
-| 예 | $$\mathbf{W}^{[1]}, \mathbf{b}^{[1]}, \dots$$ | learning rate, 층 수, 층별 은닉 노드 수 |
+|             | Parameter                                     | Hyperparameter                          |
+| ----------- | --------------------------------------------- | --------------------------------------- |
+| 위치        | 모델 내부                                     | 모델 외부                               |
+| 정하는 방법 | 데이터로 추정                                 | 데이터로 추정할 수 없음                 |
+| 예          | $$\mathbf{W}^{[1]}, \mathbf{b}^{[1]}, \dots$$ | learning rate, 층 수, 층별 은닉 노드 수 |
 
 ## 5. SGD, Mini-batch, Batch GD
 
@@ -59,10 +59,10 @@ Softmax 출력은 모든 원소가 0 이상이고 합이 1이므로 categorical(
 
 **Mini-batch GD**는 epoch마다 데이터를 섞은 뒤 $$n / \text{batch size}$$개 배치마다 $$\mathbf{w} := \mathbf{w} - \eta\nabla J_b(\mathbf{w})$$로 갱신합니다. 여기서 $$J_b = \sum_{(x_i, y_i) \in b} L(y_i, \hat{y}_i)$$입니다.
 
-| | SGD | Mini-batch | GD |
-|---|---|---|---|
-| Batch size | 1 | 1 < b < n | n |
-| 특징 | 병렬화 어려움, 갱신 빠름, 불안정 | 중간 | 병렬화 쉬움, 비효율적, 안정적 |
+|            | SGD                              | Mini-batch | GD                            |
+| ---------- | -------------------------------- | ---------- | ----------------------------- |
+| Batch size | 1                                | 1 < b < n  | n                             |
+| 특징       | 병렬화 어려움, 갱신 빠름, 불안정 | 중간       | 병렬화 쉬움, 비효율적, 안정적 |
 
 ## 6. PyTorch로 DNN 구현 (MNIST)
 

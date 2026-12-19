@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 자료구조 2020-1] 5주차_트리"
+title: "[0&1 자료구조 2020-1] 5주차 트리"
 date: 2020-06-05 20:00:00 +0900
 description: "0&1 자료구조 2020-1 5주차. 트리 용어와 이진 트리의 배열 표현, 전위·중위·후위 순회, 트리의 지름과 트리 DP를 정리하고 트리 문제 7개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C++ ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C++]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
 
@@ -20,10 +20,10 @@ image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 
 ## 순회
 
-| 순회 | 순서 |
-|---|---|
-| 전위(Preorder) | Root → Left → Right |
-| 중위(Inorder) | Left → Root → Right |
+| 순회            | 순서                |
+| --------------- | ------------------- |
+| 전위(Preorder)  | Root → Left → Right |
+| 중위(Inorder)   | Left → Root → Right |
 | 후위(Postorder) | Left → Right → Root |
 
 ```cpp
@@ -58,15 +58,15 @@ void dfs(int v, int parent) {
 
 문제는 백준 그룹 [2020 0&1 자료구조](https://acmicpc.net/group/7628)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 1991 | [트리 순회](https://www.acmicpc.net/problem/1991) |
-| 11725 | [트리의 부모 찾기](https://www.acmicpc.net/problem/11725) |
-| 1068 | [트리](https://www.acmicpc.net/problem/1068) |
-| 1967 | [트리의 지름](https://www.acmicpc.net/problem/1967) |
-| 2533 | [사회망 서비스(SNS)](https://www.acmicpc.net/problem/2533) |
-| 16437 | [양 구출 작전](https://www.acmicpc.net/problem/16437) |
-| 2250 | [트리의 높이와 너비](https://www.acmicpc.net/problem/2250) |
+| 번호  | 문제                                                       |
+| ----- | ---------------------------------------------------------- |
+| 1991  | [트리 순회](https://www.acmicpc.net/problem/1991)          |
+| 11725 | [트리의 부모 찾기](https://www.acmicpc.net/problem/11725)  |
+| 1068  | [트리](https://www.acmicpc.net/problem/1068)               |
+| 1967  | [트리의 지름](https://www.acmicpc.net/problem/1967)        |
+| 2533  | [사회망 서비스(SNS)](https://www.acmicpc.net/problem/2533) |
+| 16437 | [양 구출 작전](https://www.acmicpc.net/problem/16437)      |
+| 2250  | [트리의 높이와 너비](https://www.acmicpc.net/problem/2250) |
 
 ## 풀이 포인트
 

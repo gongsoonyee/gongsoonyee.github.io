@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 15차_Review 2 MLP"
+title: "[인공지능] 15차 Review 2 MLP"
 date: 2021-12-12 16:00:00 +0900
 description: "인공지능 15차. 기말 대비 복습 2로, Logistic Regression의 한계에서 출발한 Shallow NN과 MLP, 비선형 활성화의 필요성, 활성화 함수, 출력 유형별 활성화·손실, PyTorch Module 학습 흐름을 다시 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+categories: [Study]
+tags: [대학교, 머신러닝, Python]
 math: true
 ---
 
@@ -31,21 +31,21 @@ $$\mathbf{z}_2 = \mathbf{W}_2(\mathbf{W}_1\mathbf{x} + \mathbf{b}_1) + \mathbf{b
 
 정해진 규칙은 없지만 보통 출력층은 sigmoid, 은닉층은 tanh / ReLU / Leaky ReLU를 씁니다.
 
-| 함수 | 식 | 범위 | 도함수 |
-|---|---|---|---|
-| tanh | $$\frac{e^x - e^{-x}}{e^x + e^{-x}} = 2\sigma(2x) - 1$$ | (-1, 1) | $$1 - \tanh^2 x$$ (0 초과 1 이하) |
-| ReLU | $$\max(0, x)$$ | [0, ∞) | x < 0이면 0, x > 0이면 1 |
-| Leaky ReLU | x < 0이면 $$ax$$ ($$a \ll 1$$, 예: 0.01) | (-∞, ∞) | a 또는 1 |
+| 함수       | 식                                                      | 범위    | 도함수                            |
+| ---------- | ------------------------------------------------------- | ------- | --------------------------------- |
+| tanh       | $$\frac{e^x - e^{-x}}{e^x + e^{-x}} = 2\sigma(2x) - 1$$ | (-1, 1) | $$1 - \tanh^2 x$$ (0 초과 1 이하) |
+| ReLU       | $$\max(0, x)$$                                          | [0, ∞)  | x < 0이면 0, x > 0이면 1          |
+| Leaky ReLU | x < 0이면 $$ax$$ ($$a \ll 1$$, 예: 0.01)                | (-∞, ∞) | a 또는 1                          |
 
 ## 4. Deep Neural Network와 출력 유형
 
 은닉층을 1, 2, 5개로 늘린 구조에서 $$\mathbf{a}^{[i]} = f(\mathbf{W}^{[i]}\mathbf{a}^{[i-1]} + \mathbf{b}^{[i]})$$를 반복하고, 마지막 층에서 sigmoid나 softmax를 씌웁니다.
 
-| | Binary | n-ary Classification |
-|---|---|---|
-| 출력 | 0 / 1 | 1, …, n |
+|        | Binary        | n-ary Classification                                                    |
+| ------ | ------------- | ----------------------------------------------------------------------- |
+| 출력   | 0 / 1         | 1, …, n                                                                 |
 | 활성화 | $$\sigma(x)$$ | $$\text{softmax}(\mathbf{x})_i = \frac{e^{x_i}}{\sum_{i'} e^{x_{i'}}}$$ |
-| 손실 | BCE | Cross entropy |
+| 손실   | BCE           | Cross entropy                                                           |
 
 Softmax는 각 값이 0 이상이고 합이 1이라 categorical(multinoulli) 분포가 됩니다.
 

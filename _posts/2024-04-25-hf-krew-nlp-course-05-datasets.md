@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[스터디] HF KREW NLP Course 5장_Datasets 라이브러리"
+title: "[스터디] HF KREW NLP Course 5장 Datasets 라이브러리"
 date: 2024-04-25 12:00:00 +0900
 description: "가짜연구소 Hugging Face KREW NLP Course 스터디 5주차. 로컬·원격 파일 불러오기, filter·map·shuffle로 데이터 다듬기, Apache Arrow 메모리 매핑과 스트리밍으로 대용량 데이터 다루기, GitHub 이슈 데이터셋 만들기, FAISS 의미 검색을 정리했습니다."
-categories: [ AI ]
-tags: [ Hugging Face, 자연어 처리, Python ]
+categories: [AI]
+tags: [Hugging Face, 자연어 처리, Python]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
 
@@ -16,12 +16,12 @@ image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudol
 
 `load_dataset`은 파일 형식만 알려 주면 로컬 파일도, URL도 불러옵니다.
 
-| 형식 | 로딩 스크립트 | 예 |
-|---|---|---|
-| CSV/TSV | `"csv"` | `load_dataset("csv", data_files="my_file.csv")` |
-| JSON/JSON Lines | `"json"` | `load_dataset("json", data_files="my_file.jsonl")` |
-| 텍스트 | `"text"` | 한 줄이 한 예시 |
-| Pickle DataFrame | `"pandas"` | |
+| 형식             | 로딩 스크립트 | 예                                                 |
+| ---------------- | ------------- | -------------------------------------------------- |
+| CSV/TSV          | `"csv"`       | `load_dataset("csv", data_files="my_file.csv")`    |
+| JSON/JSON Lines  | `"json"`      | `load_dataset("json", data_files="my_file.jsonl")` |
+| 텍스트           | `"text"`      | 한 줄이 한 예시                                    |
+| Pickle DataFrame | `"pandas"`    |                                                    |
 
 코스는 이탈리아어 QA 데이터셋 **SQuAD-it**를 예로 듭니다. `data_files`에 `{"train": ..., "test": ...}`처럼 split별 경로나 URL을 넘기면 압축(gzip 등)도 알아서 풀어 줍니다. `field="data"`로 JSON 안의 특정 필드만 읽을 수도 있습니다.
 

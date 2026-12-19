@@ -1,11 +1,11 @@
 ---
 cover: "[자료구조론] 자료구조"
 layout: post
-title: "[자료구조론] 3차_Linked Lists"
+title: "[자료구조론] 3차 Linked Lists"
 date: 2020-03-19 12:00:00 +0900
 description: "자료구조론 3차. 단일 연결 리스트의 노드 구조와 head·tail 삽입·삭제, tail 삭제가 비효율적인 이유, header·trailer sentinel을 쓰는 이중 연결 리스트와 원형 연결 리스트를 정리하고, 이중 연결 리스트로 다항식을 구현한 HW2를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, Java ]
+categories: [Study]
+tags: [대학교, 알고리즘, Java]
 math: true
 ---
 
@@ -96,12 +96,12 @@ Algorithm remove(Node p)
 
 sentinel 덕분에 양 끝 연산도 위 세 연산으로 바로 표현됩니다. 맨 앞이나 맨 뒤라고 따로 처리할 필요가 없습니다.
 
-| 연산 | 표현 |
-|---|---|
-| `addFirst(n)` | `addAfter(header, n)` |
-| `addLast(n)` | `addBefore(trailer, n)` |
-| `removeFirst()` | `remove(header.getNext())` |
-| `removeLast()` | `remove(trailer.getPrev())` |
+| 연산            | 표현                        |
+| --------------- | --------------------------- |
+| `addFirst(n)`   | `addAfter(header, n)`       |
+| `addLast(n)`    | `addBefore(trailer, n)`     |
+| `removeFirst()` | `remove(header.getNext())`  |
+| `removeLast()`  | `remove(trailer.getPrev())` |
 
 ## 4. 원형 연결 리스트
 

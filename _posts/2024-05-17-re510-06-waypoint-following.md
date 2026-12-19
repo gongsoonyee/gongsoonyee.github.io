@@ -1,11 +1,11 @@
 ---
 cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
-title: "[RE510 지능 로봇 설계 공학 실험] 6차_경로 추종 제어기"
+title: "[RE510 지능 로봇 설계 공학 실험] 6차 경로 추종 제어기"
 date: 2024-05-17 12:00:00 +0900
 description: "RE510 지능 로봇 설계 공학 실험 6차. Kinematic bicycle model, 종방향 PID와 횡방향 Pure Pursuit·Stanley 제어, cross-track error와 look-ahead distance를 정리하고, ROS 차량 시뮬레이터에서 waypoint 추종 제어기를 구현한 과제를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학원, 로보틱스, ROS, Python ]
+categories: [Study]
+tags: [대학원, 로보틱스, ROS, Python]
 image: assets/images/2024-05-17-re510-06-waypoint-following/kinematic-bicycle-model.png
 math: true
 ---
@@ -85,13 +85,13 @@ rosrun waypoint_follower controller.py          # 제어기
 
 `controller.py`의 TODO 다섯 개를 채웁니다.
 
-| 함수 | 내용 |
-|---|---|
-| `global2local` | 전역 좌표 waypoint를 차량 기준 지역 좌표로 변환 |
-| `find_nearest_point` | 현재 위치에서 가장 가까운 waypoint와 인덱스 |
-| `calc_error` | look-ahead 지점 기준 cross-track error, yaw error |
-| `steer_control` | PID / Pure Pursuit / Stanley 중 하나로 조향각 계산 |
-| `speed_control` | PID로 throttle 계산 |
+| 함수                 | 내용                                               |
+| -------------------- | -------------------------------------------------- |
+| `global2local`       | 전역 좌표 waypoint를 차량 기준 지역 좌표로 변환    |
+| `find_nearest_point` | 현재 위치에서 가장 가까운 waypoint와 인덱스        |
+| `calc_error`         | look-ahead 지점 기준 cross-track error, yaw error  |
+| `steer_control`      | PID / Pure Pursuit / Stanley 중 하나로 조향각 계산 |
+| `speed_control`      | PID로 throttle 계산                                |
 
 2바퀴 이상 주행 영상을 내고, 2바퀴 평균 cross-track error와 속도 오차로 다른 학생들과 상대평가를 받습니다. 평가용 cross-track error는 **가장 가까운 waypoint 기준**입니다.
 

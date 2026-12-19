@@ -1,11 +1,11 @@
 ---
 cover: "[데이터처리] 데이터 전처리"
 layout: post
-title: "[데이터처리] 4차_지도 그리기 ggmap"
+title: "[데이터처리] 4차 지도 그리기 ggmap"
 date: 2022-09-22 15:00:00 +0900
 description: "데이터처리 4차. 구글 지도 API 키 발급, 도분초와 십진 도 좌표 변환, R ggmap 패키지의 get_map·get_googlemap·geocode와 maptype·zoom 옵션을 정리하고, 호텔 예약 데이터의 고객 거주지를 연령대별로 지도에 찍고 좌표를 보정한 실습을 담았습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R ]
+categories: [Study]
+tags: [대학교, 데이터 분석, R]
 image: assets/images/2022-09-22-data-processing-04-ggmap/seoul-roadmap.png
 math: true
 ---
@@ -61,13 +61,13 @@ register_google(key = 'API키')
 
 주요 함수는 다음과 같습니다.
 
-| 함수 | 역할 |
-|---|---|
-| `register_google()` | API 키 등록 |
+| 함수                            | 역할                                             |
+| ------------------------------- | ------------------------------------------------ |
+| `register_google()`             | API 키 등록                                      |
 | `get_map()` / `get_googlemap()` | 위치(중심 좌표 또는 지명)로 지도 이미지 가져오기 |
-| `ggmap()` | 가져온 지도 그리기 |
-| `geocode()` | 지명 → 위도·경도 |
-| `geom_point()` | 지도 위에 점 찍기 (ggplot2 레이어) |
+| `ggmap()`                       | 가져온 지도 그리기                               |
+| `geocode()`                     | 지명 → 위도·경도                                 |
+| `geom_point()`                  | 지도 위에 점 찍기 (ggplot2 레이어)               |
 
 `maptype`으로 `"terrain"`, `"satellite"`, `"roadmap"`, `"hybrid"` 중 지도 종류를 고르고, `zoom`으로 확대 수준을, `color="bw"`로 흑백 지도를 지정합니다.
 

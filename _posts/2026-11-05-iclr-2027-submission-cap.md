@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "[논문 리뷰] ICLR 2027 논문 제출 상한제의 등장: ICLR은 왜 '1인 20편' 선을 그었나"
+
+description: "ICLR 2027은 한 사람이 공저자로 이름을 올릴 수 있는 제출 논문을 최대 20편으로 묶었습니다. ML 분야를 대표하는 학회가 저자 단위 상한을 들고나온 것이어서 학계에서 큰 논쟁이 일었습니다."
 categories: [ AI, Research ]
 tags: [ 학회, 논문, 연구 ]
 image: assets/images/2026-11-05-iclr-2027-submission-cap/iclr-submission-trend.jpg

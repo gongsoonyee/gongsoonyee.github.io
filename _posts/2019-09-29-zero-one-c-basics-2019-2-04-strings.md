@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-2] 4주차_문자열"
+title: "[0&1 C언어 기초 2019-2] 4주차 문자열"
 date: 2019-09-29 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 4주차. 문자열과 널 문자, 알파벳 개수를 세는 26칸 배열, 대소문자를 무시한 비교를 정리하고 문자열 문제 6개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
@@ -50,14 +50,14 @@ for (int i = 0; s[i]; i++)
 
 문제는 백준 그룹 [2019-2 0&1 C언어 기초](https://acmicpc.net/group/6363)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 9086 | [문자열](https://www.acmicpc.net/problem/9086) |
-| 2675 | [문자열 반복](https://www.acmicpc.net/problem/2675) |
-| 10809 | [알파벳 찾기](https://www.acmicpc.net/problem/10809) |
-| 1157 | [단어 공부](https://www.acmicpc.net/problem/1157) |
-| 2941 | [크로아티아 알파벳](https://www.acmicpc.net/problem/2941) |
-| 1316 | [그룹 단어 체커](https://www.acmicpc.net/problem/1316) |
+| 번호  | 문제                                                      |
+| ----- | --------------------------------------------------------- |
+| 9086  | [문자열](https://www.acmicpc.net/problem/9086)            |
+| 2675  | [문자열 반복](https://www.acmicpc.net/problem/2675)       |
+| 10809 | [알파벳 찾기](https://www.acmicpc.net/problem/10809)      |
+| 1157  | [단어 공부](https://www.acmicpc.net/problem/1157)         |
+| 2941  | [크로아티아 알파벳](https://www.acmicpc.net/problem/2941) |
+| 1316  | [그룹 단어 체커](https://www.acmicpc.net/problem/1316)    |
 
 ## 풀이 포인트
 

@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "[AI·도구] Orca 핵심 정리: 여러 AI 에이전트를 한 화면에서 지휘하기"
+
+description: "터미널에서 AI 에이전트 하나를 실행하는 것은 어렵지 않습니다. 하지만 두세 개를 동시에 돌리기 시작하면 금방 복잡해집니다. 어떤 세션이 무슨 작업 중인지, 무엇을 기다리는지, 어떤 파일을 바꿨는지 탭 제목만으로는 알기 어렵고, 같은 프로젝트에서 여러 에이전트가 파일을 고치면 변경 사항이 뒤섞이기도 합니다."
 categories: [ AI, Development ]
 tags: [ AI 에이전트, Claude Code, 개발 생산성 ]
 image: assets/images/2026-08-24-orca-multi-agent-guide/orca-overview.jpg

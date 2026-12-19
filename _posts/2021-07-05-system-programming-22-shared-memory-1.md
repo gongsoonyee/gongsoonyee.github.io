@@ -1,11 +1,11 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 22차_Shared Memory (1)"
+title: "[시스템프로그래밍] 22차 Shared Memory (1)"
 date: 2021-07-05 13:00:00 +0900
 description: "시스템프로그래밍 22차. 여러 프로세스가 메모리 일부를 함께 쓰는 shared memory의 개념, shmget으로 세그먼트를 만들고 shmat으로 붙여 포인터로 쓰는 방법, fork 후 부모와 자식이 같은 공유 메모리에 접근하는 예제를 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 리눅스, C ]
+categories: [Study]
+tags: [대학교, 리눅스, C]
 ---
 
 2021년 7월 5일
@@ -18,10 +18,10 @@ tags: [ 대학교, 리눅스, C ]
 
 프로세스마다 OS가 관리하는 자기 메모리 공간이 있는데, 그 **일부를 여러 프로세스가 공유**할 수 있습니다. 관련 system call은 두 쌍입니다.
 
-| system call | 역할 |
-|---|---|
-| `shmget` / `shmctl` | 세그먼트 할당·관리 |
-| `shmat` / `shmdt` | 프로세스에 붙이기(attach)·떼기(detach) |
+| system call         | 역할                                   |
+| ------------------- | -------------------------------------- |
+| `shmget` / `shmctl` | 세그먼트 할당·관리                     |
+| `shmat` / `shmdt`   | 프로세스에 붙이기(attach)·떼기(detach) |
 
 `msgsnd`/`msgrcv` 같은 명시적인 송수신은 없습니다. 세그먼트에 놓인 자료구조에 한 프로세스가 쓰면 다른 프로세스가 그냥 읽습니다.
 

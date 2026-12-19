@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-2] 7주차_포인터"
+title: "[0&1 C언어 기초 2019-2] 7주차 포인터"
 date: 2019-10-08 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 7주차. 주소와 포인터, 포인터로 값 바꾸기(swap), 배열과 포인터의 관계, 연결 리스트를 정리하고 포인터 문제 2개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
@@ -54,10 +54,10 @@ typedef struct Node {
 
 문제는 백준 그룹 [2019-2 0&1 C언어 기초](https://acmicpc.net/group/6363)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
+| 번호  | 문제                                                        |
+| ----- | ----------------------------------------------------------- |
 | 17499 | [수열과 시프트 쿼리](https://www.acmicpc.net/problem/17499) |
-| 1158 | [요세푸스 문제](https://www.acmicpc.net/problem/1158) |
+| 1158  | [요세푸스 문제](https://www.acmicpc.net/problem/1158)       |
 
 ## 풀이 포인트
 

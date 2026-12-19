@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "[AI·도구] andrej-karpathy-skills"
+
+description: "클로드 코드 같은 코딩 에이전트를 쓰다 보면 \"분명 시킨 건 맞게 했는데, 뭔가 미묘하게 어긋나 있습니다\"는 느낌을 받을 때가 있습니다. 안드레이 카파시(Andrej Karpathy)도 비슷한 이야기를 했습니다. LLM이 하는 실수가 문법 오류 같은 단순한 문제가 아니라, 약간 산만하고 성급한 주니어 개발자가 할 법..."
 date: 2026-03-05 12:00:00 +0900
 categories: [ Development ]
 tags: [ AI 에이전트, Claude Code, 에이전트 스킬, LLM, 코드 품질, 개발 생산성 ]

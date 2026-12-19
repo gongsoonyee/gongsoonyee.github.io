@@ -1,11 +1,11 @@
 ---
 cover: "[알고리즘 설계와 분석] 알고리즘"
 layout: post
-title: "[알고리즘 설계와 분석] 4차_탐욕적 접근법"
+title: "[알고리즘 설계와 분석] 4차 탐욕적 접근법"
 date: 2020-10-01 12:00:00 +0900
 description: "알고리즘 설계와 분석 4차. 국소 최적 선택을 이어 가는 탐욕적 접근법의 설계 절차와 거스름돈 문제의 반례, 최소 신장 트리를 구하는 Prim·Kruskal 알고리즘과 시간복잡도, 유망한 간선 집합을 이용한 최적성 증명을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘 ]
+categories: [Study]
+tags: [대학교, 알고리즘]
 math: true
 ---
 
@@ -88,10 +88,10 @@ while (not solved) {
 
 ## 6. Prim과 Kruskal 비교
 
-| 알고리즘 | 일반 | 희소 그래프 | 밀집 그래프 |
-|---|---|---|---|
-| Prim | $$\Theta(n^2)$$ | $$\Theta(n^2)$$ | $$\Theta(n^2)$$ |
-| Kruskal | $$\Theta(m\lg m)$$ | $$\Theta(n\lg n)$$ | $$\Theta(n^2\lg n)$$ |
+| 알고리즘 | 일반               | 희소 그래프        | 밀집 그래프          |
+| -------- | ------------------ | ------------------ | -------------------- |
+| Prim     | $$\Theta(n^2)$$    | $$\Theta(n^2)$$    | $$\Theta(n^2)$$      |
+| Kruskal  | $$\Theta(m\lg m)$$ | $$\Theta(n\lg n)$$ | $$\Theta(n^2\lg n)$$ |
 
 간선이 적은 희소 그래프에서는 Kruskal이, 간선이 많은 밀집 그래프에서는 Prim이 유리합니다.
 

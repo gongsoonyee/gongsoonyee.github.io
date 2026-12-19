@@ -1,11 +1,11 @@
 ---
 cover: "[데이터처리] 데이터 전처리"
 layout: post
-title: "[데이터처리] 2차_데이터 구조 전처리 (1)"
+title: "[데이터처리] 2차 데이터 구조 전처리 (1)"
 date: 2022-09-08 15:00:00 +0900
 description: "데이터처리 2차. 호텔 예약 데이터를 R data.frame과 pandas DataFrame으로 읽고, 열·행 추출과 랜덤·ID 단위 샘플링, group_by/groupby를 이용한 건수·합계·대푯값·분산·최빈값 집약을 정리하고, 같은 문제를 R과 파이썬으로 푼 실습2를 담았습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R, Python ]
+categories: [Study]
+tags: [대학교, 데이터 분석, R, Python]
 ---
 
 2022년 9월 8일
@@ -62,10 +62,10 @@ reserve_tb %>% filter(between(as.Date(checkin_date), as.Date('2016-10-12'), as.D
 
 ### Q3. 랜덤 샘플링
 
-| | 비율 지정(약 50%) | 건수 지정(100건) |
-|---|---|---|
-| R | `sample_frac(reserve_tb, 0.5)` | `sample_n(reserve_tb, 100)` |
-| 파이썬 | `reserve_tb.sample(frac=0.5)` | `reserve_tb.sample(n=100)` |
+|        | 비율 지정(약 50%)              | 건수 지정(100건)            |
+| ------ | ------------------------------ | --------------------------- |
+| R      | `sample_frac(reserve_tb, 0.5)` | `sample_n(reserve_tb, 100)` |
+| 파이썬 | `reserve_tb.sample(frac=0.5)`  | `reserve_tb.sample(n=100)`  |
 
 ### Q4. ID 단위 샘플링
 

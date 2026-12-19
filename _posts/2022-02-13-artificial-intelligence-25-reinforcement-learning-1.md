@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 25차_Reinforcement Learning 1"
+title: "[인공지능] 25차 Reinforcement Learning 1"
 date: 2022-02-13 16:00:00 +0900
 description: "인공지능 25차. 강화학습의 agent·environment·reward 구조와 sparse reward, value function과 policy, Q-learning의 재귀식·discounted reward·temporal difference 업데이트, ε-greedy를 쓰는 Q-learning 알고리즘을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝 ]
+categories: [Study]
+tags: [대학교, 머신러닝]
 math: true
 ---
 
@@ -15,11 +15,11 @@ math: true
 
 ## 1. 세 가지 학습 패러다임
 
-| 패러다임 | 데이터 | 목표 | 예 |
-|---|---|---|---|
-| Supervised | $$(x, y)$$ | $$x \to y$$ 함수 학습 | 분류, 회귀 |
-| Unsupervised | 레이블 없는 $$x$$ | 숨은 구조 학습 | 클러스터링, 차원 축소 |
-| Reinforcement | 환경과의 상호작용 | 보상을 최대화하는 행동 학습 | |
+| 패러다임      | 데이터            | 목표                        | 예                    |
+| ------------- | ----------------- | --------------------------- | --------------------- |
+| Supervised    | $$(x, y)$$        | $$x \to y$$ 함수 학습       | 분류, 회귀            |
+| Unsupervised  | 레이블 없는 $$x$$ | 숨은 구조 학습              | 클러스터링, 차원 축소 |
+| Reinforcement | 환경과의 상호작용 | 보상을 최대화하는 행동 학습 |                       |
 
 ## 2. 강화학습의 구조와 특징
 

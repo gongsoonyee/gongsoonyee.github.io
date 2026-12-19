@@ -1,11 +1,11 @@
 ---
 cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
-title: "[마이크로프로세서인터페이스] 과제2_Verilog 기본 문법"
+title: "[마이크로프로세서인터페이스] 과제2 Verilog 기본 문법"
 date: 2021-10-09 10:00:00 +0900
 description: "마이크로프로세서인터페이스 과제2. 교재 Ch03·Ch04 연습문제로 Verilog 숫자 표기, 변수 선언, display 출력 예측, 시프트 레지스터 모듈의 포트 정의와 인스턴스화를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, Verilog ]
+categories: [Study]
+tags: [대학교, Verilog]
 math: true
 ---
 
@@ -15,12 +15,12 @@ math: true
 
 ## 1. 숫자 표기 (Ch03-1)
 
-| 문제 | 답 | 설명 |
-|---|---|---|
-| 123을 8bit 2진수로 | `8'b0111_1011` | $$123 = 2^6+2^5+2^4+2^3+2^1+2^0$$ |
-| 16bit 16진 unknown | `16'hx` | |
-| 4bit −2 (2의 보수) | `-4'd2 = 4'b1110` | |
-| unsized hex 1234 | `32'h1234` | unsized 숫자는 기본 32bit로 해석 |
+| 문제               | 답                | 설명                              |
+| ------------------ | ----------------- | --------------------------------- |
+| 123을 8bit 2진수로 | `8'b0111_1011`    | $$123 = 2^6+2^5+2^4+2^3+2^1+2^0$$ |
+| 16bit 16진 unknown | `16'hx`           |                                   |
+| 4bit −2 (2의 보수) | `-4'd2 = 4'b1110` |                                   |
+| unsized hex 1234   | `32'h1234`        | unsized 숫자는 기본 32bit로 해석  |
 
 ## 2. 변수 선언 (Ch03-4)
 
@@ -38,11 +38,11 @@ parameter cache_size = 512;
 
 ## 3. 출력 예측 (Ch03-5)
 
-| 문제 | 예측한 출력 |
-|---|---|
-| `latch = 4'd12`를 2진으로 출력 | `The current value of latch = 1100` |
-| `in_reg = 3'd2`를 시간과 함께 출력 | `0 In register value = 010` |
-| `` `define MEM_SIZE 1024``를 16진으로 출력 | `The maximum memory size is 400` |
+| 문제                                       | 예측한 출력                         |
+| ------------------------------------------ | ----------------------------------- |
+| `latch = 4'd12`를 2진으로 출력             | `The current value of latch = 1100` |
+| `in_reg = 3'd2`를 시간과 함께 출력         | `0 In register value = 010`         |
+| `` `define MEM_SIZE 1024``를 16진으로 출력 | `The maximum memory size is 400`    |
 
 ## 4. 모듈과 포트 (Ch04-3, Ch04-4)
 

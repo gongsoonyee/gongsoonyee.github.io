@@ -1,11 +1,11 @@
 ---
 cover: "[자료구조론] 자료구조"
 layout: post
-title: "[자료구조론] 12차_Binary Search Trees"
+title: "[자료구조론] 12차 Binary Search Trees"
 date: 2020-05-07 12:00:00 +0900
 description: "자료구조론 12차. 순서 맵(ordered map)과 search table, 이진 탐색 트리의 정의와 탐색·삽입·삭제(자식이 하나인 경우와 둘인 경우), 높이에 따른 성능, 중위 배열의 가운데부터 다시 삽입하는 balance 연산을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, Java ]
+categories: [Study]
+tags: [대학교, 알고리즘, Java]
 math: true
 ---
 
@@ -17,11 +17,11 @@ math: true
 
 키가 전순서를 이룬다고 하면, 맵에 "순서"를 쓰는 연산을 더할 수 있습니다.
 
-| 연산 | 반환 |
-|---|---|
-| `firstEntry()` | 가장 작은 키 |
-| `lastEntry()` | 가장 큰 키 |
-| `floorEntry(k)` | k 이하인 가장 큰 키 |
+| 연산              | 반환                  |
+| ----------------- | --------------------- |
+| `firstEntry()`    | 가장 작은 키          |
+| `lastEntry()`     | 가장 큰 키            |
+| `floorEntry(k)`   | k 이하인 가장 큰 키   |
 | `ceilingEntry(k)` | k 이상인 가장 작은 키 |
 
 맵이 비어 있으면 모두 null입니다.
@@ -72,9 +72,9 @@ BST 연산 중 가장 복잡합니다. 지운 뒤에도 BST 성질이 유지되�
 
 n개 항목을 담은 높이 h의 BST에서
 
-| 항목 | 성능 |
-|---|---|
-| 공간 | $$O(n)$$ |
+| 항목                                       | 성능     |
+| ------------------------------------------ | -------- |
+| 공간                                       | $$O(n)$$ |
 | get, floorEntry, ceilingEntry, put, remove | $$O(h)$$ |
 
 문제는 h입니다. 최선이면 $$O(\log n)$$이지만, 정렬된 순서로 키를 넣으면 한쪽으로만 길게 늘어져 **최악 $$O(n)$$**이 됩니다. 연결 리스트와 다를 게 없어집니다.

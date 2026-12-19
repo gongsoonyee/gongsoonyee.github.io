@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-2] 2주차_조건문과 반복문"
+title: "[0&1 C언어 기초 2019-2] 2주차 조건문과 반복문"
 date: 2019-09-23 20:00:00 +0900
 description: "0&1 C언어 기초 2019-2 2주차. 조건문과 논리 연산자로 윤년 판별, 입력 끝까지 읽는 반복문, 자릿수를 나누는 / 10과 % 10을 정리하고 문제 9개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
 
@@ -48,17 +48,17 @@ int next = (n % 10) * 10 + (n / 10 + n % 10) % 10;
 
 문제는 백준 그룹 [2019-2 0&1 C언어 기초](https://acmicpc.net/group/6363)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 1330 | [두 수 비교하기](https://www.acmicpc.net/problem/1330) |
-| 2753 | [윤년](https://www.acmicpc.net/problem/2753) |
-| 10952 | [A+B - 5](https://www.acmicpc.net/problem/10952) |
-| 2739 | [구구단](https://www.acmicpc.net/problem/2739) |
-| 10871 | [X보다 작은 수](https://www.acmicpc.net/problem/10871) |
-| 2438 | [별 찍기 - 1](https://www.acmicpc.net/problem/2438) |
-| 1110 | [더하기 사이클](https://www.acmicpc.net/problem/1110) |
-| 8974 | [희주의 수학시험](https://www.acmicpc.net/problem/8974) |
-| 9625 | [BABBA](https://www.acmicpc.net/problem/9625) |
+| 번호  | 문제                                                    |
+| ----- | ------------------------------------------------------- |
+| 1330  | [두 수 비교하기](https://www.acmicpc.net/problem/1330)  |
+| 2753  | [윤년](https://www.acmicpc.net/problem/2753)            |
+| 10952 | [A+B - 5](https://www.acmicpc.net/problem/10952)        |
+| 2739  | [구구단](https://www.acmicpc.net/problem/2739)          |
+| 10871 | [X보다 작은 수](https://www.acmicpc.net/problem/10871)  |
+| 2438  | [별 찍기 - 1](https://www.acmicpc.net/problem/2438)     |
+| 1110  | [더하기 사이클](https://www.acmicpc.net/problem/1110)   |
+| 8974  | [희주의 수학시험](https://www.acmicpc.net/problem/8974) |
+| 9625  | [BABBA](https://www.acmicpc.net/problem/9625)           |
 
 ## 풀이 포인트
 

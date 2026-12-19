@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-1] 5주차_문자열"
+title: "[0&1 C언어 기초 2019-1] 5주차 문자열"
 date: 2019-05-08 20:00:00 +0900
 description: "0&1 C언어 기초 2019-1 5주차. 아스키 코드와 대소문자 변환, 널 문자로 끝나는 문자열, strlen()을 정리하고 문자열 문제 7개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
@@ -61,15 +61,15 @@ printf("문자열의 길이는 %d입니다.", a); // 문자열의 길이는 5입
 
 문제는 백준 그룹 [2019 0&1 C언어 기초](https://acmicpc.net/group/4804)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 11654 | [아스키 코드](https://www.acmicpc.net/problem/11654) |
-| 2743 | [단어 길이 재기](https://www.acmicpc.net/problem/2743) |
-| 9086 | [문자열](https://www.acmicpc.net/problem/9086) |
+| 번호  | 문제                                                           |
+| ----- | -------------------------------------------------------------- |
+| 11654 | [아스키 코드](https://www.acmicpc.net/problem/11654)           |
+| 2743  | [단어 길이 재기](https://www.acmicpc.net/problem/2743)         |
+| 9086  | [문자열](https://www.acmicpc.net/problem/9086)                 |
 | 11721 | [열 개씩 끊어 출력하기](https://www.acmicpc.net/problem/11721) |
-| 2744 | [대소문자 바꾸기](https://www.acmicpc.net/problem/2744) |
-| 2902 | [KMP는 왜 KMP일까?](https://www.acmicpc.net/problem/2902) |
-| 10808 | [알파벳 개수](https://www.acmicpc.net/problem/10808) |
+| 2744  | [대소문자 바꾸기](https://www.acmicpc.net/problem/2744)        |
+| 2902  | [KMP는 왜 KMP일까?](https://www.acmicpc.net/problem/2902)      |
+| 10808 | [알파벳 개수](https://www.acmicpc.net/problem/10808)           |
 
 ## 풀이 포인트
 

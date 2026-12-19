@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-1] 7주차_함수"
+title: "[0&1 C언어 기초 2019-1] 7주차 함수"
 date: 2019-05-14 20:00:00 +0900
 description: "0&1 C언어 기초 2019-1 7주차. 함수의 정의와 매개변수·반환값, 유클리드 호제법과 재귀 팩토리얼을 정리하고 함수 문제 5개를 풀었습니다."
-categories: [ Study ]
-tags: [ 대학교, 알고리즘, 백준, C ]
+categories: [Study]
+tags: [대학교, 알고리즘, 백준, C]
 image: assets/images/2019-05-14-zero-one-c-basics-2019-1/zerone-logo.png
 ---
 
@@ -60,13 +60,13 @@ int fact(int n) {
 
 문제는 백준 그룹 [2019 0&1 C언어 기초](https://acmicpc.net/group/4804)에 모여 있습니다.
 
-| 번호 | 문제 |
-|---|---|
-| 9316 | [Hello Judge](https://www.acmicpc.net/problem/9316) |
-| 2739 | [구구단](https://www.acmicpc.net/problem/2739) |
-| 2609 | [최대공약수와 최소공배수](https://www.acmicpc.net/problem/2609) |
-| 10872 | [팩토리얼](https://www.acmicpc.net/problem/10872) |
-| 10987 | [모음의 개수](https://www.acmicpc.net/problem/10987) |
+| 번호  | 문제                                                            |
+| ----- | --------------------------------------------------------------- |
+| 9316  | [Hello Judge](https://www.acmicpc.net/problem/9316)             |
+| 2739  | [구구단](https://www.acmicpc.net/problem/2739)                  |
+| 2609  | [최대공약수와 최소공배수](https://www.acmicpc.net/problem/2609) |
+| 10872 | [팩토리얼](https://www.acmicpc.net/problem/10872)               |
+| 10987 | [모음의 개수](https://www.acmicpc.net/problem/10987)            |
 
 ## 풀이 포인트
 

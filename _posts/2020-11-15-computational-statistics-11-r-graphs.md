@@ -1,11 +1,11 @@
 ---
-cover: "[전산통계학] SAS · R"
+cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 11차_R 그래프"
+title: "[전산통계학] 11차 R 그래프"
 date: 2020-11-15 12:00:00 +0900
 description: "전산통계학 11차. 그래프의 종류, plot()의 옵션과 색 지정, grid·abline·points·lines·legend 같은 산점도 보조 함수, stem·boxplot·hist·barplot·pie와 ggplot2·rgl 패키지, cats 자료로 막대그래프와 산점도를 그린 실습을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 데이터 분석, R ]
+categories: [Study]
+tags: [대학교, 데이터 분석, R]
 image: assets/images/2020-11-15-computational-statistics-11-r-graphs/cats-gender-bar-and-bwt-hwt-scatter.png
 math: true
 ---
@@ -16,14 +16,14 @@ math: true
 
 ## 1. 그래프의 종류
 
-| 그래프 | 용도 |
-|---|---|
-| 산점도 | 두 자료를 점으로 찍어 관계(경향) 파악 |
-| 줄기-잎 그림 | 분포 확인 (줄기 = 공통 부분, 잎 = 나머지) |
-| 상자그림 | 다섯 가지 요약 수치(최솟값, Q1, 중앙값, Q3, 최댓값) |
-| 히스토그램 | 연속형 변수의 분포를 막대로 |
-| 바 차트 | 불연속형 변수의 분포를 막대로 |
-| 파이 차트 | 원의 비율로 분포 표현 |
+| 그래프       | 용도                                                |
+| ------------ | --------------------------------------------------- |
+| 산점도       | 두 자료를 점으로 찍어 관계(경향) 파악               |
+| 줄기-잎 그림 | 분포 확인 (줄기 = 공통 부분, 잎 = 나머지)           |
+| 상자그림     | 다섯 가지 요약 수치(최솟값, Q1, 중앙값, Q3, 최댓값) |
+| 히스토그램   | 연속형 변수의 분포를 막대로                         |
+| 바 차트      | 불연속형 변수의 분포를 막대로                       |
+| 파이 차트    | 원의 비율로 분포 표현                               |
 
 ## 2. 자료 준비
 
@@ -40,12 +40,12 @@ plot(x, y, main="제목", xlab="x축", ylab="y축", xlim=c(0,10), ylim=c(0,100),
      type="p", pch=19, col="red", cex=1, lwd=2)
 ```
 
-| 옵션 | 설명 |
-|---|---|
-| `type` | `"p"` 점(기본), `"l"` 선, `"b"` 점+선, `"c"` b에서 점 제거, `"n"` 출력 안 함 |
-| `lty` | 선 종류 (`"blank"`, `"dashed"`, `"dotted"` 등) |
-| `pch` | 점 기호 문양 |
-| `col`, `cex`, `lwd` | 색, 기호 크기(기본 1), 선 굵기 |
+| 옵션                | 설명                                                                         |
+| ------------------- | ---------------------------------------------------------------------------- |
+| `type`              | `"p"` 점(기본), `"l"` 선, `"b"` 점+선, `"c"` b에서 점 제거, `"n"` 출력 안 함 |
+| `lty`               | 선 종류 (`"blank"`, `"dashed"`, `"dotted"` 등)                               |
+| `pch`               | 점 기호 문양                                                                 |
+| `col`, `cex`, `lwd` | 색, 기호 크기(기본 1), 선 굵기                                               |
 
 배경색은 `par(bg="color")`로 먼저 지정합니다. `colors()`는 657가지 색 이름을, `rainbow(n)`은 무지개 색 n개를 돌려줍니다.
 
@@ -60,13 +60,13 @@ plot(x, y, main="제목", xlab="x축", ylab="y축", xlim=c(0,10), ylim=c(0,100),
 
 ## 5. 기타 그래프 함수
 
-| 함수 | 주요 옵션 |
-|---|---|
-| `stem(data, scale=)` | 구간 개수 |
-| `boxplot(data, border=)` | 상자 선 색 (여러 상자그림 가능) |
-| `hist(data, breaks=, labels=, freq=)` | 막대 수, 도수 표시, `freq=FALSE`면 확률밀도 |
-| `barplot(data, names=, horiz=T, beside=T)` | 막대 이름, 가로 막대, 행렬 자료를 누적 대신 나란히 |
-| `pie(data, labels=, init.angle=, clockwise=T)` | 이름, 시작 각도, 방향(기본 반시계) |
+| 함수                                           | 주요 옵션                                          |
+| ---------------------------------------------- | -------------------------------------------------- |
+| `stem(data, scale=)`                           | 구간 개수                                          |
+| `boxplot(data, border=)`                       | 상자 선 색 (여러 상자그림 가능)                    |
+| `hist(data, breaks=, labels=, freq=)`          | 막대 수, 도수 표시, `freq=FALSE`면 확률밀도        |
+| `barplot(data, names=, horiz=T, beside=T)`     | 막대 이름, 가로 막대, 행렬 자료를 누적 대신 나란히 |
+| `pie(data, labels=, init.angle=, clockwise=T)` | 이름, 시작 각도, 방향(기본 반시계)                 |
 
 ## 6. 그래프 패키지
 

@@ -1,11 +1,11 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 24차_SVM 3"
+title: "[인공지능] 24차 SVM 3"
 date: 2022-02-06 16:00:00 +0900
 description: "인공지능 24차. SVM 정식화를 original·Lagrangian primal·dual 세 단계로 정리하고, soft margin과 kernel trick, polynomial kernel 전개로 본 암묵적 특징 매핑, scikit-learn SVC로 Iris를 분류하는 실습을 정리했습니다."
-categories: [ Study ]
-tags: [ 대학교, 머신러닝, Python ]
+categories: [Study]
+tags: [대학교, 머신러닝, Python]
 math: true
 ---
 
@@ -15,11 +15,11 @@ math: true
 
 ## 1. SVM 정식화 3단계
 
-| 단계 | 식 |
-|---|---|
-| Original | $$\min_{\mathbf{w}, b}\frac{1}{2}\lVert \mathbf{w} \rVert_2^2$$ s.t. $$y_i(\mathbf{w}^\top\mathbf{x}_i + b) \ge 1$$ |
-| Lagrangian primal | $$\max_{\alpha \ge 0}\min_{\mathbf{w}, b}\ \frac{1}{2}\lVert \mathbf{w} \rVert_2^2 - \sum_i \alpha_i\left[y_i(\mathbf{w}^\top\mathbf{x}_i + b) - 1\right]$$ |
-| Lagrangian dual | $$\max_\alpha \sum_i \alpha_i - \frac{1}{2}\sum_i\sum_j \alpha_i\alpha_j y_i y_j \mathbf{x}_i^\top\mathbf{x}_j$$ s.t. $$\alpha_i \ge 0$$, $$\sum_i \alpha_i y_i = 0$$ |
+| 단계              | 식                                                                                                                                                                    |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Original          | $$\min_{\mathbf{w}, b}\frac{1}{2}\lVert \mathbf{w} \rVert_2^2$$ s.t. $$y_i(\mathbf{w}^\top\mathbf{x}_i + b) \ge 1$$                                                   |
+| Lagrangian primal | $$\max_{\alpha \ge 0}\min_{\mathbf{w}, b}\ \frac{1}{2}\lVert \mathbf{w} \rVert_2^2 - \sum_i \alpha_i\left[y_i(\mathbf{w}^\top\mathbf{x}_i + b) - 1\right]$$           |
+| Lagrangian dual   | $$\max_\alpha \sum_i \alpha_i - \frac{1}{2}\sum_i\sum_j \alpha_i\alpha_j y_i y_j \mathbf{x}_i^\top\mathbf{x}_j$$ s.t. $$\alpha_i \ge 0$$, $$\sum_i \alpha_i y_i = 0$$ |
 
 > 강의자료의 Lagrangian primal에는 제약이 $$\alpha_i \ge 1$$로 되어 있지만, 라그랑주 승수 조건은 $$\alpha_i \ge 0$$이 맞습니다.
 
