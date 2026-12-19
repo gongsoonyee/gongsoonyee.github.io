@@ -620,19 +620,7 @@
         - /zero-one-data-structure-2020-1-05-tree
         - /zero-one-data-structure-2020-1
     - id: algorithm-design
-      title: "[알고리즘 설계와 분석] 알고리즘"
-      sequential: true
-      posts:
-        - /algorithm-design-01-1-efficiency-analysis
-        - /algorithm-design-01-2-asymptotic-notation
-        - /algorithm-design-02-divide-and-conquer
-        - /algorithm-design-03-dynamic-programming
-        - /algorithm-design-04-greedy-approach
-        - /algorithm-design-05-backtracking
-        - /algorithm-design-06-branch-and-bound
-        - /algorithm-design-07-sorting-lower-bound
-    - id: zero-one-algorithm-2019-2
-      title: "[0&1 알고리즘 2019-2] 알고리즘"
+      title: 알고리즘
       sequential: true
       posts:
         - /zero-one-algorithm-2019-2-01-basic-data-structures
@@ -642,6 +630,14 @@
         - /zero-one-algorithm-2019-2-05-dynamic-programming-2
         - /zero-one-algorithm-2019-2-06-binary-search
         - /zero-one-algorithm-2019-2
+        - /algorithm-design-01-1-efficiency-analysis
+        - /algorithm-design-01-2-asymptotic-notation
+        - /algorithm-design-02-divide-and-conquer
+        - /algorithm-design-03-dynamic-programming
+        - /algorithm-design-04-greedy-approach
+        - /algorithm-design-05-backtracking
+        - /algorithm-design-06-branch-and-bound
+        - /algorithm-design-07-sorting-lower-bound
     - id: music-programming
       title: "[음악프로그래밍] ChucK"
       sequential: true
