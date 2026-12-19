@@ -14,8 +14,8 @@
             {% endif %}
         </span>
         <span class="home-row-text">
-            <span class="home-row-title">{{ featured_item.title }}</span>
-            <span class="home-row-excerpt">{{ featured_item.description | default: featured_excerpt | strip_html | truncate: 160 }}</span>
+            <span class="home-row-title">{{ featured_item.title | escape }}</span>
+            <span class="home-row-excerpt">{{ featured_item.description | default: featured_excerpt | strip_html | truncate: 160 | escape }}</span>
         </span>
     </a>
 </div>

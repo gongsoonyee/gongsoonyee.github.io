@@ -34,7 +34,7 @@
         {% endif %}
     </span>
     <span class="home-row-text">
-        <span class="home-row-title">{{ pr.title }}</span>
-        <span class="home-row-excerpt"><time class="home-row-date" datetime="{{ pr.date | date: '%Y-%m-%d' }}">{{ pr.date | date: '%Y.%m.%d' }}</time>{{ pr_excerpt }}</span>
+        <span class="home-row-title">{{ pr.title | escape }}</span>
+        <span class="home-row-excerpt"><time class="home-row-date" datetime="{{ pr.date | date: '%Y-%m-%d' }}">{{ pr.date | date: '%Y.%m.%d' }}</time>{{ pr_excerpt | escape }}</span>
     </span>
 </a>
