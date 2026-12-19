@@ -5,7 +5,9 @@
 {% assign pr_excerpt = "" %}
 {% for pr_part in pr_parts offset:1 limit:8 %}
   {% assign pr_text = pr_part | split: "</p>" | first | strip_html | normalize_whitespace | strip %}
-  {% unless pr_text == "" or pr_text == pr_dateline %}{% assign pr_excerpt = pr_excerpt | append: pr_text | append: " " %}{% endunless %}
+  {% comment %}본문 첫 줄의 날짜("2026년 12월 19일", 뒤에 " · @gongsoonyee"가 붙기도 함)는 카드에 날짜가 이미 있으니 건너뛴다.{% endcomment %}
+  {% assign pr_shape = pr_text | remove: "0" | remove: "1" | remove: "2" | remove: "3" | remove: "4" | remove: "5" | remove: "6" | remove: "7" | remove: "8" | remove: "9" | remove: " " %}
+  {% unless pr_text == "" or pr_text == pr_dateline or pr_shape == "년월일" or pr_shape == "년월일·@gongsoonyee" %}{% assign pr_excerpt = pr_excerpt | append: pr_text | append: " " %}{% endunless %}
   {% if pr_excerpt.size > 160 %}{% break %}{% endif %}
 {% endfor %}
 {% assign pr_excerpt = pr_excerpt | strip %}

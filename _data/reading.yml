@@ -681,13 +681,6 @@
         - /graphify-code-knowledge-graph
         - /claude-code-security-skills
 
-    - id: chrome-extension
-      title: "[크롬 확장 프로그램] 개발과 스토어 등록"
-      sequential: true
-      posts:
-        - /chrome-extension-development
-        - /chrome-extension-registration
-        - /boj-workbook-progress
     - id: tips
       title: "[팁·노트] 기술 노트·개발 도구·팁"
       posts:
@@ -847,3 +840,10 @@
         - /vcard-qr-maker
         - /webots-simulator-tutorial
         - /planet-merge-game
+    - id: chrome-extension
+      title: "[크롬 확장 프로그램] 개발과 스토어 등록"
+      sequential: true
+      posts:
+        - /chrome-extension-development
+        - /chrome-extension-registration
+        - /boj-workbook-progress
