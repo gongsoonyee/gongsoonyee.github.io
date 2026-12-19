@@ -843,4 +843,5 @@
     - id: games
       title: "[게임] 게임 플레이 기록"
       posts:
+        - /townlet
         - /chill-corner

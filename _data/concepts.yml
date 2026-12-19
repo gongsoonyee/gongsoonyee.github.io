@@ -362,4 +362,4 @@
   related: [flutter]
 - id: game
   label: "게임"
-  posts: [chill-corner]
+  posts: [chill-corner, townlet]
