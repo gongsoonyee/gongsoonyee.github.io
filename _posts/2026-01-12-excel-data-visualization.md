@@ -5,7 +5,7 @@ date: 2026-01-12 12:00:00 +0900
 description: "비교, 시간 흐름, 구성 비율에 맞는 차트를 고르고 조건부 서식과 대시보드를 구성했습니다."
 categories: [Study]
 tags: [Excel, 엑셀, 데이터 시각화]
-image: assets/images/advanced-computer-excel/excel-series-header.png
+image: assets/images/advanced-computer-excel/excel-training-header.png
 ---
 
 2026년 1월 12일

@@ -178,6 +178,7 @@
     - id: paper-reviews
       title: 논문 리뷰
       posts:
+        - /icml-2026-review
         - /llm-model-roadmap
         - /icml-2023-rlhf-tutorial-materials
         - /paper-review-style-vectors

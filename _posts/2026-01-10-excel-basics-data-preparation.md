@@ -5,7 +5,7 @@ date: 2026-01-10 12:00:00 +0900
 description: "셀 참조, 값 붙여넣기, 조건 분류와 조회 함수를 실습 자료의 표에 적용해 정리했습니다."
 categories: [Study]
 tags: [Excel, 엑셀, 데이터 분석]
-image: assets/images/advanced-computer-excel/excel-series-header.png
+image: assets/images/advanced-computer-excel/excel-training-header.png
 ---
 
 2026년 1월 10일

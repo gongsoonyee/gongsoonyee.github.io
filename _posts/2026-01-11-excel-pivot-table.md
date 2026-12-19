@@ -5,7 +5,7 @@ date: 2026-01-11 12:00:00 +0900
 description: "지역, 카테고리, 월을 기준으로 매출을 묶어 피벗 테이블에서 살펴보는 방법을 정리했습니다."
 categories: [Study]
 tags: [Excel, 엑셀, 데이터 분석]
-image: assets/images/advanced-computer-excel/excel-series-header.png
+image: assets/images/advanced-computer-excel/excel-training-header.png
 ---
 
 2026년 1월 11일

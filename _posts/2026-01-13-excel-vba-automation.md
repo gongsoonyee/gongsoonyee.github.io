@@ -5,7 +5,7 @@ date: 2026-01-13 12:00:00 +0900
 description: "여러 시트와 파일의 데이터를 모으고, 수료증과 매출 보고 메일을 만드는 VBA 실습을 정리했습니다."
 categories: [Study]
 tags: [Excel, VBA, 자동화]
-image: assets/images/advanced-computer-excel/excel-series-header.png
+image: assets/images/advanced-computer-excel/excel-training-header.png
 ---
 
 2026년 1월 13일
