@@ -1,6 +1,6 @@
 - id: ai-development
   title: 개발과 경험
-  description: AI·개발 도구, 개발기, GitHub·블로그 운영, 대회·수상과 활동 후기
+  description: AI·개발 도구, GitHub·블로그 운영, 대회·수상과 활동 후기
   groups:
     - id: coding-agents
       title: "[AI·도구] AI·개발 도구"
@@ -25,15 +25,6 @@
         - /graphify-code-knowledge-graph
         - /claude-code-security-skills
 
-    - id: dev-logs
-      title: "[개발기] 직접 만든 게임과 도구"
-      posts:
-        - /assci-art
-        - /mini-games-daily-puzzles
-        - /webots-soccer-robot-lecture-simulator
-        - /vcard-qr-maker
-        - /webots-simulator-tutorial
-        - /planet-merge-game
     - id: chrome-extension
       title: "[크롬 확장 프로그램] 개발과 스토어 등록"
       sequential: true
@@ -838,7 +829,7 @@
 
 - id: hobby
   title: 취미
-  description: 직접 플레이한 게임 기록
+  description: 직접 플레이한 게임 기록과 직접 만든 게임·도구
   groups:
     - id: games
       title: "[게임] 게임 플레이 기록"
@@ -848,3 +839,12 @@
         - /오구와-비밀의-숲
         - /dave-the-diver
         - /chill-corner
+    - id: dev-logs
+      title: "[개발기] 직접 만든 게임과 도구"
+      posts:
+        - /assci-art
+        - /mini-games-daily-puzzles
+        - /webots-soccer-robot-lecture-simulator
+        - /vcard-qr-maker
+        - /webots-simulator-tutorial
+        - /planet-merge-game
