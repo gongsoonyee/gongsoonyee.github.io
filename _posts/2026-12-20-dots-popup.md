@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[취미] 성수 ChatGPT 팝업 '닷생본부' 방문 후기"
+title: "[일상] 성수 ChatGPT 팝업 '닷생본부' 방문 후기"
 date: 2026-12-20 19:00:00 +0900
 description: "성수에서 열린 ChatGPT 첫 국내 팝업 '닷생본부'에 다녀왔습니다. 작심삼일 반품센터와 닷 랩, 닷생 토크, 가챠 굿즈까지 둘러본 후기입니다."
 categories: [Hobby]
