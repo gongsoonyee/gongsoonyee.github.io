@@ -656,7 +656,7 @@
         - /palantir-foundry-basics
 - id: ai-development
   title: 개발과 경험
-  description: AI·개발 도구, GitHub·블로그 운영, 대회·수상과 활동 후기
+  description: AI·개발 도구, 기술 노트·팁, GitHub·블로그 운영
   groups:
     - id: coding-agents
       title: "[AI·도구] AI·개발 도구"
@@ -724,37 +724,6 @@
         - /lab-homepage-renewal
         - /github-pages-is-a-dev-domain
         - /google-search-console-github-pages
-    - id: experiences
-      title: "[대회·수상] 대회·공모전·해커톤"
-      posts:
-        - /claude-customer-support-agent
-        - /lipcoding-contest
-        - /kaist-ccs-course-award
-        - /hf-krew-hackathon-2023-aibert
-        - /nextrise-2023-ai-soccer-education
-        - /bigcontest-2022-seafood-price
-        - /microsoft-ai4a-hackathon-2022
-        - /statistics-ai-contest-2022
-        - /barrier-free-app-contest
-        - /cleantopia-marketing-contest
-        - /hepc-2019-rookie-league
-    - id: activities
-      title: "[활동] 연구 연수와 교육·대외 활동"
-      posts:
-        - /kaist-ccs-pr-team-ta
-        - /ossca-2024-hugging-face
-        - /ai-education-one-day-class-2023
-        - /etri-summer-research-intern
-        - /abacus-smart-contract-demand-forecast
-        - /etri-winter-research-intern
-        - /kisti-paper-fulltext-data
-    - id: study-essays
-      title: BOJ 시리즈
-      posts:
-        - /baekjoonhub-github-integration
-        - /baekjoon-service-end
-        - /boj-is-back
-        - /boj-workbook-progress
 - id: languages
   title: 언어 공부
   description: C, Python, Fortran, Flutter처럼 언어를 익히며 남긴 글
@@ -821,12 +790,14 @@
       sequential: true
 - id: hobby
   title: 일상
-  description: 전시·팝업 나들이, 게임 플레이 기록, 직접 만든 게임과 도구
+  description: 일상 기록, 게임 플레이, 직접 만든 게임과 도구, 대회·수상과 활동
   groups:
-    - id: outings
-      title: "[취미] 전시·팝업 나들이"
+    - id: daily
+      title: "[일상] 일상 기록"
       posts:
         - /dots-popup
+        - /boj-is-back
+        - /baekjoon-service-end
     - id: games
       title: "[게임] 게임 플레이 기록"
       posts:
@@ -849,3 +820,27 @@
         - /vcard-qr-maker
         - /webots-simulator-tutorial
         - /planet-merge-game
+    - id: experiences
+      title: "[대회·수상] 대회·공모전·해커톤"
+      posts:
+        - /claude-customer-support-agent
+        - /lipcoding-contest
+        - /kaist-ccs-course-award
+        - /hf-krew-hackathon-2023-aibert
+        - /nextrise-2023-ai-soccer-education
+        - /bigcontest-2022-seafood-price
+        - /microsoft-ai4a-hackathon-2022
+        - /statistics-ai-contest-2022
+        - /barrier-free-app-contest
+        - /cleantopia-marketing-contest
+        - /hepc-2019-rookie-league
+    - id: activities
+      title: "[활동] 연구 연수와 교육·대외 활동"
+      posts:
+        - /kaist-ccs-pr-team-ta
+        - /ossca-2024-hugging-face
+        - /ai-education-one-day-class-2023
+        - /etri-summer-research-intern
+        - /abacus-smart-contract-demand-forecast
+        - /etri-winter-research-intern
+        - /kisti-paper-fulltext-data
