@@ -654,76 +654,6 @@
       title: "[자격증] 자격증·수료 후기"
       posts:
         - /palantir-foundry-basics
-- id: ai-development
-  title: 개발과 경험
-  description: AI·개발 도구, 기술 노트·팁, GitHub·블로그 운영
-  groups:
-    - id: coding-agents
-      title: "[AI·도구] AI·개발 도구"
-      posts:
-        - /knowledge-graph-indexing-methods
-        - /aiot-korea-exhibition
-        - /pickle-ai-agent-review
-        - /coding-agent-skills
-        - /browser-use-agent-aside
-        - /claude-md-folder-structure
-        - /shadcn-ui-vs-daangn-seed
-        - /design-md-ai-design-system
-        - /google-stitch-ui-design
-        - /orca-multi-agent-guide
-        - /visualization-animation-libraries
-        - /frontend-design-skill-vs-design-apps
-        - /maigret-osint
-        - /gpt-sovits-voice-cloning-tutorial
-        - /andrej-karpathy-skills
-        - /knowledge-graph-vs-embeddings
-        - /ollama-vs-vllm
-        - /graphify-code-knowledge-graph
-        - /claude-code-security-skills
-
-    - id: tips
-      title: "[팁·노트] 기술 노트·개발 도구·팁"
-      posts:
-        - /virtual-environments-poetry
-        - /virtual-environments
-        - /notion-basics
-        - /html-basics
-        - /software-testing-types
-        - /jupyter-notebook-install-guide
-        - /vscode-extension-recommendations
-        - /vscode-install-setup
-        - /gmail-address-alias-tips
-        - /csv-utf8-bom-excel
-        - /research-tools-for-masters
-        - /mac-terminal-alias
-        - /jpg-jpeg-png
-        - /windows-mac-key-remap
-        - /obsidian-install-sync
-        - /ppt-sites
-    - id: github
-      title: GitHub
-      posts:
-        - /git-vs-github
-        - /git-commands-git-flow
-        - /github-desktop-branch
-        - /git-commit-message
-        - /github-pr-template
-        - /github-actions-repo-sync
-        - /github-vs-gitlab
-        - /gitdiagram
-        - /hits-counter-badge
-        - /github-profile-readme
-        - /github-awesome-lists
-        - /github-achievements
-        - /baekjoonhub-github-integration
-        - /github-actions-queued-status
-        - /github-actions-failure-diagnosis
-        - /git-command-graphs
-        - /intro
-        - /github-pages-jekyll-blog
-        - /lab-homepage-renewal
-        - /github-pages-is-a-dev-domain
-        - /google-search-console-github-pages
 - id: languages
   title: 언어 공부
   description: C, Python, Fortran, Flutter처럼 언어를 익히며 남긴 글
@@ -790,7 +720,7 @@
       sequential: true
 - id: hobby
   title: 일상
-  description: 일상 기록, 게임 플레이, 직접 만든 게임과 도구, 대회·수상과 활동
+  description: 일상 기록, 취미와 개발기, AI·개발 도구, 기술 노트, GitHub·블로그 운영, 대회·수상과 활동
   groups:
     - id: daily
       title: "[일상] 일상 기록"
@@ -799,7 +729,7 @@
         - /boj-is-back
         - /baekjoon-service-end
     - id: games
-      title: "[게임] 게임 플레이 기록"
+      title: "[취미] 게임과 취미 기록"
       posts:
         - /townlet
         - /sql-noir
@@ -844,3 +774,69 @@
         - /abacus-smart-contract-demand-forecast
         - /etri-winter-research-intern
         - /kisti-paper-fulltext-data
+    - id: coding-agents
+      title: "[AI·도구] AI·개발 도구"
+      posts:
+        - /knowledge-graph-indexing-methods
+        - /aiot-korea-exhibition
+        - /pickle-ai-agent-review
+        - /coding-agent-skills
+        - /browser-use-agent-aside
+        - /claude-md-folder-structure
+        - /shadcn-ui-vs-daangn-seed
+        - /design-md-ai-design-system
+        - /google-stitch-ui-design
+        - /orca-multi-agent-guide
+        - /visualization-animation-libraries
+        - /frontend-design-skill-vs-design-apps
+        - /maigret-osint
+        - /gpt-sovits-voice-cloning-tutorial
+        - /andrej-karpathy-skills
+        - /knowledge-graph-vs-embeddings
+        - /ollama-vs-vllm
+        - /graphify-code-knowledge-graph
+        - /claude-code-security-skills
+
+    - id: tips
+      title: "[팁·노트] 기술 노트·개발 도구·팁"
+      posts:
+        - /virtual-environments-poetry
+        - /virtual-environments
+        - /notion-basics
+        - /html-basics
+        - /software-testing-types
+        - /jupyter-notebook-install-guide
+        - /vscode-extension-recommendations
+        - /vscode-install-setup
+        - /gmail-address-alias-tips
+        - /csv-utf8-bom-excel
+        - /research-tools-for-masters
+        - /mac-terminal-alias
+        - /jpg-jpeg-png
+        - /windows-mac-key-remap
+        - /obsidian-install-sync
+        - /ppt-sites
+    - id: github
+      title: GitHub
+      posts:
+        - /git-vs-github
+        - /git-commands-git-flow
+        - /github-desktop-branch
+        - /git-commit-message
+        - /github-pr-template
+        - /github-actions-repo-sync
+        - /github-vs-gitlab
+        - /gitdiagram
+        - /hits-counter-badge
+        - /github-profile-readme
+        - /github-awesome-lists
+        - /github-achievements
+        - /baekjoonhub-github-integration
+        - /github-actions-queued-status
+        - /github-actions-failure-diagnosis
+        - /git-command-graphs
+        - /intro
+        - /github-pages-jekyll-blog
+        - /lab-homepage-renewal
+        - /github-pages-is-a-dev-domain
+        - /google-search-console-github-pages
