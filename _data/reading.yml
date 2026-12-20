@@ -820,9 +820,13 @@
         - /flutter-study-retrospective
       sequential: true
 - id: hobby
-  title: 취미
-  description: 직접 플레이한 게임 기록과 직접 만든 게임·도구
+  title: 일상
+  description: 전시·팝업 나들이, 게임 플레이 기록, 직접 만든 게임과 도구
   groups:
+    - id: outings
+      title: "[취미] 전시·팝업 나들이"
+      posts:
+        - /dots-popup
     - id: games
       title: "[게임] 게임 플레이 기록"
       posts:
@@ -836,16 +840,12 @@
       title: "[개발기] 직접 만든 게임과 도구"
       posts:
         - /audio2chuck-studio
+        - /boj-workbook-progress
+        - /chrome-extension-registration
+        - /chrome-extension-development
         - /assci-art
         - /mini-games-daily-puzzles
         - /webots-soccer-robot-lecture-simulator
         - /vcard-qr-maker
         - /webots-simulator-tutorial
         - /planet-merge-game
-    - id: chrome-extension
-      title: "[크롬 확장 프로그램] 개발과 스토어 등록"
-      sequential: true
-      posts:
-        - /chrome-extension-development
-        - /chrome-extension-registration
-        - /boj-workbook-progress
