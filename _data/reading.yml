@@ -646,10 +646,6 @@
         - /mo643-03-train-energy-power-traffic-control
         - /mo643-04-railway-signalling-system
         - /mo643-05-intelligent-railway-transportation
-    - id: robotics-notes
-      title: "[로보틱스] 로보틱스 노트"
-      posts:
-        - /turtlebot-ros-gazebo
 - id: certificates
   title: 자격증
   description: 자격증 취득과 수료 후기, 지도사 교재 정리
@@ -885,6 +881,7 @@
         - /teamviewer
         - /mac-virtual-machine-windows
         - /raycast
+        - /turtlebot-ros-gazebo
     - id: github
       title: GitHub
       posts:
