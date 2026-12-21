@@ -43,6 +43,19 @@
         - /ijcai-2024-multi-uav-nlu
         - /aaai-24-student-program-ocr-bert
         - /practical-ai-conference-2022-poster
+        - /transformer-programs
+        - /t-smote
+        - /scinet
+    - id: llm-agent-notes
+      title: "[개념 정리] LLM·에이전트"
+      posts:
+        - /nvidia-nemo-switchyard
+        - /ai-harness-engineering
+        - /prompt-engineering-tips
+        - /ontology
+        - /graphrag
+        - /ai-agent-basics
+        - /three-types-of-transformers
     - id: hf-krew-nlp-course
       title: "[스터디] 가짜연구소 Hugging Face KREW NLP Course"
       short_title: 가짜연구소 HF KREW NLP Course
@@ -327,6 +340,11 @@
         - /capstone-design-1-inventory-report
         - /capstone-design-1-final-presentation
         - /capstone-design-2-q-learning-inventory
+    - id: data-analysis-notes
+      title: "[분석 노트] R·지표"
+      posts:
+        - /ctr
+        - /r-basics
 - id: cs-fundamentals
   title: 컴퓨터공학 기초
   description: 컴퓨터 구조와 운영체제, 네트워크, 자료구조와 알고리즘 강의 정리
@@ -481,6 +499,43 @@
         - /music-programming-10-events
         - /music-programming-11-midi-osc-serial
         - /music-programming-chuck
+- id: dev-engineering
+  title: 개발·인프라
+  description: 백엔드와 인프라, 데이터베이스, 웹 프론트엔드, 보안을 실무에서 다루며 정리한 기술 노트
+  groups:
+    - id: backend-infra
+      title: "[백엔드·인프라] 서버·메시지큐·배포"
+      posts:
+        - /fastapi-starlette
+        - /msa-kafka-redis-docker-k8s
+        - /rabbitmq-quorum-queue
+        - /memory-queue-tps-stress-test
+        - /presigned-url-boto3
+        - /mlflow-databricks
+        - /nginx-basics
+        - /service-deployment-platforms
+    - id: database-practice
+      title: "[DB] 데이터베이스 실무"
+      posts:
+        - /postgresql
+        - /neo4j
+        - /chromadb
+        - /sqlite
+        - /dbeaver
+    - id: web-frontend
+      title: "[웹] 프론트엔드·테스트"
+      posts:
+        - /qa-test-automation-playwright
+        - /web-performance-lcp-fid
+        - /react-flow
+        - /npm-commands
+    - id: security
+      title: "[보안] 웹·AI 보안"
+      posts:
+        - /vibe-coding-security-checklist
+        - /owasp-agentic-ai-top10
+        - /bearer-token-auth
+        - /sql-injection
 - id: robotics
   title: 모빌리티
   description: 유한요소해석과 최적설계, 지능 로봇 실험 정리
@@ -594,6 +649,10 @@
         - /mo643-03-train-energy-power-traffic-control
         - /mo643-04-railway-signalling-system
         - /mo643-05-intelligent-railway-transportation
+    - id: robotics-notes
+      title: "[로보틱스] 로보틱스 노트"
+      posts:
+        - /turtlebot-ros-gazebo
 - id: certificates
   title: 자격증
   description: 자격증 취득과 수료 후기, 지도사 교재 정리
@@ -805,6 +864,8 @@
         - /ollama-vs-vllm
         - /graphify-code-knowledge-graph
         - /claude-code-security-skills
+        - /ast-call-graph-mcp
+        - /ai-agent-terminal-workspace
 
     - id: tips
       title: "[팁·노트] 기술 노트·개발 도구·팁"
@@ -825,6 +886,9 @@
         - /windows-mac-key-remap
         - /obsidian-install-sync
         - /ppt-sites
+        - /teamviewer
+        - /mac-virtual-machine-windows
+        - /raycast
     - id: github
       title: GitHub
       posts:
@@ -849,3 +913,4 @@
         - /lab-homepage-renewal
         - /github-pages-is-a-dev-domain
         - /google-search-console-github-pages
+        - /llm-model-roadmap-move-note
