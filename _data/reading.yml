@@ -703,7 +703,7 @@
         - /palantir-foundry-basics
 - id: languages
   title: 언어 공부
-  description: C, Python, Fortran, Flutter, React처럼 언어를 익히며 남긴 글
+  description: C, Python, R, Fortran, Flutter, React처럼 언어를 익히며 남긴 글
   groups:
     - id: c-language
       title: C
@@ -744,6 +744,10 @@
         - /programming-basics-hw1-functions-recursion-loops
         - /programming-basics-hw2-sudoku
         - /programming-basics-hw3-blackjack
+    - id: r-language
+      title: R
+      posts:
+        - /r-basics
     - id: fortran
       title: Fortran
       sequential: true
@@ -878,7 +882,6 @@
         - /raycast
         - /turtlebot-ros-gazebo
         - /ctr
-        - /r-basics
     - id: github
       title: GitHub
       posts:
