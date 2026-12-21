@@ -339,11 +339,6 @@
         - /capstone-design-1-inventory-report
         - /capstone-design-1-final-presentation
         - /capstone-design-2-q-learning-inventory
-    - id: data-analysis-notes
-      title: "[분석 노트] R·지표"
-      posts:
-        - /ctr
-        - /r-basics
 - id: cs-fundamentals
   title: 컴퓨터공학 기초
   description: 컴퓨터 구조와 운영체제, 네트워크, 자료구조와 알고리즘 강의 정리
@@ -882,6 +877,8 @@
         - /mac-virtual-machine-windows
         - /raycast
         - /turtlebot-ros-gazebo
+        - /ctr
+        - /r-basics
     - id: github
       title: GitHub
       posts:
