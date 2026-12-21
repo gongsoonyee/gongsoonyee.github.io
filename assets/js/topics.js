@@ -236,8 +236,9 @@
   let savedView = 'list';
   try { savedView = localStorage.getItem(viewStorageKey) || 'list'; } catch (_) { /* Use the default. */ }
   setView(savedView, false);
-  let savedOrder = 'group';
-  try { savedOrder = localStorage.getItem(orderStorageKey) || 'group'; } catch (_) { /* Use the default. */ }
+  // Time order is the default, except for a saved card view (time order forces the list view).
+  let savedOrder = page.dataset.view === 'card' ? 'group' : 'time';
+  try { savedOrder = localStorage.getItem(orderStorageKey) || savedOrder; } catch (_) { /* Use the default. */ }
   page.dataset.order = 'group';
   showHash(Boolean(location.hash));
   setOrder(savedOrder, false);
