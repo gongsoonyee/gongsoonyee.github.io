@@ -3,21 +3,21 @@
 - name: "공부"
   tags: ["대학교", "대학원", "자격증", "교육", "SW 교육", "블록 코딩", "인턴"]
 - name: "연구"
-  tags: ["연구", "논문", "학회"]
+  tags: ["연구", "논문", "학회", "논문리뷰", "RLHF"]
 - name: "AI"
-  tags: ["LLM", "AI 에이전트", "Claude Code", "에이전트 스킬", "자연어 처리", "강화학습", "Hugging Face", "로보틱스", "딥러닝", "컴퓨터 비전", "머신러닝", "음성 합성", "AI", "AIAgent", "AICoding", "AIHarness", "AI활용", "AgenticAI", "MultiAgent", "생성형 AI", "하네스엔지니어링", "지식 그래프", "지식그래프", "MCP", "프롬프트엔지니어링", "CLAUDE.md", "비용최적화", "LLMRouting", "NVIDIA", "NeMo", "Switchyard"]
+  tags: ["LLM", "AI 에이전트", "Claude Code", "에이전트 스킬", "자연어 처리", "강화학습", "Hugging Face", "로보틱스", "딥러닝", "컴퓨터 비전", "머신러닝", "음성 합성", "AI", "AIAgent", "AICoding", "AIHarness", "AI활용", "AgenticAI", "MultiAgent", "생성형 AI", "하네스엔지니어링", "지식 그래프", "지식그래프", "MCP", "프롬프트엔지니어링", "CLAUDE.md", "비용최적화", "LLMRouting", "NVIDIA", "NeMo", "Switchyard", "BERT", "ChromaDB", "Cypher", "Decoder", "Encoder", "GraphRAG", "GraphDB", "LangGraph", "Llama", "Neo4j", "Ontology", "RAG", "RASP", "ReAct", "Seq2Seq", "T5", "ToolUse", "Transformer", "TransformerPrograms", "VectorDB", "에이전트", "시맨틱웹", "온톨로지", "임베딩", "해석가능성", "로드맵"]
 - name: "데이터"
-  tags: ["데이터 분석", "Excel", "확률·통계", "엑셀", "데이터 시각화"]
+  tags: ["데이터 분석", "Excel", "확률·통계", "엑셀", "데이터 시각화", "CTR", "SCINet", "SMOTE", "T-SMOTE", "광고", "데이터분석", "데이터증강", "불균형데이터", "시각화", "시계열", "시계열예측", "실험관리", "추천시스템", "통계", "지표", "Jupyter Notebook", "RStudio"]
 - name: "개발"
-  tags: ["개발 기초", "개발 생산성", "코드 품질", "프론트엔드", "크롬 확장 프로그램", "UI 디자인", "Notion", "Android", "알고리즘", "백준", "ROS", "데이터베이스", "컴퓨터 구조", "운영체제", "리눅스", "네트워크", "개발 도구", "자동화", "생산성", "PostgreSQL", "DB", "RDBMS", "JSONB", "pgvector", "MemoryQueue", "TPS", "성능테스트", "스트레스테스트", "백엔드", "RabbitMQ", "ClassicQueue", "QuorumQueue", "트러블슈팅", "메시지큐", "SQL", "game", "SOLO", "Google Stitch", "DESIGN.md", "디자인 시스템", "FastAPI", "Starlette", "Pydantic", "API", "AST", "tree-sitter", "SQLite", "CallGraph", "QA", "Playwright", "테스트자동화", "네거티브케이스", "해피패스", "몽키테스트", "herdr", "tmux", "cmux", "orca", "터미널", "팝업"]
+  tags: ["개발 기초", "개발 생산성", "코드 품질", "프론트엔드", "크롬 확장 프로그램", "UI 디자인", "Notion", "Android", "알고리즘", "백준", "ROS", "데이터베이스", "컴퓨터 구조", "운영체제", "리눅스", "네트워크", "개발 도구", "자동화", "생산성", "PostgreSQL", "DB", "RDBMS", "JSONB", "pgvector", "MemoryQueue", "TPS", "성능테스트", "스트레스테스트", "백엔드", "RabbitMQ", "ClassicQueue", "QuorumQueue", "트러블슈팅", "메시지큐", "SQL", "game", "SOLO", "Google Stitch", "DESIGN.md", "디자인 시스템", "FastAPI", "Starlette", "Pydantic", "API", "AST", "tree-sitter", "SQLite", "CallGraph", "QA", "Playwright", "테스트자동화", "네거티브케이스", "해피패스", "몽키테스트", "herdr", "tmux", "cmux", "orca", "터미널", "팝업", "CLI", "DBeaver", "MySQL", "NodeJS", "React", "ReactFlow", "VS Code", "WAL", "개발도구", "개발환경", "npm", "사이드프로젝트", "업무 팁", "Gmail", "PPT", "디자인", "macOS", "Parallels", "Raycast", "TeamViewer", "UTM", "VirtualMachine", "Windows", "원격접속", "워크플로우"]
 - name: "클라우드"
-  tags: ["AWS", "클라우드", "S3", "PresignedURL", "boto3", "MSA", "Kafka", "Redis", "Docker", "Kubernetes", "대용량트래픽"]
+  tags: ["AWS", "클라우드", "S3", "PresignedURL", "boto3", "MSA", "Kafka", "Redis", "Docker", "Kubernetes", "대용량트래픽", "Cloudtype", "Nginx", "Railway", "Vercel", "배포", "리버스프록시", "웹서버", "인프라", "Databricks", "MLflow", "MLOps"]
 - name: "웹·GitHub"
-  tags: ["GitHub", "GitHub Pages", "블로그", "오픈소스"]
+  tags: ["GitHub", "GitHub Pages", "블로그", "오픈소스", "CoreWebVitals", "FID", "Git", "GitHub Actions", "GitLab", "INP", "LCP", "블로그관리", "웹성능"]
 - name: "보안"
-  tags: ["보안", "개인정보", "OWASP", "AI보안", "ASI", "프롬프트인젝션", "바이브코딩", "보안체크리스트", "GitHubSecurity", "Dependabot", "Gitleaks", "Semgrep"]
+  tags: ["보안", "개인정보", "OWASP", "AI보안", "ASI", "프롬프트인젝션", "바이브코딩", "보안체크리스트", "GitHubSecurity", "Dependabot", "Gitleaks", "Semgrep", "BearerToken", "HTTP", "JWT", "OAuth2", "SQLInjection", "인증"]
 - name: "공학"
-  tags: ["유한요소해석", "최적설계", "ANSYS"]
+  tags: ["유한요소해석", "최적설계", "ANSYS", "Gazebo", "SLAM", "TurtleBot"]
 - name: "활동"
   tags: ["대회·행사", "후기", "회고"]
 - name: "언어"
