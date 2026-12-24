@@ -5,7 +5,7 @@ title: "[MO507] 05. 차량 애드혹 네트워크"
 description: "차량들이 고정된 기지국에만 의존하지 않고 서로 연결되는 차량 애드혹 네트워크를 공부했다. 이동성이 큰 환경에서 네트워크 연결과 메시지 전달을 유지하는 문제가 핵심이라고 정리했다."
 date: 2023-03-20 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_05_page_174.png
 ---
 

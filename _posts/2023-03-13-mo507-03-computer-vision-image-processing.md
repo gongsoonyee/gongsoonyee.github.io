@@ -5,7 +5,7 @@ title: "[MO507] 03. 컴퓨터 비전과 이미지 처리"
 description: "컴퓨터 비전과 이미지 처리의 기본 흐름을 교통 문제에 연결해 공부했다. 영상에서 필요한 특징을 추출하고 객체나 상황을 인식하는 과정이 교통 모니터링과 자동화의 기반임을 정리했다."
 date: 2023-03-13 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_03_page_054.png
 ---
 

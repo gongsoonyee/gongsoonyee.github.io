@@ -5,7 +5,7 @@ title: "[MO507] 26. 1. 무선 채널"
 description: "송신기와 수신기 사이에서 신호가 겪는 무선 채널의 영향을 살펴봤다. 전파 경로와 환경이 신호 세기와 품질을 바꾸며, 이후 다이버시티와 채널 용량 분석의 바탕이 된다는 점을 메모했다."
 date: 2023-05-31 12:00:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_26_page_424.png
 ---
 

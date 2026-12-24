@@ -5,7 +5,7 @@ title: "[MO507] 08. 2. 관련 법령 및 예산"
 description: "광역·도시철도 사업에 적용되는 관련 법령과 예산 구조를 살펴봤다. 철도 건설은 기술 계획뿐 아니라 법적 절차와 재원 확보가 함께 맞아야 추진된다는 점을 공부했다."
 date: 2023-03-29 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_08_page_252.png
 ---
 

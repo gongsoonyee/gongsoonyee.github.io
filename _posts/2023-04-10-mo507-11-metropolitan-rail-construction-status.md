@@ -5,7 +5,7 @@ title: "[MO507] 11. 5. 광역철도 건설 현황"
 description: "광역철도 건설 사업별 노선, 사업비, 기간과 추진 현황을 살펴봤다. 계획된 노선이 실제 교통망으로 이어지기까지 사업 단계와 진행 상황을 함께 확인해야 한다고 정리했다."
 date: 2023-04-10 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_11_page_264.png
 ---
 

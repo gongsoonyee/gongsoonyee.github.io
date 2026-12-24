@@ -5,7 +5,7 @@ title: "[MO507] 23. 궤도 분야 ICT 아이디어"
 description: "궤도 분야의 유지관리와 검측, 선형 설계에 ICT를 적용할 아이디어를 살펴봤다. 데이터를 활용해 점검과 보수 의사결정을 더 체계적으로 만들 수 있는 지점을 정리했다."
 date: 2023-05-22 12:00:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_23_page_364.png
 ---
 

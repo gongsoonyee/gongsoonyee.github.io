@@ -5,7 +5,7 @@ title: "[MO507] 20. 철도 시스템 일반"
 description: "철도 시스템을 구성하는 선로·차량·전기·신호·운영 요소의 연결을 복습했다. 한 요소의 성능만으로 철도 서비스가 결정되지 않고 전체 시스템의 조정이 필요하다는 점을 정리했다."
 date: 2023-05-10 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_20_page_344.png
 ---
 

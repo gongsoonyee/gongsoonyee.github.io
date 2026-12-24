@@ -5,7 +5,7 @@ title: "[MO507] 19. 13. 경전철 민간투자사업 업무처리지침"
 description: "경전철 민간투자사업의 추진 지침과 관리 기준을 살펴봤다. 사업을 서둘러 추진하기보다 수요·재정·공공성 검토와 일관된 절차가 중요하다는 점을 메모했다."
 date: 2023-05-08 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_19_page_338.png
 ---
 

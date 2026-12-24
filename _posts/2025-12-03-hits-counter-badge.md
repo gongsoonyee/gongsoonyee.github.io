@@ -4,7 +4,7 @@ title: "[GitHub] 방문자 수 배지를 Hits Counter로 바꾸기"
 date: 2025-12-03 12:00:00 +0900
 description: "hits.seeyoufarm.com 지원이 끊겨 GitHub 프로필의 방문자 수 배지를 Hits Counter(hits.donaldzou.dev)로 바꾼 방법을 정리했습니다."
 categories: [ Development ]
-tags: [ GitHub ]
+tags: [ GitHub, 방문자 통계, 배지 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
 

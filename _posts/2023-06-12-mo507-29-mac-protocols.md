@@ -5,7 +5,7 @@ title: "[MO507] 29. MAC 프로토콜"
 description: "여러 사용자가 하나의 통신 매체를 공유할 때 접근을 조정하는 MAC 프로토콜을 공부했다. 충돌과 대기, 자원 배분 문제를 줄이면서 매체를 효율적으로 쓰는 설계가 핵심이라고 정리했다."
 date: 2023-06-12 12:00:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 ---
 

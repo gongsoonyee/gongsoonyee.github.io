@@ -5,7 +5,7 @@ title: "[AI504] 오토인코더와 잠재 표현"
 description: "인코더와 디코더가 입력을 잠재 표현으로 압축하고 다시 복원하는 오토인코더의 구조를 공부했다. 재구성 결과와 잠재 공간을 살펴보며, 압축 표현이 데이터의 중요한 특징을 담도록 학습된다는 점을 정리했다."
 date: 2023-09-27 12:00:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, AI504]
 image: assets/images/course-ai504/04_autoencoders_p003.png
 ---
 

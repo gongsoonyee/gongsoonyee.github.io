@@ -5,7 +5,7 @@ title: "[MO507] 31. V. 실내 전파 영향"
 description: "실내에서의 다중경로 페이딩과 벽체 손실 등 전파 영향을 공부했다. 실내 구조와 재료가 신호에 미치는 영향을 고려해야 실제 무선 링크 품질을 예측할 수 있다는 점을 정리했다."
 date: 2023-06-19 12:00:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_31_page_603.png
 ---
 

@@ -5,7 +5,7 @@ title: "[MO507] 16. 10. 광역도시철도 확충 필요성"
 description: "사회·인구 변화와 교통 여건을 바탕으로 광역철도 확충의 필요성을 공부했다. 수요 증가뿐 아니라 고령화, 환경, 재정 등 여러 조건을 함께 고려해야 한다는 점을 메모했다."
 date: 2023-04-26 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_16_page_308.png
 ---
 

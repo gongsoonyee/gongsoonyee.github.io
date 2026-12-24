@@ -5,7 +5,7 @@ title: "[MO507] 01. 교통 인프라 시스템 개요"
 description: "교통 인프라 시스템의 범위와 구성 요소를 큰 그림으로 살펴봤다. 교통수단과 기반시설, 운영이 서로 맞물려 이동 서비스를 만든다는 관점으로 과목의 출발점을 정리했다."
 date: 2023-03-06 12:20:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_01_page_002.png
 ---
 

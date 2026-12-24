@@ -5,7 +5,7 @@ title: "[MO507] 30. IV. 매크로·마이크로 셀 전파 특성"
 description: "매크로·마이크로 셀 환경의 전파 특성을 비교했다. 셀 크기와 주변 지형·건물, 이동 환경에 따라 전파 손실과 다중경로가 달라진다는 점을 메모했다."
 date: 2023-06-14 12:00:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_30_page_527.png
 ---
 

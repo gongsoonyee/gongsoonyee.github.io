@@ -5,7 +5,7 @@ title: "[AI506] 강의 11 — Node Embedding"
 description: "그래프의 각 노드를 저차원 벡터로 바꾸는 Node Embedding을 공부했다. 그래프에서 가까운 관계나 구조적 유사성을 벡터 공간에 보존하면 노드 분류와 유사도 검색 같은 후속 분석에 활용할 수 있다는 점을 정리했다."
 date: 2023-04-10 12:00:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [ 대학원, AI506 ]
 ---
 
 2023년 4월 10일

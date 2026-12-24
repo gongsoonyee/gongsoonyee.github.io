@@ -5,7 +5,7 @@ title: "[MO507] 09. 3. 광역도시철도 운영 현황"
 description: "광역도시철도의 운영 현황을 운행 간격, 편성, 노선과 수송 실적 같은 지표로 살펴봤다. 시설 규모뿐 아니라 실제 운행 계획과 차량 운영이 서비스 수준을 만든다는 점을 정리했다."
 date: 2023-04-03 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_09_page_254.png
 ---
 

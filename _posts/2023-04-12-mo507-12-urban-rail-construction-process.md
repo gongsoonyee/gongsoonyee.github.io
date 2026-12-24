@@ -5,7 +5,7 @@ title: "[MO507] 12. 6. 도시철도 건설 절차"
 description: "도시철도를 지자체가 추진하는 절차와 기본계획·노선별 설계 과정을 공부했다. 광역철도와 비교해 사업 주체와 행정 절차가 어떻게 달라지는지 중심으로 살펴봤다."
 date: 2023-04-12 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_12_page_277.png
 ---
 

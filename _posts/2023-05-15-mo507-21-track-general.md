@@ -5,7 +5,7 @@ title: "[MO507] 21. 궤도 일반"
 description: "궤도의 구성과 철도 시스템에서 선로가 맡는 역할을 공부했다. 레일과 침목, 도상 등 요소가 열차 하중을 지지하고 안정적인 주행을 보장하는 관계를 살펴봤다."
 date: 2023-05-15 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_21_page_346.png
 ---
 

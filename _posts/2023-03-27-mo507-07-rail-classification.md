@@ -5,7 +5,7 @@ title: "[MO507] 07. 1. 철도의 분류"
 description: "철도와 도시철도의 유형을 분류하고 각 체계의 역할을 비교했다. 수송 규모와 운행 환경에 따라 철도 시스템을 구분하는 기준을 정리했다."
 date: 2023-03-27 12:20:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_07_page_247.png
 ---
 

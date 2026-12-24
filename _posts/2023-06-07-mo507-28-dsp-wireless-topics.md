@@ -5,7 +5,7 @@ title: "[MO507] 28. 무선통신 DSP 주제와 시공간 부호화"
 description: "매치드 필터 원리와 다이버시티, 시공간 부호화 등 무선 통신 DSP 주제를 살펴봤다. 수신 신호에서 원하는 정보를 뽑고 여러 안테나의 공간 자유도를 활용하는 흐름을 연결했다."
 date: 2023-06-07 12:00:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_28_page_458.png
 ---
 

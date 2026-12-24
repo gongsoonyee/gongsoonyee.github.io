@@ -5,7 +5,7 @@ title: "[MO507] 10. 4. 광역철도 건설 절차"
 description: "광역철도 사업이 계획 수립에서 설계와 시공으로 이어지는 절차를 공부했다. 국가 시행 사업과 일반 철도 사업의 제도적 흐름을 구분해 두고, 단계별 의사결정이 필요하다는 점을 메모했다."
 date: 2023-04-05 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_10_page_262.png
 ---
 

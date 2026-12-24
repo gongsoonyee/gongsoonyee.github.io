@@ -5,7 +5,7 @@ title: "[MO507] 04. ITS 센싱 인프라"
 description: "ITS를 위한 센서와 감지 인프라를 살펴봤다. 어떤 데이터를 어디서 수집하고 통신망을 통해 어떻게 전달하는지가 이후 교통 정보와 제어의 품질을 좌우한다는 점을 공부했다."
 date: 2023-03-15 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_04_page_143.png
 ---
 

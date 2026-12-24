@@ -5,7 +5,7 @@ title: "[MO507] 22. 새로운 궤도 구조 소개"
 description: "기존 자갈궤도의 한계를 보완하는 새로운 궤도 구조와 사전 제작형 콘크리트 궤도 등을 살펴봤다. 수송량과 유지보수 조건에 따라 구조를 선택하고 장기 성능을 비교해야 한다는 점을 메모했다."
 date: 2023-05-17 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_22_page_363.png
 ---
 

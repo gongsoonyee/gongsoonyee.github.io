@@ -5,7 +5,7 @@ title: "[MO507] 13. 7. 도시철도법 개정"
 description: "도시철도법 개정의 배경과 주요 변경 내용을 공부했다. 건설 절차뿐 아니라 운영기관 선정과 운영 제도의 정비도 철도 사업의 중요한 요소라는 점을 메모했다."
 date: 2023-04-17 12:20:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_13_page_285.png
 ---
 

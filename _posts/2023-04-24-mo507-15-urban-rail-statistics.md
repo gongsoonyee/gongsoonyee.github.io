@@ -5,7 +5,7 @@ title: "[MO507] 15. 9. 광역도시철도 통계"
 description: "광역도시철도 이용과 수송 분담 통계를 살펴봤다. 지역별 대중교통 이용 수준과 철도 수요를 숫자로 비교해 시설 확충과 운영 정책의 근거를 읽는 방법을 정리했다."
 date: 2023-04-24 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_15_page_305.png
 ---
 

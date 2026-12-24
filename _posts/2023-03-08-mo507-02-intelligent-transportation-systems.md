@@ -5,7 +5,7 @@ title: "[MO507] 02. 지능형 교통 시스템과 차량 통신"
 description: "지능형 교통 시스템과 차량 통신이 교통 운영에 정보를 더하는 방식을 공부했다. 차량·도로·센터 사이의 정보 교환이 안전과 효율을 높이는 데 어떻게 쓰이는지 메모했다."
 date: 2023-03-08 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 ---
 

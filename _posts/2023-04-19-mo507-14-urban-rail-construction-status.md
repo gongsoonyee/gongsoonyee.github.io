@@ -5,7 +5,7 @@ title: "[MO507] 14. 8. 도시철도 건설 현황"
 description: "도시철도 건설 현황을 노선 연장, 사업비, 기간과 추진 단계로 비교했다. 여러 노선의 진행 상황을 표로 읽으며 계획과 실제 사업 진척을 함께 보는 연습을 했다."
 date: 2023-04-19 12:10:00 +0900
 categories: [ Study ]
-tags: [ 대학원 ]
+tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_14_page_287.png
 ---
 
