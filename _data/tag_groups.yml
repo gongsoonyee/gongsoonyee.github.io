@@ -13,7 +13,7 @@
 - name: "클라우드"
   tags: ["AWS", "클라우드", "S3", "PresignedURL", "boto3", "MSA", "Kafka", "Redis", "Docker", "Kubernetes", "대용량트래픽", "Cloudtype", "Nginx", "Railway", "Vercel", "배포", "리버스프록시", "웹서버", "인프라", "Databricks", "MLflow", "MLOps"]
 - name: "웹·GitHub"
-  tags: ["GitHub", "GitHub Pages", "블로그", "오픈소스", "CoreWebVitals", "FID", "Git", "GitHub Actions", "GitLab", "INP", "LCP", "블로그관리", "웹성능"]
+  tags: ["GitHub", "GitHub Pages", "블로그", "오픈소스", "CoreWebVitals", "FID", "Git", "GitHub Actions", "Codespaces", "GitLab", "INP", "LCP", "블로그관리", "웹성능"]
 - name: "보안"
   tags: ["보안", "개인정보", "OWASP", "AI보안", "ASI", "프롬프트인젝션", "바이브코딩", "보안체크리스트", "GitHubSecurity", "Dependabot", "Gitleaks", "Semgrep", "BearerToken", "HTTP", "JWT", "OAuth2", "SQLInjection", "인증"]
 - name: "공학"
