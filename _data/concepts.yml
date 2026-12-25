@@ -10,7 +10,7 @@
   related: [ai, peer_review]
 - id: ai_agent
   label: "AI 에이전트"
-  posts: [icml-2026-review, lipcoding-contest, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review, google-stitch-ui-design, design-md-ai-design-system, graphify-code-knowledge-graph, browser-use-agent-aside, acl-2025-review, iclr-2026-review, artex-ai-penetration-testing]
+  posts: [icml-2026-review, lipcoding-contest, orca-multi-agent-guide, shadcn-ui-vs-daangn-seed, claude-customer-support-agent, coding-agent-skills, pickle-ai-agent-review, google-stitch-ui-design, design-md-ai-design-system, graphify-code-knowledge-graph, browser-use-agent-aside, acl-2025-review, iclr-2026-review, artex-ai-penetration-testing, welsonjs-mcp]
   related: [llm]
 - id: claude
   label: "Claude"

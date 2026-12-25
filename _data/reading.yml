@@ -870,6 +870,7 @@
         - /graphify-code-knowledge-graph
         - /claude-code-security-skills
         - /ast-call-graph-mcp
+        - /welsonjs-mcp
         - /ai-agent-terminal-workspace
         - /artex-ai-penetration-testing
 
