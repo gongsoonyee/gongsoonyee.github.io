@@ -4,6 +4,11 @@
 
 ## 기능
 
+### 검색
+
+홈 화면과 `/search/`에서 제목, 본문, 태그, 카테고리를 검색할 수 있습니다.
+검색 결과는 최신 게시일 순으로 표시하고, 게시일이 같으면 키워드 관련도가 높은 글을 먼저 보여 줍니다.
+
 ### 주제별 읽기
 
 홈 화면에는 기존의 Featured와 글 카드가 그대로 있고, **주제별로 읽기** 섹션에서 `/topics/`의
@@ -48,11 +53,7 @@ TOPICS_TEST_URL=http://127.0.0.1:4000/topics/ PLAYWRIGHT_MODULE=/path/to/playwri
 - 새 퍼즐은 게임 이름, 생성기 버전, 날짜(ISO)의 해시로 브라우저에서 만듭니다. 미리 쌓아 둘 퍼즐 목록이 없습니다.
 - 퍼즐을 만들 때 답이 하나뿐인지 확인합니다. 시간이 아니라 정해진 작업량으로 제한하기 때문에, 기기 속도와
   상관없이 같은 날에는 같은 퍼즐이 나옵니다. 지난 날짜도 같은 퍼즐로 다시 만들어집니다.
-- 모두 직접 만든 퍼즐이며, LinkedIn이나 다른 게임 서비스에서 가져오지 않습니다.
 
-Tango는 이미 공개한 **2026-11-01 ~ 2026-11-10** 퍼즐을 `assets/data/tango.json`에 보관하고 기존 `v1` 저장 키를
-그대로 씁니다. **2026-11-11**부터는 `daily-v1` 생성기와 별도 저장 키를 씁니다.
-`node scripts/generate-tango.cjs`는 바뀌지 않는 이 예전 퍼즐 목록을 다시 만드는 용도로만 씁니다.
 
 ```sh
 node --test tests/*.test.cjs
@@ -69,61 +70,6 @@ PLAYWRIGHT_MODULE=/path/to/playwright node tests/grid-games-browser.cjs
 날짜와 저장 키 이전을 명시해야 합니다. 이미 공개한 날짜의 퍼즐이 몰래 바뀌면 안 됩니다. Shikaku와 Zip은
 `grid-puzzle-engine.js`, Tango는 `tango-engine.js`를 씁니다.
 
-### 2048
-
-`/mini-games/2048/`은 계속 이어서 하는 자유 플레이 게임입니다.
-
-- 보드를 선택한 뒤 방향키나 WASD, 보드 위 스와이프, 방향 버튼으로 움직입니다.
-- 진행 상황과 최고 점수는 브라우저에 저장되며, 날짜가 바뀌어도 게임이 초기화되지 않습니다.
-- 새 게임을 시작해도 최고 점수는 남습니다. 2048을 만든 뒤에는 더 큰 타일을 향해 계속할 수 있습니다.
-- 타일이 움직였을 때만 새 타일이 하나 생기고, 아무것도 바뀌지 않는 이동에는 생기지 않습니다.
-
-```sh
-PLAYWRIGHT_MODULE=/path/to/playwright node tests/2048-browser.cjs
-```
-
-### Planet Merge
-
-`/mini-games/planet-merge/`는 행성을 떨어뜨려 합치는 물리 게임입니다. 같은 크기의 행성 두 개가 만나면
-11단계 크기 중 다음 크기로 합쳐집니다.
-
-- 물리는 1/120초 고정 간격과 시드 고정 난수로 돌아가서, `planet-merge-engine.js`는 결과가 항상 같고 Node에서 테스트할 수 있습니다.
-- 멈춘 행성이 점선 위에 1.6초 동안 머물면 게임이 끝납니다.
-- 최고 점수만 브라우저에 저장합니다.
-
-```sh
-node --test tests/planet-merge.test.cjs
-```
-
-### WorkTools
-
-**WorkTools → vCard QR Maker**(`/work-tools/vcard-qr/`)는 입력한 정보로 vCard 3.0을 만들고(`vcard-engine.js`),
-외부 라이브러리 없이 직접 만든 `qr-engine.js`로 QR 코드를 만듭니다(바이트 모드, 버전 1~40, 오류 정정 L/M/Q/H).
-
-- 영어가 아닌 글자가 있으면 UTF-8 ECI 헤더를 붙여서, 까다로운 리더기에서도 한글 이름이 제대로 읽힙니다.
-- PNG, SVG, `.vcf`로 내려받을 수 있습니다.
-- 입력값은 브라우저(localStorage)에만 남습니다.
-
-```sh
-node --test tests/vcard-qr.test.cjs
-```
-
-**WorkTools → Diff Checker**(`/work-tools/diffchecker/`)는 두 텍스트를 붙여 넣어 비교합니다.
-
-- 단어, 문장, 글자(grapheme), 줄 단위로 비교하고, 공백 차이를 무시할 수 있습니다.
-- 스마트 모드는 Markdown 제목과 장·절 제목을 기준으로 맞춘 뒤 바뀐 장을 통째로 비교합니다. 제목이 없으면
-  빈 줄로 나뉜 문단 단위로 비교합니다.
-- 공백 포함·제외 글자 수, 단어 수(공백 기준), 줄 수를 보여 줍니다.
-- 차이 하나하나 또는 문서 전체를 어느 쪽으로든 합칠 수 있고, 최근 50번의 편집과 작업을 메모리에서 되돌릴 수 있습니다.
-- 어느 쪽 문서든 UTF-8 텍스트로 복사하거나 내려받을 수 있습니다.
-- 텍스트는 업로드하거나 저장하지 않고 브라우저 안에서만 처리합니다.
-- 비교할 내용이 아주 크면 바뀐 구간을 더 크게 묶어 계산량을 제한합니다.
-- 최신 브라우저에서는 `Intl.Segmenter`로 한국어에 맞게 나누고, 오래된 브라우저에서는 더 단순하게 나눕니다.
-
-```sh
-node --test tests/diff-engine.test.cjs
-DIFF_TEST_URL=http://127.0.0.1:4000/work-tools/diffchecker/ PLAYWRIGHT_MODULE=/path/to/playwright node tests/diffchecker-browser.cjs
-```
 
 ## 테마
 
