@@ -77,7 +77,6 @@ permalink: "/tags.html"
           <label for="tags-graph-source">그래프 종류</label>
           <select id="tags-graph-source">
             <option value="tags">태그 그래프</option>
-            <option value="concepts">개념 그래프</option>
             {% comment %}Index graphs from graphrag-indexing (outside this repo); an option shows up once its JSON exists.{% endcomment %}
             {% assign index_groups = "GraphRAG:lightrag=LightRAG,graphrag=GraphRAG,fast-graphrag=fast-graphrag,hipporag=HippoRAG 2|Text2KG:kggen=KGGen|Schema induction:autoschemakg=AutoSchemaKG" | split: "|" %}
             {% for index_group in index_groups %}{% assign group_parts = index_group | split: ":" %}{% assign group_options = "" %}
