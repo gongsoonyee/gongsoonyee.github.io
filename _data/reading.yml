@@ -57,6 +57,18 @@
         - /ai-agent-basics
         - /three-types-of-transformers
         - /llm-quantization
+        - /mcp-summary
+    - id: langgraph-agentic-rag
+      title: "[LangGraph] AI 에이전트와 RAG"
+      sequential: true
+      posts:
+        - /langchain-tool-calling
+        - /langgraph-stategraph
+        - /langgraph-reducer-message-state
+        - /langgraph-react-memory
+        - /agentic-rag-adaptive
+        - /agentic-rag-self-corrective
+        - /langgraph-subgraph-hitl
     - id: hf-krew-nlp-course
       title: "[스터디] 가짜연구소 Hugging Face KREW NLP Course"
       short_title: 가짜연구소 HF KREW NLP Course
