@@ -3,7 +3,7 @@ layout: post
 title: "[자연어처리] 한국어 토크나이저 비교"
 date: 2022-04-05 12:00:00 +0900
 categories: [ AI ]
-tags: [korean, tokenizer]
+tags: [ 자연어 처리, Python, korean, tokenizer ]
 ---
 
 한국어 자연어 처리(NLP)나 텍스트 분류 프로젝트를 진행할 때, 첫 단추는 언제나 토크나이징(Tokenizing)입니다. 한국어는 조사와 어미가 발달한 교착어이기 때문에 단순 띄어쓰기 분리(`split()`)만으로는 의미 있는 단어를 깔끔하게 추출하기 어렵습니다.

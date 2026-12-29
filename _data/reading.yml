@@ -69,6 +69,10 @@
         - /agentic-rag-adaptive
         - /agentic-rag-self-corrective
         - /langgraph-subgraph-hitl
+    - id: nlp-practice
+      title: "[자연어처리] 한국어 텍스트 전처리"
+      posts:
+        - /korean-tokenizer-comparison
     - id: hf-krew-nlp-course
       title: "[스터디] 가짜연구소 Hugging Face KREW NLP Course"
       short_title: 가짜연구소 HF KREW NLP Course
