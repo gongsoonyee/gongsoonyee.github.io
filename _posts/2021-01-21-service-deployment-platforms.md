@@ -1,5 +1,5 @@
 ---
-title: "사이드 프로젝트 배포 플랫폼 조합 정리 (Vercel · Cloudtype · Railway)"
+title: "[개발·배포] 배포 플랫폼 정리 (Vercel · Cloudtype · Railway)"
 date: 2021-01-21
 categories: [배포]
 tags: [Vercel, Cloudtype, Railway, 배포, 사이드프로젝트]

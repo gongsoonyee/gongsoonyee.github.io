@@ -1,5 +1,5 @@
 ---
-title: "바이브 코딩 서비스 배포 전 보안 체크리스트 (+ OWASP Top 10:2025 점검 프롬프트)"
+title: "[보안] 바이브 코딩 서비스 배포 전 보안 체크리스트 (+ OWASP Top 10:2025 점검 프롬프트)"
 date: 2026-12-10
 categories: [보안]
 tags: [바이브코딩, 보안체크리스트, GitHubSecurity, OWASP, Dependabot, Gitleaks, Semgrep]

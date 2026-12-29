@@ -1,5 +1,5 @@
 ---
-title: "TeamViewer로 원격 데스크톱 연결하기 (설치부터 기본 사용법까지)"
+title: "[개발도구] TeamViewer로 원격 데스크톱 연결하기"
 date: 2020-04-18
 categories: [개발도구]
 tags: [TeamViewer, 원격접속, 개발환경]

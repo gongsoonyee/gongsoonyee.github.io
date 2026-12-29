@@ -1,5 +1,5 @@
 ---
-title: "프론트엔드 개발 시 자주 쓰는 npm 명령어 모음"
+title: "[프론트엔드] npm 명령어 모음"
 date: 2022-12-08
 categories: [개발도구]
 tags: [npm, NodeJS, 프론트엔드, CLI]

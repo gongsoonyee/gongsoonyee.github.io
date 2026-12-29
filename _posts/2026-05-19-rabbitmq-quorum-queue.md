@@ -1,5 +1,5 @@
 ---
-title: "RabbitMQ Classic Queue 메모리 장애와 Quorum Queue 전환기"
+title: "[백엔드] RabbitMQ Classic Queue 메모리 장애와 Quorum Queue 전환기"
 date: 2026-05-19
 categories: [인프라]
 tags: [RabbitMQ, ClassicQueue, QuorumQueue, 트러블슈팅, 메시지큐]

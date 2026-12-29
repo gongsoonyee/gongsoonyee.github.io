@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[논문리뷰] Q-learning (Watkins & Dayan, 1992)"
+title: "[논문리뷰] Q-learning"
 date: 2024-03-27 12:00:00 +0900
 description: "환경 모델 없이 최적 행동가치함수를 배우는 Q-learning을 정리했습니다. MDP와 벨만 최적 방정식, Q-learning 갱신식과 off-policy 성질, 수렴 조건과 action-replay process를 이용한 증명 아이디어, 표 방식의 한계와 DQN으로 이어지는 흐름을 다룹니다."
 categories: [ AI, Research ]

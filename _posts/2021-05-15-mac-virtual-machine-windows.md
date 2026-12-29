@@ -1,5 +1,5 @@
 ---
-title: "Mac에서 Windows 구동하기: Virtual Machine 선택과 설정 정리"
+title: "[Mac] Virtual Machine: Mac에서 Windows 구동하기"
 date: 2021-05-15
 categories: [개발도구]
 tags: [macOS, Windows, VirtualMachine, Parallels, UTM]

@@ -1,5 +1,5 @@
 ---
-title: "Memory Queue · TPS · 스트레스 테스트 핵심 개념 정리"
+title: "[백엔드] Memory Queue · TPS · 스트레스 테스트 핵심 개념 정리"
 date: 2026-04-17
 categories: [백엔드]
 tags: [MemoryQueue, TPS, 성능테스트, 스트레스테스트, 백엔드]

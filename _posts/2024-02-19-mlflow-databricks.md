@@ -1,5 +1,5 @@
 ---
-title: "MLOps 핵심 도구 정리: MLflow & Databricks"
+title: "[MLOps] MLflow & Databricks"
 date: 2024-02-19
 categories: [AI/ML]
 tags: [MLflow, Databricks, MLOps, 실험관리]

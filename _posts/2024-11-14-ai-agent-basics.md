@@ -1,5 +1,5 @@
 ---
-title: "AI 에이전트 기초 정리: LLM, 도구(Tool), Think → Act → Observe 루프"
+title: "[AI·도구] AI 에이전트 기초 정리"
 date: 2024-11-14
 categories: [AI/ML]
 tags: [AIAgent, LLM, ReAct, ToolUse, 에이전트]

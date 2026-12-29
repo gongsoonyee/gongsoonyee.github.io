@@ -1,5 +1,5 @@
 ---
-title: "FastAPI 정리: Starlette 라우팅 구조와 snake_case / camelCase 자동 변환"
+title: "[Python] FastAPI 정리: Starlette 라우팅 구조와 snake_case / camelCase 자동 변환"
 date: 2026-09-21
 categories: [백엔드]
 tags: [FastAPI, Starlette, Python, Pydantic, API]

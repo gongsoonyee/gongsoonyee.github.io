@@ -1,5 +1,5 @@
 ---
-title: "AST·Call Graph 기반 코드 분석 MCP 도구 정리 (tree-sitter + SQLite)"
+title: "[AI·도구] AST·Call Graph 기반 코드 분석 MCP 도구 정리 (tree-sitter + SQLite)"
 date: 2026-11-05
 categories: [AI/ML]
 tags: [MCP, AST, tree-sitter, SQLite, CallGraph, AICoding]

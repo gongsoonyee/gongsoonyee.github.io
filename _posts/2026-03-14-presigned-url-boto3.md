@@ -1,5 +1,5 @@
 ---
-title: "AWS S3 Presigned URL & boto3: 서버 부하 없이 안전하게 파일 업로드·다운로드하기"
+title: "[AWS] AWS S3 Presigned URL & boto3: 서버 부하 없이 안전하게 파일 업로드·다운로드하기"
 date: 2026-03-14
 categories: [백엔드]
 tags: [AWS, S3, PresignedURL, boto3, Python]

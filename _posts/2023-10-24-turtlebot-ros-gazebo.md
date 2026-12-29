@@ -1,5 +1,5 @@
 ---
-title: "로보틱스 입문 정리: TurtleBot · ROS · Gazebo"
+title: "[로보틱스] TurtleBot · ROS · Gazebo"
 date: 2023-10-24
 categories: [로보틱스]
 tags: [TurtleBot, ROS, Gazebo, SLAM, 로보틱스]

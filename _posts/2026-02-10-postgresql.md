@@ -1,5 +1,5 @@
 ---
-title: "PostgreSQL 정리: 실무에서 사랑받는 이유와 JSONB · pgvector"
+title: "[데이터베이스] PostgreSQL 정리: 실무에서 사랑받는 이유와 JSONB · pgvector"
 date: 2026-02-10
 categories: [DB]
 tags: [PostgreSQL, DB, RDBMS, JSONB, pgvector]

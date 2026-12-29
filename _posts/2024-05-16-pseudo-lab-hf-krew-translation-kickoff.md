@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[스터디] Hugging Face 공식 문서 번역 프로젝트 (가짜연구소 8기)"
+title: "[스터디] 가짜연구소 8기: Hugging Face 공식 문서 번역 프로젝트"
 date: 2024-05-16 12:00:00 +0900
 description: "가짜연구소 8기 Hugging Face KREW 공식 문서 번역 프로젝트 1주차 OT 정리. 번역 대상 문서, 커밋 메시지 기반 번역 프로세스, Glossary 사용법, PR 생성과 리뷰 방법을 정리했습니다."
 categories: [ AI ]

@@ -1,5 +1,5 @@
 ---
-title: "SQL Injection이란? (+ 실전 코드 130곳 전수 점검과 LIKE 와일드카드 함정)"
+title: "[보안] SQL Injection이란?"
 date: 2021-10-12
 categories: [보안]
 tags: [SQLInjection, 보안, DB, Python, MySQL, PostgreSQL]

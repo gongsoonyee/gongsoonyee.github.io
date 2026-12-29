@@ -1,5 +1,5 @@
 ---
-title: "Transformer Programs & Adaptive Transformer Programs 개념 정리"
+title: "[딥러닝] Transformer Programs"
 date: 2024-05-13
 categories: [AI/ML]
 tags: [Transformer, TransformerPrograms, RASP, 해석가능성, 논문리뷰]

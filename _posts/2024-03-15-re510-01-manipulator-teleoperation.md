@@ -1,7 +1,7 @@
 ---
 cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
-title: "[RE510 지능 로봇 설계 공학 실험] 1차 Manipulator Teleoperation"
+title: "[RE510] 1차 Manipulator Teleoperation"
 date: 2024-03-15 12:00:00 +0900
 description: "RE510 지능 로봇 설계 공학 실험 1차. Rate control과 Position-to-Position 원격조작, scaling·indexing, EIH/ETH 카메라 좌표 매핑을 정리하고, ROS·Gazebo에서 7-DoF Franka Panda 원격조작 시스템을 구현한 과제를 풀었습니다."
 categories: [Study]

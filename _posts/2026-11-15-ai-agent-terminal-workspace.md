@@ -1,5 +1,5 @@
 ---
-title: "AI 에이전트 시대의 터미널 워크스페이스 비교 (tmux · cmux · herdr · orca)"
+title: "[AI·도구] AI 에이전트 시대의 터미널 워크스페이스 비교 (tmux · cmux · herdr · orca)"
 date: 2026-11-15
 categories: [개발도구]
 tags: [herdr, tmux, cmux, orca, 터미널, AIAgent]

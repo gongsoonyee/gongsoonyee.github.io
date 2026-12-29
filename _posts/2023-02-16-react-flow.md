@@ -1,5 +1,5 @@
 ---
-title: "React Flow 정리 (+ React Flow Pro 개요)"
+title: "[React] React Flow 정리"
 date: 2023-02-16
 categories: [프론트엔드]
 tags: [React, ReactFlow, 시각화, 워크플로우, 프론트엔드]

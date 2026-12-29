@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "스미더리 : MCP 마켓플레이스"
+title: "[AI·도구] 스미더리 : MCP 마켓플레이스"
 date: 2025-03-23 12:00:00 +0900
 description: "Smithery에서 MCP 서버를 검색하고 웹에서 테스트한 뒤, Python 에이전트에 연결하는 과정을 정리했습니다."
 categories: [ AI/ML, Development ]

@@ -1,5 +1,5 @@
 ---
-title: "LLM 협업 효율을 높이는 실전 프롬프트 팁 (Ultrathink · Zero Fluff · 반복 피드백)"
+title: "[AI·도구] LLM 협업 효율을 높이는 실전 프롬프트 팁 (Ultrathink · Zero Fluff · 반복 피드백)"
 date: 2026-07-15
 categories: [AI/ML]
 tags: [프롬프트엔지니어링, LLM, AI활용, 생산성]

@@ -1,5 +1,5 @@
 ---
-title: "Bearer Token Auth 개념과 실무 적용 시 주의사항"
+title: "[보안] Bearer Token Auth"
 date: 2022-09-01
 categories: [백엔드]
 tags: [BearerToken, 인증, HTTP, JWT, OAuth2, 보안]

@@ -1,5 +1,5 @@
 ---
-title: "MSA · Kafka · Redis · Docker · Kubernetes 핵심 기술 실전 적용 정리"
+title: "[백엔드] MSA · Kafka · Redis · Docker · Kubernetes 핵심 기술 실전 적용 정리"
 date: 2026-06-22
 categories: [인프라]
 tags: [MSA, Kafka, Redis, Docker, Kubernetes, 대용량트래픽]

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AI·도구] Papers with Code 서비스 종료 (feat. Hugging Face Papers)"
+title: "[AI·도구] Papers with Code 서비스 종료"
 date: 2025-08-20 12:00:00 +0900
 description: "Papers with Code 서비스 종료 소식과 공식 후속 플랫폼인 Hugging Face Papers를 정리했습니다."
 categories: [ AI, Development ]

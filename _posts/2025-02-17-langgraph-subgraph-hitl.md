@@ -1,5 +1,5 @@
 ---
-title: "[LangGraph] Subgraph와 Human-in-the-Loop 기반 RAG 워크플로우"
+title: "[LangGraph] Subgraph와 HITL 기반 RAG 워크플로우"
 date: 2025-02-17
 categories: [AI/ML]
 tags: ["LangGraph", "Subgraph", "Agentic RAG", "Human-in-the-Loop", "Multi-source RAG"]

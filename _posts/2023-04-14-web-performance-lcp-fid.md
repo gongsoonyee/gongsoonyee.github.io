@@ -1,5 +1,5 @@
 ---
-title: "웹 반응속도 측정 지표 정리: LCP, FID (Core Web Vitals)"
+title: "[웹 개발] 웹 반응속도 측정 지표"
 date: 2023-04-14
 categories: [프론트엔드]
 tags: [웹성능, LCP, FID, INP, CoreWebVitals]

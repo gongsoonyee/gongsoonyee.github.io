@@ -1,5 +1,5 @@
 ---
-title: "AI 하네스 / 멀티 에이전트 하네스(Harness Engineering) 개념 정리"
+title: "[AI·도구] AI 하네스 / 멀티 에이전트 하네스 개념 정리"
 date: 2026-08-18
 categories: [AI/ML]
 tags: [AIHarness, 하네스엔지니어링, MultiAgent, AIAgent]

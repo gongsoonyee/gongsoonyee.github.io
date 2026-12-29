@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "LLM 양자화"
+title: "[LLM] LLM 양자화"
 date: 2024-05-15 12:00:00 +0900
 description: "프루닝, 풀링, 양자화의 차이와 LLM 양자화의 수학적 기초, 적용 대상, PTQ·QAT, 도구 선택 기준을 정리했습니다."
 categories: [ AI/ML, Development ]

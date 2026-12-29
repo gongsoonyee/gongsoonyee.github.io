@@ -1,5 +1,5 @@
 ---
-title: "NVIDIA NeMo Switchyard: 에이전트 코드를 안 건드리고 LLM 비용을 줄이는 모델 라우팅"
+title: "[AI·도구] NVIDIA NeMo Switchyard: 에이전트 코드를 안 건드리고 LLM 비용을 줄이는 모델 라우팅"
 date: 2026-12-15
 categories: [AI/ML]
 tags: [NVIDIA, NeMo, Switchyard, LLMRouting, 비용최적화, AIAgent]

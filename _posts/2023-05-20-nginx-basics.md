@@ -1,5 +1,5 @@
 ---
-title: "Nginx 기초 정리: 리버스 프록시와 기본 설정 구조"
+title: "[서버] Nginx 기초 정리"
 date: 2023-05-20
 categories: [인프라]
 tags: [Nginx, 웹서버, 리버스프록시, 인프라]

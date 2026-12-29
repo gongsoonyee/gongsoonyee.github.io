@@ -1,5 +1,5 @@
 ---
-title: "Transformer 3종 비교: Encoder · Decoder · Seq2Seq"
+title: "[딥러닝] Encoder · Decoder · Seq2Seq"
 date: 2022-06-17
 categories: [AI/ML]
 tags: [Transformer, Encoder, Decoder, Seq2Seq, BERT, Llama, T5]
