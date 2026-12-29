@@ -3,13 +3,10 @@ cover: "[멀티미디어정보처리] 영상 처리"
 layout: post
 title: "[멀티미디어정보처리] 6차 영상 인식"
 date: 2021-04-13 11:00:00 +0900
-description: "멀티미디어정보처리 6차. 영상 인식이 어려운 이유와 패턴 분류·장면 이해의 구분, 학습과 분류 과정을 정리하고, Minimum distance classifier와 K-NN classifier의 원리와 장단점을 정리했습니다."
 categories: [Study]
 tags: [대학교, 컴퓨터 비전]
 math: true
 ---
-
-2021년 4월 13일
 
 6차는 컴퓨터 비전의 마지막 단계인 **High-level processing**, 즉 영상 인식입니다. 5차에서 얻은 특징 벡터로 영상이 무엇인지 판단하는 단계이며, 간단한 분류기 두 가지를 다룹니다.
 

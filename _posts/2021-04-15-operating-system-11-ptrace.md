@@ -3,13 +3,10 @@ cover: "[운영체제론] 운영체제"
 layout: post
 title: "[운영체제론] 11차 ptrace"
 date: 2021-04-15 14:00:00 +0900
-description: "운영체제론 11차. ptrace의 주요 request와 다른 프로세스에 attach해 메모리를 읽고 쓰는 흐름을 정리하고, PTRACE_SYSCALL로 간단한 strace를 만든 과제8과, 실행 중인 프로세스의 명령어 즉시값을 POKEDATA로 바꾼 프로세스 해킹 과제9를 담았습니다."
 categories: [Study]
 tags: [대학교, 운영체제, 리눅스, C]
 image: assets/images/2021-04-15-operating-system-11-ptrace/my-ptrace-syscall-trace.png
 ---
-
-2021년 4월 15일
 
 11차는 디버거와 strace의 기반이 되는 system call인 **ptrace**입니다. ptrace는 두 번에 걸쳐 다뤘습니다. 첫 번째 시간(시스템 콜 추적)은 과제8의 예제 위주로 정리하고, 강의 내용은 두 번째 시간(프로세스 해킹)을 기준으로 정리합니다.
 

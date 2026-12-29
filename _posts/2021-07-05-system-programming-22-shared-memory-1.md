@@ -3,12 +3,9 @@ cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
 title: "[시스템프로그래밍] 22차 Shared Memory (1)"
 date: 2021-07-05 13:00:00 +0900
-description: "시스템프로그래밍 22차. 여러 프로세스가 메모리 일부를 함께 쓰는 shared memory의 개념, shmget으로 세그먼트를 만들고 shmat으로 붙여 포인터로 쓰는 방법, fork 후 부모와 자식이 같은 공유 메모리에 접근하는 예제를 정리했습니다."
 categories: [Study]
 tags: [대학교, 리눅스, C]
 ---
-
-2021년 7월 5일
 
 22차는 고급 IPC의 두 번째 주제인 **shared memory**입니다. 다음 과제(Assignment #3)는 셸에 pipe, cd 같은 기능을 추가하는 것이라는 안내도 있었습니다.
 

@@ -2,13 +2,10 @@
 layout: post
 title: "[논문리뷰] Large Language Models, Knowledge Graphs and Search Engines: A Crossroads for Answering Users' Questions"
 date: 2025-02-25 12:00:00 +0900
-description: "검색엔진, 지식 그래프, LLM을 사용자 정보 요구의 관점에서 비교하고, 질문 유형 분류와 세 기술을 결합하는 연구 로드맵을 제안한 position paper를 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, LLM, 자연어 처리 ]
 image: assets/images/2025-02-25-paper-review-llm-kg-search-engines/se-kg-llm-venn.png
 ---
-
-2025년 2월 25일
 
 이 논문은 **검색엔진(SE)**, **지식 그래프(KG)**, **대규모 언어 모델(LLM)**을 경쟁 관계가 아니라 **서로를 보완하는 기술**로 봅니다. 저자들은 그동안 논의에서 빠져 있던 **사용자 관점**에서 **사용자 정보 요구 분류(taxonomy)**를 만들고, 이를 기준으로 세 기술의 장단점과 결합 가능성을 정리해 앞으로의 연구 로드맵을 제시합니다. 실험 논문이 아니라 사례와 표로 논증하는 position paper입니다.
 

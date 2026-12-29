@@ -3,12 +3,9 @@ cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
 title: "[시스템프로그래밍] 18차 Record Locking (1)"
 date: 2021-06-07 13:00:00 +0900
-description: "시스템프로그래밍 18차. Mini Shell 과제의 조건과 구현(strtok 파싱, cd·exit, fork·execvp·wait), mkfifo로 만드는 named pipe(FIFO)와 open 블로킹, 익명 파이프 단원 요약, 그리고 record locking이 필요한 이유를 정리했습니다."
 categories: [Study]
 tags: [대학교, 리눅스, C]
 ---
-
-2021년 6월 7일
 
 18차는 파이프 단원을 named pipe로 마무리하고, 동기화 수단인 **record locking**을 소개합니다. record locking의 세부 사용법은 다음 차시에 같은 슬라이드로 이어지므로, 여기서는 도입부만 다룹니다.
 

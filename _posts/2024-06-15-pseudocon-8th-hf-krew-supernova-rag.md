@@ -2,13 +2,10 @@
 layout: post
 title: "[스터디] 8th PseudoCon 핸즈온 세션 'Hugging Face를 활용한 Supernova RAG' 정리"
 date: 2024-06-15 12:00:00 +0900
-description: "8번째 가짜연구소 컨퍼런스(8th PseudoCon)의 시간표와 Hugging Face KREW 핸즈온 세션을 정리했습니다. Inference Endpoints로 모델을 배포하는 방법, 한국어 Transformers 문서로 만드는 Naive RAG, Multi-Query와 문맥 압축, 재정렬, Reranker, BM25 결합 검색을 노트북 순서대로 적었습니다."
 categories: [ AI ]
 tags: [ Hugging Face, LLM, 자연어 처리, 대회·행사 ]
 image: assets/images/2024-06-15-pseudocon-8th-hf-krew-supernova-rag/pseudocon-8th-poster.jpg
 ---
-
-2024년 6월 15일
 
 ## 들어가며
 

@@ -2,14 +2,11 @@
 layout: post
 title: "[MO507] 06. DSRC와 WAVE 차량 네트워크"
 
-description: "차량 통신에 쓰이는 DSRC와 WAVE의 구조와 역할을 공부했다. 차량 간·차량과 인프라 간 통신이 안전 메시지와 교통 서비스로 이어지는 흐름을 메모했다."
 date: 2023-03-22 12:10:00 +0900
 categories: [ Study ]
 tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_06_page_189.png
 ---
-
-2023년 3월 22일
 
 이번 수업에서는 차량 통신의 대표 표준인 DSRC(Dedicated Short Range Communications)와 WAVE(Wireless Access in Vehicular Environments)를 배웠습니다. 전반부는 두 표준의 계층 구조, 채널 계획, OBU와 RSU, 보안 특성을 다루었고, 후반부는 WAVE 물리 계층의 기반인 OFDM과 IEEE 802.11a 표준을 수식과 송수신기 구조까지 자세히 공부했습니다.
 

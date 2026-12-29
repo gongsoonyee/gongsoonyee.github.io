@@ -2,13 +2,10 @@
 layout: post
 title: "[AWS] 11 요금과 지원"
 date: 2026-03-22 12:00:00 +0900
-description: "AWS Cloud Practitioner Essentials 11편. AWS 요금의 기본 원칙, 프리 티어, Pricing Calculator·Budgets·Cost Explorer 같은 비용 관리 도구, AWS Support 플랜, AWS Marketplace와 파트너 네트워크, 비용 최적화 사례를 정리했습니다."
 categories: [Study]
 tags: [AWS, 클라우드, 자격증]
 image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
-
-2026년 3월 22일
 
 | 글  | 내용                                                                  |
 | --- | --------------------------------------------------------------------- | ---------------- |

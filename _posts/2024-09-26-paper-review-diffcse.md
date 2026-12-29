@@ -3,13 +3,10 @@ image: assets/images/2024-09-26-paper-review-diffcse/equivariant-ssl-framework.p
 layout: post
 title: "[논문리뷰] DiffCSE: Difference-based Contrastive Learning for Sentence Embeddings"
 date: 2024-09-26 12:00:00 +0900
-description: "SimCSE의 dropout 대조학습에 Replaced Token Detection 목적을 더해 문장 속 미묘한 의미 차이까지 구분하는 문장 임베딩을 학습하는 DiffCSE를, 배경인 SimCSE와 Equivariant SSL과 함께 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, 자연어 처리, 대학원 ]
 math: true
 ---
-
-2024년 9월 26일
 
 DiffCSE란 SimCSE의 dropout 기반 대조학습(변환에 **둔감**)에 MLM 단어 치환 기반 Replaced Token Detection 목적(변환에 **민감**)을 더해, 문장 속 미묘한 의미 차이까지 구분하는 문장 임베딩을 학습하는 **equivariant contrastive learning** 방법입니다.
 

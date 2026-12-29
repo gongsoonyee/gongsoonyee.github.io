@@ -3,13 +3,10 @@ cover: "[자료구조론] 자료구조"
 layout: post
 title: "[자료구조론] 12차 Binary Search Trees"
 date: 2020-05-07 12:00:00 +0900
-description: "자료구조론 12차. 순서 맵(ordered map)과 search table, 이진 탐색 트리의 정의와 탐색·삽입·삭제(자식이 하나인 경우와 둘인 경우), 높이에 따른 성능, 중위 배열의 가운데부터 다시 삽입하는 balance 연산을 정리했습니다."
 categories: [Study]
 tags: [대학교, 알고리즘, Java]
 math: true
 ---
-
-2020년 5월 7일
 
 11차의 정렬된 배열(search table)은 조회가 $$O(\log n)$$이지만 삽입·삭제가 $$O(n)$$이었습니다. 12차의 **이진 탐색 트리(BST)**는 원소를 밀 필요 없이 링크만 바꿔 삽입·삭제합니다. 대신 성능이 트리 **높이**에 달려 있다는 문제가 생깁니다.
 

@@ -3,14 +3,11 @@ cover: "[전산통계학] SAS R"
 layout: post
 title: "[전산통계학] 5차 SAS 상관 회귀분석"
 date: 2020-10-04 12:00:00 +0900
-description: "전산통계학 5차. 통계분석의 종류, 상관관계와 인과관계, Pearson·Spearman 상관계수, PROC CORR와 PROC REG로 하는 상관·회귀분석, BASEBALL 자료로 안타 수와 득점의 관계를 분석한 실습을 정리했습니다."
 categories: [Study]
 tags: [대학교, 데이터 분석, SAS]
 image: assets/images/2020-10-04-computational-statistics-05-sas-correlation-regression/baseball-nhits-nruns-scatter-matrix.png
 math: true
 ---
-
-2020년 10월 4일
 
 5차는 SAS 파트의 마지막으로 **상관분석과 회귀분석**을 다룹니다. 4차와 마찬가지로 1차 SAS 실습자료의 통계분석 단원을 바탕으로 정리했습니다.
 

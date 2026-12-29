@@ -3,14 +3,11 @@ cover: "확률 및 통계학"
 layout: post
 title: "[CC511 확률 및 통계학] 12차 단순선형회귀와 회귀 진단"
 date: 2023-05-25 12:00:00 +0900
-description: "CC511 12차. 최소제곱 회귀, 분산분석표, 잔차도와 Q-Q plot을 이용한 회귀 진단, 역수·로그 변수변환을 정리했습니다."
 categories: [Study]
 tags: [대학원, 확률·통계, 데이터 분석, Python]
 image: assets/images/2023-05-25-cc511-12-simple-linear-regression/truck-regression-residuals.png
 math: true
 ---
-
-2023년 5월 25일
 
 12차는 HW11과 HW12의 단순선형회귀입니다. 최소제곱 추정과 기울기 추론에서 출발해 분산분석표, 잔차 진단, 변수변환과 상관분석까지 이어집니다.
 

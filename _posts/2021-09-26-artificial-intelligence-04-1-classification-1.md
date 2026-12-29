@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 4-1차 Classification 1"
 date: 2021-09-26 16:00:00 +0900
-description: "인공지능 4-1차. 날씨 데이터 예제로 ZeroR·OneR 베이스라인을 살펴보고, 조건부확률·Bayes 정리를 복습한 뒤 Naive Bayes 분류기의 가정과 장점을 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝]
 math: true
 ---
-
-2021년 9월 26일
 
 4-1차부터 신경망이 아닌 분류 알고리즘을 봅니다. 가장 단순한 베이스라인인 ZeroR, OneR에서 출발해 확률 기반의 **Naive Bayes**까지 다룹니다.
 

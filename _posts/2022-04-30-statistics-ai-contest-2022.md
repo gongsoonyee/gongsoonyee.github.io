@@ -3,12 +3,9 @@ image: assets/images/2022-04-30-statistics-ai-contest-2022/class-size-distributi
 layout: post
 title: "[대회·수상] 통계 데이터 인공지능 활용대회 참가: KoBERT로 산업 분류하기"
 date: 2022-04-30 12:00:00 +0900
-description: "한국통계진흥원 통계 데이터 인공지능 활용대회에서 줄글 사업 설명을 산업으로 분류하는 KoBERT 모델을 만들어 정확도 86.82%를 얻은 기록."
 categories: [ AI ]
 tags: [ 자연어 처리, 대회·행사, 후기, Python ]
 ---
-
-2022년 4월 30일
 
 한국통계진흥원이 주관한 **통계 데이터 인공지능 활용대회**에 참가했습니다. 줄글로 적힌 사업 설명을 읽고 어떤 산업에 속하는지 분류하는 AI 모델을 만드는 과제였습니다.
 

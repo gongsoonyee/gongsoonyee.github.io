@@ -3,13 +3,10 @@ cover: "[딥러닝] 딥러닝"
 layout: post
 title: "[딥러닝] 16차 Word Representation"
 date: 2022-05-15 12:00:00 +0900
-description: "딥러닝 16차. one-hot 표현의 한계와 특징 기반 word embedding, 임베딩이 담는 유추 관계와 t-SNE 시각화, Word2Vec(skip-gram, hierarchical softmax, negative sampling)과 GloVe의 학습 방법, 감성 분류 응용과 padding·masking·임베딩 fine-tuning 같은 실무 이슈를 정리했습니다."
 categories: [Study]
 tags: [대학교, 딥러닝]
 math: true
 ---
-
-2022년 5월 15일
 
 15차에서 잠깐 나온 **word embedding**을 자세히 봅니다. 단어를 왜 밀집 벡터로 나타내는지, 그 벡터를 어떻게 학습하는지(Word2Vec, GloVe), 실제로 쓸 때 무엇을 신경 써야 하는지 정리합니다.
 

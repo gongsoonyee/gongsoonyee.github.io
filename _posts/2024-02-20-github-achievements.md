@@ -2,13 +2,10 @@
 layout: post
 title: "[GitHub] GitHub Achievements 배지 모으기"
 date: 2024-02-20 14:30:00 +0900
-description: "GitHub 프로필에 표시되는 Achievements 배지의 획득 조건과 등급(x2·x3·x4)의 의미, 앞으로 받을 수 있는 배지와 Highlights 배지, 더 이상 받을 수 없는 배지까지 정리했습니다."
 categories: [ Development ]
 tags: [ GitHub, 오픈소스 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
-
-2024년 2월 20일
 
 GitHub 프로필 왼쪽 아래에 있는 동그란 배지는 **GitHub Achievements**다. GitHub에서 특정 활동을 하면 자동으로 받는 업적 배지로, 지금까지 받은 배지와 앞으로 받을 수 있는 배지를 정리했습니다.
 

@@ -3,14 +3,11 @@ cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 14차 Load and Stress Calculation"
 date: 2024-05-28 10:00:00 +0900
-description: "GT505 14차. 분포하중을 일 등가인 consistent 절점하중으로 바꾸는 법, Gauss 점에서 응력을 계산해 절점으로 외삽하는 이유, Q4의 기생 전단과 shear locking·요소 왜곡의 영향, 과제로 푼 경사 경계 풍압의 등가 절점력, 실습 ANSYS Mechanical 기본 정적 해석 절차를 정리했습니다."
 categories: [Study]
 tags: [대학원, 유한요소해석, ANSYS]
 image: assets/images/2024-05-28-gt505-14-load-stress-calculation/equivalent-nodal-loads.png
 math: true
 ---
-
-2024년 5월 28일
 
 13차까지 $$[K]\{D\}=\{F\}$$의 좌변($$[K]$$와 경계조건)을 다뤘다면, 14차는 우변 $$\{F\}$$를 어떻게 만드는지(분포하중 → 절점하중), 그리고 풀고 난 뒤 응력을 **어디서** 뽑아야 정확한지를 다룹니다. 마지막으로 요소 모양이 정확도에 미치는 영향(shear locking, 왜곡)을 봅니다.
 

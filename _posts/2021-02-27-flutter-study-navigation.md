@@ -2,13 +2,10 @@
 layout: post
 title: "[Flutter] 화면 이동과 라우팅 연결하기"
 date: 2021-02-27 12:00:00 +0900
-description: "Navigator와 MaterialPageRoute를 사용해 화면을 이동시키고 뒤로가기 동작을 조정했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
 image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
-
-2021년 2월 22일
 
 {% raw %}
 # 4. 화면 이동과 라우팅 연결하기

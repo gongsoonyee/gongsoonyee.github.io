@@ -3,13 +3,10 @@ cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
 title: "[마이크로프로세서인터페이스] 과제2 Verilog 기본 문법"
 date: 2021-10-09 10:00:00 +0900
-description: "마이크로프로세서인터페이스 과제2. 교재 Ch03·Ch04 연습문제로 Verilog 숫자 표기, 변수 선언, display 출력 예측, 시프트 레지스터 모듈의 포트 정의와 인스턴스화를 풀었습니다."
 categories: [Study]
 tags: [대학교, Verilog]
 math: true
 ---
-
-2021년 10월 9일
 
 과제2는 교재 Ch03(기본 개념) Exercises 1, 4, 5와 Ch04(모듈과 포트) Exercises 3, 4를 푸는 문제였습니다. 문제지 인쇄본에 손으로 답을 적어 제출했습니다.
 

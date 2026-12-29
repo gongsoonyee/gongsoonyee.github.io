@@ -3,12 +3,9 @@ cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
 title: "[시스템프로그래밍] 5차 Other I/O Primitives"
 date: 2021-04-05 13:00:00 +0900
-description: "시스템프로그래밍 5차. lseek로 read/write 포인터를 옮기는 법, 파일 끝에 쓰는 두 가지 방법(SEEK_END, O_APPEND), unlink/remove로 파일 삭제, fcntl로 파일 상태 플래그를 읽고 쓰는 법을 정리했습니다."
 categories: [Study]
 tags: [대학교, 리눅스, C]
 ---
-
-2021년 4월 5일
 
 5차는 `open`, `creat`, `read`, `write`, `close`에 이어 나머지 I/O primitive인 `lseek`, `unlink`/`remove`, `fcntl`을 다룹니다.
 

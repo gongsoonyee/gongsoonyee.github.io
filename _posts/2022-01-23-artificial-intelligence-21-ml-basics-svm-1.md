@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 21차 ML Basics & SVM 1"
 date: 2022-01-23 16:00:00 +0900
-description: "인공지능 21차. Train/Valid/Test 분할과 early stopping, generalization 개념을 정리하고, margin을 최대화하는 Linear SVM의 정식화와 제약 최적화, Lagrangian dual로 푸는 흐름을 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝]
 math: true
 ---
-
-2022년 1월 23일
 
 21차는 머신러닝 실무의 기본 개념을 짚고, **Support Vector Machine(SVM)**을 시작합니다.
 

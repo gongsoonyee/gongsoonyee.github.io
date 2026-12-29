@@ -2,13 +2,10 @@
 layout: post
 title: "[스터디] HF KREW NLP Course 5장 Datasets 라이브러리"
 date: 2024-04-25 12:00:00 +0900
-description: "가짜연구소 Hugging Face KREW NLP Course 스터디 5주차. 로컬·원격 파일 불러오기, filter·map·shuffle로 데이터 다듬기, Apache Arrow 메모리 매핑과 스트리밍으로 대용량 데이터 다루기, GitHub 이슈 데이터셋 만들기, FAISS 의미 검색을 정리했습니다."
 categories: [AI]
 tags: [Hugging Face, 자연어 처리, Python]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
-
-2024년 4월 25일
 
 5주차는 코스 2부의 시작인 **Datasets** 장입니다. 3장에서 `load_dataset("glue", "mrpc")` 한 줄로 끝냈던 데이터 준비를, Hub에 없는 데이터를 불러오고, 다듬고, 수십 GB짜리 데이터를 다루고, 직접 만들어 공유하는 데까지 넓힙니다.
 

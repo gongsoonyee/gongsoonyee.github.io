@@ -3,13 +3,10 @@ cover: "[전산통계학] SAS R"
 layout: post
 title: "[전산통계학] 6차 R 설치 및 실행"
 date: 2020-10-11 12:00:00 +0900
-description: "전산통계학 6차. R과 RStudio 설치, 스크립트 실행, 패키지 설치와 외부 데이터 읽기·쓰기, 할당 연산자와 변수 이름 규칙, R의 자료구조와 기본 자료형·Factor를 정리했습니다."
 categories: [Study]
 tags: [대학교, 데이터 분석, R]
 image: assets/images/2020-10-11-computational-statistics-06-r-setup/r-logo.png
 ---
-
-2020년 10월 11일
 
 6차부터는 **R**로 넘어갑니다. R은 통계와 그래프 작업을 위한 프로그래밍 언어로, 통계 관련 패키지가 이미 많이 개발되어 있어 의학·수학 등 여러 분야의 사례 분석(Case Study)에 쓰입니다.
 

@@ -3,13 +3,10 @@ cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
 title: "[컴퓨터 구조] 2차 Performance Issues"
 date: 2021-03-09 19:00:00 +0900
-description: "컴퓨터 구조 2차. 프로세서 속도 향상 기법과 성능 균형, 클럭 속도의 한계와 멀티코어·MIC·GPU, Amdahl의 법칙과 Little의 법칙, 클럭·MIPS·MFLOPS와 세 가지 평균, SPEC 벤치마크를 정리하고, Amdahl의 법칙과 CPI·MIPS 계산 문제를 푼 과제1을 정리했습니다."
 categories: [Study]
 tags: [대학교, 컴퓨터 구조]
 math: true
 ---
-
-2021년 3월 9일
 
 2차는 교재 Chapter 2 **성능**입니다. 프로세서를 빠르게 만드는 방법과 그 한계, 성능 향상의 상한을 알려 주는 Amdahl의 법칙, 그리고 성능을 숫자로 재고 비교하는 방법(MIPS, 평균, SPEC)을 다룹니다. 마지막 절은 과제1 풀이입니다.
 

@@ -3,13 +3,10 @@ cover: "[컴퓨터 네트워크] 컴퓨터 네트워크"
 layout: post
 title: "[컴퓨터 네트워크] 7차 Wireless and Mobile Networks"
 date: 2021-05-19 20:00:00 +0900
-description: "컴퓨터 네트워크 7차. 무선 링크의 특성(SNR과 BER, hidden terminal)과 CDMA, 802.11 WiFi의 구조와 CSMA/CA·RTS/CTS·프레임 주소, Bluetooth, 4G LTE와 5G 구조, 홈/방문 네트워크와 간접·직접 라우팅, 4G 이동성 관리와 핸드오버, Mobile IP를 정리했습니다."
 categories: [Study]
 tags: [대학교, 네트워크]
 math: true
 ---
-
-2021년 5월 19일
 
 마지막 7차는 무선과 모바일 네트워크입니다. 두 주제는 서로 다른 문제입니다. **무선(wireless)** 은 유선과 다른 링크의 특성 때문에 생기는 문제이고, **이동성(mobility)** 은 사용자가 연결 지점을 바꿀 때 생기는 문제입니다. 앞부분에서 무선 링크, WiFi, 4G/5G 셀룰러망을 보고, 뒷부분에서 이동성 관리의 원리와 실제(4G/5G, Mobile IP)를 봅니다.
 

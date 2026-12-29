@@ -3,14 +3,11 @@ cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
 title: "[컴퓨터 구조] 13차 Addressing Modes and Formats"
 date: 2021-05-04 19:00:00 +0900
-description: "컴퓨터 구조 13차. 즉치·직접·간접·레지스터·레지스터 간접·변위·스택 주소 지정 방식과 x86·ARM의 주소 지정, 명령어 길이와 비트 할당, 가변 길이 명령어(PDP-8/10/11, VAX), x86·ARM·Thumb-2 명령어 형식, 어셈블리 언어의 등장을 정리하고, 과제6 Chapter 13(주소 지정 방식별 유효 주소) 풀이를 담았습니다."
 categories: [Study]
 tags: [대학교, 컴퓨터 구조]
 image: assets/images/2021-05-04-computer-architecture-13-addressing-modes/hw6-addressing-mode-solutions.jpg
 math: true
 ---
-
-2021년 5월 4일
 
 12차가 명령어 집합이 **무엇을** 하는지(피연산자와 연산의 종류)였다면, 13차는 그것을 **어떻게** 지정하는지입니다. 질문은 두 가지입니다. 피연산자의 주소를 어떻게 지정하는가(주소 지정 방식), 그리고 명령어의 비트를 어떻게 배치해 연산과 주소를 정의하는가(명령어 형식)입니다.
 

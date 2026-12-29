@@ -3,13 +3,10 @@ image: assets/images/2024-06-18-llm-model-roadmap/scaled-dot-product-multi-head-
 layout: post
 title: "[논문리뷰] LLM 모델 로드맵: Transformer 구조와 언어모델 계보"
 date: 2024-06-18 12:00:00 +0900
-description: "Seq2Seq의 한계에서 출발해 Transformer의 구성요소(임베딩, 위치 인코딩, 어텐션, FFN 등)를 하나씩 설명하고, 단어 임베딩부터 BERT·T5·GPT·LLaMA·PaLM 계열까지 언어모델의 계보를 정리했습니다."
 categories: [ AI ]
 tags: [ LLM, 자연어 처리, 대학원 ]
 math: true
 ---
-
-2024년 6월 18일
 
 특정 논문 리뷰가 아니라, LLM을 이해하기 위한 큰 그림을 정리한 발표입니다. 앞부분에서는 **Transformer의 각 블록이 기존 Seq2Seq의 어떤 문제를 해결하는지**를, 뒷부분에서는 **단어 임베딩 → Encoder → Encoder-Decoder → Decoder 모델의 계보**를 다룹니다.
 

@@ -2,12 +2,9 @@
 layout: post
 title: "[논문리뷰] AAAI-24 Student Program 공동저자: BERT로 OCR 정확도 높이기"
 date: 2023-09-15 12:00:00 +0900
-description: "AAAI-24 Student Program에 공동저자로 참여한 논문 Enhanced Optical Character Recognition by Optical Sensor Combined with BERT and Cosine Similarity Scoring 기록."
 categories: [ Research ]
 tags: [ 논문, 자연어 처리, 연구 ]
 ---
-
-2023년 9월 15일
 
 **AAAI-24 Student Program**에 낸 논문에 **공동저자**로 참여했습니다. 광학 센서로 읽은 문자 인식(OCR) 결과를 BERT와 코사인 유사도로 보정해 정확도를 높이는 연구입니다.
 

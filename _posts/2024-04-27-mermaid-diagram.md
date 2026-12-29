@@ -2,13 +2,10 @@
 layout: post
 title: "[Markdown] Mermaid로 코드만으로 다이어그램 그리기"
 date: 2024-04-27 12:00:00 +0900
-description: "Mermaid를 사용해 마크다운 문서에 플로차트와 다이어그램을 작성하고 VS Code에서 미리 보는 방법을 정리했습니다."
 categories: [ Development ]
 tags: [ VS Code, 개발 도구, 개발 기초 ]
 image: assets/images/2024-04-27-mermaid-diagram/mermaid-markdown-preview.jpg
 ---
-
-2024년 4월 27일 · @gongsoonyee
 
 ## 들어가며
 

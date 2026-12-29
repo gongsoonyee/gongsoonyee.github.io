@@ -2,14 +2,11 @@
 layout: post
 title: "[논문리뷰] DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation"
 date: 2025-05-13 12:00:00 +0900
-description: "BM25와 dense 검색의 top-1 결과를 LLM이 채점하고 그 점수로 질의마다 hybrid 가중치 α를 다시 정하는 DAT를, 수식과 SQuAD·DRCD 실험 결과 중심으로 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, LLM, 자연어 처리 ]
 image: assets/images/2025-05-13-paper-review-dat-hybrid-retrieval/fixed-alpha-vs-dat.png
 math: true
 ---
-
-2025년 5월 13일
 
 **DAT(Dynamic Alpha Tuning)**는 RAG의 hybrid retrieval에서 BM25와 dense 검색을 섞는 가중치 $$\alpha$$를 고정하지 않고 **질의마다 새로 정하는** 방법입니다. 두 검색기가 각각 1등으로 가져온 문서(top-1)를 LLM이 0~5점으로 채점하고, 그 두 점수를 정규화해 해당 질의의 $$\alpha$$를 계산합니다. 별도 학습 없이 검색 시점에 동작하며, 부록의 프롬프트 기준으로는 두 문서를 한 번의 LLM 호출에 함께 넣어 채점합니다.
 

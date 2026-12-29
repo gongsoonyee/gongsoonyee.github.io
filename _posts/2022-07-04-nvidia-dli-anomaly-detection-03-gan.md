@@ -2,13 +2,10 @@
 layout: post
 title: "[NVIDIA] DLI Anomaly Detection 3 GAN과 최종 평가"
 date: 2022-07-04 12:30:00 +0900
-description: "NVIDIA DLI Applications of AI for Anomaly Detection 과정 정리 3. GAN을 이상 탐지에 쓰는 이유, 생성자와 판별자의 학습 단계, 판별자 확률을 이용한 판별, GAN 학습의 어려움과 WGAN, 적대적 공격과 Defense-GAN, NSL-KDD로 진행하는 최종 평가 구성을 정리했습니다."
 categories: [Study]
 tags: [자격증, 딥러닝, 데이터 분석]
 image: assets/images/2022-07-04-nvidia-dli-anomaly-detection-01-xgboost/nvidia-logo.png
 ---
-
-2022년 7월 4일
 
 | 글  | 내용                                                                      |
 | --- | ------------------------------------------------------------------------- | ---------------- |

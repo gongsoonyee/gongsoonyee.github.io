@@ -3,14 +3,11 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 3-1차 Basic Models"
 date: 2021-09-12 16:00:00 +0900
-description: "인공지능 3-1차. 학습 유형, Linear Regression과 Gradient Descent, Logistic Regression의 모델·BCE 손실·계산 그래프 기반 미분을 정리하고, AND/OR/XOR을 Logistic Regression으로 학습한 과제1을 풀었습니다."
 categories: [Study]
 tags: [대학교, 머신러닝, Python]
 image: assets/images/2021-09-12-artificial-intelligence-03-1-basic-models/logic-gate-loss-curves.png
 math: true
 ---
-
-2021년 9월 12일
 
 3-1차는 머신러닝의 가장 기본 모델인 **Linear Regression**과 **Logistic Regression**을 다룹니다. Logistic Regression의 미분을 계산 그래프로 직접 유도하고, 이를 numpy로 구현하는 과제1로 이어졌습니다.
 

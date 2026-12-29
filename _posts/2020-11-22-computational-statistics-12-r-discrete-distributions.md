@@ -3,14 +3,11 @@ cover: "[전산통계학] SAS R"
 layout: post
 title: "[전산통계학] 12차 R 확률분포 1"
 date: 2020-11-22 12:00:00 +0900
-description: "전산통계학 12차. 확률분포의 분류, 경우의 수와 난수 함수, R의 d·p·q·r 함수 체계, 이항·기하·포아송 분포 계산과 dgeom이 실패 횟수를 받는다는 점, 포아송·이항 확률을 비교한 실습을 정리했습니다."
 categories: [Study]
 tags: [대학교, 데이터 분석, R]
 image: assets/images/2020-11-22-computational-statistics-12-r-discrete-distributions/dpois-dbinom-console.png
 math: true
 ---
-
-2020년 11월 22일
 
 12차는 R로 **이산 확률분포**를 계산합니다. 확률분포는 확률변수 $$X$$가 특정 값을 가질 확률 $$P(X=x)$$를 나타내는 함수입니다.
 

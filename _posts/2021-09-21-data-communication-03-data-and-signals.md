@@ -3,14 +3,11 @@ cover: "[데이타통신공학] 데이터 통신"
 layout: post
 title: "[데이타통신공학] 3차 Data and Signals"
 date: 2021-09-21 09:00:00 +0900
-description: "데이타통신공학 3차. 아날로그·디지털 신호, sine wave의 세 파라미터와 Fourier 분석, baseband/broadband 전송, 전송 손상, Nyquist·Shannon 데이터율 한계와 성능 지표를 정리하고, Chapter 2·3 연습문제 풀이를 담았습니다."
 categories: [Study]
 tags: [대학교, 네트워크]
 image: assets/images/2021-09-21-data-communication-03-data-and-signals/hw-p3-5-periodic-spectrum.jpg
 math: true
 ---
-
-2021년 9월 21일
 
 3차는 물리 계층의 출발점인 **데이터와 신호**를 다룹니다. 데이터를 보내려면 전자기 신호로 바꿔야 하고, 데이터와 신호는 모두 아날로그와 디지털로 나뉩니다. 신호의 표현, 전송 중 생기는 손상, 채널이 낼 수 있는 데이터율의 한계, 성능 지표까지 차례로 정리합니다.
 

@@ -2,14 +2,11 @@
 layout: post
 title: "[MO506] Lecture 5 — Logic Design"
 
-description: "논리 게이트와 불리언 연산으로 디지털 회로를 설계하는 기초를 공부했다. 논리식과 진리표를 회로 동작으로 옮기고, 조합 논리의 구성 원리를 메모했다."
 date: 2023-09-25 12:00:00 +0900
 categories: [ Study ]
 tags: [대학원, MO506]
 image: assets/images/course-mo506/MO506_lecture_05_logic_design_p004.png
 ---
-
-2023년 9월 25일
 
 이번 수업에서는 명제 논리에서 출발해 불 대수, 논리 게이트, 카르노 맵으로 논리식을 간단히 만드는 방법을 배우고, 플립플롭과 상태 기계까지 이어서 다뤘습니다. 마지막에는 고정 시간 신호등을 실제 TTL 칩으로 설계하는 예제로 지금까지 배운 내용을 하나의 회로로 묶어 봤습니다.
 

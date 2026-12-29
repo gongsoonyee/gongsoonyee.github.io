@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 8차 Classification 2"
 date: 2021-10-24 16:00:00 +0900
-description: "인공지능 8차. 분류의 학습·평가 절차와 10-fold cross-validation, K-Nearest Neighbor와 scikit-learn 실습, Decision Tree의 information gain 기반 속성 선택, 수치 속성 분할, pruning을 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝, Python]
 math: true
 ---
-
-2021년 10월 24일
 
 8차는 다시 분류로 돌아와 **K-Nearest Neighbor(KNN)**와 **Decision Tree**를 다룹니다. 그 전에 분류 모델을 만들고 평가하는 절차부터 정리합니다.
 

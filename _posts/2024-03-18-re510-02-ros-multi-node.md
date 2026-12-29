@@ -3,13 +3,10 @@ cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
 title: "[RE510] 2차 Introduction to ROS"
 date: 2024-03-18 12:00:00 +0900
-description: "RE510 지능 로봇 설계 공학 실험 2차. ROS의 구성과 Node·Topic·Message·Master 개념, catkin 워크스페이스와 publisher/subscriber, roslaunch를 정리하고, 노드 3개와 custom 메시지로 3-6-9 게임을 만든 과제를 풀었습니다."
 categories: [Study]
 tags: [대학원, 로보틱스, ROS, C++]
 image: assets/images/2024-03-18-re510-02-ros-multi-node/launch-ns1-nodes.png
 ---
-
-2024년 3월 18일
 
 1차에서 이미 ROS 위의 코드를 다뤘지만, 이번에는 ROS가 구체적으로 무엇이고 노드끼리 어떻게 통신하는지를 확인했습니다.
 

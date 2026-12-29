@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 27차 Final Review"
 date: 2022-02-27 16:00:00 +0900
-description: "인공지능 27차. 기말 범위를 정리하고, K-means 손 계산, overfitting 방지법과 precision·recall·F1, PyTorch 텐서 연산, Decision Tree 정보량, Shallow NN 역전파, soft margin SVM 정식화 예상 문제를 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝]
 math: true
 ---
-
-2022년 2월 27일
 
 27차는 기말 대비 총정리입니다. 시험 범위를 확인하고, 주제별로 예시 문제를 풀어 봤습니다.
 

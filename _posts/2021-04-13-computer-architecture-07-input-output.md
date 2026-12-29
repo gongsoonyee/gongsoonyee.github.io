@@ -3,13 +3,10 @@ cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
 title: "[컴퓨터 구조] 7차 Input Output"
 date: 2021-04-13 19:00:00 +0900
-description: "컴퓨터 구조 7차. 외부 장치와 I/O 모듈의 기능, Programmed I/O·Interrupt-driven I/O·DMA의 동작과 차이, Intel 82C59A·8255A·8237A 예시, Direct Cache Access와 Intel DDIO, I/O 채널, USB·FireWire·Thunderbolt 등 외부 인터페이스와 IBM zEC12의 I/O 구조를 정리하고, 과제5 Chapter 7 풀이를 담았습니다."
 categories: [Study]
 tags: [대학교, 컴퓨터 구조]
 math: true
 ---
-
-2021년 4월 13일
 
 7차는 Stallings 교재 Chapter 7 **Input/Output**입니다. 프로세서와 메모리에 이어 컴퓨터 시스템의 세 번째 핵심 요소인 I/O 모듈을 다룹니다. 외부 장치와 I/O 모듈의 구조를 보고, 프로세서·메모리와 협력해 I/O를 수행하는 세 방식(Programmed I/O, Interrupt-driven I/O, DMA), 고속 네트워크를 위한 Direct Cache Access, I/O 채널, 그리고 외부 인터페이스 표준 순으로 정리합니다.
 

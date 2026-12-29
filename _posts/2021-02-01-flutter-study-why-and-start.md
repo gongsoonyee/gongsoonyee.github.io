@@ -2,13 +2,10 @@
 layout: post
 title: "[Flutter] 왜 Flutter를 공부해보기로 했나"
 date: 2021-02-01 12:00:00 +0900
-description: "iOS와 Android를 함께 개발할 수 있는 Flutter를 선택하고, 프로젝트를 열어 첫 화면까지 확인했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
 image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
-
-2021년 2월 1일
 
 {% raw %}
 # 1. 왜 Flutter를 공부해보기로 했나

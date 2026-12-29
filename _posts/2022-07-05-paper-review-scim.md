@@ -2,14 +2,11 @@
 layout: post
 title: "[논문리뷰] Scim: Intelligent Faceted Highlights for Interactive, Multi-Pass Skimming of Scientific Papers"
 date: 2022-07-05 12:00:00 +0900
-description: "논문 속 핵심 문장을 자동으로 찾아 Objective·Novelty·Method·Result 네 가지 facet 색으로 하이라이트해 연구자의 스키밍을 돕는 읽기 인터페이스 Scim과 13명 대상 사용성 연구 결과를 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, 자연어 처리 ]
 image: assets/images/2022-07-05-paper-review-scim/scim-user-interface.png
 math: true
 ---
-
-2022년 7월 5일
 
 **Scim**은 과학 논문을 빠르게 훑어 읽는(skimming) 연구자를 돕기 위해, 논문 안의 중요한 문장을 자동으로 찾아 **네 가지 수사적 facet(Objective, Novelty, Method, Result)**으로 분류하고 원문 위에 색깔 하이라이트로 보여 주는 AI 기반 읽기 인터페이스입니다. 저자들은 Scim을 design probe로 삼아 13명의 연구자가 실제로 어떻게 쓰는지 관찰하고, 불완전한 AI가 들어간 읽기 인터페이스를 설계할 때의 권고 사항 여섯 가지를 정리했습니다.
 

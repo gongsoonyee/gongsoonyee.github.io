@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 25차 Reinforcement Learning 1"
 date: 2022-02-13 16:00:00 +0900
-description: "인공지능 25차. 강화학습의 agent·environment·reward 구조와 sparse reward, value function과 policy, Q-learning의 재귀식·discounted reward·temporal difference 업데이트, ε-greedy를 쓰는 Q-learning 알고리즘을 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝]
 math: true
 ---
-
-2022년 2월 13일
 
 25차는 마지막 주제인 **강화학습**입니다. 이번 시간에는 기본 개념과 **Q-learning**을 다룹니다. 시작할 때 기말 프로젝트 주제가 추천 시스템이라는 공지가 있었습니다.
 

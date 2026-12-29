@@ -3,14 +3,11 @@ cover: "[팁·노트] Python 가상환경 도구2: Poetry"
 layout: post
 title: "[팁·노트] Python 가상환경 도구2: Poetry"
 date: 2025-12-28 16:00:00 +0900
-description: "파이썬 의존성 관리 도구 Poetry의 특징을 정리하고 Venv, Conda와 비교했습니다."
 categories: [Study]
 tags: [개발 기초, Python]
 image:
 math: true
 ---
-
-2025년 12월 28일
 
 예전에 파이썬 가상환경 도구인 Venv와 Conda를 비교하는 [글]({{ '/virtual-environments/' | relative_url }})을 쓴 적이 있습니다.
 

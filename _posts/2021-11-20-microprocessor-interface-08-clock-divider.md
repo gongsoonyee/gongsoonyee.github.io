@@ -3,14 +3,11 @@ cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
 title: "[마이크로프로세서인터페이스] 과제8 Clock Divider"
 date: 2021-11-20 10:00:00 +0900
-description: "마이크로프로세서인터페이스 과제8. 시스템 클럭을 13분주, 선택 가능한 2의 거듭제곱 분주, 8분주의 3단으로 나눠 UART용 보레이트 클럭(bclkX8, bclk)을 만드는 Clock Divider를 설계하고 시뮬레이션했습니다."
 categories: [Study]
 tags: [대학교, Verilog]
 image: assets/images/2021-11-20-microprocessor-interface-08-clock-divider/clock-divider-waveform.png
 math: true
 ---
-
-2021년 11월 20일
 
 과제8은 `Clock_divider`와 테스트벤치 `Clock_divider_tb`를 설계하고 시뮬레이션하는 과제였습니다. 이 분주기는 다음 과제의 UART에서 보레이트 클럭을 만드는 데 그대로 쓰입니다.
 

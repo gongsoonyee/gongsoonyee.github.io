@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 20차 Decision Tree"
 date: 2022-01-16 16:00:00 +0900
-description: "인공지능 20차. Self-information과 entropy, information gain 계산, Decision Tree의 building·pruning 단계, buys_computer 예제의 속성 선택, reduced-error pruning과 연속 속성의 split point를 다시 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝]
 math: true
 ---
-
-2022년 1월 16일
 
 20차는 **Decision Tree** 복습입니다. [8차](/artificial-intelligence-08-classification-2/)와 [9차](/artificial-intelligence-09-classification-3/) 내용을 다시 묶되, 정보량과 entropy를 좀 더 직관적으로 설명하는 부분이 추가되었습니다.
 

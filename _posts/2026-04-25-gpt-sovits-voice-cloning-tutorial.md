@@ -2,13 +2,10 @@
 layout: post
 title: "[AI·도구] GPT-SoVITS로 3분짜리 음성으로 내 TTS 모델 만들기 (v2Pro 튜토리얼)"
 date: 2026-04-25 12:00:00 +0900
-description: "음성 에이전트에 원하는 목소리를 입힐 수 있는지 보려고 GPT-SoVITS v2Pro를 돌려 봤습니다. 3분 남짓한 음성을 잘라 받아쓰고, SoVITS와 GPT를 미세 조정해 WebUI에서 합성하기까지의 과정을 화면 캡처와 함께 정리했습니다."
 categories: [ AI ]
 tags: [ 딥러닝, 음성 합성, 오픈소스, Python ]
 image: assets/images/2026-04-25-gpt-sovits-voice-cloning/08-inference.jpg
 ---
-
-2026년 4월 25일
 
 ## 시작하게 된 계기
 

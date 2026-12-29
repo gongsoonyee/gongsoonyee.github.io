@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 19차 Review 4 Non-neural Classification"
 date: 2022-01-09 16:00:00 +0900
-description: "인공지능 19차. 기말 대비 복습 4로, k-NN의 거리 metric과 단점, Naive Bayes의 가정과 Air Traffic 예제 계산, 연속 속성을 위한 이산화·Gaussian 가정, 확률 0 문제를 푸는 additive smoothing을 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝]
 math: true
 ---
-
-2022년 1월 9일
 
 복습 네 번째는 신경망이 아닌 분류 알고리즘(k-NN, Naive Bayes, Decision tree, SVM)입니다. 이번 자료는 그중 **k-NN**과 **Naive Bayes**를 다루고, 앞에서 보지 않았던 metric 조건, Gaussian Naive Bayes, smoothing이 새로 나옵니다.
 

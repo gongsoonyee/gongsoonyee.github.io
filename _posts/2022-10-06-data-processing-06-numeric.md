@@ -3,14 +3,11 @@ cover: "[데이터처리] 데이터 전처리"
 layout: post
 title: "[데이터처리] 5차 수치형 전처리"
 date: 2022-10-06 15:00:00 +0900
-description: "데이터처리 5차. 수치형 자료형 변환, 대수화와 범주화를 이용한 비선형 변환, 표준화·Min-Max 정규화, 표준편차 기준 예욋값 제거, 결손 유형(MCAR·MAR·MNAR)과 보완 방법을 정리하고, 호텔 예약·제조 데이터로 R과 파이썬에서 실습한 실습5를 담았습니다."
 categories: [Study]
 tags: [대학교, 데이터 분석, R, Python]
 image: assets/images/2022-10-06-data-processing-06-numeric/numeric-preprocessing-overview.svg
 math: true
 ---
-
-2022년 10월 6일
 
 5차부터는 **데이터 내용 전처리**, 즉 행 안의 값 하나하나를 다루는 전처리입니다. 첫 대상은 **수치형** 데이터입니다. 자료형 변환부터 비선형 변환, 정규화, 예욋값 제거, 결손값 보완까지 Q1~Q8을 R과 파이썬으로 풀었습니다.
 

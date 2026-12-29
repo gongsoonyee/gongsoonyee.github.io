@@ -3,14 +3,11 @@ cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
 title: "[컴퓨터 구조] 8차 Operating System Support"
 date: 2021-04-20 19:00:00 +0900
-description: "컴퓨터 구조 8차. 운영체제의 목적과 서비스, 배치·멀티프로그래밍·시분할 시스템의 발전, 장·중·단기 스케줄링과 프로세스 상태, 스와핑·분할·페이징·가상 메모리·TLB·세그멘테이션, Intel x86과 ARM의 메모리 관리를 정리하고, 과제5 Chapter 8(페이지 테이블 주소 변환, FIFO·LRU 페이지 교체) 풀이를 담았습니다."
 categories: [Study]
 tags: [대학교, 컴퓨터 구조]
 image: assets/images/2021-04-20-computer-architecture-08-os-support/hw5-fifo-page-replacement-8-8.jpg
 math: true
 ---
-
-2021년 4월 20일
 
 8차는 Stallings 교재 Chapter 8 **Operating System Support**입니다. 이 과목은 하드웨어가 중심이지만, CPU가 시스템을 제어하는 방식, 특히 인터럽트의 역할과 메모리 계층 관리는 운영체제의 맥락에서 봐야 이해가 됩니다. 그래서 운영체제의 개요와 역사를 짚은 뒤, 컴퓨터 구조와 가장 관련이 깊은 두 기능인 **스케줄링**과 **메모리 관리**를 다룹니다.
 

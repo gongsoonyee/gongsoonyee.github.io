@@ -2,13 +2,10 @@
 layout: post
 title: "[AI·도구] 로컬 LLM 서빙 도구 비교 (Ollama, vLLM)"
 date: 2025-07-30 12:00:00 +0900
-description: "혼자 쓰기 편한 Ollama와 여러 사용자를 받는 서버용 vLLM을 구조, 모델 형식, 동시 요청 처리, 멀티 GPU, API 관점에서 비교하고, Ollama에서 vLLM으로 옮길 때 확인할 점과 언제 무엇을 쓸지 정리했습니다."
 categories: [ AI, Development ]
 tags: [ LLM, 오픈소스 ]
 image: assets/images/2025-07-30-ollama-vs-vllm/throughput-a100.png
 ---
-
-2025년 7월 30일
 
 ## 들어가며
 

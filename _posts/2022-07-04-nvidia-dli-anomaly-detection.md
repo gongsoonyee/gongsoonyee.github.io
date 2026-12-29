@@ -2,13 +2,10 @@
 layout: post
 title: "[NVIDIA] DLI Applications of AI for Anomaly Detection 수료"
 date: 2022-07-04 12:00:00 +0900
-description: "NVIDIA Deep Learning Institute의 Applications of AI for Anomaly Detection 과정을 수료하고, 네트워크 데이터 이상 탐지를 XGBoost·오토인코더·GAN 세 가지 방법으로 다뤄 본 내용을 정리했습니다."
 categories: [ Study ]
 tags: [ 자격증, 데이터 분석, 후기 ]
 image: assets/images/2022-07-04-nvidia-dli-anomaly-detection-01-xgboost/nvidia-logo.png
 ---
-
-2022년 7월 4일
 
 NVIDIA Deep Learning Institute(DLI)의 **Applications of AI for Anomaly Detection** 과정을 수료하고 Certificate of Competency를 받았습니다.
 

@@ -2,13 +2,10 @@
 layout: post
 title: "[취미] Chill Corner"
 date: 2023-12-13 12:00:00 +0900
-description: "Chill Corner 플레이 기록입니다. "
 categories: [Hobby]
 tags: [game, SOLO]
 image: assets/images/2023-12-13-chill-corner.jpg
 ---
-
-2023년 12월 13일
 
 최근 일할 때 화면 한쪽에 조용히 켜 두는 방 꾸미기 게임입니다.
 

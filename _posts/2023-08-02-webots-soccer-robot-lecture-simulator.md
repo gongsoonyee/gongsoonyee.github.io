@@ -2,13 +2,10 @@
 layout: post
 title: "[개발기] Webots로 강의용 축구 로봇 샘플 시뮬레이터 만들기"
 date: 2023-08-02 12:00:00 +0900
-description: "Webots 기반 축구 로봇 시뮬레이션으로 강의용 미션 샘플을 만든 기록입니다. 프로젝트 폴더 구성, 심판(supervisor)과 참가자 프로그램이 주고받는 구조, 코너에서 크로스를 받아 헤딩으로 골을 넣는 중급 레벨 8 미션과 학생이 채울 부분, Python 코드로 이어지는 블록 코딩 화면까지 정리했습니다."
 categories: [ Development ]
 tags: [ 로보틱스, 교육, Python ]
 image: assets/images/2023-08-02-webots-soccer-robot-lecture-simulator/field-information.png
 ---
-
-2023년 8월 2일
 
 [Webots 튜토리얼]({{ '/webots-simulator-tutorial' | relative_url }})에서 e-puck 하나를 움직여 봤다면, 이번에는 그 위에 **축구 로봇 시뮬레이터**를 올려 강의용 샘플을 만든 이야기입니다. [NextRise 2023에 출품한 AI 축구 로봇 교육 프로그램]({{ '/nextrise-2023-ai-soccer-education' | relative_url }})과 같은 축구 로봇 시뮬레이션을, 수업에서 단계별 미션으로 풀 수 있게 정리한 것입니다.
 

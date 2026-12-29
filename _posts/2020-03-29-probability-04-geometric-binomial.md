@@ -3,14 +3,11 @@ cover: "[확률론] 확률론"
 layout: post
 title: "[확률론] 4차 기하분포 이항분포"
 date: 2020-03-29 12:00:00 +0900
-description: "확률론 4차. 기하분포와 멱급수 미분으로 구하는 평균, 적률생성함수(MGF)의 정의와 k차 미분이 k차 적률이 되는 이유, 기하분포의 무기억성, 이항분포의 MGF·평균·분산과 시스템 신뢰도 예제, 최빈값 명제를 정리했습니다."
 categories: [Study]
 tags: [대학교, 확률·통계]
 math: true
 image: assets/images/2020-03-29-probability-04-geometric-binomial/hw4-binomial-dot-diagrams.jpg
 ---
-
-2020년 3월 29일
 
 4차는 **기하분포**와 **이항분포**입니다. 그 사이에 평균과 분산을 기계적으로 구하게 해 주는 도구인 **적률생성함수(MGF)**가 나옵니다.
 

@@ -2,13 +2,10 @@
 layout: post
 title: "[Flutter] mounted와 dispose로 오류 줄이기"
 date: 2021-04-02 12:00:00 +0900
-description: "화면이 종료된 뒤 setState가 호출되는 문제와 닫힌 스트림 오류를 수정했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
 image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
-
-2021년 3월 22일
 
 {% raw %}
 # 8. `mounted`와 `dispose`로 오류 줄이기

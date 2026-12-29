@@ -2,14 +2,11 @@
 layout: post
 title: "[AI·도구] 웹을 움직이게 만드는 시각화 라이브러리 3종"
 
-description: "요즘 잘 만든 서비스를 보면 공통점이 하나 있습니다. 움직임이 자연스럽다는 거죠. 대시보드의 차트는 데이터가 바뀔 때 부드럽게 흐르고, 버튼은 누르는 순간 살짝 눌리는 느낌을 주고, 랜딩 페이지는 첫 화면부터 시선을 확 끌어당깁니다."
 categories: [AI, Development]
 tags: [프론트엔드, JavaScript, UI 디자인]
 cover: "차트는 bklit UI, 인터랙션은 Motion, 연출은 anime.js"
 image: assets/images/2026-08-12-visualization-animation-libraries/bklit-ui.png
 ---
-
-2026년 8월 12일
 
 요즘 잘 만든 서비스를 보면 공통점이 하나 있습니다. **움직임이 자연스럽다**는 거죠. 대시보드의 차트는 데이터가 바뀔 때 부드럽게 흐르고, 버튼은 누르는 순간 살짝 눌리는 느낌을 주고, 랜딩 페이지는 첫 화면부터 시선을 확 끌어당깁니다.
 

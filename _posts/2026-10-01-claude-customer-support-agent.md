@@ -2,13 +2,10 @@
 layout: post
 title: "[대회·수상] AI TOP 100 예선 참여 후기"
 
-description: "AI TOP 100 예선에서 고객 상담 에이전트를 만든 과정과, 근거 문서 선택·API 실행 제약·테스트 시나리오 검증에서 얻은 교훈을 정리했다."
 categories: [AI, Development]
 tags: [AI 에이전트, 대회·행사, 후기]
 image: assets/images/2026-10-01-claude-customer-support-agent/ai-top100-2026-banner.png
 ---
-
-2026년 10월 1일
 
 <div class="ai-top100" markdown="0">
 <style>

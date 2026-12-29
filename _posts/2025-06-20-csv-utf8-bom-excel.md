@@ -2,13 +2,10 @@
 layout: post
 title: "[팁·노트] UTF-8로 내보낸 CSV 파일이 Excel에서 한글 깨지는 이유"
 date: 2025-06-20 14:20:00 +0900
-description: "DBeaver에서 UTF-8로 내보낸 CSV가 Numbers에서는 정상인데 Excel에서만 한글이 깨지는 이유를 BOM으로 설명하고, Insert BOM 옵션과 Excel 데이터 가져오기로 해결하는 방법을 정리했습니다."
 categories: [ Development ]
 tags: [ 데이터 분석, 개발 기초 ]
 image: assets/images/2025-06-20-csv-utf8-bom/dbeaver-output-insert-bom.png
 ---
-2025년 6월 20일
-
 DBeaver에서 조회 결과를 CSV 파일로 내보내면서 인코딩을 **UTF-8**로 선택했습니다. 문제없을 거라 생각했는데 한글이 깨져 보였습니다.
 
 이상한 점은 같은 파일을 Numbers에서 열면 한글이 정상으로 보이고, Excel에서 열 때만 깨진다는 것입니다. 왜 이런 차이가 생길까?

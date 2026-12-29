@@ -3,12 +3,9 @@ cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
 title: "[시스템프로그래밍] 26차 Socket (3)"
 date: 2021-08-02 13:00:00 +0900
-description: "시스템프로그래밍 26차. listen의 backlog와 send 블로킹에 대한 Q&A, TCP socket API 복습, 연결 없이 주소를 지정해 주고받는 UDP의 sendto/recvfrom과 UDP 에코 예제를 정리했습니다."
 categories: [Study]
 tags: [대학교, 리눅스, C]
 ---
-
-2021년 8월 2일
 
 26차는 socket 단원이자 수업의 마지막 강의입니다. 질문 답변으로 시작해 TCP를 복습하고, 연결 과정이 없는 **UDP**를 다룹니다.
 

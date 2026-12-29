@@ -3,12 +3,9 @@ image: assets/images/2019-05-10-git-vs-github/github-logo.png
 layout: post
 title: "[GitHub] GitHub Pages 블로그가 검색에 잡히도록 설정하는 4가지"
 date: 2026-11-25 12:00:00 +0900
-description: "GitHub Pages 블로그를 Google Search Console에 등록하고, 사이트맵 제출·SEO와 GEO를 고려한 글쓰기·meta description 설정까지 정리했습니다."
 categories: [ Development ]
 tags: [ GitHub Pages, 블로그 ]
 ---
-
-2026년 11월 25일
 
 GitHub Pages 블로그를 배포하고 나면 사이트가 열리는 것과 Google 검색에서 발견되는 것은 별개의 일입니다. `seungah.is-a.dev`를 예로, 검색엔진에 사이트를 알리고 방문자에게 유용한 글을 제공하기 위해 할 일을 세 가지로 정리했습니다.
 

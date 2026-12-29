@@ -3,13 +3,10 @@ cover: "[운영체제론] 운영체제"
 layout: post
 title: "[운영체제론] 6차 Simple Shell"
 date: 2021-04-01 14:00:00 +0900
-description: "운영체제론 6차. fork·execvp·waitpid로 간단한 UNIX 쉘을 구현한 과제5를 기록했습니다. 포그라운드·백그라운드 실행과 실행 결과를 정리했습니다."
 categories: [Study]
 tags: [대학교, 운영체제, 리눅스, C]
 image: assets/images/2021-04-01-operating-system-06-simple-shell/simple-shell-run.png
 ---
-
-2021년 4월 1일
 
 6차 실습 주제는 4차 끝에 예고된 **UNIX 쉘과 History 기능 구현**입니다. 이번 글은 과제 구현을 중심으로 정리합니다.
 

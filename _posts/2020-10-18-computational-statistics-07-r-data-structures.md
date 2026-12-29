@@ -3,14 +3,11 @@ cover: "[전산통계학] SAS R"
 layout: post
 title: "[전산통계학] 7차 R 데이터구조"
 date: 2020-10-18 12:00:00 +0900
-description: "전산통계학 7차. R 벡터의 생성·접근·함수·연산과 재사용 규칙, 집합 연산과 필터링, 행렬의 생성과 행렬곱·전치·solve 같은 행렬 함수, Cars93 벡터와 음주·흡연 행렬 실습을 정리했습니다."
 categories: [Study]
 tags: [대학교, 데이터 분석, R]
 image: assets/images/2020-10-18-computational-statistics-07-r-data-structures/cars93-price-results.png
 math: true
 ---
-
-2020년 10월 18일
 
 7차는 R의 가장 기본 자료구조인 **벡터**와, 벡터에 행·열 수를 정한 **행렬**을 다룹니다. 벡터는 같은 자료형 스칼라의 1차원 배열이고, index는 1부터 시작합니다.
 

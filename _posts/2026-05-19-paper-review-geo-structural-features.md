@@ -2,14 +2,11 @@
 layout: post
 title: "[논문리뷰] Structural Feature Engineering for Generative Engine Optimization: How Content Structure Shapes Citation Behavior"
 date: 2026-05-19 12:00:00 +0900
-description: "문서 구조를 macro·meso·micro 세 층위로 나눠 정량화하고, 의미는 유지한 채 구조만 바꿔 생성형 검색 엔진의 인용률을 높이는 GEO-SFE 프레임워크와 6개 엔진 실험 결과를 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, LLM, 자연어 처리 ]
 image: assets/images/2026-05-19-paper-review-geo-structural-features/geo-sfe-framework.png
 math: true
 ---
-
-2026년 5월 19일
 
 **GEO(Generative Engine Optimization)**는 ChatGPT나 Perplexity처럼 검색 결과를 링크 목록 대신 답변으로 생성하고 출처를 골라 인용하는 생성형 엔진에서, 내 콘텐츠가 더 자주, 더 눈에 띄게 인용되도록 최적화하는 일입니다. 이 논문(Junwei Yu, Yang MuFeng, Yepeng Ding, Hiroyuki Sato)은 기존 GEO 연구가 통계·인용문 추가 같은 **의미(semantic) 수정**에 집중했다는 점을 지적하고, 내용은 그대로 둔 채 **구조만** 바꿔도 인용이 늘어나는지를 다루는 **GEO-SFE(Structural Feature Engineering for GEO)** 프레임워크를 제안합니다. 6개 생성형 엔진에서 인용률이 평균 17.3% 올랐다고 보고합니다.
 

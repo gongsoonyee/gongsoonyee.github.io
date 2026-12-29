@@ -2,13 +2,10 @@
 layout: post
 title: "[GitHub] GitHub Actions 실패 원인 찾기"
 date: 2024-03-07 12:00:00 +0900
-description: "GitHub Actions가 실패한 위치를 찾고 YAML 문법, 액션 버전, 실행 권한과 종료 코드를 구분해 로그를 읽는 방법을 정리했습니다."
 categories: [ Development ]
 tags: [ GitHub, GitHub Actions, 개발 생산성 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
-
-2024년 3월 7일
 
 ## 들어가며
 

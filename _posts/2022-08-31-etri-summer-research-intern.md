@@ -3,12 +3,9 @@ image: assets/images/2022-08-31-etri-summer-research-intern/monthly-failures-by-
 layout: post
 title: "[활동] ETRI 하계연구연수생: 생활 가전 AI 서비스 데이터 플랫폼"
 date: 2022-08-31 12:00:00 +0900
-description: "한국전자통신연구원(ETRI) 디지털융합연구소 하계연구연수생으로 가정용 보일러 부품 고장 수량을 ARIMA·LSTM·GRU·PyCaret으로 예측하고, 재수리 데이터 분석과 DB 구성, Kubeflow 모델 서빙을 다룬 기록."
 categories: [ Research ]
 tags: [ 데이터 분석, 연구, 인턴, Python ]
 ---
-
-2022년 8월 31일
 
 한국전자통신연구원(ETRI) 디지털융합연구소에서 **하계연구연수생**으로 '생활환경 가전의 AI 기반 서비스 데이터 플랫폼 기술 개발'에 참여했습니다.
 

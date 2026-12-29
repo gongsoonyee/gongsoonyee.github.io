@@ -2,13 +2,10 @@
 layout: post
 title: "[AI·도구] 지식 그래프"
 date: 2025-09-13 12:00:00 +0900
-description: "r/LLMDevs에 올라온 토론 글을 바탕으로, 청킹·임베딩·유사도 검색 기반 RAG가 프로젝트 지식 검색에서 부딪히는 한계와 지식 그래프로 옮겼을 때의 장점, 댓글에서 나온 GraphRAG·LightRAG·MCP 기반 지식 그래프 활용 사례를 정리했습니다."
 categories: [ AI, Development ]
 tags: [ LLM, 자연어 처리 ]
 image: assets/images/2025-09-13-knowledge-graph-vs-embeddings/graphrag-knowledge-graph.jpg
 ---
-
-2025년 9월 13일
 
 ## 들어가며
 

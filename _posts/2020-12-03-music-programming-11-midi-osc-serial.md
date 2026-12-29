@@ -3,12 +3,9 @@ cover: "[음악프로그래밍] ChucK"
 layout: post
 title: "[음악프로그래밍] 11차 MIDI·OSC·시리얼로 외부와 연결하기"
 date: 2020-12-03 12:00:00 +0900
-description: "음악프로그래밍 11차. ChucK을 바깥 세상과 연결하는 방법을 정리했습니다. MIDI 메시지 구조와 MidiOut으로 신시사이저 연주하기, MidiIn으로 MIDI 키보드와 드럼 패드 받기, 가상 MIDI 포트, OSC로 네트워크 너머 다른 컴퓨터와 합주하기, SerialIO로 아두이노 값 읽기까지 다룹니다."
 categories: [Study]
 tags: [대학교, ChucK]
 ---
-
-2020년 12월 3일
 
 마지막 11차는 라이브 공연을 위한 도구입니다. 지금까지는 ChucK 안에서만 소리를 만들었다면, 이번에는 **MIDI, OSC, 시리얼 통신**으로 ChucK을 다른 장치, 다른 프로그램, 다른 컴퓨터와 연결합니다.
 

@@ -3,12 +3,9 @@ cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
 title: "[시스템프로그래밍] 10차 Signal (1)"
 date: 2021-05-10 13:00:00 +0900
-description: "시스템프로그래밍 10차. 가장 원시적인 IPC인 signal의 개념과 기본 동작, sigset_t 시그널 집합 함수, sigaction으로 핸들러를 등록하는 방법을 정리하고, kill과 sigaction으로 SIGINT를 처리한 실습 6을 담았습니다."
 categories: [Study]
 tags: [대학교, 리눅스, C]
 ---
-
-2021년 5월 10일
 
 10차부터 프로세스 간 통신(IPC)에 들어갑니다. 첫 주제는 가장 원시적인 IPC인 **signal**입니다.
 

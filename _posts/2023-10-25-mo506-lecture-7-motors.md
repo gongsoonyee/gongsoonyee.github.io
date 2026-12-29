@@ -2,14 +2,11 @@
 layout: post
 title: "[MO506] Lecture 7 — Motors"
 
-description: "전동기가 전기 에너지를 회전 운동으로 바꾸는 원리를 공부했다. 토크와 속도, 전류 및 자기장의 관계를 중심으로 모터 종류와 차량 구동에서의 역할을 정리했다."
 date: 2023-10-25 12:00:00 +0900
 categories: [ Study ]
 tags: [대학원, MO506]
 image: assets/images/course-mo506/MO506_lecture_07_motors_p004.png
 ---
-
-2023년 10월 25일
 
 이번 수업에서는 전기차 역사로 시작해서 전동기의 분류를 보고, DC 모터의 등가회로와 토크-속도 특성, 속도 제어를 자세히 배운 다음, 3상 유도 전동기와 동기 전동기의 원리까지 다뤘습니다. 지난 시간 자기학에서 배운 $E = Blv$와 $F = BIl$이 모터에서는 역기전력 $E_A = K\phi\omega_m$과 토크 $T = K\phi I_A$로 바뀌어 나온다는 점이 수업 전체를 관통했습니다.
 

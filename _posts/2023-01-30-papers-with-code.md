@@ -2,13 +2,10 @@
 layout: post
 title: "[AI·도구] AI 논문 구현 코드 & SOTA 모델 한눈에 찾기: Papers with Code"
 date: 2023-01-30 12:00:00 +0900
-description: "Papers with Code에서 AI 논문의 구현 코드와 벤치마크별 SOTA 모델을 찾는 방법을 정리했습니다."
 categories: [ AI, Development ]
 tags: [ AI, 개발 도구, 딥러닝, 머신러닝, 논문, 오픈소스 ]
 image: assets/images/2023-01-30-papers-with-code/papers-with-code-sota.jpg
 ---
-
-2023년 1월 30일 · @gongsoonyee
 
 ## 들어가며
 

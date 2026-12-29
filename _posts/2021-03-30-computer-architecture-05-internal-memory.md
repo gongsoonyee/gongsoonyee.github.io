@@ -3,14 +3,11 @@ cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
 title: "[컴퓨터 구조] 5차 Internal Memory"
 date: 2021-03-30 19:00:00 +0900
-description: "컴퓨터 구조 5차. 반도체 주기억장치(DRAM·SRAM·ROM 계열)의 셀 구조와 칩·모듈 구성, 해밍 코드 기반 오류 정정(SEC/SEC-DED), SDRAM과 DDR 세대별 프리페치, NOR/NAND 플래시와 차세대 비휘발성 메모리를 정리하고, 과제4(Chapter 5: 해밍 코드 검사 비트와 신드롬) 풀이를 담았습니다."
 categories: [Study]
 tags: [대학교, 컴퓨터 구조]
 image: assets/images/2021-03-30-computer-architecture-05-internal-memory/hw4-hamming-check-bits-5-11.jpg
 math: true
 ---
-
-2021년 3월 30일
 
 5차는 Stallings 교재 Chapter 5 **Internal Memory**입니다. 반도체 주기억장치의 종류와 셀 동작, 칩과 모듈을 어떻게 구성하는지, 메모리 오류를 어떻게 검출·정정하는지, 그리고 SDRAM·DDR·플래시 같은 발전된 메모리 구조를 다룹니다.
 

@@ -2,14 +2,11 @@
 layout: post
 title: "[논문리뷰] BYOL: Bootstrap Your Own Latent - A New Approach to Self-Supervised Learning"
 date: 2023-04-11 12:00:00 +0900
-description: "negative 쌍 없이 online 네트워크가 EMA target 네트워크의 표현을 예측하도록 학습하는 BYOL을 정리했습니다. predictor와 모멘텀 target이 붕괴를 막는 방식, 손실 함수, 배치 크기·augmentation에 대한 강건성, ImageNet 선형 평가 결과까지 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 딥러닝, 컴퓨터 비전 ]
 image: assets/images/2023-04-11-paper-review-byol/byol-architecture.png
 math: true
 ---
-
-2023년 4월 11일
 
 **BYOL(Bootstrap Your Own Latent)**은 **negative 쌍을 전혀 쓰지 않고** 자기지도 표현을 학습합니다. MoCo와 SimCLR는 "다른 이미지는 멀게" 밀어내는 negative가 있어야 모든 입력이 같은 점으로 모이는 붕괴(collapse)를 막을 수 있다고 봤습니다. BYOL은 한 네트워크가 다른 네트워크의 출력을 예측하게 하는 것만으로도 붕괴 없이 학습되며, 오히려 성능이 더 좋다는 것을 보였습니다.
 

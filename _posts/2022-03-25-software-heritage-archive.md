@@ -2,13 +2,10 @@
 layout: post
 title: "[팁·노트] 코드판 인터넷 아카이브, Software Heritage Archive"
 date: 2022-03-25 12:00:00 +0900
-description: "공개 소스 코드와 개발 이력을 영구 보존하는 비영리 아카이브 Software Heritage의 주요 기능과 SWHID, Save Code Now 활용법을 정리했습니다."
 categories: [ Development ]
 tags: [ 오픈소스, 개발 도구, 연구 ]
 image: assets/images/2022-03-25-software-heritage-archive/software-heritage-logo.png
 ---
-
-2022년 3월 25일
 
 개발을 하다 보면 예전에 참고하던 오픈소스 저장소가 어느 날 갑자기 삭제되거나, 호스팅 서비스가 종료되어 코드를 더 이상 볼 수 없게 되는 상황을 종종 겪게 됩니다. 웹페이지에 [Wayback Machine(Internet Archive)](https://web.archive.org/)이 있다면, 소스 코드에는 **Software Heritage Archive**(`archive.softwareheritage.org`)가 있습니다.
 

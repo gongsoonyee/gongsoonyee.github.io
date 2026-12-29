@@ -3,13 +3,10 @@ image: assets/images/2024-04-03-paper-review-dqn/algorithm1-experience-replay.pn
 layout: post
 title: "[논문리뷰] Playing Atari with Deep Reinforcement Learning (DQN)"
 date: 2024-04-03 12:00:00 +0900
-description: "원시 픽셀만 보고 Atari 게임을 학습한 최초의 딥 강화학습 모델 DQN을 정리했습니다. 딥러닝을 강화학습에 적용하기 어려운 이유, Q-network와 experience replay, 전처리·네트워크 구조, 실험 결과를 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 강화학습, 대학원 ]
 math: true
 ---
-
-2024년 4월 3일
 
 대학원 세미나에서 발표한 **Playing Atari with Deep Reinforcement Learning**(DeepMind, 2013)을 정리했습니다. 흔히 **DQN**이라고 부르는 논문입니다.
 

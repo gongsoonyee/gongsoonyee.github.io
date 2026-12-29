@@ -2,13 +2,10 @@
 layout: post
 title: "[React] 상태와 Hook, 틱택토로 익힌 이벤트와 불변성"
 date: 2022-10-30 12:00:00 +0900
-description: "React 내장·라이브러리·커스텀 Hook과 useState를 정리하고, 공식 자습서의 틱택토 게임으로 state 끌어올리기·불변성·key·시간 여행을 익혔습니다."
 categories: [Development, Study]
 tags: [React, JavaScript, 프론트엔드, 개발 기초]
 image: assets/images/react-study/react-logo.jpg
 ---
-
-2022년 10월 30일
 
 {% raw %}
 React 화면은 결국 상태(state)를 그려낸 결과이고, 사용자의 클릭·키 입력·제출 같은 이벤트가 상태를 바꾸면 화면이 다시 갱신됩니다. 이 흐름을 이해하는 것이 React 개발의 핵심이라, 이번에는 상태와 Hook을 정리했습니다.

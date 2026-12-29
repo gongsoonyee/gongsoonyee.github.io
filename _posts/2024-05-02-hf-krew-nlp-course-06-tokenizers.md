@@ -2,13 +2,10 @@
 layout: post
 title: "[스터디] HF KREW NLP Course 6장 Tokenizers 라이브러리"
 date: 2024-05-02 12:00:00 +0900
-description: "가짜연구소 Hugging Face KREW NLP Course 스터디 6주차. 기존 토크나이저로 새 토크나이저 학습하기, fast 토크나이저의 offset mapping과 word_ids, 정규화와 사전 토큰화, BPE·WordPiece·Unigram 알고리즘 비교, 블록 단위로 토크나이저 조립하기를 정리했습니다."
 categories: [AI]
 tags: [Hugging Face, 자연어 처리, Python]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
-
-2024년 5월 2일
 
 6주차는 **Tokenizers** 장입니다. 2장에서 토크나이저를 "문장을 숫자로 바꾸는 도구"로만 썼다면, 이번에는 토크나이저를 새로 학습하고, fast 토크나이저가 주는 정보를 활용하고, BPE·WordPiece·Unigram이 실제로 어떻게 어휘를 만드는지 들여다봅니다. 다음 주 QA 발표의 전처리를 이해하는 데 가장 직접적으로 필요한 장이기도 합니다.
 

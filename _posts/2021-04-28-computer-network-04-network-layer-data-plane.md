@@ -3,13 +3,10 @@ cover: "[컴퓨터 네트워크] 컴퓨터 네트워크"
 layout: post
 title: "[컴퓨터 네트워크] 4차 Network Layer Data Plane"
 date: 2021-04-28 20:00:00 +0900
-description: "컴퓨터 네트워크 4차. forwarding과 routing의 차이, 라우터 내부 구조(최장 접두사 매칭, 스위칭 패브릭, 큐잉, 패킷 스케줄링), IP 데이터그램과 단편화, 서브넷·CIDR·DHCP·경로 집약, NAT, IPv6와 터널링을 정리했습니다."
 categories: [Study]
 tags: [대학교, 네트워크]
 math: true
 ---
-
-2021년 4월 28일
 
 4차부터 네트워크 계층입니다. 네트워크 계층은 두 장에 걸쳐 다루는데, 이번에는 라우터 하나하나가 패킷을 어디로 내보낼지 정하는 **data plane**을 봅니다. 라우터 내부 구조, IP 데이터그램, 주소 지정(CIDR, DHCP), NAT, IPv6 순서입니다. 경로를 계산하는 control plane은 5차에서 다룹니다.
 

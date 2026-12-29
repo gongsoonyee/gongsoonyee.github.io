@@ -2,13 +2,10 @@
 layout: post
 title: "[개발기] vCard QR Maker 만들기"
 date: 2023-07-25 21:30:00 +0900
-description: "ICML 2023에 가면서 연락처를 빠르게 주고받으려고 vCard QR 생성 도구를 만들었습니다. vCard 형식, QR 코드가 만들어지는 과정, 라이브러리 없이 구현한 QR 인코더를 검증한 방법을 정리했습니다."
 categories: [ Development, Tools ]
 tags: [ JavaScript, 프론트엔드, 개발 생산성 ]
 image: assets/images/2023-07-25-vcard-qr-maker/vcard-qr-maker.png
 ---
-
-2023년 7월 25일
 
 **ICML 2023**에 가게 됐습니다. 학회에서 처음 만난 사람과 연락처를 주고받을 때마다 이름과 이메일을 한 글자씩 불러 주는 건 번거로울 것 같아, 연결을 빠르게 할 방법을 찾다가 **vCard**를 알게 됐습니다. 내 연락처를 vCard 형식으로 QR 코드에 담아 두면, 상대가 휴대폰 카메라로 찍기만 해도 연락처 저장 화면이 바로 뜬다.
 

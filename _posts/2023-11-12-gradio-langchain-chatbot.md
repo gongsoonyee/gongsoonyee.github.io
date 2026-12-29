@@ -2,13 +2,10 @@
 layout: post
 title: "[개발기] Gradio와 LangChain으로 UI·챗봇 만들기"
 date: 2023-11-12 12:00:00 +0900
-description: "Hugging Face KREW 해커톤 2023에서 Gradio로 BERT 질의응답 데모 UI를 만들고, ChatInterface와 LangChain을 연결해 대화형 AI 튜터 챗봇으로 확장한 과정을 정리했습니다."
 categories: [AI]
 tags: [Hugging Face, 자연어 처리, Python, LLM]
 image: assets/images/2023-11-12-gradio-langchain-chatbot/ai-tutor-bert-demo.png
 ---
-
-2023년 11월 12일
 
 [Hugging Face KREW Hackathon 2023 : Everyday AI]({{ '/hf-krew-hackathon-2023-aibert/' | relative_url }})에 참가하면서 AI 서비스 데모 UI를 빠르게 구현해야 할 일이 생겼습니다. Python만으로 간편하게 UI를 만들 수 있는 Gradio를 활용했고, 호스팅은 Hugging Face Spaces에 연결해 프로토타입을 완성했습니다.
 

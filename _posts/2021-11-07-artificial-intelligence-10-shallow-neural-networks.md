@@ -3,14 +3,11 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 10차 Shallow Neural Networks"
 date: 2021-11-07 16:00:00 +0900
-description: "인공지능 10차. 은닉층 하나짜리 신경망의 벡터화된 순전파, 비선형 활성화가 필요한 이유, sigmoid·tanh·ReLU·Leaky ReLU와 vanishing gradient, tanh 은닉층의 역전파 유도와 대칭 초기화 문제를 정리하고, XOR 신경망의 학습 코드에서 for loop를 걷어낸 과제3을 풀었습니다."
 categories: [Study]
 tags: [대학교, 머신러닝, Python]
 image: assets/images/2021-11-07-artificial-intelligence-10-shallow-neural-networks/xor-data-and-predictions.jpg
 math: true
 ---
-
-2021년 11월 7일
 
 10차는 Logistic Regression에 은닉층을 하나 더한 **Shallow Neural Network**입니다. 과제1에서 Logistic Regression으로 풀리지 않았던 XOR을 이번에는 신경망으로 풉니다.
 

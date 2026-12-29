@@ -2,13 +2,10 @@
 layout: post
 title: "[GitHub] GitHub Actions가 Queued에서 멈출 때 확인할 것"
 date: 2024-02-13 12:00:00 +0900
-description: "GitHub Actions 실행이 Queued 상태에 오래 머물 때 서비스 장애, 러너, 동시 실행과 승인 조건을 구분해서 확인하는 순서를 정리했습니다."
 categories: [ Development ]
 tags: [ GitHub, GitHub Actions, 개발 생산성 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
-
-2024년 2월 13일
 
 ## 들어가며
 

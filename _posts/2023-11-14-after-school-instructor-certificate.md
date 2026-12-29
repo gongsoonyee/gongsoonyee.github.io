@@ -3,12 +3,9 @@ cover: "[방과후학교지도사] 생활지도·스크래치·독서·미술 �
 layout: post
 title: "[방과후학교지도사] 방과후학교지도사 심화 1급 취득"
 date: 2023-11-14 12:00:00 +0900
-description: "방과후학교지도사(After-school instructor) 1급 자격을 취득한 기록."
 categories: [ Study ]
 tags: [ 자격증, 교육 ]
 ---
-
-2023년 11월 14일
 
 **방과후학교지도사(After-school instructor) 1급** 자격을 취득했습니다. 두 달 전에 취득한 SW코딩지도사 1급과 함께, 학생들에게 코딩과 AI를 가르치는 활동의 바탕이 되는 자격입니다.
 

@@ -2,14 +2,11 @@
 layout: post
 title: "[논문리뷰] Hindsight Experience Replay (HER)"
 date: 2024-04-17 12:00:00 +0900
-description: "보상이 거의 없는 목표 달성 과제에서, 실패한 에피소드를 '실제로 도달한 곳이 목표였다면'으로 다시 써서 학습하는 HER를 정리했습니다. 목표 조건 정책과 희소 보상, 목표 재설정 전략, bit-flipping 실험과 Fetch 로봇 조작 결과, 보상 설계와의 비교를 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 강화학습, 로보틱스 ]
 image: assets/images/2024-04-17-paper-review-her/fetch-tasks.png
 math: true
 ---
-
-2024년 4월 17일
 
 DQN과 SAC는 보상이 자주 주어지는 환경에서 잘 동작합니다. 하지만 로봇이 물체를 집어 목표 위치에 놓는 과제처럼 **성공했을 때만 보상이 있는** 환경에서는, 우연히 성공할 때까지 학습할 신호가 거의 없습니다. 이 글은 이 문제를 아주 단순한 발상으로 푼 **Hindsight Experience Replay(HER)**를 정리합니다.
 

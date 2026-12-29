@@ -2,14 +2,11 @@
 layout: post
 title: "[논문리뷰] SimCLR: A Simple Framework for Contrastive Learning of Visual Representations"
 date: 2023-02-21 12:00:00 +0900
-description: "메모리 뱅크나 특수 구조 없이 augmentation 조합, 비선형 projection head, NT-Xent 손실, 큰 배치만으로 대조학습 성능을 끌어올린 SimCLR를 정리했습니다. 각 구성 요소의 ablation과 ImageNet 선형 평가·준지도 결과까지 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 딥러닝, 컴퓨터 비전 ]
 image: assets/images/2023-02-21-paper-review-simclr/simclr-framework.png
 math: true
 ---
-
-2023년 2월 21일
 
 **SimCLR**는 이름 그대로 "단순한" 대조학습 프레임워크입니다. MoCo처럼 큐나 모멘텀 인코더를 두지 않고, 한 미니배치 안의 다른 샘플을 negative로 씁니다. 대신 어떤 요소가 좋은 표현을 만드는지 하나씩 실험해, **augmentation 조합**, **비선형 projection head**, **큰 배치와 긴 학습**이 중요하다는 것을 보였습니다. 앞서 정리한 MoCo와 비교하며 읽으면 좋습니다.
 

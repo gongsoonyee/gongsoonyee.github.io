@@ -2,13 +2,10 @@
 layout: post
 title: "[고급 컴퓨터활용] 8강 Excel 부분합, 데이터 표, 시나리오, 목표값 찾기"
 date: 2021-07-08 12:00:00 +0900
-description: "고급 컴퓨터활용 8강. 그룹별 합계를 내는 부분합, 변수 변화에 따른 결과를 표로 보는 데이터 표, What-If 분석 도구인 시나리오와 목표값 찾기의 사용법과 주의점을 정리했습니다."
 categories: [Study]
 tags: [대학교, Excel]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
-
-2021년 7월 8일
 
 **고급 컴퓨터활용** 8강은 데이터를 요약하고 "만약 이 값이 바뀐다면?"을 시뮬레이션하는 도구들입니다. 부분합은 [데이터] → [개요], 나머지 세 가지는 [데이터] → **[가상 분석(What-If 분석)]**에 있습니다.
 

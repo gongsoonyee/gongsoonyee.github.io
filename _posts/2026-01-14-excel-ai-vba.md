@@ -2,13 +2,10 @@
 layout: post
 title: "[연수] 생성형 AI에게 VBA 데이터 통합 코드 요청하기"
 date: 2026-01-14 12:00:00 +0900
-description: "여러 시트와 파일을 통합하는 요구사항을 문장으로 나누고, AI가 만든 VBA 코드를 확인하는 기준을 정리했습니다."
 categories: [Study]
 tags: [Excel, VBA, 생성형 AI]
 image: assets/images/advanced-computer-excel/excel-training-header.png
 ---
-
-2026년 1월 14일
 
 ## 들어가며
 

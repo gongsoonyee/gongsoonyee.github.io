@@ -3,13 +3,10 @@ cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 10차 Gauss Quadrature"
 date: 2024-04-30 10:00:00 +0900
-description: "GT505 10차. 형상함수 선택 원칙(강체운동·일정 변형률, 기하학적 등방성)을 정리하고, n점이면 2n−1차 다항식까지 정확한 Gauss 구적법으로 요소 강성행렬을 수치적분하는 방법을 배운 뒤, Design Modeler로 Skin/Loft·Revolve·Pattern·Mid-Surface를 실습했습니다."
 categories: [Study]
 tags: [대학원, 유한요소해석, ANSYS]
 math: true
 ---
-
-2024년 4월 30일
 
 9차에서 24×24 육면체 요소 강성행렬을 기호연산으로 적분하는 게 얼마나 고된지 봤습니다. 이번에는 **컴퓨터가 적분하는 방법**인 Gauss 구적법을 다룹니다. 중간에 지금까지 형상함수를 왜 그 모양으로 골랐는지도 정리하고, 마지막에 11·12차 등매개변수 요소의 Jacobian을 예고합니다.
 

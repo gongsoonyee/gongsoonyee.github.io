@@ -2,7 +2,6 @@
 layout: post
 title: "[자연어처리] 한국어 토크나이저 비교"
 date: 2022-04-05 12:00:00 +0900
-description: "Okt, Mecab, Kiwi, Komoran, Kkma, Hannanum 6종 한국어 형태소 분석기를 도메인 용어와 구어체 문장으로 비교하고, 사용자 사전과 전처리 전략을 정리합니다."
 categories: [NLP, Preprocessing]
 tags: [korean, tokenizer]
 ---

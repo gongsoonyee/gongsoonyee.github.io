@@ -2,12 +2,9 @@
 layout: post
 title: "[논리학] Fitch 증명 ②: '아니다(NOT)'와 모순으로 증명하기"
 date: 2019-04-28 12:00:00 +0900
-description: "Fitch의 부정·모순 규칙과 가정을 부정해 모순을 이끌어내는 귀류법을 설명합니다."
 categories: [Study]
 tags: [대학교, 논리학]
 ---
-
-2019년 4월 28일
 
 부정($\neg$) 규칙은 수학에서 가장 강력한 도구인 **귀류법(Proof by Contradiction)**을 형식화한 것입니다. Fitch에서는 모순 기호 **$⊥$ (Contradiction / Falsum)**를 사용합니다.
 

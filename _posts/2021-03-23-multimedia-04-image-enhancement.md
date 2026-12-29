@@ -3,14 +3,11 @@ cover: "[멀티미디어정보처리] 영상 처리"
 layout: post
 title: "[멀티미디어정보처리] 4차 영상 개선"
 date: 2021-03-23 11:00:00 +0900
-description: "멀티미디어정보처리 4차. 히스토그램, 산술 연산·반전·명암대비 스트레칭·히스토그램 평활화·이진화 같은 픽셀 기반 처리와 convolution 기반의 블러링·샤프닝·잡음 제거·윤곽선 검출을 정리하고, 히스토그램·Convolution 실습과 실습과제1을 함께 정리했습니다."
 categories: [Study]
 tags: [대학교, 컴퓨터 비전, Python]
 image: assets/images/2021-03-23-multimedia-04-image-enhancement/lena-histogram-make-hist.png
 math: true
 ---
-
-2021년 3월 23일
 
 4차는 **영상 개선(Image Enhancement)**입니다. 입력 영상을 원하는 영상으로 바꾸는 작업으로, 명암대비 개선, 잡음 제거, 윤곽선 검출이 대표적입니다. 출력 픽셀이 같은 위치의 입력 픽셀 하나로 정해지는 **픽셀 기반 처리**와, 주변 픽셀까지 쓰는 **영역 기반 처리**로 나누어 정리하고, 실습 #3·#4와 실습과제1을 덧붙입니다.
 

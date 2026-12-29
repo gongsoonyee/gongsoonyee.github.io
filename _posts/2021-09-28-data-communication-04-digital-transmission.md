@@ -3,14 +3,11 @@ cover: "[데이타통신공학] 데이터 통신"
 layout: post
 title: "[데이타통신공학] 4차 Digital Transmission"
 date: 2021-09-28 09:00:00 +0900
-description: "데이타통신공학 4차. line coding의 특성과 여러 방식(NRZ, Manchester, AMI, 2B1Q, 8B6T, MLT-3 등), 4B/5B block coding, B8ZS·HDB3 scrambling, PCM과 직렬/병렬 전송 모드를 정리하고, Chapter 4 연습문제(line coding 파형, 신호 변화 수) 풀이를 담았습니다."
 categories: [Study]
 tags: [대학교, 네트워크]
 image: assets/images/2021-09-28-data-communication-04-digital-transmission/hw-p4-6-differential-manchester.jpg
 math: true
 ---
-
-2021년 9월 28일
 
 4차는 **디지털 전송**입니다. 디지털 데이터를 디지털 신호로 바꾸는 방법(line coding은 필수, block coding과 scrambling은 선택), 아날로그 신호를 디지털 데이터로 바꾸는 방법(PCM, Delta Modulation), 그리고 비트를 링크에 싣는 전송 모드를 정리합니다.
 

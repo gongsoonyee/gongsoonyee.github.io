@@ -2,13 +2,10 @@
 layout: post
 title: "[0&1 자료구조 2020-1] 3주차 Flood fill"
 date: 2020-05-30 20:00:00 +0900
-description: "0&1 자료구조 2020-1 3주차. 격자를 그래프로 보고 DFS·BFS로 영역을 칠하는 flood fill, 영역 세기와 BFS 최단 거리, 여러 시작점 BFS를 정리하고 문제 8개를 풀었습니다."
 categories: [Study]
 tags: [대학교, 알고리즘, 백준, C++]
 image: assets/images/2020-06-08-zero-one-data-structure-2020-1/zerone-logo.png
 ---
-
-2020년 5월 30일
 
 3주차는 flood fill입니다. 2차원 격자에서 이어진 칸을 모두 찾아 칠하는 방법으로, 다음 주차에 다룰 그래프 탐색을 격자 위에서 먼저 익힙니다.
 

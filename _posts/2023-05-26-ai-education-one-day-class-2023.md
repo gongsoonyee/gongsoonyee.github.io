@@ -3,12 +3,9 @@ image: assets/images/2023-05-26-ai-education-one-day-class-2023/class-result-sum
 layout: post
 title: "[활동] 초·중등 교원 대상 AI 교육 원데이 클래스 2기 진행"
 date: 2023-05-26 12:00:00 +0900
-description: "카이스트 SW 교육센터가 주관한 2023 AI 교육 원데이 클래스 2기에서 초·중등 교원을 대상으로 딥러닝 학습 방법 교육과 AI Soccer 실습을 진행한 기록."
 categories: [ AI ]
 tags: [ 교육, 강화학습, 대학원 ]
 ---
-
-2023년 5월 26일
 
 카이스트 SW 교육센터가 주관한 **2023 'AI 교육 원데이 클래스 2기'**에서 초·중등 교원을 대상으로 수업을 진행했습니다. 대전광역시교육청과 KAIST가 협력해 운영하는 교원 연수 프로그램입니다.
 

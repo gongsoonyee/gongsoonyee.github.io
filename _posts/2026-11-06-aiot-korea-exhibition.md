@@ -1,13 +1,10 @@
 ---
 layout: post
 title: "[AI·도구] AIoT Korea Exhibition 2026 참관기: AI 모델보다 '시스템'이 보였던 전시회"
-description: "이번 참관에서는 AI 모델 자체의 성능보다 데이터 수집 → AI 분석·판단 → 실시간 모니터링 → 외부 시스템 연동 → 서비스 운영까지 실제로 이어지는 사례에 집중했습니다. 전시된 기업이 많았지만, 이 글에서는 기술적으로 인상 깊었던 기업 위주로 정리합니다."
 categories: [AI]
 tags: [대회·행사, 후기]
 image: assets/images/2026-11-06-aiot-korea-exhibition/aiot-korea-2026.jpg
 ---
-
-2026년 11월 6일
 
 ## 들어가며
 

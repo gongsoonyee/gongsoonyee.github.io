@@ -2,13 +2,10 @@
 layout: post
 title: "[팁·노트] 포트란(Fortran 90) 문법 해설"
 date: 2020-08-23 12:00:00 +0900
-description: "수치해석 과제에 쓰는 Fortran 90의 기본 문법을 정리했습니다. 프로그램 구조, 자료형과 KIND, 암시적 타입과 IMPLICIT NONE, 입출력, 논리·관계 연산, IF문, 서브루틴을 다룹니다."
 categories: [ Development, Study ]
 tags: [ 대학교, 개발 기초, Fortran ]
 image: assets/images/2020-08-23-numerical-analysis-fortran-syntax/fortran-logo.png
 ---
-
-2020년 8월 23일
 
 수치해석 과제를 Fortran으로 하게 되어, 자주 쓰는 Fortran 90 문법을 정리했습니다. 특히 **암시적 타입 규칙**(이름이 i~n으로 시작하면 정수)과 `IMPLICIT NONE`은 꼭 알아 두어야 실수를 줄일 수 있습니다.
 

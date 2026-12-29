@@ -3,12 +3,9 @@ image: assets/images/2021-02-28-kisti-paper-fulltext-data/data-building-workflow
 layout: post
 title: "[활동] KISTI 논문전문 텍스트 데이터 구축 사업 참여"
 date: 2021-02-28 12:00:00 +0900
-description: "한국과학기술정보연구원(KISTI)의 논문전문 텍스트 데이터 구축 사업에 참여해 BERT 학습용 텍스트 데이터를 만들고 교정·검수한 기록."
 categories: [ Research ]
 tags: [ 자연어 처리, 데이터 분석, 연구 ]
 ---
-
-2021년 2월 28일
 
 한국과학기술정보연구원(KISTI)의 **논문전문 텍스트 데이터 구축 사업**에 사업참여자로 참여했습니다. PDF로 된 논문을 언어 모델 BERT가 학습할 수 있는 텍스트 데이터로 바꾸는 일이었습니다.
 

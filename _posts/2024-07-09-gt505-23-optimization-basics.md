@@ -3,14 +3,11 @@ cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 23차 Basics of Optimization"
 date: 2024-07-09 10:00:00 +0900
-description: "GT505 23차. 설계 최적화의 세 요소(목적함수·제약조건·설계변수)와 표준형, 같은 선반을 여러 방식으로 정식화하는 예, 비제약·제약 최적화 비교, 도식적 해법 네 가지 연습(유일해·경계해·비유계·가능영역 없음)을 정리하고, 과제로 의자 설계를 두 가지 경우로 정식화했습니다."
 categories: [Study]
 tags: [대학원, 최적설계]
 image: assets/images/2024-07-09-gt505-23-optimization-basics/shelf-optimization-formulation.png
 math: true
 ---
-
-2024년 7월 9일
 
 21·22차는 정성적인 개념설계(무엇을 만들까, 어느 개념으로 갈까)였습니다. 개념이 정해지면 이제 치수와 형상을 "가장 좋게" 정하는 정량적 단계, 즉 설계 최적화로 넘어갑니다. Part I의 FEM은 여기서 목적함수와 제약을 계산하는 해석 도구로 들어옵니다.
 

@@ -2,13 +2,10 @@
 layout: post
 title: "[Notion] 페이지·블록·데이터베이스로 시작하는 노션 기초"
 date: 2022-07-11 14:00:00 +0900
-description: "Notion의 페이지와 블록, 데이터베이스가 어떻게 연결되는지 살펴보고 개인 노트부터 공개 페이지까지 만드는 기본 흐름을 정리했습니다."
 categories: [Development]
 tags: [Notion, 개발 생산성, 블로그]
 image: assets/images/2022-07-11-notion-basics/notion-cover.png
 ---
-
-2022년 7월 11일
 
 Notion은 간단한 메모부터 할 일 목록, 프로젝트 관리까지 한곳에서 다룰 수 있습니다. 처음 열면 빈 화면만 보여서 막막했는데, 페이지 안에 블록을 쌓는 방식이라는 걸 알고 나니 어렵지 않았습니다.
 

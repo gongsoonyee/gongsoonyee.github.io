@@ -2,13 +2,10 @@
 layout: post
 title: "[논문리뷰] Adversarial Evasion Attack Efficiency against Large Language Models"
 date: 2024-08-05 12:00:00 +0900
-description: "영화 리뷰 감정 분류에 미세 조정된 BERT, RoBERTa, DistilBERT, ALBERT, XLNet을 BERTAttack, ChecklistAttack, TypoAttack으로 공격해 효과(오분류율), 변경 단어 수, 필요한 질의 수를 비교한 논문을 정리했습니다. 단어 수준 공격은 효과적이지만 티가 나고, 문자 수준 공격은 눈에 덜 띄지만 질의가 많이 필요하다는 결과입니다."
 categories: [ AI, Research ]
 tags: [ 논문, 자연어 처리, 보안 ]
 image: assets/images/2024-08-05-paper-review-adversarial-evasion-llm/word-level-perturbation.png
 ---
-
-2024년 8월 5일
 
 텍스트 분류에 쓰는 언어 모델은 단어 하나, 글자 하나만 살짝 바꿔도 전혀 다른 답을 낼 수 있습니다. 이런 입력을 **적대적 예제(adversarial example)**라 하고, 배포된 모델이 이런 입력에 속아 잘못 분류하게 만드는 것을 **회피 공격(evasion attack)**이라고 합니다. 이 논문은 "평범한 사용자도 적은 수정, 적은 질의만으로 이런 공격을 할 수 있을까?"라는 질문을 던지고, 세 가지 공격을 다섯 개 모델에 적용해 **효과뿐 아니라 효율과 현실성**까지 비교합니다.
 

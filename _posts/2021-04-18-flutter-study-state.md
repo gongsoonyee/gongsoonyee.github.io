@@ -2,13 +2,10 @@
 layout: post
 title: "[Flutter] 여러 상태를 가진 화면 만들기"
 date: 2021-04-18 12:00:00 +0900
-description: "여러 버튼과 화면 상태를 관리하고 완료 결과를 다음 화면에 전달했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
 image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
-
-2021년 4월 5일
 
 {% raw %}
 # 10. 여러 상태를 가진 화면 만들기

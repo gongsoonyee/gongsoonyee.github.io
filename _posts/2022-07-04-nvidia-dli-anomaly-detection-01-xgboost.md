@@ -2,14 +2,11 @@
 layout: post
 title: "[NVIDIA] DLI Anomaly Detection 1 이상 탐지 소개와 XGBoost"
 date: 2022-07-04 12:10:00 +0900
-description: "NVIDIA DLI Applications of AI for Anomaly Detection 과정 정리 1. 이상 탐지의 정의와 활용 분야, KDD99 네트워크 데이터, 지도·비지도 방법의 차이, 결정 트리에서 XGBoost까지의 흐름과 유사도·Gain 계산 예시, ROC·AUC와 RAPIDS를 이용한 실습 구성을 정리했습니다."
 categories: [Study]
 tags: [자격증, 머신러닝, 데이터 분석]
 image: assets/images/2022-07-04-nvidia-dli-anomaly-detection-01-xgboost/nvidia-logo.png
 math: true
 ---
-
-2022년 7월 4일
 
 | 글  | 내용                                                            |
 | --- | --------------------------------------------------------------- | ---------------- |

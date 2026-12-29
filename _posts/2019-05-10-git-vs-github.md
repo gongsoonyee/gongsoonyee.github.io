@@ -2,13 +2,10 @@
 layout: post
 title: "[GitHub] Git과 GitHub는 무엇이 다를까"
 date: 2019-05-10 19:41:00 +0900
-description: "Git과 GitHub가 함께 동작하는 흐름을 add·commit·push·pull·clone 명령어로 따라가 보고, 종류·설치·소유·용도·기능 측면에서 두 도구의 차이를 정리했습니다."
 categories: [ Development, Study ]
 tags: [ GitHub, 개발 기초 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
-
-2019년 5월 10일
 
 Git과 GitHub는 이름이 비슷해서 같은 것처럼 부르기 쉽지만, 하나는 도구이고 하나는 서비스다. **Git**은 내 컴퓨터에서 파일의 변경 이력을 관리하는 버전 관리 도구이고, **GitHub**는 Git 저장소를 인터넷에 올려 두고 다른 사람과 함께 쓰는 호스팅 서비스다.
 

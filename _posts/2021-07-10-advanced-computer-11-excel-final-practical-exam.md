@@ -2,13 +2,10 @@
 layout: post
 title: "[고급 컴퓨터활용] 기말 실기시험 Excel 함수 문제"
 date: 2021-07-10 12:30:00 +0900
-description: "고급 컴퓨터활용 기말 실기시험. 도서 대출 현황표에서 IF, AVERAGEIF, COUNTIF, INDEX·MATCH·MAX, VLOOKUP으로 다섯 문제를 푼 수식과 결과를 정리했습니다."
 categories: [Study]
 tags: [대학교, Excel]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
-
-2021년 7월 10일
 
 **고급 컴퓨터활용** 기말 실기시험은 Excel 시트 한 장에 다섯 문제가 나오는 형식이었습니다. 모두 수업에서 다룬 함수로 풀 수 있는 문제였고, 각 문제에 쓴 수식과 결과를 정리했습니다.
 

@@ -2,13 +2,10 @@
 layout: post
 title: "[취미] Patrick's Parabox"
 date: 2025-11-14 12:00:00 +0900
-description: "Patrick's Parabox 플레이 기록입니다."
 categories: [Hobby]
 tags: [game, SOLO]
 image: assets/images/2025-11-14-patricks-parabox.jpg
 ---
-
-2025년 11월 14일
 
 **Patrick's Parabox**는 상자 속에 상자가, 또 그 속에 상자가 들어 있어 플레이하다 보면 정신이 아득해지는 재귀형 퍼즐 게임입니다.
 

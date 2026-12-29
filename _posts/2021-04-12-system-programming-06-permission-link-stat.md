@@ -3,13 +3,10 @@ cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
 title: "[시스템프로그래밍] 6차 Permission, Link, stat"
 date: 2021-04-12 13:00:00 +0900
-description: "시스템프로그래밍 6차. 9비트 파일 권한과 8진수 표기, umask가 실제 권한을 거르는 방식, chmod/chown, 하드 링크와 심볼릭 링크, stat 계열 함수를 정리하고, umask·rename·chmod·mkdir을 다룬 실습 4를 담았습니다."
 categories: [Study]
 tags: [대학교, 리눅스, C]
 math: true
 ---
-
-2021년 4월 12일
 
 6차는 지난 차시 끝에 예고한 **파일 권한**과, 하나의 파일을 여러 이름으로 부르는 **링크**, 파일 정보를 얻는 **stat**을 다룹니다.
 

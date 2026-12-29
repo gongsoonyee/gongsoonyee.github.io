@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 24차 SVM 3"
 date: 2022-02-06 16:00:00 +0900
-description: "인공지능 24차. SVM 정식화를 original·Lagrangian primal·dual 세 단계로 정리하고, soft margin과 kernel trick, polynomial kernel 전개로 본 암묵적 특징 매핑, scikit-learn SVC로 Iris를 분류하는 실습을 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝, Python]
 math: true
 ---
-
-2022년 2월 6일
 
 24차는 SVM의 마지막 시간입니다. 지금까지의 정식화를 세 단계로 정리하고, kernel이 실제로 어떤 특징 매핑에 해당하는지 예제로 확인한 뒤 scikit-learn으로 실습합니다.
 

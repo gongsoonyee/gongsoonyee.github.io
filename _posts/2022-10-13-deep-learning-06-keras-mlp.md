@@ -3,14 +3,11 @@ cover: "[딥러닝의기초및응용] 딥러닝"
 layout: post
 title: "[딥러닝의기초및응용] 6차 다층 인공 신경망 (2)"
 date: 2022-10-13 12:00:00 +0900
-description: "딥러닝의기초및응용 6차. 케라스 시퀀셜 API로 Fashion MNIST 이미지 분류기를 만들며 데이터 적재와 전처리, 모델 구성과 파라미터 수, compile·fit·evaluate·predict, 학습 곡선 해석까지 MLP 구현의 기본 흐름을 정리했습니다."
 categories: [Study]
 tags: [대학교, 딥러닝, Python]
 math: true
 image: assets/images/2022-10-13-deep-learning-06-keras-mlp/fashion-mnist-sample-coat.png
 ---
-
-2022년 10월 13일
 
 6차는 5차에서 배운 MLP를 **케라스**로 직접 구현합니다. 데이터는 Fashion MNIST(옷 이미지 10종, 28×28 흑백 70,000장)입니다. 모델 생성 → 컴파일 → 학습 → 평가 → 예측의 기본 흐름을 익히는 게 목표입니다.
 

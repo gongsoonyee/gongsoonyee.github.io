@@ -3,14 +3,11 @@ cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 19차 Modal Analysis"
 date: 2024-06-18 10:00:00 +0900
-description: "GT505 19차. 1자유도 자유진동과 감쇠 복습, 다자유도 자유진동의 일반화 고유값 문제, consistent와 lumped 질량행렬로 구한 고유진동수 비교, Rayleigh quotient·직교성·대칭 조건의 주의점, 과제로 수행한 모터 커버의 ANSYS 모달 해석을 정리했습니다."
 categories: [Study]
 tags: [대학원, 유한요소해석, ANSYS]
 image: assets/images/2024-06-18-gt505-19-modal-analysis/mode1-240hz.png
 math: true
 ---
-
-2024년 6월 18일
 
 지금까지는 정적 해석 $$[K]\{D\}=\{R\}$$만 다뤘습니다. 동역학으로 넘어오면서 질량행렬 $$[M]$$이 들어오고(18차 과제에서 Q4의 consistent 질량행렬을 유도했습니다), 19차는 외력이 없을 때 구조가 "스스로" 진동하는 진동수와 형상, 즉 **고유진동수와 모드형상**을 구하는 법을 다룹니다.
 

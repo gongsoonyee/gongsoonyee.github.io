@@ -2,13 +2,10 @@
 layout: post
 title: "[React] React란 무엇인가와 개발환경 구성"
 date: 2022-10-01 12:00:00 +0900
-description: "대학원 진학 전 프론트엔드 개발을 맡게 되어 React 공부를 시작했습니다. React가 무엇인지 정리하고 Node.js·nvm·패키지 관리자·Vite·VS Code·GitHub로 개발환경을 구성했습니다."
 categories: [Development, Study]
 tags: [React, JavaScript, 프론트엔드, 개발 기초]
 image: assets/images/react-study/react-logo.jpg
 ---
-
-2022년 10월 1일
 
 {% raw %}
 진학 예정인 대학원 교수님 회사에서 프론트엔드 개발 자리가 비어, 임시로 작업을 맡게 되었습니다. 내년 3월 연구실에 출근하기 전까지 근무하게 되어, 급하게 React 공부를 시작하게 되었습니다.

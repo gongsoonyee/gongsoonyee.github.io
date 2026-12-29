@@ -3,13 +3,10 @@ image: assets/images/2023-08-21-paper-review-lora/lora-reparametrization.png
 layout: post
 title: "[논문리뷰] LoRA: Low-Rank Adaptation of Large Language Models"
 date: 2023-08-21 12:00:00 +0900
-description: "사전학습 가중치는 고정하고 가중치 변화량을 저랭크 행렬 곱으로만 학습하는 PEFT 기법 LoRA를 정리했습니다. 기존 Adapter·Prefix-Tuning의 한계, 저랭크 업데이트 구조, Transformer 적용 방식, 실험과 부분공간 분석까지 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, LLM, 자연어 처리 ]
 math: true
 ---
-
-2023년 8월 21일
 
 **LoRA(Low-Rank Adaptation)**는 사전학습 가중치 $$W_0$$는 그대로 두고, 가중치 변화량을 저랭크 행렬 곱 $$\Delta W = BA$$로만 학습하는 PEFT 기법입니다. 추론 지연을 늘리지 않으면서 학습 파라미터와 메모리를 크게 줄일 수 있다는 점이 핵심입니다. 발표했던 내용을 블로그용으로 정리했습니다.
 

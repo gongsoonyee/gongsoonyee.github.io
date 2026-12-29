@@ -2,13 +2,10 @@
 layout: post
 title: "[고급 컴퓨터활용] 2강 Excel 차트"
 date: 2021-06-30 12:00:00 +0900
-description: "고급 컴퓨터활용 2강. Excel 차트를 만드는 방법과 단축키, 차트 구성 요소, 차트 종류별 특징을 정리하고 보조축·추세선·데이터 레이블 같은 차트 편집 실습을 풀었습니다."
 categories: [Study]
 tags: [대학교, Excel]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
-
-2021년 6월 30일
 
 **고급 컴퓨터활용** 2강에서는 워크시트 데이터를 차트로 만들고, 만든 차트를 원하는 모양으로 편집하는 방법을 배웠습니다.
 

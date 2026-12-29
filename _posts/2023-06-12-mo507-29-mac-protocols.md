@@ -2,14 +2,11 @@
 layout: post
 title: "[MO507] 29. MAC 프로토콜"
 
-description: "여러 사용자가 하나의 통신 매체를 공유할 때 접근을 조정하는 MAC 프로토콜을 공부했다. 충돌과 대기, 자원 배분 문제를 줄이면서 매체를 효율적으로 쓰는 설계가 핵심이라고 정리했다."
 date: 2023-06-12 12:00:00 +0900
 categories: [ Study ]
 tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_29_page_474.png
 ---
-
-2023년 6월 12일
 
 이번 수업에서는 여러 노드가 하나의 매체를 나눠 쓸 때 누가 언제 보낼지를 정하는 MAC(Medium Access Control) 프로토콜을 배웠습니다. 앞부분은 센서 네트워크용 저전력 MAC(S-MAC, B-MAC, STEM, UBMAC, IEEE 802.15.4)을 다뤘고, 뒷부분은 철도 무선랜과 교통 시스템 관점에서 채널화·스케줄링·랜덤 액세스와 LAN의 MAC 계층 구조를 정리했습니다.
 

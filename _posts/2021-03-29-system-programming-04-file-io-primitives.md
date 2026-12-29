@@ -3,12 +3,9 @@ cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
 title: "[시스템프로그래밍] 4차 File I/O Primitives"
 date: 2021-03-29 13:00:00 +0900
-description: "시스템프로그래밍 4차. 파일 접근 system call인 open, creat, close, read, write의 원형과 반환값, 파일 디스크립터의 의미를 정리하고, 버퍼 없는 cat과 ls, cp를 직접 구현한 실습 3과 lseek으로 고정 길이 레코드를 다루는 과제 #1 Hotel Frontdesk 구현을 담았습니다."
 categories: [Study]
 tags: [대학교, 리눅스, C]
 ---
-
-2021년 3월 29일
 
 4차는 파일을 다루는 가장 기본적인 system call, 즉 **파일 I/O primitive**입니다.
 

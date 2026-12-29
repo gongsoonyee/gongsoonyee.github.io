@@ -2,13 +2,10 @@
 layout: post
 title: "[AI·도구] WelsonJS MCP는 웹에 어떻게 접근할까?"
 date: 2026-12-26 00:00:00 +0900
-description: "Windows 자동화 프레임워크 WelsonJS의 MCP 서버 구조와 http_request의 프록시·외부 API 연동 방식, 일반 Web Fetch와의 차이, 한계점을 정리했습니다."
 categories: [ AI/ML, Development ]
 tags: [ MCP, AI 에이전트, 자동화 ]
 image: assets/images/2026-12-26-welsonjs-mcp/welsonjs.png
 ---
-
-2026년 12월 26일
 
 최근 MCP 관련 프로젝트를 살펴보다가 [WelsonJS](https://github.com/gnh1201/welsonjs)라는 프레임워크를 알게 되었습니다. 일반적인 웹 검색 도구로는 접근하기 어려운 웹사이트에도 접근할 수 있다는 후기가 있던데, 어떤 기술적 차이가 있는지 궁금해 관련 내용을 살펴보았습니다.
 

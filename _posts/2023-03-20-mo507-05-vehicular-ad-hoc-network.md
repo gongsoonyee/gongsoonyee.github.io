@@ -2,14 +2,11 @@
 layout: post
 title: "[MO507] 05. 차량 애드혹 네트워크"
 
-description: "차량들이 고정된 기지국에만 의존하지 않고 서로 연결되는 차량 애드혹 네트워크를 공부했다. 이동성이 큰 환경에서 네트워크 연결과 메시지 전달을 유지하는 문제가 핵심이라고 정리했다."
 date: 2023-03-20 12:10:00 +0900
 categories: [ Study ]
 tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_05_page_174.png
 ---
-
-2023년 3월 20일
 
 이번 수업에서는 차량 애드혹 네트워크(VANET, Vehicular Ad-hoc NETwork)가 왜 필요한지, 일반적인 이동 애드혹 네트워크(MANET)와 무엇이 다른지를 배웠습니다. 뒷부분에서는 국내 UTIS와 실내·통합 내비게이션 같은 서비스 사례를 살펴보았습니다.
 

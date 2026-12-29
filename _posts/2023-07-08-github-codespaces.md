@@ -2,13 +2,10 @@
 layout: post
 title: "[Github] Codespaces : 브라우저에서 개발하기"
 date: 2023-07-08 12:00:00 +0900
-description: "GitHub Codespaces의 개념과 주요 특징, 무료 할당량 및 코어별 요금 구조, 대학원 재학 인증으로 GitHub Pro 혜택을 받아 사용하는 방법과 관리 팁을 정리했습니다."
 categories: [ Study ]
 tags: [ GitHub, Codespaces, 개발환경, 대학원 ]
 image: assets/images/2023-07-08-github-codespaces/codespaces.png
 ---
-
-2023년 7월 8일
 
 별도의 로컬 개발 환경을 구축하지 않고도 인터넷만 연결되어 있으면 웹 브라우저에서 바로 코딩할 수 있는 **GitHub Codespaces**를 정리해 본다. 시간과 장소에 구애받지 않고 작업하던 환경을 그대로 이어갈 수 있다는 점이 가장 큰 매력이다.
 

@@ -3,12 +3,9 @@ cover: "[음악프로그래밍] ChucK"
 layout: post
 title: "[음악프로그래밍] 1차 ChucK 기초와 시간"
 date: 2020-09-24 12:00:00 +0900
-description: "음악프로그래밍 1차. 수업 소개와 함께 ChucK의 기본 문법을 정리했습니다. 오실레이터를 dac에 연결하는 사운드 체인, => now로 시간을 흘려보내는 방식, int·float·dur 변수, 조건문과 반복문, 난수, 여러 오실레이터를 함께 쓰는 방법과 세 성부로 짠 첫 과제까지 다룹니다."
 categories: [Study]
 tags: [대학교, ChucK]
 ---
-
-2020년 9월 24일
 
 이번 학기에 **음악프로그래밍(CSE2020)** 수업을 듣습니다. 코드로 소리를 만들고 곡을 연주하는 수업이고, 언어는 **ChucK**, 교재는 『Programming for Musicians and Digital Artists』입니다. 교재 1장부터 차례로 나가면서 매주 배운 내용을 정리해 두려고 합니다.
 

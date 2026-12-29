@@ -2,13 +2,10 @@
 layout: post
 title: "[자격증] 팔란티어 파운드리 기초 과정 수료 후기"
 date: 2026-11-26 12:00:00 +0900
-description: "Palantir Learn 파운드리 기초 과정을 수료하며 영상 8개와 별도 리소스의 핵심 내용을 정리하고, 15문항 퀴즈 결과를 기록했습니다."
 categories: [ Study ]
 tags: [ 데이터 분석, 자격증, 후기 ]
 image: assets/images/2026-11-26-palantir-foundry-basics/completion.png
 ---
-
-2026년 11월 26일
 
 Palantir Learn의 **파운드리 기초 과정**을 들었습니다. 데이터 플랫폼의 기본 개념부터 온톨로지와 애플리케이션, 기존 시스템과의 통합까지 짧은 영상으로 살펴보는 입문 과정입니다.
 

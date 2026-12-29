@@ -3,13 +3,10 @@ cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 3차 Review of Solid Mechanics II"
 date: 2024-03-12 10:00:00 +0900
-description: "GT505 3차. FEM에 필요한 선형대수(행렬식, 역행렬, 양정치, 고유값)를 복습하고, 응력텐서와 Cauchy 관계, 주응력, 미소변형률, 열역학 제1법칙으로 유도한 변형에너지 밀도, 3차원 등방성 Hooke 법칙, von Mises 응력을 정리했습니다."
 categories: [Study]
 tags: [대학원, 유한요소해석]
 math: true
 ---
-
-2024년 3월 12일
 
 3차는 두 부분으로 나뉩니다. 앞부분은 FEM의 $$\mathbf{KD} = \mathbf R$$을 다루는 데 필요한 **선형대수**, 뒷부분은 2차의 1축 응력·변형률을 **3차원**으로 넓히는 내용입니다.
 

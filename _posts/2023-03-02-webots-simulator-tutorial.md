@@ -2,13 +2,10 @@
 layout: post
 title: "[개발기] Webots 시뮬레이터 튜토리얼: 설치부터 e-puck 장애물 회피까지"
 date: 2023-03-02 12:00:00 +0900
-description: "오픈소스 로봇 시뮬레이터 Webots를 설치하고, 월드와 노드 개념을 익힌 뒤 e-puck 로봇에 Python 컨트롤러를 붙여 전진과 거리 센서 기반 장애물 회피까지 만들어 봅니다. 프로젝트 폴더 구조와 ROS 2 연동 방법도 간단히 정리했습니다."
 categories: [ Development ]
 tags: [ 로보틱스, ROS, Python ]
 image: assets/images/2023-03-02-webots-simulator-tutorial/e-puck-arena.png
 ---
-
-2023년 3월 2일
 
 **Webots**는 Cyberbotics가 만든 오픈소스 로봇 시뮬레이터입니다. 2018년 말부터 Apache 2.0 라이선스로 공개되어 무료로 쓸 수 있고, Windows, Linux, macOS에서 모두 돌아갑니다. e-puck, TurtleBot3, UR 로봇팔, 드론 같은 로봇 모델이 기본으로 들어 있어서, 로봇을 직접 만들지 않아도 바로 컨트롤러를 짜 볼 수 있습니다.
 

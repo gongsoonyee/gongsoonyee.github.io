@@ -3,13 +3,10 @@ cover: "[자료구조론] 자료구조"
 layout: post
 title: "[자료구조론] 10차 Heaps"
 date: 2020-04-23 12:00:00 +0900
-description: "자료구조론 10차. 힙 순서 속성과 완전 이진 트리 속성, 힙의 높이가 O(log n)인 이유, upheap·downheap으로 구현한 우선순위 큐, 배열 기반 힙과 제자리 힙 정렬, 두 힙의 병합과 상향식 힙 구성을 정리했습니다."
 categories: [Study]
 tags: [대학교, 알고리즘, Java]
 math: true
 ---
-
-2020년 4월 23일
 
 9차에서 리스트로 만든 우선순위 큐는 insert와 removeMin 중 하나가 $$O(n)$$이었습니다. 10차의 **힙**은 둘 다 $$O(\log n)$$에 해냅니다. 그 덕분에 정렬도 $$O(n^2)$$에서 $$O(n\log n)$$으로 빨라집니다.
 

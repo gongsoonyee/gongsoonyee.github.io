@@ -2,14 +2,11 @@
 layout: post
 title: "[논문리뷰] ICML 2023 Tutorial: Reinforcement Learning from Human Feedback"
 date: 2023-07-24 12:00:00 +0900
-description: "ICML 2023 RLHF 튜토리얼을 바탕으로 지도 미세조정, 인간 선호 수집, 보상모델 학습, PPO와 KL 페널티로 이어지는 RLHF 파이프라인을 정리했습니다. 데이터 라벨링 설계와 품질관리, 평가 방법, 한계와 대안도 함께 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, LLM, 강화학습, RLHF, 자연어 처리 ]
 image: assets/images/2023-07-24-icml-2023-rlhf-tutorial-materials/preference-model-training.png
 math: true
 ---
-
-2023년 7월 24일
 
 이 글은 ICML 2023에서 Nathan Lambert(Hugging Face)와 Dmitry Ustalov(Toloka AI)이 진행한 **Reinforcement Learning from Human Feedback** 튜토리얼을 정리한 글입니다. 전반부는 RLHF의 기술적 구조를, 후반부는 실제 성능을 좌우하는 인간 피드백 데이터의 설계와 품질관리를 다룹니다.
 

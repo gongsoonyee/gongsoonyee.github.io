@@ -3,14 +3,11 @@ cover: "[팁·노트] Python 가상환경 도구: Venv와 Conda"
 layout: post
 title: "[팁·노트] Python 가상환경 도구: Venv와 Conda"
 date: 2020-12-31 16:00:00 +0900
-description: "파이썬 가상환경 도구인 Venv와 Conda의 특징과 장단점을 비교했습니다."
 categories: [Study]
 tags: [개발 기초, Python]
 image:
 math: true
 ---
-
-2020년 12월 31일
 
 파이썬 프로젝트를 진행하다 보면 여러 라이브러리(패키지)와 그 의존성을 관리해야 할 일이 생깁니다. 이때 많이 쓰는 도구가 **Venv**와 **Conda**입니다. 두 도구 모두 개발 환경을 격리하고 패키지를 관리하지만, 특성과 목적에는 차이가 있습니다.
 

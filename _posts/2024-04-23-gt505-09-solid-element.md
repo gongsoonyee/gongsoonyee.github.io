@@ -3,14 +3,11 @@ cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 9차 3차원 고체 요소"
 date: 2024-04-23 10:00:00 +0900
-description: "GT505 9차. Q4를 한 차원 올린 8절점 육면체 요소의 삼선형 형상함수, 6×24 변형률-변위 행렬, 등방성 6×6 재료행렬을 정리하고, Mathematica 기호연산으로 24×24 강성행렬을 끝까지 구한 과제를 정리했습니다."
 categories: [Study]
 tags: [대학원, 유한요소해석]
 image: assets/images/2024-04-23-gt505-09-solid-element/stiffness-row1.png
 math: true
 ---
-
-2024년 4월 23일
 
 8차 Q4(2-D, 4절점, 쌍선형)를 한 차원 올린 **8절점 육면체(brick) 요소**입니다. 형상함수는 삼선형이 되고, 미지수가 8개라 손으로 풀기 힘들어져 기호연산 도구를 씁니다.
 

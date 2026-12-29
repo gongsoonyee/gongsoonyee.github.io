@@ -3,12 +3,9 @@ cover: "[음악프로그래밍] ChucK"
 layout: post
 title: "[음악프로그래밍] 7차 STK 악기"
 date: 2020-11-05 12:00:00 +0900
-description: "음악프로그래밍 7차. ChucK에 내장된 Synthesis ToolKit(STK) 물리 모델링 악기를 정리했습니다. 클라리넷·금관·플루트 같은 관악기, StifKarp·Sitar·Mandolin·Bowed 현악기, ModalBar와 BandedWG 타악기, Shakers 입자 모델, Moog와 FM 악기, 포먼트 필터로 만든 목소리와 VoicForm까지 다룹니다."
 categories: [Study]
 tags: [대학교, ChucK]
 ---
-
-2020년 11월 5일
 
 6차에서는 오실레이터와 딜레이로 악기를 직접 조립했다면, 7차는 이미 잘 만들어진 악기를 가져다 쓰는 시간입니다. ChucK에는 **Synthesis ToolKit(STK)**의 물리 모델링 악기가 UGen으로 들어 있습니다.
 

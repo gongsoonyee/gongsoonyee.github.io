@@ -3,12 +3,9 @@ cover: "[데이터베이스] 데이터베이스"
 layout: post
 title: "[데이터베이스] 5차 Java와 데이터베이스 연동"
 date: 2020-09-29 12:00:00 +0900
-description: "데이터베이스 5차. Java에서 JDBC로 Oracle에 연결하고, 사무용 기기 스키마에 질의·갱신하고, Swing으로 로그인 창과 PC Store 조회·구매 화면을 만든 실습 여섯 개를 정리했습니다."
 categories: [Study]
 tags: [대학교, 데이터베이스, Java]
 ---
-
-2020년 9월 29일
 
 5차는 강의 대신 **Java 프로그램에서 데이터베이스를 쓰는 실습**으로 이루어졌습니다. JDBC로 연결하고 질의하는 단계에서 시작해, Swing 화면을 붙여 작은 PC 판매 프로그램을 만드는 데까지 갔습니다. 데이터는 3·4차 퀴즈에서 쓴 사무용 기기 스키마(PRODUCT, PC, LAPTOP, PRINTER)입니다.
 

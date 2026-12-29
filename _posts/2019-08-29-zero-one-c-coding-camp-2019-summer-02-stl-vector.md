@@ -2,13 +2,10 @@
 layout: post
 title: "[0&1 여름방학 C언어 기초문제풀이반] 2일차 C++ STL과 Vector"
 date: 2019-08-29 20:00:00 +0900
-description: "0&1 여름방학 코딩캠프 C언어 기초문제풀이반 2일차. C++ 헤더별 함수, string과 cin·cout, vector와 pair의 선언·삽입·정렬을 정리하고 Vector + Pair 문제를 풀었습니다."
 categories: [Study]
 tags: [대학교, 알고리즘, 백준, C++]
 image: assets/images/2019-10-08-zero-one-c-basics-2019-2/zerone-logo.png
 ---
-
-2019년 8월 29일
 
 | 일차  | 주제                   | 문제 수 |
 | ----- | ---------------------- | ------- |

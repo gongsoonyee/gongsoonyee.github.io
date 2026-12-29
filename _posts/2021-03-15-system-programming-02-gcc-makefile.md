@@ -3,12 +3,9 @@ cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
 title: "[시스템프로그래밍] 2차 gcc, Makefile"
 date: 2021-03-15 13:00:00 +0900
-description: "시스템프로그래밍 2차. gcc의 전처리·컴파일·어셈블·링크 4단계와 Makefile로 바뀐 파일만 다시 빌드하는 원리를 정리하고, vim·make·strace·sar를 써 보고 cat을 구현한 실습 2를 담았습니다."
 categories: [Study]
 tags: [대학교, 리눅스, C]
 ---
-
-2021년 3월 15일
 
 2차도 준비 단원입니다. Linux에서 C 코드를 실행 파일로 만드는 **gcc**와, 여러 파일로 된 프로젝트의 빌드를 자동화하는 **Makefile**을 다룹니다.
 

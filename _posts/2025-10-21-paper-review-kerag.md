@@ -2,14 +2,11 @@
 layout: post
 title: "[논문리뷰] KERAG: Knowledge-Enhanced Retrieval-Augmented Generation for Advanced Question Answering"
 date: 2025-10-21 12:00:00 +0900
-description: "지식 그래프에서 정답 경로 대신 주제 엔티티의 이웃 서브그래프를 넓게 가져오고, 스키마 기반 필터링과 파인튜닝한 CoT 요약기로 답을 만드는 KG-RAG 파이프라인 KERAG를 정리했습니다."
 categories: [ AI, Research ]
 tags: [ 논문, LLM, 자연어 처리 ]
 image: assets/images/2025-10-21-paper-review-kerag/kerag-motivation.png
 math: true
 ---
-
-2025년 10월 21일
 
 **KERAG**는 지식 그래프(KG)를 쓰는 RAG에서, 정답에 꼭 필요한 트리플만 정확히 집어 오던 기존 방식 대신 **주제 엔티티 주변의 서브그래프를 넓게 가져온 뒤** 걸러 내고 요약하는 retrieval-filter-summarization 파이프라인입니다. 멀티홉 이웃 탐색과 스키마 수준 필터링으로 검색 범위를 정하고, Chain-of-Thought(CoT)로 파인튜닝한 요약기가 최종 답을 만듭니다. HKUST, Meta Reality Labs, HKUST(GZ) 연구진(Yushi Sun, Kai Sun, Yifan Ethan Xu, Xiao Yang, Xin Luna Dong, Nan Tang, Lei Chen)이 2025년 9월 arXiv에 공개했고, arXiv 코멘트에는 EMNLP Findings 2025 채택으로 적혀 있습니다.
 

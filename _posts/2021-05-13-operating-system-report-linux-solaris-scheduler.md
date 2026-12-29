@@ -3,13 +3,10 @@ cover: "[운영체제론] 운영체제"
 layout: post
 title: "[운영체제론] 조별보고서 Linux·Solaris 스케줄러"
 date: 2021-05-13 14:00:00 +0900
-description: "운영체제론 조별 보고서. 리눅스 스케줄러의 변천(O(N), O(1), CFS)과 vruntime·RB 트리, 스케줄링 클래스와 sched_class·__schedule() 코드 분석, 그리고 여러 스케줄링 클래스를 동시에 운용하는 솔라리스 스케줄러를 조사·비교했습니다."
 categories: [Study]
 tags: [대학교, 운영체제, 리눅스, C]
 math: true
 ---
-
-2021년 5월 13일
 
 조별로 **리눅스와 솔라리스의 CPU 스케줄러**를 조사·비교한 보고서입니다. 리눅스 부분은 커널 소스(v4.14의 `kernel/sched/sched.h`, `core.c`, `rt.c`) 분석을 포함하며, 제가 개인적으로 조사한 CFS·vruntime·RB 트리·nice 값 초안이 1장의 바탕이 되었습니다. 보고서는 세 번 고쳐 냈는데(오탈자 수정, 중복 문단 삭제와 레이아웃 정리), 아래는 마지막 판 기준입니다.
 

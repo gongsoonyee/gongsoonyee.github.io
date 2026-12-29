@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 16차 Recommender Systems"
 date: 2021-12-19 16:00:00 +0900
-description: "인공지능 16차. 추천 시스템과 Collaborative Filtering, 평점 행렬을 사용자·아이템 latent vector로 분해하는 Matrix Factorization의 목적함수와 gradient descent 업데이트, Hybrid 추천 시스템을 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝]
 math: true
 ---
-
-2021년 12월 19일
 
 16차는 **추천 시스템**입니다. 기말 텀프로젝트 주제이기도 해서, 여기서 배운 Matrix Factorization을 프로젝트에서 그대로 구현했습니다.
 

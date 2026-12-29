@@ -3,13 +3,10 @@ cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
 title: "[마이크로프로세서인터페이스] 과제5 Vending Machine FSM"
 date: 2021-10-30 10:00:00 +0900
-description: "마이크로프로세서인터페이스 과제5. SR 플립플롭, 레벨 입력을 한 클럭 펄스로 바꾸는 Level_to_pulse 회로, 동전을 받아 상품과 거스름돈을 내주는 Mealy FSM 자판기를 Verilog로 구현하고 시뮬레이션했습니다."
 categories: [Study]
 tags: [대학교, Verilog]
 image: assets/images/2021-10-30-microprocessor-interface-05-vending-machine-fsm/srff-waveform.png
 ---
-
-2021년 10월 30일
 
 과제5는 SR-FF, Level_to_pulse, Vending Machine 세 프로젝트의 Verilog 코드, 테스트벤치, 시뮬레이션 결과를 제출하는 과제였습니다. 마지막 자판기는 현재 상태와 입력으로 출력을 정하는 **Mealy FSM**으로 설계했습니다.
 

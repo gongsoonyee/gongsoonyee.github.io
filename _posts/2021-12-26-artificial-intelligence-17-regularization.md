@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 17차 Regularization"
 date: 2021-12-26 16:00:00 +0900
-description: "인공지능 17차. Matrix Factorization 실험에서 관찰한 overfitting을 출발점으로 L2/L1 regularization, 신경망의 Frobenius norm 규제와 weight decay, L2와 가우시안 prior의 관계, PyTorch의 weight_decay 설정을 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝]
 math: true
 ---
-
-2021년 12월 26일
 
 17차는 **Regularization**입니다. 지난 시간의 Matrix Factorization을 실제로 학습해 보면 overfitting이 생기는데, 이를 줄이는 방법으로 비용 함수에 파라미터 크기 항을 더합니다.
 

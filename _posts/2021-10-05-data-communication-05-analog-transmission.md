@@ -3,13 +3,10 @@ cover: "[데이타통신공학] 데이터 통신"
 layout: post
 title: "[데이타통신공학] 5차 Analog Transmission"
 date: 2021-10-05 09:00:00 +0900
-description: "데이타통신공학 5차. 디지털-아날로그 변환(ASK, FSK, PSK, QPSK, QAM)과 성상도, 아날로그-아날로그 변환(AM, FM, PM)의 대역폭 공식과 예제를 정리했습니다."
 categories: [Study]
 tags: [대학교, 네트워크]
 math: true
 ---
-
-2021년 10월 5일
 
 5차는 **아날로그 전송**입니다. 디지털-아날로그 변환은 디지털 데이터에 따라 반송파(carrier)의 특성 하나를 바꾸는 것이며, 무엇을 바꾸느냐에 따라 ASK(진폭), FSK(주파수), PSK(위상), QAM(진폭+위상)으로 나뉩니다. 아날로그 데이터를 대역통과 채널로 보내기 위한 AM, FM, PM도 함께 다룹니다.
 

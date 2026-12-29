@@ -3,12 +3,9 @@ cover: "[음악프로그래밍] ChucK"
 layout: post
 title: "[음악프로그래밍] 6차 유닛 제너레이터"
 date: 2020-10-29 12:00:00 +0900
-description: "음악프로그래밍 6차. ChucK의 유닛 제너레이터(UGen)로 소리를 만들고 다듬는 방법을 정리했습니다. adc·dac·blackhole, PulseOsc, Envelope와 ADSR, 비브라토와 FM 합성, Karplus-Strong 뜯는 현 모델, 필터와 리버브·코러스·피치 시프트를 다루고, 학교종을 Envelope와 ADSR로 연주한 실습과 Mandolin 음마다 딜레이·에코·피치 시프트를 무작위로 거는 과제를 담았습니다."
 categories: [Study]
 tags: [대학교, ChucK]
 ---
-
-2020년 10월 29일
 
 5차까지는 `SinOsc`, `SqrOsc` 같은 기본 오실레이터와 `SndBuf`만으로 소리를 냈고, 주로 배열과 함수로 악보와 연주 구조를 짜는 데 집중했습니다. 6차부터는 소리 자체를 다듬는 쪽으로 넘어가서, ChucK의 **유닛 제너레이터(Unit Generator, UGen)**를 본격적으로 배웠습니다. UGen은 소리를 만들거나 가공하는 부품으로, `=>`로 이어 붙이면 하나의 악기가 됩니다.
 

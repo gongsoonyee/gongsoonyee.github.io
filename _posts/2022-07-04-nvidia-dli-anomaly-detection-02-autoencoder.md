@@ -2,14 +2,11 @@
 layout: post
 title: "[NVIDIA] DLI Anomaly Detection 2 오토인코더"
 date: 2022-07-04 12:20:00 +0900
-description: "NVIDIA DLI Applications of AI for Anomaly Detection 과정 정리 2. 통계·근접성·편차 기반 이상 탐지, 오토인코더의 구조와 복원 오차를 이용한 판별, 여러 오토인코더 변형, 범주형 특성의 임베딩과 오차 지표, 이상 비율에 따른 실습 결과 차이를 정리했습니다."
 categories: [Study]
 tags: [자격증, 딥러닝, 데이터 분석]
 image: assets/images/2022-07-04-nvidia-dli-anomaly-detection-01-xgboost/nvidia-logo.png
 math: true
 ---
-
-2022년 7월 4일
 
 | 글  | 내용                                                                      |
 | --- | ------------------------------------------------------------------------- | ---------------- |

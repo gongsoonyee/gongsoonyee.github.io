@@ -2,13 +2,10 @@
 layout: post
 title: "[AI 보안] ARTEX란? 국내 금융권 해킹으로 주목받은 자율 AI 침투 테스트 도구"
 date: 2026-10-08 12:00:00 +0900
-description: "국내 금융권 공격에서 흔적이 확인된 ARTEX의 멀티에이전트 구조와 이중 그래프, 증거 수집 방식, 방어 측면의 주의점을 정리했습니다."
 categories: [ AI, Development ]
 tags: [ AI 에이전트, 보안, 오픈소스, 침투 테스트, ARTEX ]
 image: assets/images/2026-10-08-artex-ai-penetration-testing/artex-logo.jpg
 ---
-
-2026년 10월 8일
 
 ## 들어가며
 

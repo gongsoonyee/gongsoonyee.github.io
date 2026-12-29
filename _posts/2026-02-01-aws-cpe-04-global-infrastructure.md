@@ -2,13 +2,10 @@
 layout: post
 title: "[AWS] 글로벌 인프라"
 date: 2026-02-01 12:00:00 +0900
-description: "AWS Cloud Practitioner Essentials 4편. 리전 선택 기준 4가지, 가용 영역과 고가용성, 엣지 로케이션과 Amazon CloudFront, Outposts·Local Zones, CloudFormation을 이용한 인프라 자동화를 정리했습니다."
 categories: [Study]
 tags: [AWS, 클라우드, 자격증]
 image: assets/images/aws-cloud-practitioner-essentials/aws-logo.png
 ---
-
-2026년 2월 1일
 
 | 글  | 내용                                                                  |
 | --- | --------------------------------------------------------------------- | ---------------- |

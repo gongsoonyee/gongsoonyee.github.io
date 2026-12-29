@@ -2,13 +2,10 @@
 layout: post
 title: "[스터디] 가짜연구소 8기: Hugging Face 공식 문서 번역 프로젝트"
 date: 2024-05-16 12:00:00 +0900
-description: "가짜연구소 8기 Hugging Face KREW 공식 문서 번역 프로젝트 1주차 OT 정리. 번역 대상 문서, 커밋 메시지 기반 번역 프로세스, Glossary 사용법, PR 생성과 리뷰 방법을 정리했습니다."
 categories: [ AI ]
 tags: [ Hugging Face, 오픈소스 ]
 image: assets/images/2024-03-28-hf-krew-nlp-course-01-transformer-models/pseudolab-logo.png
 ---
-
-2024년 5월 16일
 
 ![Hugging Face 공식 문서 번역 프로젝트]({{ '/assets/images/2024-04-05-pseudo-lab-hf-krew-translation-kickoff/krew-group-photo.jpg' | relative_url }})
 

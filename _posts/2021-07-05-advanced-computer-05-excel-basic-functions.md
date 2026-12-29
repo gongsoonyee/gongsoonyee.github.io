@@ -2,13 +2,10 @@
 layout: post
 title: "[고급 컴퓨터활용] 5강 Excel 기초함수"
 date: 2021-07-05 12:00:00 +0900
-description: "고급 컴퓨터활용 5강. Excel의 상대·절대·혼합 참조 차이와 F4 키 사용법, SUM·AVERAGE·COUNT·MAX·MIN·IF, 날짜 함수, SUMIF·COUNTIF·AVERAGEIF와 여러 조건을 쓰는 IFS 계열 함수를 정리했습니다."
 categories: [Study]
 tags: [대학교, Excel]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
-
-2021년 7월 5일
 
 **고급 컴퓨터활용** 5강부터 본격적으로 함수를 다룹니다. 함수를 쓰기 전에 먼저 알아야 하는 **셀 참조 방식**과, 가장 자주 쓰는 **기초 함수**를 정리했습니다.
 

@@ -2,13 +2,10 @@
 layout: post
 title: "[AI·도구] graphify로 코드베이스를 지식 그래프로 만들기"
 date: 2026-08-12 12:10:00 +0900
-description: "임베딩과 벡터 DB 없이 tree-sitter AST로 코드의 호출·임포트 관계를 그래프로 만들고, graphify의 질의·MCP 기능과 한계를 정리했습니다."
 categories: [AI, Development]
 tags: [AI 에이전트, 지식 그래프, 오픈소스, LLM]
 image: assets/images/2026-08-12-graphify-code-knowledge-graph/graph-hero.png
 ---
-
-2026년 8월 12일
 
 ![Graphify로 만든 FastAPI 코드 지식 그래프]({{ '/assets/images/2026-08-12-graphify-code-knowledge-graph/graph-hero.png' | relative_url }})
 

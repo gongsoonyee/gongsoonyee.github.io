@@ -2,13 +2,10 @@
 layout: post
 title: "[GitHub] GitHub 프로필 꾸미기 (README, 기술 스택 배지, GitHub Stats)"
 date: 2022-12-01 12:00:00 +0900
-description: "같은 아이디의 레포지토리로 GitHub 프로필 README를 만들고, Shields.io 기술 스택 배지, GitHub Readme Stats, 방문자 수 배지, 블로그·연락처 버튼을 추가하는 방법을 정리했습니다."
 categories: [ Development ]
 tags: [ GitHub, GitHub 프로필, README ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
-
-2022년 12월 1일
 
 GitHub 프로필 README를 꾸며 보기로 했습니다.
 같은 아이디의 레포지토리를 만들면 GitHub 프로필 메인 페이지에 뜬다고 해서 한번 해 봤습니다.

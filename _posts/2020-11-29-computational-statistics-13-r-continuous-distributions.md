@@ -3,14 +3,11 @@ cover: "[전산통계학] SAS R"
 layout: post
 title: "[전산통계학] 13차 R 확률분포 2"
 date: 2020-11-29 12:00:00 +0900
-description: "전산통계학 13차. 지수분포·카이제곱분포·정규분포·t-분포의 뜻과 R 함수 예제, seq와 polygon으로 분포를 시각화하는 방법, 육군 신체 측정 자료의 신장이 정규분포에 가까운지 그래프로 확인한 실습을 정리했습니다."
 categories: [Study]
 tags: [대학교, 데이터 분석, R]
 image: assets/images/2020-11-29-computational-statistics-13-r-continuous-distributions/army-height-histograms.png
 math: true
 ---
-
-2020년 11월 29일
 
 13차는 **연속 확률분포**입니다. 12차와 같은 `d/p/q/r` 함수 체계로 지수·카이제곱·정규·t-분포를 계산합니다.
 

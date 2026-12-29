@@ -2,13 +2,10 @@
 layout: post
 title: "[HTML] 노션에 정리한 HTML 기초"
 date: 2021-08-09 15:00:00 +0900
-description: "HTML을 처음 공부하며 Notion에 정리한 기본 문법과 자주 쓰는 태그를 다시 정리했습니다."
 categories: [Study]
 tags: [HTML, 프론트엔드, 개발 기초]
 image: assets/images/2021-08-09-html-basics/html-cover-white.png
 ---
-
-2021년 8월 9일
 
 ## HTML이란
 

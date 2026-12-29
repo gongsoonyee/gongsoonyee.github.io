@@ -3,14 +3,11 @@ cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 12차 Isoparametric Elements (2)"
 date: 2024-05-14 10:00:00 +0900
-description: "GT505 12차. 등매개변수 쌍선형 사각형(Q4)의 Jacobian 행렬과 역행렬, 3단계 곱으로 만드는 [B] 행렬과 강성행렬, full·reduced integration과 spurious(hourglass) mode, 과제로 푼 Q8 [B] 유도, 실습 DesignModeler 파라미터 모델과 Line·Surface Body를 정리했습니다."
 categories: [Study]
 tags: [대학원, 유한요소해석, ANSYS]
 image: assets/images/2024-05-14-gt505-12-isoparametric-elements-2/isoparametric-transformation.png
 math: true
 ---
-
-2024년 5월 14일
 
 11차에서는 1D 3절점 봉으로 $$[N]\to J\to[B]\to[k_E]$$ 흐름을 봤습니다. 이번에는 같은 흐름을 2D 4절점 사각형(Q4)으로 확장합니다. Jacobian이 스칼라가 아니라 $$2\times2$$ **행렬**이 되는 것이 핵심이고, 후반부는 "적분을 몇 점으로 할 것인가"를 다룹니다.
 

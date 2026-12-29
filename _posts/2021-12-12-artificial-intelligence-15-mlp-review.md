@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 15차 Review 2 MLP"
 date: 2021-12-12 16:00:00 +0900
-description: "인공지능 15차. 기말 대비 복습 2로, Logistic Regression의 한계에서 출발한 Shallow NN과 MLP, 비선형 활성화의 필요성, 활성화 함수, 출력 유형별 활성화·손실, PyTorch Module 학습 흐름을 다시 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝, Python]
 math: true
 ---
-
-2021년 12월 12일
 
 복습 두 번째는 **MLP(다층 퍼셉트론)**입니다. [10차](/artificial-intelligence-10-shallow-neural-networks/), [11차](/artificial-intelligence-11-nns-in-pytorch/), [12차](/artificial-intelligence-12-deep-neural-networks/) 내용을 한 흐름으로 묶었습니다.
 

@@ -2,14 +2,11 @@
 layout: post
 title: "[논문리뷰] Soft Actor-Critic: Off-Policy Maximum Entropy Deep RL with a Stochastic Actor (SAC)"
 date: 2024-04-10 12:00:00 +0900
-description: "보상과 함께 정책의 엔트로피도 최대화하는 SAC를 정리했습니다. 최대 엔트로피 목적 함수, soft policy iteration과 수렴 보장, soft Q·V·정책 네트워크의 손실, 재매개변수화와 tanh squashing, 두 Q 함수, MuJoCo 실험 결과와 이후 온도 자동 조절까지 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 강화학습 ]
 image: assets/images/2024-04-10-paper-review-sac/training-curves-benchmarks.png
 math: true
 ---
-
-2024년 4월 10일
 
 DQN은 행동이 몇 개뿐인 Atari 게임에서는 잘 되지만, 로봇 관절처럼 **연속 행동 공간**에서는 $$\max_a Q(s,a)$$를 매번 구할 수 없습니다. 이 글은 연속 제어에서 표준처럼 쓰이게 된 **Soft Actor-Critic(SAC)**을 정리합니다.
 

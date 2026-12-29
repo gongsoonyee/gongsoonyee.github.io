@@ -3,13 +3,10 @@ image: assets/images/2023-09-12-paper-review-adaptive-coordination/social-rearra
 layout: post
 title: "[논문리뷰] Adaptive Coordination in Social Embodied Rearrangement"
 date: 2023-09-12 12:00:00 +0900
-description: "처음 만난 파트너와 집안 정리 작업을 협력하는 Social Rearrangement와 Behavior Diversity Play(BDP)를 정리했습니다. 행동 잠재변수와 궤적 판별기로 다양한 협력 전략을 학습하고, 보지 못한 파트너에게 적응하는 zero-shot coordination 방법입니다."
 categories: [ AI, Research ]
 tags: [ 논문, 강화학습, 로보틱스 ]
 math: true
 ---
-
-2023년 9월 12일
 
 두 로봇이 처음 만났는데도 한 로봇은 냉장고에서 과일을 꺼내고, 다른 로봇은 서랍에서 그릇을 꺼내 자연스럽게 식탁을 차릴 수 있을까요? **Adaptive Coordination in Social Embodied Rearrangement**(ICML 2023)는 이 문제를 **zero-shot coordination(ZSC)**으로 다룹니다.
 

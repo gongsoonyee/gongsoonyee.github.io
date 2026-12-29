@@ -3,14 +3,11 @@ cover: "[컴퓨터 네트워크] 컴퓨터 네트워크"
 layout: post
 title: "[컴퓨터 네트워크] 2차 Application Layer"
 date: 2021-04-14 20:00:00 +0900
-description: "컴퓨터 네트워크 2차. 응용 구조와 전송 서비스 요구 사항, HTTP(연결 방식·메시지·쿠키·웹 캐시·HTTP/2), 이메일(SMTP·IMAP), DNS, P2P와 BitTorrent, 비디오 스트리밍과 CDN을 정리하고, HTTP·DNS 과제1과 C로 웹 서버를 만든 프로젝트1을 풀었습니다."
 categories: [Study]
 tags: [대학교, 네트워크]
 image: assets/images/2021-04-14-computer-network-02-application-layer/devtools-404-headers.png
 math: true
 ---
-
-2021년 4월 14일
 
 2차는 교재 2장, 프로토콜 스택의 맨 위인 **응용 계층**입니다. 웹(HTTP), 이메일(SMTP·IMAP), DNS, P2P, 비디오 스트리밍과 CDN을 차례로 살펴봅니다. 이번 장에 딸린 과제1(HTTP·DNS 문제)과 프로젝트1(웹 서버 구현)도 마지막 두 절에 정리했습니다. 슬라이드 그림 중 글로 옮기기 어려운 부분은 생략했습니다.
 

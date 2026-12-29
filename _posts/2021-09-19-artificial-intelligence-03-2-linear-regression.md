@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 3-2차 Linear Regression"
 date: 2021-09-19 16:00:00 +0900
-description: "인공지능 3-2차. Linear Regression과 Logistic Regression의 모델·손실을 비교하고, 계산 그래프로 Linear Regression의 gradient를 유도해 Gradient Descent 학습 의사코드로 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝]
 math: true
 ---
-
-2021년 9월 19일
 
 3-2차는 지난 시간의 Logistic Regression 유도를 그대로 Linear Regression에 적용해 봅니다. 두 모델은 모델 식과 손실만 다르고 학습 절차는 같습니다.
 

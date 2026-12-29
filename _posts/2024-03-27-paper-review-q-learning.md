@@ -2,13 +2,10 @@
 layout: post
 title: "[논문리뷰] Q-learning"
 date: 2024-03-27 12:00:00 +0900
-description: "환경 모델 없이 최적 행동가치함수를 배우는 Q-learning을 정리했습니다. MDP와 벨만 최적 방정식, Q-learning 갱신식과 off-policy 성질, 수렴 조건과 action-replay process를 이용한 증명 아이디어, 표 방식의 한계와 DQN으로 이어지는 흐름을 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 강화학습 ]
 math: true
 ---
-
-2024년 3월 27일
 
 DQN 논문을 읽기 전에, 그 바탕이 되는 **Q-learning**부터 정리했습니다. Q-learning은 Watkins가 1989년 박사 논문 *Learning from Delayed Rewards*에서 제안했고, 1992년 Watkins와 Dayan이 *Machine Learning* 저널의 짧은 기술 노트 **"Q-learning"**에서 수렴을 엄밀하게 증명했습니다. 이 글은 1992년 논문을 중심으로 합니다.
 

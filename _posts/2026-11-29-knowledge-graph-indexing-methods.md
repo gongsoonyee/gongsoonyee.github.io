@@ -2,13 +2,10 @@
 layout: post
 title: "[AI·도구] 같은 글을 넣으면 어떤 지식 그래프가 만들어질까?"
 date: 2026-11-29 12:00:00 +0900
-description: "Kafka 복제 장애를 다룬 짧은 글 세 편을 예제로, 태그 그래프와 KGGen·AutoSchemaKG·MS GraphRAG·LightRAG·fast-graphrag·HippoRAG 2가 노드와 엣지를 어떻게 다르게 만드는지 정리했습니다."
 categories: [AI, Study]
 tags: [LLM, 자연어 처리]
 image: assets/images/2026-11-29-knowledge-graph-indexing-methods/hipporag2-method.png
 ---
-
-2026년 11월 29일
 
 블로그에 글을 올릴 때마다 태그를 붙인다. `Kafka`와 `MirrorMaker 2`라는 태그를 같은 글에 붙이면 두 주제가 연결된다는 건 알 수 있다. 그런데 그 연결만으로는 MirrorMaker 2가 무엇을 복제하는지, 어떤 장애 때문에 복제가 늦어졌는지까지 알기 어렵다.
 

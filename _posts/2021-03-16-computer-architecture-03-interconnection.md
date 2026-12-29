@@ -3,14 +3,11 @@ cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
 title: "[컴퓨터 구조] 3차 Computer Function and Interconnection"
 date: 2021-03-16 19:00:00 +0900
-description: "컴퓨터 구조 3차. 폰 노이만 구조와 구성 요소, 명령어 사이클과 인터럽트, I/O와 DMA, 버스(데이터·주소·제어)와 점대점 연결(QPI, PCIe)의 계층 구조를 정리하고, 보충 자료로 버스 설계 요소(전용·다중화, 중재)와 동기식·비동기식 버스 타이밍을 정리하고, 과제2(Chapter 3: IAS 프로그램, 인터럽트, 버스) 풀이를 담았습니다."
 categories: [Study]
 tags: [대학교, 컴퓨터 구조]
 image: assets/images/2021-03-16-computer-architecture-03-interconnection/hw2-io-program-steps.jpg
 math: true
 ---
-
-2021년 3월 16일
 
 3차는 교재 Chapter 3 **컴퓨터 기능과 상호 연결의 최상위 관점**입니다. 컴퓨터가 명령어를 어떻게 가져와 실행하는지, 인터럽트가 그 흐름에 어떻게 끼어드는지 보고, 구성 요소들을 잇는 버스와 점대점 연결(QPI, PCIe)을 살펴봅니다. 마지막 절은 같은 차시에 받은 보충 자료인 버스 설계와 타이밍입니다.
 

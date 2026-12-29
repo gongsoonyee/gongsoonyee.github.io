@@ -2,13 +2,10 @@
 layout: post
 title: "[GitHub] Git 명령어별 커밋 그래프 정리"
 date: 2020-03-31 12:00:00 +0900
-description: "Git 명령어가 작업 트리와 커밋 그래프를 어떻게 바꾸는지 명령어별로 정리했습니다."
 categories: [ Development ]
 tags: [ GitHub, 개발 기초, 개발 생산성 ]
 image: assets/images/2019-05-10-git-vs-github/github-logo.png
 ---
-
-2020년 3월 31일
 
 ## 들어가며
 

@@ -3,13 +3,10 @@ cover: "[자료구조론] 자료구조"
 layout: post
 title: "[자료구조론] 2차 Arrays"
 date: 2020-03-12 12:00:00 +0900
-description: "자료구조론 2차. List와 배열의 차이, Java 배열의 선언·생성·초기화, 삽입 정렬, 2차원 배열, (row, col, value) triple로 표현하는 희소 행렬과 Sparse Matrix ADT를 정리하고, 배열 기반 희소 행렬을 구현한 HW1을 풀었습니다."
 categories: [Study]
 tags: [대학교, 알고리즘, Java]
 math: true
 ---
-
-2020년 3월 12일
 
 2차는 가장 기본 자료구조인 **배열**입니다. Java 배열 문법을 정리하고, 배열 활용 예로 삽입 정렬과 **희소 행렬**을 다룹니다. 희소 행렬은 그대로 HW1 과제로 이어졌습니다.
 

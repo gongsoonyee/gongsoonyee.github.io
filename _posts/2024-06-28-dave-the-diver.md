@@ -2,13 +2,10 @@
 layout: post
 title: "[취미] DAVE THE DIVER"
 date: 2024-06-28 12:00:00 +0900
-description: "DAVE THE DIVER 플레이 기록입니다."
 categories: [Hobby]
 tags: [game, SOLO]
 image: assets/images/2024-06-28-dave-the-diver.jpg
 ---
-
-2024년 6월 28일
 
 작년에 넥슨의 서브 브랜드인 민트로켓에서 개발·유통한 작품으로, 2023년 더 게임 어워드 '최고의 인디 게임' 부문 후보에 올랐던 게임입니다.
 

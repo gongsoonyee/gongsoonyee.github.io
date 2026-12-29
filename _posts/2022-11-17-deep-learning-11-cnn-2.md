@@ -3,13 +3,10 @@ cover: "[딥러닝의기초및응용] 딥러닝"
 layout: post
 title: "[딥러닝의기초및응용] 11차 합성곱 신경망 (2)"
 date: 2022-11-17 12:00:00 +0900
-description: "딥러닝의기초및응용 11차. 전형적인 CNN 구조와 패션 MNIST용 케라스 구현, ILSVRC 우승 모델의 발전 과정인 LeNet-5, AlexNet, GoogLeNet(인셉션 모듈, 1×1 합성곱), ResNet(스킵 연결), Xception(깊이별 분리 합성곱), SENet(SE 블록)을 정리했습니다."
 categories: [Study]
 tags: [대학교, 딥러닝, Python]
 math: true
 ---
-
-2022년 11월 17일
 
 11차는 10차의 부품으로 **CNN 전체 구조**를 조립하고, 이미지 분류 대회 ILSVRC에서 우승한 모델들이 어떻게 발전해 왔는지 따라갑니다.
 

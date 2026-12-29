@@ -3,14 +3,11 @@ cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
 title: "[마이크로프로세서인터페이스] 과제4 ALU·mod-5 카운터"
 date: 2021-10-23 10:00:00 +0900
-description: "마이크로프로세서인터페이스 과제4. 32bit ALU에 시프트(<<) 기능을 추가한 기능표와 MUX 블록 다이어그램을 그리고, JK 플립플롭으로 동기식 mod-5 카운터를 설계했습니다."
 categories: [Study]
 tags: [대학교, Verilog]
 image: assets/images/2021-10-23-microprocessor-interface-04-alu-mod5-counter/alu-block-diagram.jpg
 math: true
 ---
-
-2021년 10월 23일
 
 과제4는 손으로 풀어 제출한 설계 문제 두 개입니다. 32bit ALU에 왼쪽 시프트(`<<`) 기능을 추가하는 문제와, JK 플립플롭으로 동기식 mod-5 카운터를 설계하는 문제입니다. 답안은 노트에 손으로 표와 회로를 그려 제출했습니다.
 

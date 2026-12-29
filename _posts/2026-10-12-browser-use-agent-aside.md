@@ -2,13 +2,10 @@
 layout: post
 title: "[AI·도구] Aside 브라우저 유즈 에이전트의 구조와 사용법"
 date: 2026-10-12 12:00:00 +0900
-description: "LLM이 브라우저를 직접 조작하는 브라우저 유즈 에이전트가 페이지를 읽는 방식을 정리하고, AI 브라우저 Aside의 구조, 제작사가 발표한 벤치마크, CLI와 MCP 연결, 권한 설정을 살펴봤습니다."
 categories: [ AI, Development ]
 tags: [ AI 에이전트, 개발 도구, 개발 생산성 ]
 image: assets/images/2026-10-12-browser-use-agent-aside/agent-tabs.png
 ---
-
-2026년 10월 12일
 
 브라우저 유즈 에이전트 Aside 사용 후기를 정리해보았습니다.
 

@@ -3,14 +3,11 @@ cover: "[딥러닝] 딥러닝"
 layout: post
 title: "[딥러닝] 10차 Batch Normalization"
 date: 2022-03-27 12:00:00 +0900
-description: "딥러닝 10차. 은닉층 활성값을 배치 단위로 정규화하는 Batch Normalization과 학습·테스트 시의 차이, 하이퍼파라미터 튜닝(grid search와 random search), TensorBoard 사용법을 정리하고, PyTorch로 층 수가 다른 MLP를 MNIST에 학습해 비교한 과제 3-2를 풀었습니다."
 categories: [Study]
 tags: [대학교, 딥러닝, Python]
 image: assets/images/2022-03-27-dl-2022-10-batch-normalization/mlp-depth-accuracy-loss.png
 math: true
 ---
-
-2022년 3월 27일
 
 10차는 깊은 신경망을 잘 학습시키는 도구인 **Batch Normalization**과, 하이퍼파라미터를 고르는 방법을 다룹니다. 이어서 PyTorch로 MLP의 층 수를 바꿔 가며 MNIST를 학습한 과제 3-2를 적습니다.
 

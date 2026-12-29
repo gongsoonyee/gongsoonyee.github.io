@@ -2,12 +2,9 @@
 layout: post
 title: "[개발 기초] 오픈소스란 무엇일까?"
 date: 2019-08-23 12:00:00 +0900
-description: "오픈소스의 뜻과 개발자가 코드를 공개하는 이유, MIT·Apache와 GPL 라이선스의 차이를 알아봅니다."
 categories: [ Development, Study ]
 tags: [ 개발 기초, 오픈소스 ]
 ---
-
-2019년 8월 23일
 
 GitHub를 기웃거리다 보면 정말 자주 마주치는 단어가 있다. 바로 '오픈소스(Open Source)'다.
 

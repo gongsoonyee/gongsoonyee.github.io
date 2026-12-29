@@ -3,12 +3,9 @@ cover: "[데이터베이스] 데이터베이스"
 layout: post
 title: "[데이터베이스] 3차 SQL 소개"
 date: 2020-09-15 12:00:00 +0900
-description: "데이터베이스 3차. SQL 데이터 정의(create·drop·alter table), select-from-where 기본 구조와 자연조인의 함정, 재명명·문자열·정렬, 집합 연산, 널 값과 3값 논리, 집계 함수와 group by·having, 중첩 하위 질의, 삽입·삭제·갱신을 정리하고 SQL 기초 실습 세 가지를 함께 적었습니다."
 categories: [Study]
 tags: [대학교, 데이터베이스]
 ---
-
-2020년 9월 15일
 
 3차는 **SQL**입니다. 분량이 가장 많은 차시로, 테이블을 만드는 DDL부터 조회(select), 집계, 하위 질의, 데이터 변경까지 SQL의 기본을 한 번에 다룹니다. 예제는 모두 2차의 대학 데이터베이스(instructor, teaches, course, section, student, takes, department)를 씁니다. 실습은 Oracle에서 진행했습니다.
 

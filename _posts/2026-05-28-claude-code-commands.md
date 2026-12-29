@@ -2,13 +2,10 @@
 layout: post
 title: "[Claude Code] 설치와 자주 쓰는 명령어 정리"
 date: 2026-05-28 12:00:00 +0900
-description: "Claude Code 설치 방법과 CLI 명령어, 모델과 권한 모드, 슬래시 명령어와 단축키를 한곳에 정리했습니다."
 categories: [ AI, Development ]
 tags: [ Claude Code, AI 에이전트 ]
 image: assets/images/2026-05-28-claude-code-commands/claude-code-logo.jpg
 ---
-
-2026년 5월 28일
 
 ## 들어가며
 

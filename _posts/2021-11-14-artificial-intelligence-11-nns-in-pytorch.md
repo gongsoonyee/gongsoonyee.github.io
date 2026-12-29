@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 11차 NNs in PyTorch"
 date: 2021-11-14 16:00:00 +0900
-description: "인공지능 11차. PyTorch의 Tensor 생성과 연산(슬라이싱, sum·mean·max, view·squeeze, broadcasting), autograd와 in-place 연산 주의점, nn.Module과 optimizer로 Shallow NN을 학습하는 흐름을 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝, Python]
 math: true
 ---
-
-2021년 11월 14일
 
 11차는 10차에서 numpy로 직접 미분해 짰던 Shallow NN을 **PyTorch**로 다시 구현합니다. 신경망 연산은 결국 행렬 곱, 원소별 연산(덧셈, 곱셈, 활성화), 손실 계산(MSE, CrossEntropy 등)의 조합이고, PyTorch는 이것들을 GPU에서 빠르게 돌리고 미분까지 자동으로 해 줍니다. 슬라이드의 코드 예시는 대부분 이미지라 API 설명 위주로 정리했습니다.
 

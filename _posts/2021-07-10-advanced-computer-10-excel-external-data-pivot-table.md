@@ -2,13 +2,10 @@
 layout: post
 title: "[고급 컴퓨터활용] 10강 Excel 외부데이터,피벗테이블 및 슬라이서"
 date: 2021-07-10 12:00:00 +0900
-description: "고급 컴퓨터활용 10강. Access 같은 외부 데이터를 Microsoft Query로 조건·정렬을 걸어 가져오는 방법, 피벗 테이블과 피벗 차트로 대량 데이터를 요약하는 방법, 슬라이서로 필터링하는 방법을 정리했습니다."
 categories: [Study]
 tags: [대학교, Excel]
 image: assets/images/advanced-computer-excel/excel-series-header.png
 ---
-
-2021년 7월 10일
 
 **고급 컴퓨터활용** Excel 파트의 마지막 10강은 **외부 데이터 가져오기**, **피벗 테이블·피벗 차트**, **슬라이서**입니다. 데이터를 들여오고, 요약하고, 골라 보는 흐름이 한 강의에 담겨 있습니다.
 

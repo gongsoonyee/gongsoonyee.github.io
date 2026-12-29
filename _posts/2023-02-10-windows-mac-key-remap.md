@@ -2,13 +2,10 @@
 layout: post
 title: "[팁·노트] 윈도우 키를 맥북처럼 설정하는 방법"
 date: 2023-02-10 12:00:00 +0900
-description: "윈도우 레지스트리의 Scancode Map 값으로 Caps Lock을 한/영 키로 바꾸고 왼쪽 Ctrl과 Alt를 맞바꿔, 맥북과 같은 손 위치로 쓰는 방법을 정리했습니다."
 categories: [ Development ]
 tags: [ 개발 생산성, 개발 도구 ]
 image: assets/images/2023-02-10-windows-mac-key-remap/apple-modifier-keys.jpg
 ---
-
-2023년 2월 10일
 
 ## 1. 맥북과 윈도우의 키 차이
 

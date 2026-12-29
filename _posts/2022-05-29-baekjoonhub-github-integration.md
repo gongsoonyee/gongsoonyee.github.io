@@ -2,13 +2,10 @@
 layout: post
 title: "[boj] 백준허브(BaekjoonHub)로 GitHub 자동 연동하기"
 date: 2022-05-29 12:00:00 +0900
-description: "백준에서 맞힌 코드를 GitHub 리포지토리에 자동으로 올려 주는 크롬 확장 프로그램 백준허브의 설치와 GitHub 인증, 리포지토리 연결, 플랫폼·언어별 정리 옵션, 제출 후 자동 커밋 동작을 정리했습니다."
 categories: [ Development ]
 tags: [ 백준, 알고리즘, GitHub ]
 image: assets/images/baekjoon/baekjoon-logo.png
 ---
-
-2022년 5월 29일
 
 ![백준 로고]({{ '/assets/images/baekjoon/baekjoon-logo.png' | relative_url }})
 

@@ -2,13 +2,10 @@
 layout: post
 title: "[Markdown] Mermaid를 최대 500배 빠르게 렌더링하는 Pele"
 date: 2026-10-29 12:00:00 +0900
-description: "Mermaid를 대체할 초경량 SVG 렌더러 Pele의 특징과 설치 방법을 정리했습니다."
 categories: [ Development ]
 tags: [ 개발 도구, 개발 기초, 오픈소스 ]
 image: assets/images/2026-10-29-pele-mermaid-renderer/pele-logo.jpg
 ---
-
-2026년 10월 29일 · @gongsoonyee
 
 ## 들어가며
 

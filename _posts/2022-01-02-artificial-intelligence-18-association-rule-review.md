@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 18차 Review 3 Association Rule"
 date: 2022-01-02 16:00:00 +0900
-description: "인공지능 18차. 기말 대비 복습 3으로, 연관 규칙의 support·confidence 정의, frequent itemset과 규칙 생성의 두 단계, naive counting의 한계와 Apriori pruning 예제를 다시 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝]
 math: true
 ---
-
-2022년 1월 2일
 
 복습 세 번째는 **연관 규칙 마이닝**입니다. [5차 Pattern Mining](/artificial-intelligence-05-pattern-mining/)의 핵심만 다시 짚었습니다.
 

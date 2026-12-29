@@ -3,13 +3,10 @@ cover: "[전산통계학] SAS R"
 layout: post
 title: "[전산통계학] 9차 R 프로그래밍 구조"
 date: 2020-11-01 12:00:00 +0900
-description: "전산통계학 9차. R 함수 정의와 가변 길이 파라미터, 조건문과 반복문, 전역변수 수정과 교체함수, 사용자 정의 이항 연산자와 부울 연산, 입출력·문자열 함수, 카드 뒤집기 게임 시뮬레이션 실습을 정리했습니다."
 categories: [Study]
 tags: [대학교, 데이터 분석, R]
 image: assets/images/2020-11-01-computational-statistics-09-r-programming-structures/cardgame-code-and-output.png
 ---
-
-2020년 11월 1일
 
 9차는 R로 **프로그램을 짜는 구조**를 다룹니다. 함수, 조건문과 반복문, 연산자, 입출력과 문자열 처리입니다.
 

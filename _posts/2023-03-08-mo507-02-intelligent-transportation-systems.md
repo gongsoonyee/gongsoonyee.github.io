@@ -2,14 +2,11 @@
 layout: post
 title: "[MO507] 02. 지능형 교통 시스템과 차량 통신"
 
-description: "지능형 교통 시스템과 차량 통신이 교통 운영에 정보를 더하는 방식을 공부했다. 차량·도로·센터 사이의 정보 교환이 안전과 효율을 높이는 데 어떻게 쓰이는지 메모했다."
 date: 2023-03-08 12:10:00 +0900
 categories: [ Study ]
 tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_02_page_026.png
 ---
-
-2023년 3월 8일
 
 이번 수업에서는 지능형 교통 시스템(ITS, Intelligent Transportation System)이 무엇이고 왜 필요한지, 어떤 기능 영역으로 나뉘는지를 배웠습니다. 이어서 텔레매틱스 형태의 ITS 응용 서비스와 교통류 변수, 마지막으로 차량 통신(vehicular communication)과 VANET, IEEE 802.11p까지 살펴보았습니다.
 

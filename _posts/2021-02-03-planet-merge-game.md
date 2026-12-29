@@ -2,13 +2,10 @@
 layout: post
 title: "[개발기] 수박게임 클론 만들기"
 date: 2021-02-03 20:15:00 +0900
-description: "같은 행성끼리 부딪히면 한 단계 큰 행성이 되는 물리 퍼즐 Planet Merge를 순수 JavaScript와 Canvas로 만들고, 고정 시간 간격 물리·충돌 처리·게임 종료 판정을 구현한 과정을 정리했습니다."
 categories: [ Development ]
 tags: [ JavaScript, 프론트엔드 ]
 image: assets/images/2021-02-03-planet-merge-game/gameplay.png
 ---
-
-2021년 2월 3일
 
 요즘 과일을 떨어뜨려 같은 과일끼리 합치는 이른바 '수박게임'이 크게 유행하고 있습니다. 한 판만 하려다 한 시간이 지나 있는 걸 보고, 같은 방식의 게임을 직접 만들어 보기로 했습니다. 원작의 과일 그림과 이름은 쓰지 않고 테마를 **행성**으로 바꿔 **Planet Merge**라는 이름을 붙였습니다.
 

@@ -3,14 +3,11 @@ cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 8차 쌍선형 사각형 요소"
 date: 2024-04-16 10:00:00 +0900
-description: "GT505 8차. 2-D 4절점 쌍선형 사각형(Q4) 요소의 형상함수, 변형률-변위 행렬, 평면응력·평면변형률 재료행렬과 8×8 강성행렬을 유도해 MATLAB 기호연산으로 적분한 과제와, Design Modeler로 새 형상을 처음부터 만들며 스케치 구속을 다룬 실습을 정리했습니다."
 categories: [Study]
 tags: [대학원, 유한요소해석, ANSYS]
 image: assets/images/2024-04-16-gt505-08-bilinear-quadrilateral/q4-displacement-field.png
 math: true
 ---
-
-2024년 4월 16일
 
 트러스·보는 1-D 요소였고, 이번부터 2-D 연속체로 넘어갑니다. 레시피(형상함수 → $$[B]$$ → $$[E]$$ → $$[k^E]$$)는 그대로이고, 장이 x 하나가 아니라 (x, y) 두 변수의 함수가 된다는 점만 다릅니다.
 

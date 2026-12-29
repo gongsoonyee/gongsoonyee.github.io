@@ -3,13 +3,10 @@ cover: "[운영체제론] 운영체제"
 layout: post
 title: "[운영체제론] 7차 프로세스 트리 순회·스도쿠 검증기"
 date: 2021-04-08 14:00:00 +0900
-description: "운영체제론 7차. task_struct의 children/sibling 리스트를 재귀로 순회해 프로세스 트리를 출력하는 커널 모듈 두 개(과제6)와, 27개 pthread로 9×9 스도쿠 해답을 검사하는 다중 스레드 검증기(과제7)를 정리했습니다."
 categories: [Study]
 tags: [대학교, 운영체제, 리눅스, C]
 image: assets/images/2021-04-08-operating-system-07-process-tree-sudoku/list-tasks-dfs-dmesg.png
 ---
-
-2021년 4월 8일
 
 7차는 강의자료 없이 과제 두 개로 이루어져 있습니다. 하나는 커널 안에서 **프로세스 트리**를 순회하는 모듈이고, 다른 하나는 사용자 공간에서 **pthread**로 작업을 병렬화하는 프로그램입니다.
 

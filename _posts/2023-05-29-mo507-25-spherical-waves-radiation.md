@@ -2,14 +2,11 @@
 layout: post
 title: "[MO507] 25. III. 구면파와 방사: 안테나 기초"
 
-description: "안테나에서 방사되는 구면파와 전자기파의 기본 특성을 공부했다. 파동이 공간으로 퍼져 나가고 수신 안테나에 도달하는 과정을 무선 통신의 출발점으로 정리했다."
 date: 2023-05-29 12:00:00 +0900
 categories: [ Study ]
 tags: [대학원, MO507]
 image: assets/images/course-mo507/MO507_chapter_25_page_368.png
 ---
-
-2023년 5월 29일
 
 이번 수업부터 무선통신 전파 파트가 시작되었습니다. 안테나가 자유공간으로 구면파(spherical wave)를 방사하는 원리, 수신 안테나와 상반성(reciprocity), 경로이득과 경로손실, 수신 한계를 정하는 잡음, 그리고 평지와 도로 협곡(street canyon)에서의 광선 모델(ray model)까지 배웠습니다.
 

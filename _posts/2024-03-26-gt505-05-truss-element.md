@@ -3,14 +3,11 @@ cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 5차 트러스 요소"
 date: 2024-03-26 10:00:00 +0900
-description: "GT505 5차. 형상함수, 변형률-변위 행렬, 변형에너지에서 요소 강성행렬의 일반식을 유도해 1-D 트러스 요소에 적용하고, 전체 강성행렬 조립과 7단계 손계산 FEA를 거쳐 3요소 봉 구조를 직접 푼 과제를 정리했습니다."
 categories: [Study]
 tags: [대학원, 유한요소해석]
 image: assets/images/2024-03-26-gt505-05-truss-element/truss-shape-function.png
 math: true
 ---
-
-2024년 3월 26일
 
 4차에서 "요소를 만들어 두면 $$\mathbf{KU} = \mathbf R$$만 풀면 된다"고 했습니다. 이번에는 가장 단순한 요소인 1-D 트러스로 요소 강성행렬 $$[k^E]$$를 실제로 유도하고, 전체 $$[K]$$로 조립해서 손으로 풀어 봅니다.
 

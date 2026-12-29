@@ -2,14 +2,11 @@
 layout: post
 title: "[논문리뷰] SimSiam: Exploring Simple Siamese Representation Learning"
 date: 2023-05-23 12:00:00 +0900
-description: "negative 쌍, 큰 배치, 모멘텀 인코더 없이 stop-gradient만으로 붕괴를 막는 SimSiam을 정리했습니다. 구조와 손실, stop-gradient·predictor·BN ablation, EM 알고리즘 관점의 해석, SimCLR·MoCo·BYOL과의 관계까지 다룹니다."
 categories: [ AI, Research ]
 tags: [ 논문, 딥러닝, 컴퓨터 비전 ]
 image: assets/images/2023-05-23-paper-review-simsiam/simsiam-architecture.png
 math: true
 ---
-
-2023년 5월 23일
 
 **SimSiam(Simple Siamese)**은 지금까지 정리한 자기지도학습 방법에서 장치를 하나씩 빼 본 논문입니다. negative 쌍(SimCLR, MoCo), 큰 배치(SimCLR), 모멘텀 인코더(MoCo, BYOL)를 모두 없애도 표현 학습이 된다는 것을 보였고, 붕괴를 막는 핵심은 **stop-gradient** 하나라고 결론 내립니다. Self-supervised Learning 논문 읽기의 마지막 글입니다.
 

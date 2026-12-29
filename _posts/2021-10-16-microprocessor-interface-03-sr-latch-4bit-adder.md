@@ -3,13 +3,10 @@ cover: "[마이크로프로세서인터페이스] Verilog"
 layout: post
 title: "[마이크로프로세서인터페이스] 과제3 SR latch·4bit adder"
 date: 2021-10-16 10:00:00 +0900
-description: "마이크로프로세서인터페이스 과제3. NAND 게이트로 S-R 래치를 만들고, 4bit 가산기를 데이터플로우(assign)와 구조적(전가산기 4개) 두 방식으로 구현해 시뮬레이션 결과가 같음을 확인했습니다."
 categories: [Study]
 tags: [대학교, Verilog]
 image: assets/images/2021-10-16-microprocessor-interface-03-sr-latch-4bit-adder/sr-latch-waveform.png
 ---
-
-2021년 10월 16일
 
 과제3은 S-R latch, 4 bit adder with carry, full_adder_4bit 세 설계의 Verilog 코드와 시뮬레이션 결과를 제출하는 과제였습니다. 같은 기능을 게이트 수준, 데이터플로우, 구조적 모델링으로 각각 표현해 보는 것이 핵심입니다.
 

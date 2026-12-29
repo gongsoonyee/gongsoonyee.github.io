@@ -2,13 +2,10 @@
 layout: post
 title: "[취미] 스컬킹(Skull King)"
 date: 2019-05-27 12:00:00 +0900
-description: "이길 횟수를 미리 예측하고 정확히 맞추는 트릭테이킹 카드 게임 스컬킹의 카드 서열, 진행 방식, 점수 계산법을 정리했습니다."
 categories: [Hobby]
 tags: [game, 보드게임]
 image: assets/images/2019-05-27-skull-king/skull-king.png
 ---
-
-2019년 5월 27일
 
 최근 재미있게 하고 있는 보드게임 '스컬킹(Skull King)'을 소개해 드리고자 합니다.
 

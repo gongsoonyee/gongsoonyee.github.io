@@ -3,13 +3,10 @@ cover: "[딥러닝] 딥러닝"
 layout: post
 title: "[딥러닝] 프로젝트1 MNIST 숫자 분류"
 date: 2022-04-24 12:00:00 +0900
-description: "딥러닝 텀 프로젝트 1. 다양한 폰트와 실사 숫자로 된 테스트 이미지에서도 잘 맞히는 숫자 분류 모델을 목표로, MNIST에 SVHN을 더해 학습 데이터를 늘리고, CNN 모델과 epoch·학습률 실험, 추론 전처리(가우시안 블러, 대비 조정)를 거친 과정을 정리했습니다."
 categories: [Study]
 tags: [대학교, 딥러닝, Python]
 image: assets/images/2022-04-24-dl-2022-project1-mnist/mnist-vs-test-examples.png
 ---
-
-2022년 4월 24일
 
 첫 번째 텀 프로젝트는 **일반화 성능이 좋은 숫자 분류 모델**을 만드는 것이었습니다. 보고서 제목은 "MNIST: Training a neural network with a great generalization performance"였습니다.
 

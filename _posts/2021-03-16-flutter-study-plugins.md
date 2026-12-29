@@ -2,13 +2,10 @@
 layout: post
 title: "[Flutter] 카메라와 외부 플러그인 연결하기"
 date: 2021-03-16 12:00:00 +0900
-description: "카메라와 영상 플러그인을 연결하며 패키지 설정과 플랫폼 권한을 함께 확인했습니다."
 categories: [ Development, Study ]
 tags: [ Flutter, Dart, 개발 기초 ]
 image: assets/images/2021-02-01-flutter-study/flutter-logo.png
 ---
-
-2021년 3월 8일
 
 {% raw %}
 # 6. 외부 플러그인 연결하기

@@ -3,14 +3,11 @@ cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
 title: "[GT505] 텀프로젝트 기계식 주차장 설계"
 date: 2024-06-13 10:00:00 +0900
-description: "GT505 텀프로젝트 중간 제안. 국내에서 가장 많이 설치된 승강기식 기계식 주차장 중 포크식 리프트를 대상으로 고른 근거, 상용 모델 사양서의 최대 차량 중량을 바퀴 네 곳에 나눠 거는 ANSYS 정적 해석 계획과 일정을 정리했습니다."
 categories: [Study]
 tags: [대학원, 유한요소해석, ANSYS]
 image: assets/images/2024-06-13-gt505-term-project-parking-system/ansys-total-deformation.png
 math: true
 ---
-
-2024년 6월 13일
 
 텀프로젝트 주제는 **"Design & Static Analysis of Mechanical Parking System using FEA Method"**, 포크식 기계식 주차장 리프트의 설계와 정적 해석입니다. 이 글은 **중간 제안 발표** 단계까지의 내용으로, 주제 선정 근거와 해석 계획, 일정을 정리하고, 마지막에 최종 정적 해석 결과를 붙였습니다.
 

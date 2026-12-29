@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 14차 Review 1 Regression"
 date: 2021-12-05 16:00:00 +0900
-description: "인공지능 14차. 기말 대비 복습 1로, 학습의 기본 개념과 Linear Regression(홈런 가치 예제 포함), Gradient Descent, Logistic Regression의 손실과 gradient, Programming Assignment 1 풀이 흐름을 다시 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝]
 math: true
 ---
-
-2021년 12월 5일
 
 14차부터 몇 차례는 기말을 앞둔 복습입니다. 첫 번째는 **Linear / Logistic Regression**으로, [3-1차](/artificial-intelligence-03-1-basic-models/)와 [3-2차](/artificial-intelligence-03-2-linear-regression/) 내용을 다시 묶었습니다. 여기서는 새로 나온 예제와 정리 위주로 적습니다.
 

@@ -3,12 +3,9 @@ image: assets/images/2022-05-04-microsoft-ai4a-hackathon-2022/chatty-chatty-walk
 layout: post
 title: "[대회·수상] 2022 Microsoft AI4A Hackathon 본선 진출"
 date: 2022-05-04 12:00:00 +0900
-description: "Microsoft AI4A Hackathon에서 구화 교육 앱 구구절절의 International version을 개발해 75개 팀 중 본선에 진출한 국내 유일 팀이 된 기록."
 categories: [Development]
 tags: [대회·행사, 후기]
 ---
-
-2022년 5월 4일
 
 Microsoft가 주관한 **2022 AI4A Hackathon**에 참가해 75개 팀 중 10위 이내로 **본선에 진출**했습니다. 본선에 오른 팀 가운데 국내 팀은 우리 팀이 유일했습니다.
 

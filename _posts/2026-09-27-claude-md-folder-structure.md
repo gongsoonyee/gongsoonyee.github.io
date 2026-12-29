@@ -2,13 +2,10 @@
 layout: post
 title: "[AI·도구] CLAUDE.md 세팅법"
 date: 2026-09-27 12:00:00 +0900
-description: "길어진 CLAUDE.md를 Claude Code의 .claude 폴더 안 rules, skills, hooks, agents로 나누는 방법과 각 폴더의 역할을 정리했습니다."
 categories: [ AI, Development ]
 tags: [ Claude Code, CLAUDE.md, AI 에이전트, 에이전트 스킬 ]
 image: assets/images/2026-09-27-claude-md-folder-structure/vscode-claude-folder.png
 ---
-
-2026년 9월 27일
 
 ## 들어가며
 

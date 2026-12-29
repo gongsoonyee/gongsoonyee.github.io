@@ -2,13 +2,10 @@
 layout: post
 title: "[활동] 오픈소스 컨트리뷰션 아카데미 2024 발대식"
 date: 2024-07-13 14:00:00 +0900
-description: "2024 오픈소스 컨트리뷰션 아카데미(OSSCA)에 Hugging Face OSS 팀 멘티로 참여해 발대식에 다녀온 기록."
 categories: [ Development ]
 tags: [ 오픈소스, 대회·행사, 후기 ]
 image: assets/images/2024-07-13-ossca-2024-hugging-face/group-photo.png
 ---
-
-2024년 7월 13일
 
 **2024 오픈소스 컨트리뷰션 아카데미(Open Source SW Contribution Academy, OSSCA)**에 **Hugging Face OSS** 팀 멘티로 참여하게 되어 발대식에 다녀왔습니다.
 

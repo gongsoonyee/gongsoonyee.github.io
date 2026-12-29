@@ -3,13 +3,10 @@ cover: "[인공지능] 머신러닝"
 layout: post
 title: "[인공지능] 26차 Reinforcement Learning 2"
 date: 2022-02-20 16:00:00 +0900
-description: "인공지능 26차. Q-learning의 재귀식·discounted reward·temporal difference와 learning rate α의 의미를 복습하고, OpenAI Gym Taxi-v3 환경에서 brute force와 Q-learning을 Python으로 구현해 비교하는 실습을 정리했습니다."
 categories: [Study]
 tags: [대학교, 머신러닝, Python]
 math: true
 ---
-
-2022년 2월 20일
 
 26차는 Q-learning을 복습하고, **OpenAI Gym의 Taxi-v3** 환경에서 직접 구현해 봅니다.
 
