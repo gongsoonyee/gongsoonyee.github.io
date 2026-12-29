@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 14차 Review 1 Regression"
+title: "[인공지능] Review 1 Regression"
 date: 2021-12-05 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝]

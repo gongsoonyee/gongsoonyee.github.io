@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] 0 과정 개요"
+title: "[AWS] 과정 개요"
 date: 2026-01-04 12:00:00 +0900
 categories: [Study]
 tags: [AWS, 클라우드, 자격증]

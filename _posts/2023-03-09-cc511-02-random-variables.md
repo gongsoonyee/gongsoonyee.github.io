@@ -1,7 +1,7 @@
 ---
 cover: "확률 및 통계학"
 layout: post
-title: "[CC511 확률 및 통계학] 2차 확률변수"
+title: "[CC511] 확률변수"
 date: 2023-03-09 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 확률·통계]

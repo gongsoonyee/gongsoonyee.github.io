@@ -1,7 +1,7 @@
 ---
 cover: "[확률론] 확률론"
 layout: post
-title: "[확률론] 8차 이항분포의 정규근사 Weibull 신뢰도"
+title: "[확률론] 이항분포의 정규근사 Weibull 신뢰도"
 date: 2020-04-26 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 확률·통계]

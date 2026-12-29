@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 13. 7. 도시철도법 개정"
+title: "[MO507] 7. 도시철도법 개정"
 
 date: 2023-04-17 12:20:00 +0900
 categories: [ Study ]

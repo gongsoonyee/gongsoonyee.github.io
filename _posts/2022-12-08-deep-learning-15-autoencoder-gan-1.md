@@ -1,7 +1,7 @@
 ---
 cover: "[딥러닝의기초및응용] 딥러닝"
 layout: post
-title: "[딥러닝의기초및응용] 15차 오토인코더와 GAN (1)"
+title: "[딥러닝의기초및응용] 오토인코더와 GAN (1)"
 date: 2022-12-08 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 딥러닝, Python]

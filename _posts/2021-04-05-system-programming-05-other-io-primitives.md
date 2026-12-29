@@ -1,7 +1,7 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 5차 Other I/O Primitives"
+title: "[시스템프로그래밍] Other I/O Primitives"
 date: 2021-04-05 13:00:00 +0900
 categories: [Study]
 tags: [대학교, 리눅스, C]

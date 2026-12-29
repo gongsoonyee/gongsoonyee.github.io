@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 12. 6. 도시철도 건설 절차"
+title: "[MO507] 6. 도시철도 건설 절차"
 
 date: 2023-04-12 12:10:00 +0900
 categories: [ Study ]

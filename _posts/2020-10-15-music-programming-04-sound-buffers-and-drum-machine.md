@@ -1,7 +1,7 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 4차 사운드 파일과 드럼 머신"
+title: "[음악프로그래밍] 사운드 파일과 드럼 머신"
 date: 2020-10-15 12:00:00 +0900
 categories: [Study]
 tags: [대학교, ChucK]

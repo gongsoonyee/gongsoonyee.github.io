@@ -1,7 +1,7 @@
 ---
 cover: "확률 및 통계학"
 layout: post
-title: "[CC511 확률 및 통계학] 8차 모평균에 대한 추론"
+title: "[CC511] 모평균에 대한 추론"
 date: 2023-04-27 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 확률·통계]

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AI506] 강의 10 — Community Detection"
+title: "[AI506] Community Detection"
 
 date: 2023-04-05 12:00:00 +0900
 categories: [ Study ]

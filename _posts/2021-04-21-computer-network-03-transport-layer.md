@@ -1,7 +1,7 @@
 ---
 cover: "[컴퓨터 네트워크] 컴퓨터 네트워크"
 layout: post
-title: "[컴퓨터 네트워크] 3차 Transport Layer"
+title: "[컴퓨터 네트워크] Transport Layer"
 date: 2021-04-21 20:00:00 +0900
 categories: [Study]
 tags: [대학교, 네트워크]

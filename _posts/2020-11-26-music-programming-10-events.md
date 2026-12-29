@@ -1,7 +1,7 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 10차 이벤트"
+title: "[음악프로그래밍] 이벤트"
 date: 2020-11-26 12:00:00 +0900
 categories: [Study]
 tags: [대학교, ChucK]

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AI506] 강의 21 — Advanced Stream Mining"
+title: "[AI506] Advanced Stream Mining"
 
 date: 2023-05-15 12:00:00 +0900
 categories: [ Study ]

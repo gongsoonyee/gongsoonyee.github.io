@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 16. 10. 광역도시철도 확충 필요성"
+title: "[MO507] 10. 광역도시철도 확충 필요성"
 
 date: 2023-04-26 12:10:00 +0900
 categories: [ Study ]

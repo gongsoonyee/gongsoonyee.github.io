@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] 10 모니터링·규정 준수·거버넌스"
+title: "[AWS] 모니터링·규정 준수·거버넌스"
 date: 2026-03-15 12:00:00 +0900
 categories: [Study]
 tags: [AWS, 클라우드, 자격증]

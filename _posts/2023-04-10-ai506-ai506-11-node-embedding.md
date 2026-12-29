@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AI506] 강의 11 — Node Embedding"
+title: "[AI506] Node Embedding"
 
 date: 2023-04-10 12:00:00 +0900
 categories: [ Study ]

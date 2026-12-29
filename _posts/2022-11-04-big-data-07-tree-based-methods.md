@@ -1,7 +1,7 @@
 ---
 cover: "[빅데이터분석] 빅데이터 분석"
 layout: post
-title: "[빅데이터분석] 7차 Tree-Based Methods"
+title: "[빅데이터분석] Tree-Based Methods"
 date: 2022-11-04 15:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, R]

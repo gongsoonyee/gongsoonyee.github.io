@@ -1,7 +1,7 @@
 ---
 cover: "[자료구조론] 자료구조"
 layout: post
-title: "[자료구조론] 5차 Recursion"
+title: "[자료구조론] Recursion"
 date: 2020-04-02 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 알고리즘, Java]

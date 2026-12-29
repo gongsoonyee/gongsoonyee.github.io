@@ -1,7 +1,7 @@
 ---
 cover: "[딥러닝의기초및응용] 딥러닝"
 layout: post
-title: "[딥러닝의기초및응용] 11차 합성곱 신경망 (2)"
+title: "[딥러닝의기초및응용] 합성곱 신경망 (2)"
 date: 2022-11-17 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 딥러닝, Python]

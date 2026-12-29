@@ -1,7 +1,7 @@
 ---
 cover: "[확률론] 확률론"
 layout: post
-title: "[확률론] 10차 결합분포 조건부 밀도"
+title: "[확률론] 결합분포 조건부 밀도"
 date: 2020-05-10 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 확률·통계]

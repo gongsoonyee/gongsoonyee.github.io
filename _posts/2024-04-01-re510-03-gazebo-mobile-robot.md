@@ -1,7 +1,7 @@
 ---
 cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
-title: "[RE510] 3차 Gazebo 시뮬레이터"
+title: "[RE510] Gazebo 시뮬레이터"
 date: 2024-04-01 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 로보틱스, ROS]

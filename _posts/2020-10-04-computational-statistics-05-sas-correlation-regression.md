@@ -1,7 +1,7 @@
 ---
 cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 5차 SAS 상관 회귀분석"
+title: "[전산통계학] SAS 상관 회귀분석"
 date: 2020-10-04 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, SAS]

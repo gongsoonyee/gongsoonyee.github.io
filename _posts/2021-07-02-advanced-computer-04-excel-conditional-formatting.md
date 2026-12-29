@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[고급 컴퓨터활용] 4강 Excel 조건부 서식"
+title: "[고급 컴퓨터활용] Excel 조건부 서식"
 date: 2021-07-02 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Excel]

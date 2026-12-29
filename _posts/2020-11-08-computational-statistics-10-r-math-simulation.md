@@ -1,7 +1,7 @@
 ---
 cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 10차 R 프로그래밍 (수학 함수와 시뮬레이션)"
+title: "[전산통계학] R 프로그래밍 (수학 함수와 시뮬레이션)"
 date: 2020-11-08 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, R]

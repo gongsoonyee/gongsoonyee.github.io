@@ -1,7 +1,7 @@
 ---
 cover: "[임베디드소프트웨어디자인] 임베디드소프트웨어디자인"
 layout: post
-title: "[임베디드소프트웨어디자인] 1차 Introduction"
+title: "[임베디드소프트웨어디자인] Introduction"
 date: 2022-09-06 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 로보틱스, Python]

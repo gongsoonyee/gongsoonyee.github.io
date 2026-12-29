@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 07. 1. 철도의 분류"
+title: "[MO507] 1. 철도의 분류"
 
 date: 2023-03-27 12:20:00 +0900
 categories: [ Study ]

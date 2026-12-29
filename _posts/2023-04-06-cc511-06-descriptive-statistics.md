@@ -1,7 +1,7 @@
 ---
 cover: "확률 및 통계학"
 layout: post
-title: "[CC511 확률 및 통계학] 6차 기술통계"
+title: "[CC511] 기술통계"
 date: 2023-04-06 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 확률·통계, 데이터 분석, Python]

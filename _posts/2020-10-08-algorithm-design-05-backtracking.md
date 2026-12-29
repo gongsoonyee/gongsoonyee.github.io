@@ -1,7 +1,7 @@
 ---
 cover: "[알고리즘 설계와 분석] 알고리즘"
 layout: post
-title: "[알고리즘 설계와 분석] 5차 Backtracking"
+title: "[알고리즘 설계와 분석] Backtracking"
 date: 2020-10-08 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 알고리즘, C++]

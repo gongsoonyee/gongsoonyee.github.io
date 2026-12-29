@@ -1,7 +1,7 @@
 ---
 cover: "[데이터처리] 데이터 전처리"
 layout: post
-title: "[데이터처리] 1차 전처리 개요"
+title: "[데이터처리] 전처리 개요"
 date: 2022-09-01 15:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, R, Python]

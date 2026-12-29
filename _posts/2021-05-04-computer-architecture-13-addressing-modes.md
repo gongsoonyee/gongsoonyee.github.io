@@ -1,7 +1,7 @@
 ---
 cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
-title: "[컴퓨터 구조] 13차 Addressing Modes and Formats"
+title: "[컴퓨터 구조] Addressing Modes and Formats"
 date: 2021-05-04 19:00:00 +0900
 categories: [Study]
 tags: [대학교, 컴퓨터 구조]

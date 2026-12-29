@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO643] 04. 철도 신호 시스템"
+title: "[MO643] 철도 신호 시스템"
 
 date: 2023-09-27 12:10:00 +0900
 categories: [ Study ]

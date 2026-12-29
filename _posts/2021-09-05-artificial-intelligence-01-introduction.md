@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 1차 Introduction"
+title: "[인공지능] Introduction"
 date: 2021-09-05 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝, Python]

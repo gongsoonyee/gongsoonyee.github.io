@@ -1,7 +1,7 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 5차 Shallow Neural Networks"
+title: "[딥러닝] Shallow Neural Networks"
 date: 2022-03-20 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 딥러닝, Python]

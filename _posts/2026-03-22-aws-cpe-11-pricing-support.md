@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] 11 요금과 지원"
+title: "[AWS] 요금과 지원"
 date: 2026-03-22 12:00:00 +0900
 categories: [Study]
 tags: [AWS, 클라우드, 자격증]

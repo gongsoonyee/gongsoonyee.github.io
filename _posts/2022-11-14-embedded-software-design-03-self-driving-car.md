@@ -1,7 +1,7 @@
 ---
 cover: "[임베디드소프트웨어디자인] 임베디드소프트웨어디자인"
 layout: post
-title: "[임베디드소프트웨어디자인] 3차 PBL2 Self-Driving Car"
+title: "[임베디드소프트웨어디자인] PBL2 Self-Driving Car"
 date: 2022-11-14 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 로보틱스, Python]

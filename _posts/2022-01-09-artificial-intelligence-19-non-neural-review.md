@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 19차 Review 4 Non-neural Classification"
+title: "[인공지능] Review 4 Non-neural Classification"
 date: 2022-01-09 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝]

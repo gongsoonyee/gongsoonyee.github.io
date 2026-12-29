@@ -1,7 +1,7 @@
 ---
 cover: "[확률론] 확률론"
 layout: post
-title: "[확률론] 3차 이산 확률변수"
+title: "[확률론] 이산 확률변수"
 date: 2020-03-22 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 확률·통계]

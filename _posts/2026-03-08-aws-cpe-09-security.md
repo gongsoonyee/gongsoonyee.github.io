@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] 9 보안"
+title: "[AWS] 보안"
 date: 2026-03-08 12:00:00 +0900
 categories: [Study]
 tags: [AWS, 클라우드, 자격증, 보안]

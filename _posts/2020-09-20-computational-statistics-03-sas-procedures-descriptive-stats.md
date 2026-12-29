@@ -1,7 +1,7 @@
 ---
 cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 3차 SAS 프로시저 기술통계량"
+title: "[전산통계학] SAS 프로시저 기술통계량"
 date: 2020-09-20 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, SAS]

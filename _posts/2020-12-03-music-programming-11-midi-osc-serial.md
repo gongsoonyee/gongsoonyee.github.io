@@ -1,7 +1,7 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 11차 MIDI·OSC·시리얼로 외부와 연결하기"
+title: "[음악프로그래밍] MIDI·OSC·시리얼로 외부와 연결하기"
 date: 2020-12-03 12:00:00 +0900
 categories: [Study]
 tags: [대학교, ChucK]

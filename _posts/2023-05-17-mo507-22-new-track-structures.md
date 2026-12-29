@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 22. 새로운 궤도 구조 소개"
+title: "[MO507] 새로운 궤도 구조 소개"
 
 date: 2023-05-17 12:10:00 +0900
 categories: [ Study ]

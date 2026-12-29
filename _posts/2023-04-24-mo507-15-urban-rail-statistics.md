@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 15. 9. 광역도시철도 통계"
+title: "[MO507] 9. 광역도시철도 통계"
 
 date: 2023-04-24 12:10:00 +0900
 categories: [ Study ]

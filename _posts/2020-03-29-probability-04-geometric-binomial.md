@@ -1,7 +1,7 @@
 ---
 cover: "[확률론] 확률론"
 layout: post
-title: "[확률론] 4차 기하분포 이항분포"
+title: "[확률론] 기하분포 이항분포"
 date: 2020-03-29 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 확률·통계]

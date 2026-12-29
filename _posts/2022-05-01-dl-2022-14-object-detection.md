@@ -1,7 +1,7 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 14차 Object Detection"
+title: "[딥러닝] Object Detection"
 date: 2022-05-01 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 딥러닝]

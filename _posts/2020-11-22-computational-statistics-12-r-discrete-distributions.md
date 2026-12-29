@@ -1,7 +1,7 @@
 ---
 cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 12차 R 확률분포 1"
+title: "[전산통계학] R 확률분포 1"
 date: 2020-11-22 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, R]

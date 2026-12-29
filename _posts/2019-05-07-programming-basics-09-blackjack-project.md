@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[프로그래밍 기초] 9장 블랙잭 프로젝트"
+title: "[프로그래밍 기초] 블랙잭 프로젝트"
 date: 2019-05-07 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Python, 개발 기초]

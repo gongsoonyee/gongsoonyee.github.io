@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 23. 궤도 분야 ICT 아이디어"
+title: "[MO507] 궤도 분야 ICT 아이디어"
 
 date: 2023-05-22 12:00:00 +0900
 categories: [ Study ]

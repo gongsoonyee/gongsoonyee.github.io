@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 04. ITS 센싱 인프라"
+title: "[MO507] ITS 센싱 인프라"
 
 date: 2023-03-15 12:10:00 +0900
 categories: [ Study ]

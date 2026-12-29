@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] 1 클라우드 소개"
+title: "[AWS] 클라우드 소개"
 date: 2026-01-11 12:00:00 +0900
 categories: [Study]
 tags: [AWS, 클라우드, 자격증]

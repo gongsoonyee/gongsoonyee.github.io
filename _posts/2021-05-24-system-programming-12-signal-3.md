@@ -1,7 +1,7 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 12차 Signal (3)"
+title: "[시스템프로그래밍] Signal (3)"
 date: 2021-05-24 13:00:00 +0900
 categories: [Study]
 tags: [대학교, 리눅스, C]

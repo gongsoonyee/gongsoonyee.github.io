@@ -1,5 +1,5 @@
 ---
-title: "[테스트] QA팀 없이 챙기는 테스트 자동화 & Playwright 네거티브 케이스 전략"
+title: "[테스트] QA팀 없이 챙기는 테스트 자동화"
 date: 2026-11-30
 categories: [QA]
 tags: [QA, Playwright, 테스트자동화, 네거티브케이스, 해피패스, 몽키테스트]

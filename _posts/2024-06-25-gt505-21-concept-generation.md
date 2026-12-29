@@ -1,7 +1,7 @@
 ---
 cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-title: "[GT505] 21차 Concept Generation in Design"
+title: "[GT505] Concept Generation in Design"
 date: 2024-06-25 10:00:00 +0900
 categories: [Study]
 tags: [대학원, 최적설계]

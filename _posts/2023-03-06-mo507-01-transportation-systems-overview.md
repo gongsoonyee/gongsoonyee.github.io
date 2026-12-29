@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 01. 교통 인프라 시스템 개요"
+title: "[MO507] 교통 인프라 시스템 개요"
 
 date: 2023-03-06 12:20:00 +0900
 categories: [ Study ]

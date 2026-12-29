@@ -1,7 +1,7 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 5차 함수와 재귀"
+title: "[음악프로그래밍] 함수와 재귀"
 date: 2020-10-22 12:00:00 +0900
 categories: [Study]
 tags: [대학교, ChucK]

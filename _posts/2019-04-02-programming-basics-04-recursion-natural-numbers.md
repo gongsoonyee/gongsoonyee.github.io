@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[프로그래밍 기초] 4장 재귀와 반복: 자연수 계산"
+title: "[프로그래밍 기초] 재귀와 반복: 자연수 계산"
 date: 2019-04-02 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Python, 개발 기초, 알고리즘]

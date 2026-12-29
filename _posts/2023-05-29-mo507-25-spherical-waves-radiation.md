@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 25. III. 구면파와 방사: 안테나 기초"
+title: "[MO507] III. 구면파와 방사: 안테나 기초"
 
 date: 2023-05-29 12:00:00 +0900
 categories: [ Study ]

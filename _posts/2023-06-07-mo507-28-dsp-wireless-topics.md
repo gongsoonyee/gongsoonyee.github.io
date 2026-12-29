@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 28. 무선통신 DSP 주제와 시공간 부호화"
+title: "[MO507] 무선통신 DSP 주제와 시공간 부호화"
 
 date: 2023-06-07 12:00:00 +0900
 categories: [ Study ]

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[고급 컴퓨터활용] 7강 Excel 고급함수 II"
+title: "[고급 컴퓨터활용] Excel 고급함수 II"
 date: 2021-07-07 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Excel]

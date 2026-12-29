@@ -1,7 +1,7 @@
 ---
 cover: "[데이터베이스] 데이터베이스"
 layout: post
-title: "[데이터베이스] 3차 SQL 소개"
+title: "[데이터베이스] SQL 소개"
 date: 2020-09-15 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터베이스]

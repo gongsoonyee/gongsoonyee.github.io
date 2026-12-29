@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 14. 8. 도시철도 건설 현황"
+title: "[MO507] 8. 도시철도 건설 현황"
 
 date: 2023-04-19 12:10:00 +0900
 categories: [ Study ]

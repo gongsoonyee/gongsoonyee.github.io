@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 03. 컴퓨터 비전과 이미지 처리"
+title: "[MO507] 컴퓨터 비전과 이미지 처리"
 
 date: 2023-03-13 12:10:00 +0900
 categories: [ Study ]

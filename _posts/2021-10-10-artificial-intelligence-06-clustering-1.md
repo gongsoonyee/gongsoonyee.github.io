@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 6차 Clustering 1"
+title: "[인공지능] Clustering 1"
 date: 2021-10-10 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝, Python]

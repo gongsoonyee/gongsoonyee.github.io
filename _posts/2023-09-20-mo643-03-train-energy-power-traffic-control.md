@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO643] 03. 열차 에너지·동력·교통 제어"
+title: "[MO643] 열차 에너지·동력·교통 제어"
 
 date: 2023-09-20 12:10:00 +0900
 categories: [ Study ]

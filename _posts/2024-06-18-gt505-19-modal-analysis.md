@@ -1,7 +1,7 @@
 ---
 cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-title: "[GT505] 19차 Modal Analysis"
+title: "[GT505] Modal Analysis"
 date: 2024-06-18 10:00:00 +0900
 categories: [Study]
 tags: [대학원, 유한요소해석, ANSYS]

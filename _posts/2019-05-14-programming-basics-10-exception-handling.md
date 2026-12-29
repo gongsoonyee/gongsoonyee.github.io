@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[프로그래밍 기초] 10장 예외 처리"
+title: "[프로그래밍 기초] 예외 처리"
 date: 2019-05-14 12:10:00 +0900
 categories: [Study]
 tags: [대학교, Python, 개발 기초]

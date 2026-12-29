@@ -1,7 +1,7 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 21차 Message Queue (2)"
+title: "[시스템프로그래밍] Message Queue (2)"
 date: 2021-06-28 13:00:00 +0900
 categories: [Study]
 tags: [대학교, 리눅스, C]

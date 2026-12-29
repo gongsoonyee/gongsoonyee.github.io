@@ -1,7 +1,7 @@
 ---
 cover: "[딥러닝의기초및응용] 딥러닝"
 layout: post
-title: "[딥러닝의기초및응용] 6차 다층 인공 신경망 (2)"
+title: "[딥러닝의기초및응용] 다층 인공 신경망 (2)"
 date: 2022-10-13 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 딥러닝, Python]

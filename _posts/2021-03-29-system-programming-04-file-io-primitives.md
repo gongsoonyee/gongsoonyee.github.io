@@ -1,7 +1,7 @@
 ---
 cover: "[시스템프로그래밍] 리눅스 시스템 프로그래밍"
 layout: post
-title: "[시스템프로그래밍] 4차 File I/O Primitives"
+title: "[시스템프로그래밍] File I/O Primitives"
 date: 2021-03-29 13:00:00 +0900
 categories: [Study]
 tags: [대학교, 리눅스, C]

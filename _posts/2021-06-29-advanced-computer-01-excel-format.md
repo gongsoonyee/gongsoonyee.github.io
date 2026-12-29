@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[고급 컴퓨터활용] 1강 Excel 서식"
+title: "[고급 컴퓨터활용] Excel 서식"
 date: 2021-06-29 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Excel]

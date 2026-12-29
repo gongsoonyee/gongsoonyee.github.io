@@ -1,7 +1,7 @@
 ---
 cover: "[데이타통신공학] 데이터 통신"
 layout: post
-title: "[데이타통신공학] 0차 Course Intro"
+title: "[데이타통신공학] Course Intro"
 date: 2021-09-14 09:00:00 +0900
 categories: [Study]
 tags: [대학교, 네트워크]

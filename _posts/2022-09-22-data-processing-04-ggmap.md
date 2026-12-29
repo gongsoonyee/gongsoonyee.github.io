@@ -1,7 +1,7 @@
 ---
 cover: "[데이터처리] 데이터 전처리"
 layout: post
-title: "[데이터처리] 4차 지도 그리기 ggmap"
+title: "[데이터처리] 지도 그리기 ggmap"
 date: 2022-09-22 15:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, R]

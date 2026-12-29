@@ -1,7 +1,7 @@
 ---
 cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
-title: "[컴퓨터 구조] 3차 Computer Function and Interconnection"
+title: "[컴퓨터 구조] Computer Function and Interconnection"
 date: 2021-03-16 19:00:00 +0900
 categories: [Study]
 tags: [대학교, 컴퓨터 구조]

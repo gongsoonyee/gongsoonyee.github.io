@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[프로그래밍 기초] 3장 제어 구조"
+title: "[프로그래밍 기초] 제어 구조"
 date: 2019-03-26 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Python, 개발 기초]

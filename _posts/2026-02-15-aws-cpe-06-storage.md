@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] 6 스토리지"
+title: "[AWS] 스토리지"
 date: 2026-02-15 12:00:00 +0900
 categories: [Study]
 tags: [AWS, 클라우드, 자격증]

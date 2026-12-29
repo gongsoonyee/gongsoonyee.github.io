@@ -1,7 +1,7 @@
 ---
 cover: "확률 및 통계학"
 layout: post
-title: "[CC511 확률 및 통계학] 1차 확률 이론"
+title: "[CC511] 확률 이론"
 date: 2023-03-02 13:00:00 +0900
 categories: [Study]
 tags: [대학원, 확률·통계]

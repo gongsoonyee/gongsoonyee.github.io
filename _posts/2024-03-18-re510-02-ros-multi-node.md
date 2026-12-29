@@ -1,7 +1,7 @@
 ---
 cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
-title: "[RE510] 2차 Introduction to ROS"
+title: "[RE510] Introduction to ROS"
 date: 2024-03-18 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 로보틱스, ROS, C++]

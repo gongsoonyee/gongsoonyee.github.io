@@ -1,7 +1,7 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 9차 객체와 클래스"
+title: "[음악프로그래밍] 객체와 클래스"
 date: 2020-11-19 12:00:00 +0900
 categories: [Study]
 tags: [대학교, ChucK]

@@ -1,7 +1,7 @@
 ---
 cover: "[데이터베이스] 데이터베이스"
 layout: post
-title: "[데이터베이스] 5차 Java와 데이터베이스 연동"
+title: "[데이터베이스] Java와 데이터베이스 연동"
 date: 2020-09-29 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터베이스, Java]

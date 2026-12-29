@@ -1,7 +1,7 @@
 ---
 cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 14차 R 통계분석"
+title: "[전산통계학] R 통계분석"
 date: 2020-12-06 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, R]

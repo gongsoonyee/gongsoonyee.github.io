@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 10. 4. 광역철도 건설 절차"
+title: "[MO507] 4. 광역철도 건설 절차"
 
 date: 2023-04-05 12:10:00 +0900
 categories: [ Study ]

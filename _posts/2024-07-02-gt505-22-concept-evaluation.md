@@ -1,7 +1,7 @@
 ---
 cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-title: "[GT505] 22차 Concept Evaluation in Design"
+title: "[GT505] Concept Evaluation in Design"
 date: 2024-07-02 10:00:00 +0900
 categories: [Study]
 tags: [대학원, 최적설계]

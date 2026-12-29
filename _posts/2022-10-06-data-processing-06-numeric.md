@@ -1,7 +1,7 @@
 ---
 cover: "[데이터처리] 데이터 전처리"
 layout: post
-title: "[데이터처리] 5차 수치형 전처리"
+title: "[데이터처리] 수치형 전처리"
 date: 2022-10-06 15:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, R, Python]

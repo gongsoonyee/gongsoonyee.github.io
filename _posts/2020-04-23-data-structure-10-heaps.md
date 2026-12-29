@@ -1,7 +1,7 @@
 ---
 cover: "[자료구조론] 자료구조"
 layout: post
-title: "[자료구조론] 10차 Heaps"
+title: "[자료구조론] Heaps"
 date: 2020-04-23 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 알고리즘, Java]

@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 21차 ML Basics & SVM 1"
+title: "[인공지능] ML Basics & SVM 1"
 date: 2022-01-23 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝]

@@ -1,7 +1,7 @@
 ---
 cover: "확률 및 통계학"
 layout: post
-title: "[CC511 확률 및 통계학] 7차 통계적 추정과 표본분포"
+title: "[CC511] 통계적 추정과 표본분포"
 date: 2023-04-13 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 확률·통계]

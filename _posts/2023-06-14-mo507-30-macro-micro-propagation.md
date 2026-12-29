@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 30. IV. 매크로·마이크로 셀 전파 특성"
+title: "[MO507] IV. 매크로·마이크로 셀 전파 특성"
 
 date: 2023-06-14 12:00:00 +0900
 categories: [ Study ]

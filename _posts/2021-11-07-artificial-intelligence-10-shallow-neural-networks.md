@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 10차 Shallow Neural Networks"
+title: "[인공지능] Shallow Neural Networks"
 date: 2021-11-07 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝, Python]

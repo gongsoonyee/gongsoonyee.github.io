@@ -1,7 +1,7 @@
 ---
 cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-title: "[GT505] 9차 3차원 고체 요소"
+title: "[GT505] 3차원 고체 요소"
 date: 2024-04-23 10:00:00 +0900
 categories: [Study]
 tags: [대학원, 유한요소해석]

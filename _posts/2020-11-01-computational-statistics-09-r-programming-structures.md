@@ -1,7 +1,7 @@
 ---
 cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 9차 R 프로그래밍 구조"
+title: "[전산통계학] R 프로그래밍 구조"
 date: 2020-11-01 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, R]

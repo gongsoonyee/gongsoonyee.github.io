@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 24차 SVM 3"
+title: "[인공지능] SVM 3"
 date: 2022-02-06 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝, Python]

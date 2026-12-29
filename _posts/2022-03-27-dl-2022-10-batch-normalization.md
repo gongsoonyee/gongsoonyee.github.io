@@ -1,7 +1,7 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 10차 Batch Normalization"
+title: "[딥러닝] Batch Normalization"
 date: 2022-03-27 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 딥러닝, Python]

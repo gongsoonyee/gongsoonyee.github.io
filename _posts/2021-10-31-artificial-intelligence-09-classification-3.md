@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 9차 Classification 3"
+title: "[인공지능] Classification 3"
 date: 2021-10-31 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝, Python]

@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 15차 Review 2 MLP"
+title: "[인공지능] Review 2 MLP"
 date: 2021-12-12 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝, Python]

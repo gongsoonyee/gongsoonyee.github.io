@@ -1,7 +1,7 @@
 ---
 cover: "[빅데이터분석] 빅데이터 분석"
 layout: post
-title: "[빅데이터분석] 1차 참고자료 R 데이터 정제"
+title: "[빅데이터분석] 참고자료 R 데이터 정제"
 date: 2022-09-23 15:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, R]

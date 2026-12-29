@@ -1,7 +1,7 @@
 ---
 cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 1차 SAS 설치 및 실행"
+title: "[전산통계학] SAS 설치 및 실행"
 date: 2020-09-06 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, SAS]

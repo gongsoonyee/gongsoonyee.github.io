@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 02. 지능형 교통 시스템과 차량 통신"
+title: "[MO507] 지능형 교통 시스템과 차량 통신"
 
 date: 2023-03-08 12:10:00 +0900
 categories: [ Study ]

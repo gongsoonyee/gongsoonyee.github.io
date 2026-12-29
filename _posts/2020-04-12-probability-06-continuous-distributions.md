@@ -1,7 +1,7 @@
 ---
 cover: "[확률론] 확률론"
 layout: post
-title: "[확률론] 6차 연속분포"
+title: "[확률론] 연속분포"
 date: 2020-04-12 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 확률·통계]

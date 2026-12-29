@@ -1,7 +1,7 @@
 ---
 cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 7차 R 데이터구조"
+title: "[전산통계학] R 데이터구조"
 date: 2020-10-18 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, R]

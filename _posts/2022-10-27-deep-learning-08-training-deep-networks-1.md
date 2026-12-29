@@ -1,7 +1,7 @@
 ---
 cover: "[딥러닝의기초및응용] 딥러닝"
 layout: post
-title: "[딥러닝의기초및응용] 8차 심층 신경망 훈련 (1)"
+title: "[딥러닝의기초및응용] 심층 신경망 훈련 (1)"
 date: 2022-10-27 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 딥러닝, Python]

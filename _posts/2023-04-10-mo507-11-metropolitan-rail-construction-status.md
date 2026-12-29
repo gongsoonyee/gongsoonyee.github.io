@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 11. 5. 광역철도 건설 현황"
+title: "[MO507] 5. 광역철도 건설 현황"
 
 date: 2023-04-10 12:10:00 +0900
 categories: [ Study ]

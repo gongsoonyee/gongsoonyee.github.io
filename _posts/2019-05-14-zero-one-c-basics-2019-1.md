@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-1] 7주차 함수"
+title: "[0&1 C언어 기초 2019-1] 함수"
 date: 2019-05-14 20:00:00 +0900
 categories: [Study]
 tags: [대학교, 알고리즘, 백준, C]

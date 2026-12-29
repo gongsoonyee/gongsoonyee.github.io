@@ -1,7 +1,7 @@
 ---
 cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
-title: "[RE510] 6차 경로 추종 제어기"
+title: "[RE510] 경로 추종 제어기"
 date: 2024-05-17 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 로보틱스, ROS, Python]

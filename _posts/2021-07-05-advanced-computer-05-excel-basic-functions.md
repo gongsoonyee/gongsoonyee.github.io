@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[고급 컴퓨터활용] 5강 Excel 기초함수"
+title: "[고급 컴퓨터활용] Excel 기초함수"
 date: 2021-07-05 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Excel]

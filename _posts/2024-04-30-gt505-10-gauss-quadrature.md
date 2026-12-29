@@ -1,7 +1,7 @@
 ---
 cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-title: "[GT505] 10차 Gauss Quadrature"
+title: "[GT505] Gauss Quadrature"
 date: 2024-04-30 10:00:00 +0900
 categories: [Study]
 tags: [대학원, 유한요소해석, ANSYS]

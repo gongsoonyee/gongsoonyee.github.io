@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 06. DSRC와 WAVE 차량 네트워크"
+title: "[MO507] DSRC와 WAVE 차량 네트워크"
 
 date: 2023-03-22 12:10:00 +0900
 categories: [ Study ]

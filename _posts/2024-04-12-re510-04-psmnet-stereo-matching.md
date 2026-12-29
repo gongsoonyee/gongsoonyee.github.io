@@ -1,7 +1,7 @@
 ---
 cover: "[RE510] 지능 로봇 설계 공학 실험"
 layout: post
-title: "[RE510] 4차 PSMNet 스테레오 매칭"
+title: "[RE510] PSMNet 스테레오 매칭"
 date: 2024-04-12 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 로보틱스, Python]

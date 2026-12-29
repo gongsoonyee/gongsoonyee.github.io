@@ -1,7 +1,7 @@
 ---
 cover: "확률 및 통계학"
 layout: post
-title: "[CC511 확률 및 통계학] 9차 두 모평균의 비교"
+title: "[CC511] 두 모평균의 비교"
 date: 2023-05-04 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 확률·통계]

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 05. 차량 애드혹 네트워크"
+title: "[MO507] 차량 애드혹 네트워크"
 
 date: 2023-03-20 12:10:00 +0900
 categories: [ Study ]

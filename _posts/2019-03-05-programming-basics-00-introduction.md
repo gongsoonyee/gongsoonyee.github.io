@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[프로그래밍 기초] 0장 강의 소개와 인터프리터 준비"
+title: "[프로그래밍 기초] 강의 소개와 인터프리터 준비"
 date: 2019-03-05 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Python, 개발 기초]

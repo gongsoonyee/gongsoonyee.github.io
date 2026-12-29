@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 31. V. 실내 전파 영향"
+title: "[MO507] V. 실내 전파 영향"
 
 date: 2023-06-19 12:00:00 +0900
 categories: [ Study ]

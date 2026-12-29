@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AI506] 강의 15 — Basic Recommendation"
+title: "[AI506] Basic Recommendation"
 
 date: 2023-04-24 12:00:00 +0900
 categories: [ Study ]

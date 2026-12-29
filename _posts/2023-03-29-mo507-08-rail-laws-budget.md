@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 08. 2. 관련 법령 및 예산"
+title: "[MO507] 2. 관련 법령 및 예산"
 
 date: 2023-03-29 12:10:00 +0900
 categories: [ Study ]

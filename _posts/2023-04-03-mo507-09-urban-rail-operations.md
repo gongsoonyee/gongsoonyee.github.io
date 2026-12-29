@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 09. 3. 광역도시철도 운영 현황"
+title: "[MO507] 3. 광역도시철도 운영 현황"
 
 date: 2023-04-03 12:10:00 +0900
 categories: [ Study ]

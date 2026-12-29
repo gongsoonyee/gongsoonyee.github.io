@@ -1,7 +1,7 @@
 ---
 cover: "[데이터베이스] 데이터베이스"
 layout: post
-title: "[데이터베이스] 4차 중급 SQL"
+title: "[데이터베이스] 중급 SQL"
 date: 2020-09-22 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터베이스]

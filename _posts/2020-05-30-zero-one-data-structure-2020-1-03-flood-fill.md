@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[0&1 자료구조 2020-1] 3주차 Flood fill"
+title: "[0&1 자료구조 2020-1] Flood fill"
 date: 2020-05-30 20:00:00 +0900
 categories: [Study]
 tags: [대학교, 알고리즘, 백준, C++]

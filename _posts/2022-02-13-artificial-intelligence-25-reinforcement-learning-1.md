@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 25차 Reinforcement Learning 1"
+title: "[인공지능] Reinforcement Learning 1"
 date: 2022-02-13 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝]

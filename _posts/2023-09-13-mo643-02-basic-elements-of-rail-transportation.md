@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO643] 02. 철도 운송의 기본 요소"
+title: "[MO643] 철도 운송의 기본 요소"
 
 date: 2023-09-13 12:10:00 +0900
 categories: [ Study ]

@@ -1,7 +1,7 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 2차 Linear Algebra & Probability"
+title: "[딥러닝] Linear Algebra & Probability"
 date: 2022-03-13 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 딥러닝]

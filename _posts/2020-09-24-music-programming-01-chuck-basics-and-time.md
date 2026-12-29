@@ -1,7 +1,7 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 1차 ChucK 기초와 시간"
+title: "[음악프로그래밍] ChucK 기초와 시간"
 date: 2020-09-24 12:00:00 +0900
 categories: [Study]
 tags: [대학교, ChucK]

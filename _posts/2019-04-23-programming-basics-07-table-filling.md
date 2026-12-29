@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[프로그래밍 기초] 7장 표채워풀기"
+title: "[프로그래밍 기초] 표채워풀기"
 date: 2019-04-23 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Python, 개발 기초, 알고리즘]

@@ -1,7 +1,7 @@
 ---
 cover: "[확률론] 확률론"
 layout: post
-title: "[확률론] 2차 조건부확률 베이즈 정리"
+title: "[확률론] 조건부확률 베이즈 정리"
 date: 2020-03-15 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 확률·통계]

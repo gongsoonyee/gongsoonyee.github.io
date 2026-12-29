@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 5차 Pattern Mining"
+title: "[인공지능] Pattern Mining"
 date: 2021-10-03 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝]

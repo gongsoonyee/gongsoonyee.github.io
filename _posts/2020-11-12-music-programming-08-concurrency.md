@@ -1,7 +1,7 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 8차 동시성과 shred"
+title: "[음악프로그래밍] 동시성과 shred"
 date: 2020-11-12 12:00:00 +0900
 categories: [Study]
 tags: [대학교, ChucK]

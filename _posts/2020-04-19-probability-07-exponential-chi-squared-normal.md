@@ -1,7 +1,7 @@
 ---
 cover: "[확률론] 확률론"
 layout: post
-title: "[확률론] 7차 지수 카이제곱 정규분포"
+title: "[확률론] 지수 카이제곱 정규분포"
 date: 2020-04-19 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 확률·통계]

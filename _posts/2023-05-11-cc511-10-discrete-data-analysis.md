@@ -1,7 +1,7 @@
 ---
 cover: "확률 및 통계학"
 layout: post
-title: "[CC511 확률 및 통계학] 10차 이산 데이터 분석"
+title: "[CC511] 이산 데이터 분석"
 date: 2023-05-11 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 확률·통계]

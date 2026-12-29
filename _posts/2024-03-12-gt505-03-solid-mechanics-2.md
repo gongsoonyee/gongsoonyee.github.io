@@ -1,7 +1,7 @@
 ---
 cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-title: "[GT505] 3차 Review of Solid Mechanics II"
+title: "[GT505] Review of Solid Mechanics II"
 date: 2024-03-12 10:00:00 +0900
 categories: [Study]
 tags: [대학원, 유한요소해석]

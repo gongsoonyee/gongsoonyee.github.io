@@ -1,7 +1,7 @@
 ---
 cover: "[컴퓨터 네트워크] 컴퓨터 네트워크"
 layout: post
-title: "[컴퓨터 네트워크] 5차 Network Layer Control Plane"
+title: "[컴퓨터 네트워크] Network Layer Control Plane"
 date: 2021-05-05 20:00:00 +0900
 categories: [Study]
 tags: [대학교, 네트워크]

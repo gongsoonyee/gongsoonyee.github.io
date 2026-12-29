@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[프로그래밍 기초] 6장 재귀와 반복: 검색"
+title: "[프로그래밍 기초] 재귀와 반복: 검색"
 date: 2019-04-16 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Python, 개발 기초, 알고리즘]

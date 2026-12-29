@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 20. 철도 시스템 일반"
+title: "[MO507] 철도 시스템 일반"
 
 date: 2023-05-10 12:10:00 +0900
 categories: [ Study ]

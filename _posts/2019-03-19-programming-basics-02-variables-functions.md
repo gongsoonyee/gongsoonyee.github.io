@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[프로그래밍 기초] 2장 변수와 함수"
+title: "[프로그래밍 기초] 변수와 함수"
 date: 2019-03-19 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Python, 개발 기초]

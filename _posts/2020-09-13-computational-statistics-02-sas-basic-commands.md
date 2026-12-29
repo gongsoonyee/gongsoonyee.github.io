@@ -1,7 +1,7 @@
 ---
 cover: "[전산통계학] SAS R"
 layout: post
-title: "[전산통계학] 2차 SAS 기본 명령어"
+title: "[전산통계학] SAS 기본 명령어"
 date: 2020-09-13 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, SAS]

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] 7 데이터베이스"
+title: "[AWS] 데이터베이스"
 date: 2026-02-22 12:00:00 +0900
 categories: [Study]
 tags: [AWS, 클라우드, 자격증, 데이터베이스]

@@ -1,7 +1,7 @@
 ---
 cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
-title: "[컴퓨터 구조] 8차 Operating System Support"
+title: "[컴퓨터 구조] Operating System Support"
 date: 2021-04-20 19:00:00 +0900
 categories: [Study]
 tags: [대학교, 컴퓨터 구조]

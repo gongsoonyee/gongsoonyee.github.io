@@ -1,7 +1,7 @@
 ---
 cover: "[데이타통신공학] 데이터 통신"
 layout: post
-title: "[데이타통신공학] 3차 Data and Signals"
+title: "[데이타통신공학] Data and Signals"
 date: 2021-09-21 09:00:00 +0900
 categories: [Study]
 tags: [대학교, 네트워크]

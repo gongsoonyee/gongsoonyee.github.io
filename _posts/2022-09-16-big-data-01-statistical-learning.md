@@ -1,7 +1,7 @@
 ---
 cover: "[빅데이터분석] 빅데이터 분석"
 layout: post
-title: "[빅데이터분석] 1차 Statistical Learning"
+title: "[빅데이터분석] Statistical Learning"
 date: 2022-09-16 15:00:00 +0900
 categories: [Study]
 tags: [대학교, 데이터 분석, R]

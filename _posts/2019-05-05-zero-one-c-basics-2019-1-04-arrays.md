@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[0&1 C언어 기초 2019-1] 4주차 배열"
+title: "[0&1 C언어 기초 2019-1] 배열"
 date: 2019-05-05 20:00:00 +0900
 categories: [Study]
 tags: [대학교, 알고리즘, 백준, C]

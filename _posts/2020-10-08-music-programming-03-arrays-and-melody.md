@@ -1,7 +1,7 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 3차 배열과 멜로디"
+title: "[음악프로그래밍] 배열과 멜로디"
 date: 2020-10-08 12:00:00 +0900
 categories: [Study]
 tags: [대학교, ChucK]

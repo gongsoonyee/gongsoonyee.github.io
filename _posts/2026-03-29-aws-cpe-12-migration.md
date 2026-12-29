@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AWS] 12 AWS 클라우드로 마이그레이션"
+title: "[AWS] AWS 클라우드로 마이그레이션"
 date: 2026-03-29 12:00:00 +0900
 categories: [Study]
 tags: [AWS, 클라우드, 자격증]

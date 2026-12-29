@@ -1,7 +1,7 @@
 ---
 cover: "[운영체제론] 운영체제"
 layout: post
-title: "[운영체제론] 12차 다중 스레드 정렬"
+title: "[운영체제론] 다중 스레드 정렬"
 date: 2021-04-22 14:00:00 +0900
 categories: [Study]
 tags: [대학교, 운영체제, 리눅스, C]

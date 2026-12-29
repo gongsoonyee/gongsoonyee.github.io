@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 21. 궤도 일반"
+title: "[MO507] 궤도 일반"
 
 date: 2023-05-15 12:10:00 +0900
 categories: [ Study ]

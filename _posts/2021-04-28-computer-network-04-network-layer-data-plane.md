@@ -1,7 +1,7 @@
 ---
 cover: "[컴퓨터 네트워크] 컴퓨터 네트워크"
 layout: post
-title: "[컴퓨터 네트워크] 4차 Network Layer Data Plane"
+title: "[컴퓨터 네트워크] Network Layer Data Plane"
 date: 2021-04-28 20:00:00 +0900
 categories: [Study]
 tags: [대학교, 네트워크]

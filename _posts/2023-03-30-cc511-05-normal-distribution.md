@@ -1,7 +1,7 @@
 ---
 cover: "확률 및 통계학"
 layout: post
-title: "[CC511 확률 및 통계학] 5차 정규분포"
+title: "[CC511] 정규분포"
 date: 2023-03-30 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 확률·통계]

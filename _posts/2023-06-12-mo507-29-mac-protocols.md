@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 29. MAC 프로토콜"
+title: "[MO507] MAC 프로토콜"
 
 date: 2023-06-12 12:00:00 +0900
 categories: [ Study ]

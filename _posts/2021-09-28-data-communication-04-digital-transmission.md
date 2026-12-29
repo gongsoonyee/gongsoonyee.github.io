@@ -1,7 +1,7 @@
 ---
 cover: "[데이타통신공학] 데이터 통신"
 layout: post
-title: "[데이타통신공학] 4차 Digital Transmission"
+title: "[데이타통신공학] Digital Transmission"
 date: 2021-09-28 09:00:00 +0900
 categories: [Study]
 tags: [대학교, 네트워크]

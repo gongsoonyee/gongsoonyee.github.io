@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 11차 NNs in PyTorch"
+title: "[인공지능] NNs in PyTorch"
 date: 2021-11-14 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝, Python]

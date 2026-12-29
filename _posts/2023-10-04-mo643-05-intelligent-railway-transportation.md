@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO643] 05. 지능형 철도 교통 시스템 (IRTS)"
+title: "[MO643] 지능형 철도 교통 시스템 (IRTS)"
 
 date: 2023-10-04 12:10:00 +0900
 categories: [ Study ]

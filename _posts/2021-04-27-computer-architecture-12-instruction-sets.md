@@ -1,7 +1,7 @@
 ---
 cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
-title: "[컴퓨터 구조] 12차 Instruction Sets Characteristics and Functions"
+title: "[컴퓨터 구조] Instruction Sets Characteristics and Functions"
 date: 2021-04-27 19:00:00 +0900
 categories: [Study]
 tags: [대학교, 컴퓨터 구조]

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[0&1 자료구조 2020-1] 1주차 STL"
+title: "[0&1 자료구조 2020-1] STL"
 date: 2020-05-24 20:00:00 +0900
 categories: [Study]
 tags: [대학교, 알고리즘, 백준, C++]

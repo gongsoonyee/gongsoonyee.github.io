@@ -1,7 +1,7 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 11차 Convolution Layer"
+title: "[딥러닝] Convolution Layer"
 date: 2022-04-03 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 딥러닝]

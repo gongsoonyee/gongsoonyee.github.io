@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[MO507] 26. 1. 무선 채널"
+title: "[MO507] 1. 무선 채널"
 
 date: 2023-05-31 12:00:00 +0900
 categories: [ Study ]

@@ -1,7 +1,7 @@
 ---
 cover: "[운영체제론] 운영체제"
 layout: post
-title: "[운영체제론] 2차 커널 빌드"
+title: "[운영체제론] 커널 빌드"
 date: 2021-03-11 14:00:00 +0900
 categories: [Study]
 tags: [대학교, 운영체제, 리눅스, C]

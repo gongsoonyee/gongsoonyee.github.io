@@ -1,7 +1,7 @@
 ---
 cover: "[컴퓨터 구조] 컴퓨터 구조"
 layout: post
-title: "[컴퓨터 구조] 4차 Cache Memory"
+title: "[컴퓨터 구조] Cache Memory"
 date: 2021-03-23 19:00:00 +0900
 categories: [Study]
 tags: [대학교, 컴퓨터 구조]

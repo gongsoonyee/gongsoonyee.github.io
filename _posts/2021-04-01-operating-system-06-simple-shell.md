@@ -1,7 +1,7 @@
 ---
 cover: "[운영체제론] 운영체제"
 layout: post
-title: "[운영체제론] 6차 Simple Shell"
+title: "[운영체제론] Simple Shell"
 date: 2021-04-01 14:00:00 +0900
 categories: [Study]
 tags: [대학교, 운영체제, 리눅스, C]

@@ -1,7 +1,7 @@
 ---
 cover: "[딥러닝] 딥러닝"
 layout: post
-title: "[딥러닝] 15차 Sequence Modeling"
+title: "[딥러닝] Sequence Modeling"
 date: 2022-05-08 12:00:00 +0900
 categories: [Study]
 tags: [대학교, 딥러닝]

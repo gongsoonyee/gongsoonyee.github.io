@@ -1,7 +1,7 @@
 ---
 cover: "[음악프로그래밍] ChucK"
 layout: post
-title: "[음악프로그래밍] 2차 음계, 난수, 스테레오"
+title: "[음악프로그래밍] 음계, 난수, 스테레오"
 date: 2020-10-01 12:00:00 +0900
 categories: [Study]
 tags: [대학교, ChucK]

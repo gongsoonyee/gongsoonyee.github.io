@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[프로그래밍 기초] 1장 식과 기본 자료형"
+title: "[프로그래밍 기초] 식과 기본 자료형"
 date: 2019-03-12 12:00:00 +0900
 categories: [Study]
 tags: [대학교, Python, 개발 기초]

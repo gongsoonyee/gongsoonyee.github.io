@@ -1,7 +1,7 @@
 ---
 cover: "확률 및 통계학"
 layout: post
-title: "[CC511 확률 및 통계학] 12차 단순선형회귀와 회귀 진단"
+title: "[CC511] 단순선형회귀와 회귀 진단"
 date: 2023-05-25 12:00:00 +0900
 categories: [Study]
 tags: [대학원, 확률·통계, 데이터 분석, Python]

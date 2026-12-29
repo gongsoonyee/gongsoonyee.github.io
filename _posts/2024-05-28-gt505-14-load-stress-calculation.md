@@ -1,7 +1,7 @@
 ---
 cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-title: "[GT505] 14차 Load and Stress Calculation"
+title: "[GT505] Load and Stress Calculation"
 date: 2024-05-28 10:00:00 +0900
 categories: [Study]
 tags: [대학원, 유한요소해석, ANSYS]

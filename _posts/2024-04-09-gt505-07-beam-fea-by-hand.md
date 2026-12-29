@@ -1,7 +1,7 @@
 ---
 cover: "[GT505] 유한요소해석과 최적설계"
 layout: post
-title: "[GT505] 7차 보 요소 손계산 FEA"
+title: "[GT505] 보 요소 손계산 FEA"
 date: 2024-04-09 10:00:00 +0900
 categories: [Study]
 tags: [대학원, 유한요소해석]

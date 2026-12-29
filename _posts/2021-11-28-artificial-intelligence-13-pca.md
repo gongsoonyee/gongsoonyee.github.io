@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 13차 Principal Component Analysis"
+title: "[인공지능] Principal Component Analysis"
 date: 2021-11-28 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝, Python]

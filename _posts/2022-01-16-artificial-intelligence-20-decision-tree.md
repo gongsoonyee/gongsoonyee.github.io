@@ -1,7 +1,7 @@
 ---
 cover: "[인공지능] 머신러닝"
 layout: post
-title: "[인공지능] 20차 Decision Tree"
+title: "[인공지능] Decision Tree"
 date: 2022-01-16 16:00:00 +0900
 categories: [Study]
 tags: [대학교, 머신러닝]
