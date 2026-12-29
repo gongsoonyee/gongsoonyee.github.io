@@ -2,7 +2,7 @@
 layout: post
 title: "[자연어처리] 한국어 토크나이저 비교"
 date: 2022-04-05 12:00:00 +0900
-categories: [NLP, Preprocessing]
+categories: [ AI ]
 tags: [korean, tokenizer]
 ---
 
