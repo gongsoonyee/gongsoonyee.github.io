@@ -1,5 +1,5 @@
 ---
-image: assets/images/2019-05-10-git-vs-github/github-logo.png
+image: assets/images/2026-09-20-github-pages-is-a-dev-domain/isadev-register-og.png
 layout: post
 title: "[GitHub] GitHub Pages에 무료 도메인 달기: is-a.dev 등록 후기"
 
