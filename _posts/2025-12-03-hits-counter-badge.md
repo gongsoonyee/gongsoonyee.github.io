@@ -4,7 +4,7 @@ title: "[GitHub] Hits Counter"
 date: 2025-12-03 12:00:00 +0900
 categories: [ Development ]
 tags: [ GitHub, 방문자 통계, 배지 ]
-image: assets/images/2019-05-10-git-vs-github/github-logo.png
+image: assets/images/2025-12-03-hits-counter-badge/hits-counter-og.png
 ---
 
 [GitHub 프로필 꾸미기]({{ '/github-profile-readme/' | relative_url }}) 글에서 방문자 수 배지로 hits.seeyoufarm.com을 썼는데, 지원이 끊겨서 다른 서비스로 바꿨습니다.
