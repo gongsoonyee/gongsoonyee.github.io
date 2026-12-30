@@ -4,7 +4,7 @@ title: "[GitHub] GitHub Actions 실패 원인 찾기"
 date: 2024-03-07 12:00:00 +0900
 categories: [ Development ]
 tags: [ GitHub, GitHub Actions, 개발 생산성 ]
-image: assets/images/2019-05-10-git-vs-github/github-logo.png
+image: assets/images/2024-03-07-github-actions-failure-diagnosis/setup-python-og.png
 ---
 
 ## 들어가며
