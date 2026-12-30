@@ -4,6 +4,7 @@ title: "[AI·도구] 스미더리 : MCP 마켓플레이스"
 date: 2025-03-23 12:00:00 +0900
 categories: [ AI/ML, Development ]
 tags: [ MCP, LLM, AI 에이전트, 오픈소스 ]
+image: assets/images/2025-03-23-smithery-mcp-marketplace/smithery-home.png
 ---
 
 [스미더리(Smithery)](https://smithery.ai/)는 MCP(Model Context Protocol)를 기반으로 언어 모델(LLM)과 외부 데이터·도구를 연결하는 언어 모델 확장 플랫폼이자 MCP 레지스트리입니다.
