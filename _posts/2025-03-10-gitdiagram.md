@@ -4,7 +4,7 @@ title: "[GitHub] GitDiagram으로 GitHub 저장소 구조 시각화하기"
 date: 2025-03-10 12:00:00 +0900
 categories: [ Development ]
 tags: [ GitHub, 오픈소스, 개발 생산성 ]
-image: assets/images/2019-05-10-git-vs-github/github-logo.png
+image: assets/images/2025-03-10-gitdiagram/gitdiagram-og.png
 ---
 
 ## 들어가며
