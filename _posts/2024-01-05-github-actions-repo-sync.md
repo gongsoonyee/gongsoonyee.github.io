@@ -4,7 +4,7 @@ title: "[GitHub] GitHub Actions로 두 저장소 동기화와 자동 테스트 �
 date: 2024-01-05 12:00:00 +0900
 categories: [ Development ]
 tags: [ GitHub, GitHub Actions, 개발 생산성 ]
-image: assets/images/2019-05-10-git-vs-github/github-logo.png
+image: assets/images/2024-01-05-github-actions-repo-sync/act-og.png
 ---
 
 {% raw %}
