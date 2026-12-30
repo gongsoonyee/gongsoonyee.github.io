@@ -3,6 +3,9 @@ title: "[AI·도구] NVIDIA NeMo Switchyard"
 date: 2026-12-15
 categories: [AI/ML]
 tags: [NVIDIA, NeMo, Switchyard, LLMRouting, 비용최적화, AIAgent]
+image: assets/images/2026-12-15-nvidia-nemo-switchyard/switchyard-og.png
+image: assets/images/2026-12-15-nvidia-nemo-switchyard/switchyard-og.png
+image: assets/images/2026-12-15-nvidia-nemo-switchyard/switchyard-og.png
 ---
 
 LLM 앱이나 에이전트를 운영하다 보면 단순 분류·요약부터 복잡한 추론까지 매번 가장 비싼 최상위 모델만 호출해 비용이 눈덩이처럼 불어나곤 합니다. **NVIDIA NeMo Switchyard**는 에이전트 코드는 한 줄도 건드리지 않으면서, 각 LLM 호출을 **"그 일을 해낼 수 있는 가장 저렴한 모델"**로 자동 라우팅해 주는 오픈소스 도구입니다.
