@@ -568,6 +568,32 @@
         - /owasp-agentic-ai-top10
         - /bearer-token-auth
         - /sql-injection
+    - id: github
+      title: GitHub
+      posts:
+        - /git-vs-github
+        - /git-commands-git-flow
+        - /github-desktop-branch
+        - /github-codespaces
+        - /git-commit-message
+        - /github-pr-template
+        - /github-actions-repo-sync
+        - /github-vs-gitlab
+        - /gitdiagram
+        - /hits-counter-badge
+        - /github-profile-readme
+        - /github-awesome-lists
+        - /github-achievements
+        - /baekjoonhub-github-integration
+        - /github-actions-queued-status
+        - /mermaid-diagram
+        - /github-actions-failure-diagnosis
+        - /git-command-graphs
+        - /intro
+        - /github-pages-jekyll-blog
+        - /lab-homepage-renewal
+        - /github-pages-is-a-dev-domain
+        - /google-search-console-github-pages
 - id: robotics
   title: 모빌리티
   description: 유한요소해석과 최적설계, 지능 로봇 실험 정리
@@ -938,30 +964,3 @@
         - /raycast
         - /turtlebot-ros-gazebo
         - /ctr
-    - id: github
-      title: GitHub
-      posts:
-        - /git-vs-github
-        - /git-commands-git-flow
-        - /github-desktop-branch
-        - /github-codespaces
-        - /git-commit-message
-        - /github-pr-template
-        - /github-actions-repo-sync
-        - /github-vs-gitlab
-        - /gitdiagram
-        - /hits-counter-badge
-        - /github-profile-readme
-        - /github-awesome-lists
-        - /github-achievements
-        - /baekjoonhub-github-integration
-        - /github-actions-queued-status
-        - /mermaid-diagram
-        - /github-actions-failure-diagnosis
-        - /git-command-graphs
-        - /intro
-        - /github-pages-jekyll-blog
-        - /lab-homepage-renewal
-        - /github-pages-is-a-dev-domain
-        - /google-search-console-github-pages
-        - /llm-model-roadmap-move-note
